@@ -15,23 +15,21 @@
 
 ## 📋 Top Priority Tasks
 
-```dataview
-TASK
-WHERE !completed
-WHERE priority = "⏫" OR priority = "🔼"
-SORT priority DESC, due ASC
-LIMIT 10
+```tasks
+not done
+(priority is high) OR (priority is medium)
+sort by priority
+limit 10
 ```
 
 ---
 
 ## 📅 Due This Week
 
-```dataview
-TASK
-WHERE !completed
-WHERE due <= date(today) + dur(7 days)
-SORT due ASC
+```tasks
+not done
+(due before in 7 days) OR (due today)
+sort by due
 ```
 
 ---
@@ -151,6 +149,7 @@ Session duration: [START] - [END]
 - [ ] Post 20 social media updates
 - [ ] Complete DSNNW combat system
 - [ ] Finish Yoga Book chapter 1
+- [ ] Learn to use Obsidian 🛫 2025-10-02 ⏫ 
 
 ---
 
