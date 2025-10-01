@@ -1,0 +1,80 @@
+# Apex Next - Git Ignore
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Thumbnails
+Thumbs.db
+
+# Files that might appear in the root
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Editor backups
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Logs
+*.log
+
+# Personal notes (if you want to keep private)
+# Uncomment if needed:
+# Personal/
+# Private/
+
+# Sensitive data (uncomment if needed)
+# Clients/*/sensitive/
+# Config/secrets/
+
+# Build artifacts (if any)
+dist/
+build/
+*.pyc
+__pycache__/
+
+# Node modules (if using any JS tools)
+node_modules/
+
+# Environment variables (if any)
+.env
+.env.local
+
+# IDE specific (keep or remove as needed)
+.vscode/
+.idea/
+
+# Backup files
+*.backup
+*.old
+
+# Temporary test files
+test_*.md
+scratch_*.md
+
+# Obsidian
+Projects/.obsidian/workspace.json
+Projects/.obsidian/workspace
+Projects/.obsidian/workspace-mobile.json
+Projects/.obsidian/cache
+
+# Keep Obsidian config but not workspace
+!Projects/.obsidian/
+!Projects/.obsidian/*.json
