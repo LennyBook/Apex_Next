@@ -82,10 +82,10 @@ alias vtasks="vim Tasks/tasks.md"
 alias vsummary="vim Sessions/\$(date +%Y-%m-%d)-*.md"
 
 # --- Session Management ---
-alias start-session="cat $APEX_NEXT/Prompts/session_start.md"
-alias end-session="cat $APEX_NEXT/Prompts/session_end.md"
-alias refresh-context="cat $APEX_NEXT/Prompts/context_refresh.md"
-alias health-check="cat $APEX_NEXT/Prompts/health_check.md"
+alias start-session="cat $APEX_NEXT/Prompts/session_start.md | less"
+alias end-session="cat $APEX_NEXT/Prompts/session_end.md | less"
+alias refresh-context="cat $APEX_NEXT/Prompts/context_refresh.md | less"
+alias health-check="cat $APEX_NEXT/Prompts/health_check.md | less"
 
 # =============================================
 # Apex Next Functions
@@ -166,7 +166,8 @@ show-prompts() {
     echo "=== Available Session Prompts ==="
     echo ""
     echo "1. Session Start:"
-    echo "   start-session"
+    echo "   start-session (view full template)"
+    echo "   ss (quick copy/paste with auto-filled date/time)"
     echo ""
     echo "2. Session End:"
     echo "   end-session"
@@ -176,6 +177,127 @@ show-prompts() {
     echo ""
     echo "4. Health Check:"
     echo "   health-check"
+}
+
+# Quick session start - auto-filled and ready to copy
+ss() {
+    local current_time=$(date +"%H:%M")
+    local current_date=$(date +"%d/%m/%Y")
+    local session_type="${1:-New session}"
+    
+    echo ""
+    echo "=== 📋 COPY THIS BLOCK ==="
+    echo ""
+    cat << EOF
+/start
+
+Current time: ${current_time} Slovakia time
+Current date: ${current_date}
+Session type: ${session_type}
+
+Read these files (FULL CONTENT):
+1. /Users/len/Apex_Next/Quick_Context.md
+2. /Users/len/windsurf_rules_for_len.md
+
+For reference (if needed):
+3. /Users/len/Apex_Next/Session_Summary_2025-10-01.md
+4. /Users/len/Apex_Next/Config/timezone_context.md
+
+Please confirm:
+- My name
+- My language preference (British English)
+- My date format (DD/MM/YYYY)
+- My current time and date
+- What icons you should use (✅ 🔨 📋 ⚠️ 💡)
+- What we accomplished last session
+- What we're working on today
+
+Ready to continue Apex Next work.
+EOF
+    echo ""
+    echo "=== END COPY BLOCK ==="
+    echo ""
+    echo "💡 Usage:"
+    echo "   ss                    - New session"
+    echo "   ss 'Continuing'       - Continuing session"
+    echo ""
+}
+
+# Quick session end - auto-filled and ready to copy
+se() {
+    local current_time=$(date +"%H:%M")
+    local current_date=$(date +"%d/%m/%Y")
+    
+    echo ""
+    echo "=== 📋 COPY THIS BLOCK ==="
+    echo ""
+    cat << EOF
+/end
+
+Current time: ${current_time} Slovakia time
+Current date: ${current_date}
+
+Please:
+1. Summarize what we accomplished today
+2. Note any incomplete tasks
+3. Suggest what to focus on next session
+4. Update Session_Summary file if needed
+
+Thank you!
+EOF
+    echo ""
+    echo "=== END COPY BLOCK ==="
+    echo ""
+}
+
+# Quick context refresh - auto-filled
+cr() {
+    local current_time=$(date +"%H:%M")
+    
+    echo ""
+    echo "=== 📋 COPY THIS BLOCK ==="
+    echo ""
+    cat << EOF
+/refresh
+
+Current time: ${current_time} Slovakia time
+
+Context refresh requested. Please re-read:
+1. /Users/len/Apex_Next/Quick_Context.md
+2. /Users/len/windsurf_rules_for_len.md
+
+Confirm you remember:
+- My name and preferences
+- Current project focus
+- What we're working on
+
+Ready to continue.
+EOF
+    echo ""
+    echo "=== END COPY BLOCK ==="
+    echo ""
+}
+
+# Quick health check
+hc() {
+    echo ""
+    echo "=== 📋 COPY THIS BLOCK ==="
+    echo ""
+    cat << EOF
+/health-check
+
+Quick verification:
+- What's my name?
+- What's my language preference?
+- What date format do I use?
+- What are we working on right now?
+- What was the last thing we discussed?
+
+Just a quick check to ensure context is intact.
+EOF
+    echo ""
+    echo "=== END COPY BLOCK ==="
+    echo ""
 }
 
 # =============================================
@@ -254,11 +376,17 @@ echo "  apex          - Go to Apex Next"
 echo "  projects      - Go to Projects"
 echo "  apex-start    - Start Windsurf with Apex Next"
 echo "  work-on [project] - Start working on project"
-echo "  show-prompts  - Show session management prompts"
+echo "  show-prompts  - Show all session commands"
 echo ""
-echo "Session Management:"
-echo "  start-session    - Show session start prompt"
-echo "  end-session      - Show session end prompt"
-echo "  refresh-context  - Show context refresh prompt"
-echo "  health-check     - Show health check prompt"
+echo "Quick Session Management (auto-filled):"
+echo "  ss            - Session start (copy/paste ready)"
+echo "  se            - Session end (copy/paste ready)"
+echo "  cr            - Context refresh (copy/paste ready)"
+echo "  hc            - Health check (copy/paste ready)"
+echo ""
+echo "Full Templates (paginated):"
+echo "  start-session    - View full session start template"
+echo "  end-session      - View full session end template"
+echo "  refresh-context  - View full context refresh template"
+echo "  health-check     - View full health check template"
 echo ""
