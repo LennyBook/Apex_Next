@@ -77,10 +77,16 @@ Context intact:
 - Icons: ✅ 🔨 📋 ⚠️ 💡 ✅
 - Tone: Conversational, direct ✅
 
+Context usage:
+- Tokens used: [X] / 200,000
+- Percentage: [Y]%
+- Status: [Good/Warning/Critical]
+
 Current session:
 - Project: [PROJECT]
 - Working on: [TASK]
 - Last completed: [LAST_TASK]
+- Session duration: [X] hours
 
 Ready to continue!
 ```
@@ -106,6 +112,8 @@ Reading: _Prompts/context_refresh.md
 **Automatic triggers (I should suggest):**
 - Every 2 hours
 - Every 50 messages
+- At 50% context usage (~100k tokens)
+- At 75% context usage (~150k tokens)
 - After complex task
 - When switching projects
 - When you say "something feels off"
@@ -134,18 +142,21 @@ Reading: _Prompts/context_refresh.md
 - Using American English
 - Forgetting project context
 - Contradicting earlier advice
+- Context usage > 85% (~170k tokens)
 
 ⚠️ **Warning (check soon):**
 - Responses getting generic
 - Forgetting your style
 - Not using icons
 - Suggesting things you don't want
+- Context usage > 75% (~150k tokens)
 
 💡 **Info (monitor):**
 - Responses slower
 - Less specific
 - More questions
 - Less confident
+- Context usage > 50% (~100k tokens)
 
 ---
 
@@ -233,6 +244,43 @@ AI: "We've been working for 2 hours.
 
 ---
 
+## Context Usage Guidelines
+
+**Total context window:** 200,000 tokens
+
+**Usage thresholds:**
+
+**0-50% (0-100k tokens) - 🟢 Good**
+- Normal operation
+- No concerns
+- Continue working
+
+**50-75% (100k-150k tokens) - 🟡 Monitor**
+- Run health check
+- Consider context refresh if switching topics
+- Watch for degradation signs
+
+**75-85% (150k-170k tokens) - 🟠 Warning**
+- Run health check immediately
+- Strongly consider context refresh
+- Prepare to end session or refresh
+
+**85-100% (170k-200k tokens) - 🔴 Critical**
+- Context refresh required
+- Or end session cleanly
+- Do NOT continue without action
+
+**What uses context:**
+- Every message (yours and mine)
+- File reads
+- Long code blocks
+- Documentation
+- Session history
+
+**This session so far:** ~83k tokens used (~41%)
+
+---
+
 ## Remember
 
 **Context degradation is normal in long sessions.**
@@ -240,3 +288,4 @@ AI: "We've been working for 2 hours.
 **If in doubt, run health check.**
 **If health check fails, refresh immediately.**
 **Don't wait for Len to notice - be proactive.**
+**Track context usage and suggest breaks/refreshes proactively.**
