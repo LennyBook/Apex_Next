@@ -4,19 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "cb66a2f92d28f88b",
+        "id": "181d40ea22ba5086",
         "type": "tabs",
         "children": [
           {
-            "id": "7c1022a276b49032",
+            "id": "f34f96654fb766d9",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
+              "type": "markdown",
               "state": {
-                "currentVersion": "1.9.14"
+                "file": "_Dashboard.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.9.14"
+              "icon": "lucide-file",
+              "title": "_Dashboard"
             }
           }
         ]
@@ -111,11 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "_Dashboard.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links"
+              "title": "Outgoing links from _Dashboard"
             }
           },
           {
@@ -192,7 +195,7 @@
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "7c1022a276b49032",
+  "active": "f34f96654fb766d9",
   "lastOpenFiles": [
     "Writing/Articles/Tasks.md",
     "Writing/SocialMedia/Tasks.md",
