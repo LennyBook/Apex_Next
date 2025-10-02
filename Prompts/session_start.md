@@ -18,7 +18,7 @@ Read these files (FULL CONTENT):
 2. /Users/len/windsurf_rules_for_len.md
 
 For reference (if needed):
-3. /Users/len/Apex_Next/Session_Summary_2025-10-02.md
+3. /Users/len/Apex_Next/Session_Summary_Latest.md
 4. /Users/len/Apex_Next/Config/timezone_context.md
 
 Please confirm:

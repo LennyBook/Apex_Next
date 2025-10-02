@@ -227,6 +227,7 @@ EOF
 se() {
     local current_time=$(date +"%H:%M")
     local current_date=$(date +"%d/%m/%Y")
+    local today=$(date +"%Y-%m-%d")
     
     echo ""
     echo "=== 📋 COPY THIS BLOCK ==="
@@ -238,15 +239,19 @@ Current time: ${current_time} Slovakia time
 Current date: ${current_date}
 
 Please:
-1. Summarize what we accomplished today
-2. Note any incomplete tasks
-3. Suggest what to focus on next session
-4. Update Session_Summary file if needed
+1. Create session summary: Session_Summary_${today}.md
+2. Summarize what we accomplished today
+3. Note any incomplete tasks
+4. Suggest what to focus on next session
+5. After creating summary, I'll update Session_Summary_Latest.md
 
 Thank you!
 EOF
     echo ""
     echo "=== END COPY BLOCK ==="
+    echo ""
+    echo "💡 After AI creates Session_Summary_${today}.md, run:"
+    echo "   update-latest"
     echo ""
 }
 
@@ -298,6 +303,25 @@ EOF
     echo ""
     echo "=== END COPY BLOCK ==="
     echo ""
+}
+
+# Update Session_Summary_Latest.md to point to today's summary
+update-latest() {
+    local today=$(date +"%Y-%m-%d")
+    local summary_file="$APEX_NEXT/Session_Summary_${today}.md"
+    local latest_link="$APEX_NEXT/Session_Summary_Latest.md"
+    
+    if [ -f "$summary_file" ]; then
+        cp "$summary_file" "$latest_link"
+        echo "✅ Updated Session_Summary_Latest.md → Session_Summary_${today}.md"
+        echo ""
+        echo "Next session will reference today's summary automatically."
+    else
+        echo "❌ Session_Summary_${today}.md not found!"
+        echo ""
+        echo "Available summaries:"
+        ls -1 "$APEX_NEXT"/Session_Summary_*.md 2>/dev/null | grep -v Latest
+    fi
 }
 
 # =============================================
