@@ -1,7 +1,7 @@
 # Apex Next - Directory Structure
 
-**Last Updated:** 2025-10-01 14:41
-**Status:** ✅ Finalized
+**Last Updated:** 2025-10-02 15:33
+**Status:** ✅ Finalized & Reorganized
 
 ---
 
@@ -11,18 +11,53 @@ Apex Next uses a self-contained structure with clear separation between system f
 
 ```
 /Users/len/Apex_Next/
-├── System/          # System documentation (rarely changes)
-├── Templates/       # Reusable templates
-├── Prompts/         # AI prompts
-├── Config/          # Configuration files
-├── Tasks/           # System development tasks
-├── Sessions/        # Session logs
-└── Projects/        # YOUR WORK (Obsidian vault) ⭐
+├── README.md                # Main entry point
+├── Quick_Context.md         # Essential context for AI
+├── STRUCTURE.md             # This file
+├── Session_Summary_Latest.md # Current session link
+├── .gitignore               # Git configuration
+│
+├── Documentation/           # All guides and documentation
+│   ├── Guides/             # How-to guides
+│   ├── Strategy/           # Planning documents
+│   └── Reference/          # Reference materials
+│
+├── System/                  # System documentation
+├── Templates/               # Reusable templates
+├── Prompts/                 # AI prompts
+├── Config/                  # Configuration files
+├── Tasks/                   # System development tasks
+├── Sessions/                # Session history (by date)
+└── Projects/                # YOUR WORK (Obsidian vault) ⭐
 ```
 
 ---
 
 ## Detailed Structure
+
+### **Documentation/** (Guides & Reference)
+```
+Documentation/
+├── Guides/
+│   ├── Quick_Start_Guide.md          # Getting started
+│   ├── TASK_MANAGEMENT_GUIDE.md      # Task management system
+│   ├── SESSION_MANAGEMENT_EXPLAINED.md # Session workflow
+│   ├── BASES_QUICK_START.md          # Obsidian Bases setup
+│   └── QUICK_COMMANDS.md             # Shell command reference
+│
+├── Strategy/
+│   ├── OBSIDIAN_BASES_STRATEGY.md    # Bases implementation plan
+│   └── README_NEXT_STEPS.md          # Next steps and planning
+│
+└── Reference/
+    ├── ANSWERS_2025-10-02.md         # Q&A from sessions
+    └── ORGANIZATION_PROPOSAL.md      # This reorganization plan
+```
+
+**Purpose:** All guides, strategies, and reference materials
+**You touch:** When learning or referencing how things work
+
+---
 
 ### **System/** (System Documentation)
 ```
@@ -93,16 +128,22 @@ Tasks/
 
 ---
 
-### **Sessions/** (Session Logs)
+### **Sessions/** (Session History)
 ```
 Sessions/
-├── 2025-10-01-summary.md       # Session summaries
-├── 2025-10-01-log.md           # Detailed logs
-└── [Other sessions]
+├── 2025-10-01/
+│   ├── Session_Summary_2025-10-01.md  # Session summary
+│   └── Session_Log_2025-10-01.md      # Detailed log
+│
+├── 2025-10-02/
+│   └── Session_Summary_2025-10-02.md  # Session summary
+│
+└── [Future sessions organized by date]
 ```
 
-**Purpose:** Record of work sessions
+**Purpose:** Historical record of work sessions (organized by date)
 **You touch:** AI creates these automatically
+**Note:** `Session_Summary_Latest.md` in root always points to most recent
 
 ---
 
