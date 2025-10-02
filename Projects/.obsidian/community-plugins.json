@@ -1,5 +1,8 @@
 [
   "dataview",
   "calendar",
-  "obsidian-tasks-plugin"
+  "obsidian-tasks-plugin",
+  "obsidian-excalidraw-plugin",
+  "templater-obsidian",
+  "obsidian-kanban"
 ]

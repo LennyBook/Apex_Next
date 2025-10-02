@@ -1,15 +1,15 @@
-# Apex Next - Project Dashboard
+# Dashboard
 
-**Last Updated:** 2025-10-01 14:52
+**Last Updated:** 2025-10-02 07:47
 **Location:** Slovakia
 
 ---
 
 ## 🎯 Today's Focus
 
-**Current Time:** [Update when you start]
-**Working On:** [Project name]
-**Goal:** [What you want to accomplish today]
+**Current Time:** Update when you start  
+**Working On:** Update with project name  
+**Goal:** What you want to accomplish today
 
 ---
 
@@ -96,20 +96,19 @@ sort by due
 
 ## 🔗 Quick Links
 
-### System
-- [[../Quick_Context|Quick Context]] - Essential info for AI
-- [[../Session_Summary_2025-10-01|Last Session Summary]]
-- [[../STRUCTURE|Folder Structure Guide]]
-
-### Voice & Content
-- [[_Voice/voice_profile|Voice Profile]] - Your writing style
-- [[_Content_Registry/articles_registry|Articles Registry]]
-- [[_Content_Registry/social_registry|Social Media Registry]]
+### System Files (Outside Vault)
+- Quick Context: `/Users/len/Apex_Next/Quick_Context.md`
+- Session Summary: `/Users/len/Apex_Next/Session_Summary_2025-10-01.md`
+- Structure Guide: `/Users/len/Apex_Next/STRUCTURE.md`
 
 ### Templates
-- [[../Templates/article_template|Article Template]]
-- [[../Templates/hub_template|Hub Template]]
-- [[../Templates/task_template|Task Template]]
+- [[_Templates/hub|Hub Template]]
+- [[_Templates/article|Article Template]]
+- [[_Templates/daily_note|Daily Note Template]]
+
+### To Create
+- [ ] Voice Profile in `_Voice/`
+- [ ] Content Registries in `_Content_Registry/`
 
 ---
 
@@ -149,7 +148,7 @@ Session duration: [START] - [END]
 - [ ] Post 20 social media updates
 - [ ] Complete DSNNW combat system
 - [ ] Finish Yoga Book chapter 1
-- [ ] Learn to use Obsidian 🛫 2025-10-02 ⏫ 
+- [ ] Learn to use Obsidian ⏫ 🛫 2025-10-02
 
 ---
 
