@@ -215,15 +215,16 @@ se
 
 # 3. Paste into Windsurf
 
-# 4. AI creates Session_Summary_2025-10-02.md
+# 4. AI creates Session_Summary_YYYY-MM-DD.md
 
 # 5. Update the Latest link
 update-latest
 
-# 6. Commit your work
+# 6. (Optional) Commit your work manually
+# Note: AI usually commits during session, but you can also:
 cd /Users/len/Apex_Next
 git add -A
-git commit -m "Session 2025-10-02: [description]"
+git commit -m "Session YYYY-MM-DD: [description]"
 ```
 
 ---
@@ -343,13 +344,15 @@ A: The AI:
 
 ---
 
-## 💡 Pro Tip
+## 💡 Pro Tip: Session End Alias
 
-**Create an alias for the full workflow:**
+**Want a reminder to run `update-latest`?**
+
+You can create an alias that combines `se` with a reminder:
 
 ```bash
-# Add to your .zshrc
-alias session-end='se && echo "" && echo "After AI creates summary, run: update-latest"'
+# Add to your .zshrc (already in zshrc_master.sh if you want to uncomment)
+alias session-end='se && echo "" && echo "⚠️  After AI creates summary, run: update-latest"'
 ```
 
 Then just run:
@@ -357,7 +360,7 @@ Then just run:
 session-end
 ```
 
-And it reminds you to run `update-latest` after the AI responds.
+**Note:** This is optional. The current `se` command already reminds you.
 
 ---
 
