@@ -344,25 +344,7 @@ A: The AI:
 
 ---
 
-## 💡 Pro Tip: Session End Alias
-
-**Want a reminder to run `update-latest`?**
-
-You can create an alias that combines `se` with a reminder:
-
-```bash
-# Add to your .zshrc (already in zshrc_master.sh if you want to uncomment)
-alias session-end='se && echo "" && echo "⚠️  After AI creates summary, run: update-latest"'
-```
-
-Then just run:
-```bash
-session-end
-```
-
-**Note:** This is optional. The current `se` command already reminds you.
-
----
+## 🎯 Key Takeaways
 
 **This system gives you:**
 - ✅ Automatic date/time filling
