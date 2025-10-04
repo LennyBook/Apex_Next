@@ -90,10 +90,17 @@ alias obshub="open -a Obsidian $PROJECTS"
 # --- Git ---
 alias gs="git status"
 alias ga="git add"
+alias gaa="git add -A"
 alias gc="git commit -m"
+alias gcm="git commit -m"
+alias gca="git commit --amend"
+alias gco="git checkout"
 alias gp="git push"
 alias gl="git log --oneline -10"
+alias gll="git log --oneline -20"
 alias gd="git diff"
+alias gb="git branch"
+alias gba="git branch -a"
 
 # --- File Operations ---
 alias vhub="vim _Hub.md"
@@ -132,13 +139,13 @@ work-on() {
     
     case $1 in
         dsnnw)
-            cd $PROJECTS/Games/DSNNW
+            cd $PROJECTS/Games/Deep_Sea_NN_Wars
             ;;
         fpp)
-            cd $PROJECTS/Games/FuturesPresentPast
+            cd $PROJECTS/Games/Futures_Present_Past
             ;;
         social)
-            cd $PROJECTS/Writing/SocialMedia
+            cd $PROJECTS/Writing/Social_Media
             ;;
         articles)
             cd $PROJECTS/Writing/Articles
@@ -178,6 +185,37 @@ quick-commit() {
     git add .
     git commit -m "$(date +%Y-%m-%d): $1"
     echo "Committed: $(date +%Y-%m-%d): $1"
+}
+
+# List all custom aliases
+list-aliases() {
+    echo "=== Apex Next Aliases ==="
+    echo ""
+    echo "Navigation:"
+    alias | grep "cd \$" | sort
+    echo ""
+    echo "Git:"
+    alias | grep "git" | sort
+    echo ""
+    echo "Other:"
+    alias | grep -v "cd \$" | grep -v "git" | sort
+}
+
+# Show recent work (last 5 commits)
+recent-work() {
+    echo "=== Recent Commits ==="
+    git log --oneline -5
+    echo ""
+    echo "=== Current Status ==="
+    git status -s
+}
+
+# Quick backup current work
+backup-work() {
+    local backup_msg="${1:-Quick backup $(date +%H:%M)}"
+    git add -A
+    git commit -m "$backup_msg"
+    echo "✅ Work backed up: $backup_msg"
 }
 
 # Show session prompts
@@ -223,7 +261,7 @@ Read these files (FULL CONTENT):
 
 For reference (if needed):
 3. /Users/len/Apex_Next/Session_Summary_Latest.md
-4. /Users/len/Apex_Next/Config/timezone_context.md
+4. /Users/len/Apex_Next/System/Config/timezone_context.md
 
 Please confirm:
 - My name
@@ -426,19 +464,24 @@ echo ""
 echo "Quick Commands:"
 echo "  apex          - Go to Apex Next"
 echo "  projects      - Go to Projects"
-echo "  apex-start    - Start Windsurf with Apex Next"
-echo "  work-on [project] - Start working on project"
-echo "  show-prompts  - Show all session commands"
+echo "  dsnnw         - Go to Deep Sea NN Wars"
+echo "  lsl           - List files (ls -la)"
 echo ""
-echo "Quick Session Management (auto-filled):"
+echo "Session Management:"
 echo "  ss            - Session start (copy/paste ready)"
 echo "  se            - Session end (copy/paste ready)"
-echo "  cr            - Context refresh (copy/paste ready)"
-echo "  hc            - Health check (copy/paste ready)"
+echo "  cr            - Context refresh"
+echo "  hc            - Health check"
 echo ""
-echo "Full Templates (paginated):"
-echo "  start-session       - View full session start template"
-echo "  end-session         - View full session end template"
-echo "  context-refresh     - View full context refresh template"
-echo "  health-check        - View full health check template"
+echo "Git Shortcuts:"
+echo "  gs            - git status"
+echo "  gaa           - git add -A"
+echo "  gc 'msg'      - git commit -m"
+echo "  backup-work   - Quick commit backup"
+echo "  recent-work   - Show recent commits"
+echo ""
+echo "Utilities:"
+echo "  list-aliases  - Show all aliases"
+echo "  show-prompts  - Show session commands"
+echo "  work-on [project] - Open project in Windsurf"
 echo ""
