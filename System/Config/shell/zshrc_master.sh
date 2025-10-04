@@ -82,10 +82,10 @@ alias vtasks="vim Tasks/tasks.md"
 alias vsummary="vim Sessions/\$(date +%Y-%m-%d)-*.md"
 
 # --- Session Management ---
-alias start-session="cat $APEX_NEXT/Prompts/session_start.md | less"
-alias end-session="cat $APEX_NEXT/Prompts/session_end.md | less"
-alias context-refresh="cat $APEX_NEXT/Prompts/context_refresh.md | less"
-alias health-check="cat $APEX_NEXT/Prompts/health_check.md | less"
+alias start-session="cat $APEX_NEXT/System/Prompts/session_start.md | less"
+alias end-session="cat $APEX_NEXT/System/Prompts/session_end.md | less"
+alias context-refresh="cat $APEX_NEXT/System/Prompts/context_refresh.md | less"
+alias health-check="cat $APEX_NEXT/System/Prompts/health_check.md | less"
 
 # =============================================
 # Apex Next Functions
@@ -98,7 +98,7 @@ apex-start() {
     echo ""
     echo "Copy this to start session:"
     echo "---"
-    cat $APEX_NEXT/Prompts/session_start.md
+    cat $APEX_NEXT/System/Prompts/session_start.md
     echo "---"
     windsurf .
 }

@@ -113,10 +113,10 @@
 - `/Users/len/Apex_Next/Config/timezone_context.md` (time handling)
 
 **For prompts:**
-- `/Users/len/Apex_Next/Prompts/session_start.md`
-- `/Users/len/Apex_Next/Prompts/session_end.md`
-- `/Users/len/Apex_Next/Prompts/context_refresh.md`
-- `/Users/len/Apex_Next/Prompts/health_check.md`
+- `/Users/len/Apex_Next/System/Prompts/session_start.md`
+- `/Users/len/Apex_Next/System/Prompts/session_end.md`
+- `/Users/len/Apex_Next/System/Prompts/context_refresh.md`
+- `/Users/len/Apex_Next/System/Prompts/health_check.md`
 
 ---
 
