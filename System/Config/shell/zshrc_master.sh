@@ -77,6 +77,18 @@ alias articles-pub="cd $PROJECTS/Writing/Articles/Published && ls -la"
 alias social-drafts="cd $PROJECTS/Writing/Social_Media/Drafts && ls -la"
 alias books-drafts="cd $PROJECTS/Writing/Books/Drafts && ls -la"
 
+# Generic subfolder navigation (works from any project)
+alias design="cd Design && ls -la"
+alias code="cd Code && ls -la"
+alias narrative="cd Narrative && ls -la"
+alias tasks="cd Tasks && ls -la"
+alias sessions="cd Sessions && ls -la"
+alias docs="cd Documentation && ls -la"
+alias assets="cd Assets && ls -la"
+alias drafts="cd Drafts && ls -la"
+alias published="cd Published && ls -la"
+alias archive="cd Archive && ls -la"
+
 # --- Windsurf ---
 alias ws="windsurf ."
 alias wsapex="cd $APEX_NEXT && windsurf ."
