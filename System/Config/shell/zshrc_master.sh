@@ -48,15 +48,34 @@ alias projects="cd $PROJECTS && ls -la"
 alias work="cd $PROJECTS && ls -la"
 
 # Project shortcuts
-alias dsnnw="cd $PROJECTS/Games/DSNNW && ls -la"
-alias fpp="cd $PROJECTS/Games/FuturesPresentPast && ls -la"
-alias social="cd $PROJECTS/Writing/SocialMedia && ls -la"
+alias dsnnw="cd $PROJECTS/Games/Deep_Sea_NN_Wars && ls -la"
+alias fpp="cd $PROJECTS/Games/Futures_Present_Past && ls -la"
+alias social="cd $PROJECTS/Writing/Social_Media && ls -la"
 alias articles="cd $PROJECTS/Writing/Articles && ls -la"
 alias books="cd $PROJECTS/Writing/Books && ls -la"
 alias games="cd $PROJECTS/Games && ls -la"
 alias writing="cd $PROJECTS/Writing && ls -la"
 alias clients="cd $PROJECTS/Clients && ls -la"
 alias home="cd $PROJECTS/Home && ls -la"
+
+# Subfolder shortcuts - DSNNW
+alias dsnnw-design="cd $PROJECTS/Games/Deep_Sea_NN_Wars/Design && ls -la"
+alias dsnnw-code="cd $PROJECTS/Games/Deep_Sea_NN_Wars/Code && ls -la"
+alias dsnnw-narrative="cd $PROJECTS/Games/Deep_Sea_NN_Wars/Narrative && ls -la"
+alias dsnnw-tasks="cd $PROJECTS/Games/Deep_Sea_NN_Wars/Tasks && ls -la"
+alias dsnnw-docs="cd $PROJECTS/Games/Deep_Sea_NN_Wars/Documentation && ls -la"
+alias dsnnw-assets="cd $PROJECTS/Games/Deep_Sea_NN_Wars/Assets && ls -la"
+
+# Subfolder shortcuts - FPP
+alias fpp-design="cd $PROJECTS/Games/Futures_Present_Past/Design && ls -la"
+alias fpp-code="cd $PROJECTS/Games/Futures_Present_Past/Code && ls -la"
+alias fpp-tasks="cd $PROJECTS/Games/Futures_Present_Past/Tasks && ls -la"
+
+# Subfolder shortcuts - Writing
+alias articles-drafts="cd $PROJECTS/Writing/Articles/Drafts && ls -la"
+alias articles-pub="cd $PROJECTS/Writing/Articles/Published && ls -la"
+alias social-drafts="cd $PROJECTS/Writing/Social_Media/Drafts && ls -la"
+alias books-drafts="cd $PROJECTS/Writing/Books/Drafts && ls -la"
 
 # --- Windsurf ---
 alias ws="windsurf ."
@@ -346,13 +365,17 @@ format_path() {
         path=${path//\/Projects/%F{blue}\/Projects%f}
     fi
     
-    # Project abbreviations
+    # Project abbreviations (show short names in prompt)
     if [[ $path =~ "Deep_Sea_NN_Wars" ]]; then
-        path=${path//Deep_Sea_NN_Wars/%F{white}DSNNW%f}
+        path=${path//Deep_Sea_NN_Wars/%F{magenta}DSNNW%f}
     fi
     
     if [[ $path =~ "Futures_Present_Past" ]]; then
-        path=${path//Futures_Present_Past/%F{white}FPP%f}
+        path=${path//Futures_Present_Past/%F{magenta}FPP%f}
+    fi
+    
+    if [[ $path =~ "Social_Media" ]]; then
+        path=${path//Social_Media/%F{magenta}Social%f}
     fi
     
     # Color the rest in green
