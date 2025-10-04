@@ -1,7 +1,7 @@
 # Apex Next - Directory Structure
 
-**Last Updated:** 2025-10-02 15:33
-**Status:** ✅ Finalized & Reorganized
+**Last Updated:** 2025-10-04 17:50
+**Status:** ✅ Current & Verified
 
 ---
 
@@ -11,71 +11,91 @@ Apex Next uses a self-contained structure with clear separation between system f
 
 ```
 /Users/len/Apex_Next/
-├── README.md                # Main entry point
-├── Quick_Context.md         # Essential context for AI
-├── STRUCTURE.md             # This file
-├── Session_Summary_Latest.md # Current session link
-├── .gitignore               # Git configuration
+├── README.md                    # Main entry point
+├── Quick_Context.md             # Essential context for AI
+├── STRUCTURE.md                 # This file
+├── SETUP_STATUS.md              # Setup automation status
+├── Session_Summary_Latest.md    # Current session link
+├── .gitignore                   # Git configuration
 │
-├── Documentation/           # All guides and documentation
-│   ├── Guides/             # How-to guides
-│   ├── Strategy/           # Planning documents
-│   └── Reference/          # Reference materials
+├── System/                      # System files
+│   ├── Documentation/
+│   │   └── Reference/           # DSNNW analysis, reference docs
+│   ├── Config/
+│   │   ├── shell/               # zshrc_master.sh + backups
+│   │   └── timezone_context.md
+│   ├── Prompts/                 # session_start, session_end, etc.
+│   ├── Scripts/                 # Utility scripts
+│   ├── Tasks/                   # System development tasks
+│   ├── Templates/               # Reusable templates
+│   ├── Session_History/         # Session history (by date)
+│   ├── Voice_Profile_System.md
+│   └── Content_Export_System.md
 │
-├── System/                  # System documentation
-├── Templates/               # Reusable templates
-├── Prompts/                 # AI prompts
-├── Config/                  # Configuration files
-├── Tasks/                   # System development tasks
-├── Sessions/                # Session history (by date)
-└── Projects/                # YOUR WORK (Obsidian vault) ⭐
+└── Projects/                    # YOUR WORK (Obsidian vault) ⭐
+    ├── _Dashboard.md
+    ├── _Voice/
+    ├── _Content_Registry/
+    ├── _Templates/
+    ├── Games/
+    │   ├── Deep_Sea_NN_Wars/
+    │   └── Futures_Present_Past/
+    ├── Writing/
+    │   ├── Social_Media/
+    │   ├── Articles/
+    │   └── Books/
+    ├── Clients/
+    ├── Home/
+    └── .obsidian/               # Obsidian configuration
 ```
 
 ---
 
 ## Detailed Structure
 
-### **Documentation/** (Guides & Reference)
+### **System/Documentation/** (Reference Materials)
 ```
-Documentation/
-├── Guides/
-│   ├── Quick_Start_Guide.md          # Getting started
-│   ├── TASK_MANAGEMENT_GUIDE.md      # Task management system
-│   ├── SESSION_MANAGEMENT_EXPLAINED.md # Session workflow
-│   ├── BASES_QUICK_START.md          # Obsidian Bases setup
-│   └── QUICK_COMMANDS.md             # Shell command reference
-│
-├── Strategy/
-│   ├── OBSIDIAN_BASES_STRATEGY.md    # Bases implementation plan
-│   └── README_NEXT_STEPS.md          # Next steps and planning
-│
+System/Documentation/
 └── Reference/
-    ├── ANSWERS_2025-10-02.md         # Q&A from sessions
-    └── ORGANIZATION_PROPOSAL.md      # This reorganization plan
+    ├── DSNNW_Complete_Capture.md
+    ├── DSNNW_Gameplay_Mechanics.md
+    ├── DSNNW_Narrative_Elements.md
+    ├── DSNNW_Technical_Structure.md
+    ├── DSNNW_Tasks_Consolidated.md
+    ├── DSNNW_Section_Masters_Complete.md
+    ├── DSNNW_STRUCTURE_ANALYSIS.md
+    ├── APEX_NEXT_STRUCTURE_EXPLAINED.md
+    ├── TOKEN_USAGE_MYSTERY.md
+    └── [Other reference docs]
 ```
 
-**Purpose:** All guides, strategies, and reference materials
-**You touch:** When learning or referencing how things work
+**Purpose:** Reference materials and project analysis
+**You touch:** When referencing project details
 
 ---
 
-### **System/** (System Documentation)
+### **System/** (System Files)
 ```
 System/
 ├── Voice_Profile_System.md      # How AI learns your voice
 ├── Content_Export_System.md     # Multi-format export
-├── Task_Dependency_System.md    # Task management
-└── [Other system docs]
+├── Documentation/               # Reference materials
+├── Config/                      # Configuration files
+├── Prompts/                     # AI prompts
+├── Scripts/                     # Utility scripts
+├── Tasks/                       # System tasks
+├── Templates/                   # Reusable templates
+└── Session_History/             # Session history by date
 ```
 
-**Purpose:** Documentation about how Apex Next works
+**Purpose:** All system-related files and documentation
 **You touch:** Rarely (only when improving system)
 
 ---
 
-### **Templates/** (Reusable Templates)
+### **System/Templates/** (Reusable Templates)
 ```
-Templates/
+System/Templates/
 ├── article_template.md          # Article structure
 ├── hub_template.md              # Project hub
 ├── task_template.md             # Task format
@@ -87,9 +107,9 @@ Templates/
 
 ---
 
-### **Prompts/** (AI Prompts)
+### **System/Prompts/** (AI Prompts)
 ```
-Prompts/
+System/Prompts/
 ├── session_start.md             # Start session
 ├── session_end.md               # End session
 ├── context_refresh.md           # Refresh context
@@ -97,16 +117,16 @@ Prompts/
 ```
 
 **Purpose:** Prompts for AI session management
-**You touch:** Copy/paste to Windsurf chat
+**You touch:** Use shell commands (ss, se, cr, hc)
 
 ---
 
-### **Config/** (Configuration Files)
+### **System/Config/** (Configuration Files)
 ```
-Config/
+System/Config/
 ├── shell/
 │   ├── zshrc_master.sh         # Master .zshrc
-│   └── README.md               # Installation guide
+│   └── [Backup versions]
 ├── timezone_context.md          # Time zone handling
 └── [Other configs]
 ```
@@ -116,9 +136,9 @@ Config/
 
 ---
 
-### **Tasks/** (System Development Tasks)
+### **System/Tasks/** (System Development Tasks)
 ```
-Tasks/
+System/Tasks/
 ├── setup_tasks.md              # Setup & installation tasks
 └── [Other system tasks]
 ```
@@ -128,16 +148,17 @@ Tasks/
 
 ---
 
-### **Sessions/** (Session History)
+### **System/Session_History/** (Session History)
 ```
-Sessions/
-├── 2025-10-01/
-│   ├── Session_Summary_2025-10-01.md  # Session summary
-│   └── Session_Log_2025-10-01.md      # Detailed log
-│
+System/Session_History/
 ├── 2025-10-02/
-│   └── Session_Summary_2025-10-02.md  # Session summary
-│
+│   └── [Session files]
+├── 2025-10-03/
+│   └── [Session files]
+├── 2025-10-04/
+│   ├── Session_Summary_2025-10-04.md
+│   ├── Session_Update_2025-10-04_Final.md
+│   └── FINAL_WRAP_UP.md
 └── [Future sessions organized by date]
 ```
 
@@ -163,21 +184,22 @@ Projects/
 │   └── topics_map.md
 │
 ├── Games/                      # Game development projects
-│   ├── DSNNW/
+│   ├── Deep_Sea_NN_Wars/      # Main game project
 │   │   ├── _Hub.md            # Project hub
-│   │   ├── _Brain.md          # Game concept/lore
-│   │   ├── _Current_Focus.md  # What you're working on
+│   │   ├── Design/            # Game design docs
+│   │   ├── Narrative/         # Story, dialogue, scrolls
 │   │   ├── Code/              # Python modules
-│   │   ├── Assets/            # Audio, art, story
-│   │   ├── Design/            # Design docs
+│   │   ├── Assets/            # Audio, art, data files
+│   │   ├── Tools/             # Dev scripts
 │   │   ├── Tasks/             # Task lists
-│   │   └── Sessions/          # Session summaries
+│   │   ├── Documentation/     # Meta docs
+│   │   └── Archive/           # Old versions
 │   │
-│   └── FuturesPresentPast/
+│   └── Futures_Present_Past/  # Second game project
 │       └── [Similar structure]
 │
 ├── Writing/                    # Content creation
-│   ├── SocialMedia/
+│   ├── Social_Media/          # X/Twitter posts
 │   │   ├── _Hub.md
 │   │   ├── posts.md
 │   │   ├── ideas.md
@@ -185,8 +207,8 @@ Projects/
 │   │
 │   ├── Articles/
 │   │   ├── _Hub.md
-│   │   ├── drafts/
-│   │   ├── published/
+│   │   ├── Drafts/            # Work in progress
+│   │   ├── Published/         # Published articles
 │   │   └── Tasks/
 │   │
 │   └── Books/
@@ -357,15 +379,15 @@ New: /Users/len/Apex_Next/Projects/Games/DSNNW/
 
 **Updated for this structure:**
 
-```bash
 export APEX_NEXT="/Users/len/Apex_Next"
 export PROJECTS="$APEX_NEXT/Projects"
 
 # Navigation
-alias apex="cd $APEX_NEXT"
-alias projects="cd $PROJECTS"
-alias dsnnw="cd $PROJECTS/Games/DSNNW"
-alias social="cd $PROJECTS/Writing/SocialMedia"
+alias apex="cd $APEX_NEXT && ls -la"
+alias projects="cd $PROJECTS && ls -la"
+alias dsnnw="cd $PROJECTS/Games/Deep_Sea_NN_Wars"
+alias fpp="cd $PROJECTS/Games/Futures_Present_Past"
+alias social="cd $PROJECTS/Writing/Social_Media"
 alias articles="cd $PROJECTS/Writing/Articles"
 alias clients="cd $PROJECTS/Clients"
 

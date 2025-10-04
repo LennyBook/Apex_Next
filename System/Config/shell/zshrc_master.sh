@@ -117,7 +117,7 @@ alias gba="git branch -a"
 # --- File Operations ---
 alias vhub="vim _Hub.md"
 alias vtasks="vim Tasks/tasks.md"
-alias vsummary="vim Sessions/\$(date +%Y-%m-%d)-*.md"
+alias vsummary="vim System/Session_History/\$(date +%Y-%m-%d)/*.md"
 
 # --- Session Management ---
 alias start-session="cat $APEX_NEXT/System/Prompts/session_start.md | less"

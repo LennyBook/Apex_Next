@@ -13,13 +13,13 @@ mkdir -p Projects/_Voice/sample_writing
 mkdir -p Projects/_Content_Registry
 
 # Games
-mkdir -p Projects/Games/DSNNW/{Code,Assets/{audio,art,story},Design,Tasks,Sessions}
-mkdir -p Projects/Games/FuturesPresentPast/{Code,Assets,Design,Tasks,Sessions}
+mkdir -p Projects/Games/Deep_Sea_NN_Wars/{Design,Narrative,Code,Assets,Tools,Tasks,Documentation,Archive}
+mkdir -p Projects/Games/Futures_Present_Past/{Design,Narrative,Code,Assets,Tools,Tasks,Documentation,Archive}
 
 # Writing
-mkdir -p Projects/Writing/SocialMedia/{Tasks,Sessions}
-mkdir -p Projects/Writing/Articles/{drafts,published,Tasks,Sessions}
-mkdir -p Projects/Writing/Books/{YogaBook,Tasks,Sessions}
+mkdir -p Projects/Writing/Social_Media/{Tasks,Drafts}
+mkdir -p Projects/Writing/Articles/{Drafts,Published,Tasks}
+mkdir -p Projects/Writing/Books/{YogaBook,Tasks}
 
 # Clients
 mkdir -p Projects/Clients
@@ -32,9 +32,9 @@ echo ""
 echo "Created:"
 echo "  Projects/_Voice/"
 echo "  Projects/_Content_Registry/"
-echo "  Projects/Games/DSNNW/"
-echo "  Projects/Games/FuturesPresentPast/"
-echo "  Projects/Writing/SocialMedia/"
+echo "  Projects/Games/Deep_Sea_NN_Wars/"
+echo "  Projects/Games/Futures_Present_Past/"
+echo "  Projects/Writing/Social_Media/"
 echo "  Projects/Writing/Articles/"
 echo "  Projects/Writing/Books/"
 echo "  Projects/Clients/"

@@ -1,7 +1,7 @@
 # Apex Next - The Peak System to Get the Next Thing Done
 
 **Created:** 2025-10-01  
-**Last Updated:** 2025-10-02  
+**Last Updated:** 2025-10-04  
 **Status:** ✅ Operational  
 **Purpose:** Streamlined productivity system leveraging Obsidian + Windsurf + AI
 
@@ -27,20 +27,31 @@ Apex Next is the evolution of the Apex system, designed to:
 ├── README.md                    # This file
 ├── Quick_Context.md             # Essential context for AI
 ├── STRUCTURE.md                 # Detailed structure guide
+├── SETUP_STATUS.md              # Setup automation status
 ├── Session_Summary_Latest.md    # Current session link
+├── .gitignore                   # Git configuration
 │
-├── Documentation/               # All guides and documentation
-│   ├── Guides/                 # How-to guides
-│   ├── Strategy/               # Planning documents
-│   └── Reference/              # Reference materials
+├── System/                      # System files
+│   ├── Documentation/          # Reference docs
+│   ├── Config/                 # Configuration files
+│   ├── Prompts/                # AI prompts
+│   ├── Scripts/                # Utility scripts
+│   ├── Tasks/                  # System tasks
+│   ├── Templates/              # Reusable templates
+│   ├── Session_History/        # Session history (by date)
+│   ├── Voice_Profile_System.md
+│   └── Content_Export_System.md
 │
-├── System/                      # System documentation
-├── Templates/                   # Reusable templates
-├── Prompts/                     # AI prompts
-├── Config/                      # Configuration files
-├── Tasks/                       # System development tasks
-├── Sessions/                    # Session history (by date)
 └── Projects/                    # YOUR WORK (Obsidian vault) ⭐
+    ├── Games/
+    │   ├── Deep_Sea_NN_Wars/
+    │   └── Futures_Present_Past/
+    ├── Writing/
+    │   ├── Social_Media/
+    │   ├── Articles/
+    │   └── Books/
+    ├── Clients/
+    └── Home/
 ```
 
 **See [STRUCTURE.md](STRUCTURE.md) for detailed breakdown.**
@@ -107,25 +118,17 @@ Apex Next is the evolution of the Apex system, designed to:
 
 ## 📚 Documentation
 
-### **Guides** (`Documentation/Guides/`)
-- **[Quick Start Guide](Documentation/Guides/Quick_Start_Guide.md)** - Getting started with Apex Next
-- **[Task Management Guide](Documentation/Guides/TASK_MANAGEMENT_GUIDE.md)** - How tasks work
-- **[Session Management Explained](Documentation/Guides/SESSION_MANAGEMENT_EXPLAINED.md)** - Session workflow
-- **[Obsidian Bases Quick Start](Documentation/Guides/BASES_QUICK_START.md)** - Set up your first Base
-- **[Quick Commands](Documentation/Guides/QUICK_COMMANDS.md)** - Shell command reference
-
-### **Strategy** (`Documentation/Strategy/`)
-- **[Obsidian Bases Strategy](Documentation/Strategy/OBSIDIAN_BASES_STRATEGY.md)** - Complete Bases implementation plan
-- **[Next Steps](Documentation/Strategy/README_NEXT_STEPS.md)** - What to do next
-
 ### **System Documentation** (`System/`)
 - **Voice_Profile_System.md** - How AI learns your voice
 - **Content_Export_System.md** - Multi-format export
-- **Task_Dependency_System.md** - Task dependencies
+- **Documentation/Reference/** - DSNNW analysis and reference docs
+- **Config/** - Shell config, timezone context
+- **Prompts/** - Session start/end/refresh prompts
+- **Templates/** - Reusable templates
 
-### **Sessions** (`Sessions/`)
+### **Session History** (`System/Session_History/`)
 - **[Latest Session](Session_Summary_Latest.md)** - Current session summary
-- **[All Sessions](Sessions/)** - Historical session records
+- **[All Sessions](System/Session_History/)** - Historical session records by date
 
 ---
 
