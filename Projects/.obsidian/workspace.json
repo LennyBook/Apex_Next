@@ -209,6 +209,8 @@
   },
   "active": "082610f806d4c0d5",
   "lastOpenFiles": [
+    "_Voice/how_len_thinks.md",
+    "_Voice/sample_writing/Len_X_Reply_Log_v1.8.txt",
     "_Voice/content_analysis_framework.md",
     "_Voice/voice_profile.md",
     "Writing/Articles/Published",
@@ -223,7 +225,6 @@
     "Games/Futures_Present_Past/Sessions",
     "Games/Futures_Present_Past/Design",
     "Games/Futures_Present_Past/Code",
-    "Games/Futures_Present_Past/Assets",
     "Games/Deep_Sea_NN_Wars/_Current_Focus.md",
     "Games/Deep_Sea_NN_Wars/_Hub.md",
     "Games/Deep_Sea_NN_Wars/Tasks.md",
@@ -243,7 +244,6 @@
     "_README.md",
     "_Templates/hub.md",
     "Games/FuturesPresentPast/_Hub.md",
-    "Writing/SocialMedia/_Hub.md",
-    "Home/_Hub.md"
+    "Writing/SocialMedia/_Hub.md"
   ]
 }
