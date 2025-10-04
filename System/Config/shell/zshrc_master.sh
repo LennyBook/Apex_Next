@@ -311,19 +311,20 @@ EOF
 # Update Session_Summary_Latest.md to point to today's summary
 update-latest() {
     local today=$(date +"%Y-%m-%d")
-    local summary_file="$APEX_NEXT/Session_Summary_${today}.md"
+    local summary_file="$APEX_NEXT/System/Session_History/${today}/Session_Summary_${today}.md"
     local latest_link="$APEX_NEXT/Session_Summary_Latest.md"
     
     if [ -f "$summary_file" ]; then
         cp "$summary_file" "$latest_link"
         echo "✅ Updated Session_Summary_Latest.md → Session_Summary_${today}.md"
         echo ""
+        echo "Source: System/Session_History/${today}/Session_Summary_${today}.md"
         echo "Next session will reference today's summary automatically."
     else
-        echo "❌ Session_Summary_${today}.md not found!"
+        echo "❌ Session_Summary_${today}.md not found in System/Session_History/${today}/"
         echo ""
         echo "Available summaries:"
-        ls -1 "$APEX_NEXT"/Session_Summary_*.md 2>/dev/null | grep -v Latest
+        ls -1 "$APEX_NEXT/System/Session_History"/*/Session_Summary_*.md 2>/dev/null
     fi
 }
 
