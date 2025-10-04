@@ -4,5 +4,7 @@
   "obsidian-tasks-plugin",
   "obsidian-excalidraw-plugin",
   "templater-obsidian",
-  "obsidian-kanban"
+  "obsidian-icon-folder",
+  "obsidian-reminder-plugin",
+  "folder-notes"
 ]
