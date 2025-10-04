@@ -42,21 +42,21 @@ export PAGER="less -R"
 # =============================================
 
 # --- Navigation ---
-alias apex="cd $APEX_NEXT"
-alias apexnext="cd $APEX_NEXT"
-alias projects="cd $PROJECTS"
-alias work="cd $PROJECTS"
+alias apex="cd $APEX_NEXT && ls -la"
+alias apexnext="cd $APEX_NEXT && ls -la"
+alias projects="cd $PROJECTS && ls -la"
+alias work="cd $PROJECTS && ls -la"
 
 # Project shortcuts
-alias dsnnw="cd $PROJECTS/Games/DSNNW"
-alias fpp="cd $PROJECTS/Games/FuturesPresentPast"
-alias social="cd $PROJECTS/Writing/SocialMedia"
-alias articles="cd $PROJECTS/Writing/Articles"
-alias books="cd $PROJECTS/Writing/Books"
-alias games="cd $PROJECTS/Games"
-alias writing="cd $PROJECTS/Writing"
-alias clients="cd $PROJECTS/Clients"
-alias home="cd $PROJECTS/Home"
+alias dsnnw="cd $PROJECTS/Games/DSNNW && ls -la"
+alias fpp="cd $PROJECTS/Games/FuturesPresentPast && ls -la"
+alias social="cd $PROJECTS/Writing/SocialMedia && ls -la"
+alias articles="cd $PROJECTS/Writing/Articles && ls -la"
+alias books="cd $PROJECTS/Writing/Books && ls -la"
+alias games="cd $PROJECTS/Games && ls -la"
+alias writing="cd $PROJECTS/Writing && ls -la"
+alias clients="cd $PROJECTS/Clients && ls -la"
+alias home="cd $PROJECTS/Home && ls -la"
 
 # --- Windsurf ---
 alias ws="windsurf ."
@@ -379,6 +379,7 @@ export LSCOLORS=ExGxBxDxCxEgEdxbxgxcxd
 alias ls='ls -G'
 alias ll='ls -lh'
 alias la='ls -lah'
+alias lsl='ls -la'
 
 # History configuration
 HISTSIZE=10000
