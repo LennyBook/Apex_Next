@@ -1,6 +1,6 @@
 # Dashboard
 
-**Last Updated:** 2025-10-02 07:47
+**Last Updated:** 2025-10-04 17:55
 **Location:** Slovakia
 
 ---
@@ -37,11 +37,11 @@ sort by due
 ## 🚀 Active Projects
 
 ### Games
-- [[Games/DSNNW/_Hub|Deep Sea NN Wars]] - Python game with neural networks
-- [[Games/FuturesPresentPast/_Hub|Futures Present Past]] - Game project
+- [[Games/Deep_Sea_NN_Wars/_Hub|Deep Sea NN Wars]] - Python game with neural networks
+- [[Games/Futures_Present_Past/_Hub|Futures Present Past]] - Game project
 
 ### Writing
-- [[Writing/SocialMedia/_Hub|Social Media]] - X posts and replies
+- [[Writing/Social_Media/_Hub|Social Media]] - X posts and replies
 - [[Writing/Articles/_Hub|Articles]] - Blog posts and articles
 - [[Writing/Books/_Hub|Books]] - Book projects (Yoga Book)
 
@@ -67,12 +67,12 @@ sort by due
 
 ### DSNNW
 **Status:** [In progress / Planning / Testing]
-**Current:** [[Games/DSNNW/_Current_Focus|What you're working on]]
+**Current:** [[Games/Deep_Sea_NN_Wars/_Current_Focus|What you're working on]]
 **Last Session:** [Date]
 
 ### Social Media
 **Status:** [Active / Planning]
-**Current:** [[Writing/SocialMedia/_Hub#Current-Focus|What you're working on]]
+**Current:** [[Writing/Social_Media/_Hub#Current-Focus|What you're working on]]
 **Last Session:** [Date]
 
 ### Articles
@@ -98,7 +98,7 @@ sort by due
 
 ### System Files (Outside Vault)
 - Quick Context: `/Users/len/Apex_Next/Quick_Context.md`
-- Session Summary: `/Users/len/Apex_Next/Session_Summary_2025-10-01.md`
+- Session Summary: `/Users/len/Apex_Next/Session_Summary_Latest.md`
 - Structure Guide: `/Users/len/Apex_Next/STRUCTURE.md`
 
 ### Templates
