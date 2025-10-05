@@ -1,0 +1,1 @@
+for f in ./Assets/Sound/Songs/*/*.mp3; do ./Assets/Scripts/ffmpeg -i "$f" "${f%.mp3}.wav"; done
