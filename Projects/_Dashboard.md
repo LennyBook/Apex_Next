@@ -101,14 +101,62 @@ sort by due
 - Session Summary: `/Users/len/Apex_Next/Session_Summary_Latest.md`
 - Structure Guide: `/Users/len/Apex_Next/STRUCTURE.md`
 
+### Voice & Worldview
+- [[_Voice/voice_profile|Voice Profile]] - Complete voice characteristics
+- [[_Voice/how_len_thinks|How Len Thinks]] - Guide for AI collaborators
+- [[_Voice/worldview_core|Worldview Core]] - Core worldview file
+- [[_Voice/content_analysis_framework|Content Analysis]] - Two-mode framework
+
 ### Templates
 - [[_Templates/hub|Hub Template]]
 - [[_Templates/article|Article Template]]
 - [[_Templates/daily_note|Daily Note Template]]
 
-### To Create
-- [ ] Voice Profile in `_Voice/`
-- [ ] Content Registries in `_Content_Registry/`
+### AI Modes
+Use shell aliases to copy mode prompts:
+- `ai-technical` - Systems design, code, manuals
+- `ai-creative` - Writing, narrative, philosophy
+- `ai-writing` - Articles and books
+- `ai-social` - X posts and social media
+- `ai-game` - DSNNW game design
+- `ai-reflect` - Capture reflections
+- `ai-modes` - View modes reference
+
+---
+
+## 💭 Recent Reflections
+
+### All Active Reflections
+```dataview
+TABLE topic, applies_to, date_captured as "Date"
+FROM "_Voice/reflections"
+WHERE status = "active"
+SORT date_captured DESC
+LIMIT 10
+```
+
+### Reflections by Topic
+**Amplification:**
+```dataview
+LIST
+FROM "_Voice/reflections"
+WHERE contains(topic, "amplification")
+```
+
+**AI Collaboration:**
+```dataview
+LIST
+FROM "_Voice/reflections"
+WHERE contains(topic, "ai-collaboration")
+```
+
+### For Series Material
+```dataview
+TABLE topic, date_captured as "Date"
+FROM "_Voice/reflections"
+WHERE series_material = "human-ai-interaction"
+SORT date_captured DESC
+```
 
 ---
 
