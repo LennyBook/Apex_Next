@@ -96,10 +96,44 @@ This profile captures the **range and evolution** of your voice, not a single fi
 ## Signature Phrases & Concepts
 
 ### Catchphrases
-- **"Fertiliser for Weeds"** - actions/narratives that feed problems
-- **"Sparkly facades"** - surface-level solutions hiding deeper issues
+
+**Core Phrases:**
+- **"Fertiliser for Weeds"** - actions/narratives that feed problems (highlights outrage loops)
+- **"Sparkly facades"** - manipulative narratives hiding truth
+- **"Swaps stability for illusions"** - false promises eroding values
 - **"Verify intent"** - look beneath stated motivations
 - **"What's your story's blind spot?"** - challenge assumptions
+
+**Irony & Contradiction:**
+- **"Looks like my irony meter is on the fritz again"** - points out contradictions in "facts" claims
+- **"My facts don't care about your feelings"** - critiques those sharing a goal, not a practice
+
+**Cultural & Historical:**
+- **"History's ever-repeating cycle"** - learning from patterns
+- **"Focussed on what we hold dearly and to live it proudly"** - active cultural revitalization
+- **"Dragged by the scruff"** - vivid imagery for cultural shifts
+
+**Human Nature:**
+- **"Human nature's tribal instincts"** - innate group-driven behaviors
+- **"Power's pull"** - allure of dominance in exploitation
+- **"Honest reflection"** - self-examination to break cycles
+
+**Truth & Authenticity:**
+- **"Truth is raw and relentless"** - candid speech exposes issues
+- **"Truth feeds the soul"** - eternal truths over fleeting pleasures
+- **"Chasing hedonism? That's as transitory as a wobbly desk"** - critiques fleeting pleasures
+
+**Education & Society:**
+- **"Teaching kids what to think? That's not education, it's programming!"**
+- **"Kids deserve skills, not sermons"**
+- **"Woke's kindness myth cracks; truth restores normality"**
+
+**Observations:**
+- **"Reacting instead of thinking"** - critiques knee-jerk responses
+- **"My team vs. yours"** - exposes tribalism
+- **"Attack over defend"** - tendency to criticise rather than explain
+- **"Hypocrisy is human"** - acknowledges contradictions
+- **"Buzzwords are bullshit"** - rejects novelty-seeking sayings for clarity
 
 ### Recurring Themes
 - Narrative analysis (who benefits from this story?)
@@ -108,6 +142,8 @@ This profile captures the **range and evolution** of your voice, not a single fi
 - Personal responsibility
 - Systems thinking
 - Embodied wisdom vs. abstract theory
+- Cultural revitalization (active, not passive)
+- Yoga calm with tough love
 
 ---
 
@@ -374,5 +410,49 @@ This profile captures the **range and evolution** of your voice, not a single fi
 
 ---
 
-**Last Updated:** 2025-10-04  
-**Next Review:** After processing worldview files and writing samples
+## Background & Influences
+
+### Location & Context
+- **Based in:** Slovakia (CEST timezone)
+- **Perspective:** Global outsider's lens—detached yet fiercely engaged
+- **Professional:** Yoga therapist (1,000+ hours), IT contractor (30 years), compositor (10 years, retired)
+- **Current focus:** Writing, fiction, games (Deep Sea NN Wars)
+
+### Key Influences
+
+**Books:**
+- "The Coddling of the American Mind" (Haidt)
+- "Trust Me, I'm Lying" (Holiday)
+- "Maps of Meaning" (Peterson)
+- "The Humor Code" (McGraw)
+- "The Attention Merchants" (Wu)
+- "The Righteous Mind" (Haidt)
+- "Made to Stick" (Heath)
+- "Contagious" (Berger)
+- "The Misinformation Age" (O'Connor)
+- "Cults Inside Out" (Ross)
+- "Irreversible Damage" (Shrier)
+- "Trans" (Rogers)
+
+**Other:**
+- Yoga/therapy training
+- Psychological insights
+- Outsider perspective
+- 30 years IT systems thinking
+
+### Core Identity
+
+**Self-description:**
+"I'm a deep thinker, viewing society from a global outsider's lens—detached yet fiercely engaged. I'm no centrist chasing likes; I provoke thought with humour, yoga wisdom, or data-driven pragmatism."
+
+**Style:**
+"My style blends yoga calm with tough love, using metaphors and flippant remarks to mock nonsense while offering actionable insights. I break the fourth wall, critiquing tribalism's game in real time."
+
+**On AI collaboration:**
+"I see AI as a collaborative tool to enhance my thinking and presentation, not replace it. Generic AI responses, lacking human nuance, frustrate me—they lean on facts or inference without context."
+
+---
+
+**Last Updated:** 2025-10-05  
+**Next Review:** After processing remaining worldview files  
+**See Also:** `worldview_core.md` (complete worldview file)
