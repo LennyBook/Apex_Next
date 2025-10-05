@@ -277,24 +277,50 @@ Strategic framework for building online presence across platforms (X, website, Y
 6. **Critical thinking** - Disrupt outrage loops
 7. **Collaborative refinement** - Discuss and iterate
 
-**Not about:**
-- Chasing followers
-- Gaming algorithms
-- Shallow engagement
-- Tribal signaling
-- Empty promotion
+**Experimental Approach:**
 
-**About:**
-- Building real connections
-- Fostering dialogue
-- Exposing hypocrisy
-- Teaching critical thinking
-- Promoting your work authentically
+**Test assumptions:**
+- Create experimental accounts to test theories
+- Measure engagement differences
+- Document learnings
+- Apply insights to main account
 
----
+**Example experiments:**
+- Test different content types
+- Test posting times
+- Test engagement strategies
+- Test audience building methods
 
-**Last Updated:** 2025-10-05  
-**See Also:**
+### PatriotBabe Project (Priority Social Media Experiment)
+
+**Concept:** Test hypothesis that attractive profile images gain followers regardless of content quality
+
+**Account Name:** PatriotBabe (or similar - Sexy Patriot, etc.)
+- Generic patriotic messaging
+- AI-generated images (attractive female character)
+- Supportive, non-offensive comments on trending topics
+- Follow-back strategy
+
+**Research Questions:**
+1. Follower quality differences vs. content-driven accounts
+2. Engagement patterns
+3. Defensiveness of followers when account criticized
+4. Gender dynamics in online discourse
+
+**Ethical Framework:**
+- Transparency about experiment (eventually)
+- Use to illustrate manipulation tactics
+- Create content for articles/discussions
+- Potential "rivalry" with main account to demonstrate tribalism
+
+**Next Steps When Ready:**
+- Design character/persona
+- Create AI-generated images
+- Develop posting strategy
+- Set up tracking metrics
+- Plan revelation/analysis content
+
+**Status:** Planning - Priority for next social media work session
 - `Publishing_Strategy.md` - Multi-platform content strategy
 - `Projects/_Voice/voice_profile.md` - Voice consistency
 - `Projects/_Voice/worldview_core.md` - Perspective foundation

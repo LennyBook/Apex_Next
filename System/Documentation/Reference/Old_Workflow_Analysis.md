@@ -442,5 +442,152 @@ Projects/
 
 ---
 
+---
+
+## Hierarchical Navigation Requirements
+
+### Bird's Eye View to Granular Detail
+
+**Core Need:** Ability to zoom in/out on projects at different levels of abstraction
+
+**Levels:**
+1. **System Overview** - All projects at a glance
+2. **Project Overview** - Major tasks per project
+3. **Task Detail** - Specific implementation details
+4. **Subtask Level** - Granular steps
+
+**Navigation Pattern:**
+- Start with high-level summary
+- Click/navigate to drill down
+- Hyperlinks between levels
+- Quick return to overview
+- Avoid getting "stuck in the weeds"
+
+**Example Flow:**
+```
+Apex Next (Bird's Eye)
+├── Writing (5 high-priority tasks)
+│   ├── Articles (3 in progress) ← Click to expand
+│   │   ├── Article: Yoga Philosophy ← Click for details
+│   │   │   ├── Research notes
+│   │   │   ├── Outline
+│   │   │   └── Draft sections
+├── Games (2 active projects)
+├── Clients (4 active)
+└── Home (3 this week)
+```
+
+**Old Approach (Dropbox Paper):**
+- Collapsible sections (►►)
+- Hyperlinks between files
+- Master lists with drill-down
+- Bookmarks for navigation
+
+**New Approach (Obsidian):**
+- Folder hierarchy
+- Dashboard with Dataview queries
+- Graph view for connections
+- Quick switcher (Cmd+O)
+- Canvas for visual overview
+- Backlinks for relationships
+
+**Key Difference:**
+- Old: Manual collapsible sections, manual links
+- New: Automatic queries, automatic backlinks, visual graph
+
+**Requirements for Bases Design:**
+- Show high-priority tasks across all projects
+- Filter by project/category
+- Drill down to details
+- Quick navigation back to overview
+- Status indicators at each level
+
+---
+
+## Calendar and Task Integration Requirements
+
+### Email Reminders (Old Dropbox Paper Approach)
+
+**What You Had:**
+- Email reminders from Dropbox Paper
+- Linked directly to specific location in file
+- Calendar entries for client work
+- Time blocking
+- Automatic notifications
+
+**Example Email:**
+```
+Subject: Reminder: Client Work - Bronwyn Fitzpatrick
+Due: Tomorrow at 2:00 PM
+
+[Link takes you directly to client's section in Computer Work file]
+```
+
+**What This Provided:**
+- ✅ Proactive reminders
+- ✅ Direct navigation to context
+- ✅ Calendar integration
+- ✅ Time blocking
+- ✅ Email notifications
+
+### New Approach Requirements
+
+**Need to replicate:**
+1. **Calendar Integration**
+   - Apple Calendar sync
+   - Task due dates
+   - Time blocking for client work
+   - Recurring tasks
+
+2. **Reminders**
+   - Email notifications (or equivalent)
+   - Desktop notifications
+   - Mobile notifications
+   - Advance warning (day before, hour before)
+
+3. **Direct Navigation**
+   - Click reminder → open exact note
+   - Jump to specific section
+   - Context immediately available
+
+4. **Task-Calendar Connection**
+   - Tasks with due dates appear in calendar
+   - Calendar events link to task notes
+   - Bidirectional sync
+
+**Obsidian Capabilities:**
+- ✅ Calendar plugin (visual calendar view)
+- ✅ Tasks plugin (task management)
+- ✅ Reminder plugin (notifications)
+- ⚠️ Apple Calendar sync (needs setup)
+- ⚠️ Email notifications (may need external tool)
+
+**Potential Solutions:**
+
+**Option 1: Obsidian Native**
+- Calendar plugin for visual view
+- Tasks plugin for task management
+- Reminder plugin for notifications
+- Daily notes for time blocking
+
+**Option 2: Hybrid Approach**
+- Obsidian for task management
+- Apple Calendar for time blocking
+- Sync via iCal format
+- Fantastical or similar for integration
+
+**Option 3: Automation**
+- Obsidian tasks → Apple Calendar via script
+- Apple Calendar → Obsidian notes via automation
+- Email notifications via Shortcuts/Automator
+
+**To Discuss:**
+- Which approach best fits workflow?
+- How important are email notifications?
+- Mobile access requirements?
+- Client work time blocking needs?
+
+---
+
 **Last Updated:** 2025-10-05  
 **Screenshots Location:** `System/Documentation/Reference/Old_Workflow_Screenshots/`
