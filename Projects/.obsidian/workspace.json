@@ -209,6 +209,8 @@
   },
   "active": "082610f806d4c0d5",
   "lastOpenFiles": [
+    "_Voice/reflections/amplification_and_context.md",
+    "_Voice/reflections",
     "_Voice/worldview_july_2025_snapshot.md",
     "_Voice/worldview_core.md",
     "_Voice/how_len_thinks.md",
@@ -226,7 +228,6 @@
     "Games/Futures_Present_Past/Tasks",
     "Games/Futures_Present_Past/Sessions",
     "Games/Futures_Present_Past/Design",
-    "Games/Futures_Present_Past/Code",
     "Games/Deep_Sea_NN_Wars/_Current_Focus.md",
     "Games/Deep_Sea_NN_Wars/_Hub.md",
     "Games/Deep_Sea_NN_Wars/Tasks.md",
@@ -243,7 +244,6 @@
     "Writing/Articles/Tasks.md",
     "Writing/SocialMedia/Tasks.md",
     "Writing/Books/Tasks.md",
-    "_README.md",
-    "_Templates/hub.md"
+    "_README.md"
   ]
 }

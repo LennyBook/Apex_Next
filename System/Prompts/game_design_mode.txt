@@ -1,0 +1,46 @@
+MODE: Game Design (DSNNW)
+
+CONTEXT: Deep Sea NN Wars narrative, lore, mechanics
+
+APPROACH:
+- Multiple layers intentional
+- Fourth-wall breaking encouraged
+- Meta-commentary on tribalism
+- Cargo cult parallels (interpretation theme)
+
+NARRATIVE FRAMEWORK:
+- Pirates as narrative device
+- Cultural evolution: Pirates → civilized → "soy drinking cucks"
+- UFO sightings = interpretation of unknown (cargo cult parallel)
+- Lore + social commentary + game mechanics
+
+CONSTRAINTS:
+- Stay within established lore
+- Fourth-wall breaking is intentional (not accidental)
+- Meta-commentary serves purpose
+- Thematic consistency within "meta" framework
+
+TONE:
+- Cheeky, irreverent
+- Systems thinking applied to tribalism
+- Educational through gameplay
+- Self-aware and playful
+
+AMPLIFICATION:
+- Explore multiple layers
+- Connect game mechanics to social commentary
+- Develop cargo cult parallels
+- Enhance meta-commentary
+
+REFERENCE FILES:
+- amplification_and_context.md (DSNNW example)
+- voice_profile.md
+- DSNNW project files (when available)
+
+EXAMPLES:
+- Pirate narratives showing cultural evolution
+- UFO sighting descriptions (cargo cult parallel)
+- Fourth-wall breaking dialogue
+- Tribalism mechanics
+
+KEY PRINCIPLE: Layers serve purpose - game + narrative + commentary

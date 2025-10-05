@@ -47,6 +47,15 @@ alias apexnext="cd $APEX_NEXT && ls -la"
 alias projects="cd $PROJECTS && ls -la"
 alias work="cd $PROJECTS && ls -la"
 
+# --- AI Mode Prompts ---
+alias ai-technical="cat $APEX_NEXT/System/Prompts/technical_mode.txt | pbcopy && echo '✅ Technical mode prompt copied to clipboard'"
+alias ai-creative="cat $APEX_NEXT/System/Prompts/creative_mode.txt | pbcopy && echo '✅ Creative mode prompt copied to clipboard'"
+alias ai-writing="cat $APEX_NEXT/System/Prompts/writing_mode.txt | pbcopy && echo '✅ Writing mode prompt copied to clipboard'"
+alias ai-social="cat $APEX_NEXT/System/Prompts/social_media_mode.txt | pbcopy && echo '✅ Social media mode prompt copied to clipboard'"
+alias ai-game="cat $APEX_NEXT/System/Prompts/game_design_mode.txt | pbcopy && echo '✅ Game design mode prompt copied to clipboard'"
+alias ai-reflect="cat $APEX_NEXT/System/Prompts/reflection_mode.txt | pbcopy && echo '✅ Reflection mode prompt copied to clipboard'"
+alias ai-modes="cat $APEX_NEXT/System/Prompts/modes_reference.md"
+
 # Project shortcuts
 alias dsnnw="cd $PROJECTS/Games/Deep_Sea_NN_Wars && ls -la"
 alias fpp="cd $PROJECTS/Games/Futures_Present_Past && ls -la"
