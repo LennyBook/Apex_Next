@@ -83,12 +83,45 @@ Conversational system for context-aware worldview application
 
 ---
 
+## Task 5: Obsidian Configuration Maintenance
+
+**Vision:**
+Regular review and documentation of Obsidian setup to ensure optimal workflow
+
+**Monthly Review:**
+1. Check enabled plugins still needed
+2. Review for plugin updates
+3. Test Dataview queries
+4. Verify Bases functionality
+5. Update Obsidian_Setup_Reference.md
+
+**Quarterly Review:**
+1. Evaluate new community plugins
+2. Consider workflow improvements
+3. Archive unused plugins
+4. Optimize queries for performance
+
+**Documentation:**
+- Obsidian_Setup_Reference.md - Complete setup documentation
+- Obsidian_Configuration_Guide.md - How-to guide
+- core-plugins.json - Source of truth for enabled plugins
+- community-plugins.json - Source of truth for installed plugins
+
+**Why Important:**
+- Obsidian is core to workflow
+- Configuration affects productivity
+- Need clear understanding of customizations
+- Future troubleshooting requires documentation
+
+---
+
 **Next Steps:**
 1. Complete file onboarding (worldview files priority)
 2. Return to these tasks
 3. Design and test systems
 4. Iterate based on real usage
+5. Monthly Obsidian review (first: 2025-11-05)
 
 ---
 
-**Last Updated:** 2025-10-04
+**Last Updated:** 2025-10-05
