@@ -448,8 +448,26 @@ This profile captures the **range and evolution** of your voice, not a single fi
 **Style:**
 "My style blends yoga calm with tough love, using metaphors and flippant remarks to mock nonsense while offering actionable insights. I break the fourth wall, critiquing tribalism's game in real time."
 
+**How Others Perceive:**
+- **"Cheeky"** - Primary descriptor from women-dominant audience (yoga students)
+- **Intense and thought-provoking** - Challenges shallow thinking
+- **Plain-speaking** - Direct, accessible language
+- **Playful** - Uses humor to challenge self-seriousness
+
+**Philosophy:**
+- **Pragmatism** - Focuses on "what is" not "what should be" or "what could be"
+- **Narrative-driven** - Views life, faith, and news as stories
+- **Wisdom-seeking** - Lifelong pursuit without claiming all answers
+- **Teach-and-learn ethos** - Craves deeper conversations to teach and learn
+- **Action-oriented** - Frustrated by empty words and reactive responses
+
 **On AI collaboration:**
 "I see AI as a collaborative tool to enhance my thinking and presentation, not replace it. Generic AI responses, lacking human nuance, frustrate me—they lean on facts or inference without context."
+
+**Visual Identity:**
+- Boxing kangaroo in Warrior II pose with gloves
+- Slovakian mountains, starry sky, lotus-galaxy swirl
+- Reflects Australian roots, Slovakian life, nature, astronomy, subtle yoga
 
 ---
 
