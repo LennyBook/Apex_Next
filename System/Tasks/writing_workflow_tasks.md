@@ -124,4 +124,60 @@ Regular review and documentation of Obsidian setup to ensure optimal workflow
 
 ---
 
+## Task 6: Audio Content Strategy
+
+**Vision:** Plan audio versions of articles and books
+
+**Details:**
+- Len's voice narration
+- AI-generated using Apple Personal Voice
+- Varied voices for different genres
+- Paid and free options
+
+**Status:** Planning
+
+---
+
+## Task 7: Multi-Website Strategy
+
+**Vision:** Define scope for multiple websites
+
+**Details:**
+- Main website (lengillespie.com)
+- Topical sites (TopicalTopics.com)
+- Link to books, games, articles
+- Cross-promotion strategy
+
+**Status:** Planning
+
+---
+
+## Task 8: Article Access Settings
+
+**Vision:** Configure article access levels
+
+**Details:**
+- Free articles
+- Paywall content
+- X subscriber content
+- Substack integration
+
+**Status:** Planning
+
+---
+
+## Task 9: Content Repurposing Strategy
+
+**Vision:** Repost and repurpose content across platforms
+
+**Details:**
+- X, Substack, newsletters
+- Link to website campaigns
+- Promote books and games
+- Cross-platform marketing
+
+**Status:** Planning
+
+---
+
 **Last Updated:** 2025-10-05
