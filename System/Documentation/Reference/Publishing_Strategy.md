@@ -166,6 +166,53 @@ Multi-platform content strategy for articles, books, and audio content with free
 
 ---
 
+## Collaborative Refinement Process
+
+### Core Philosophy
+
+**"It is important that Len and AI discuss each area of each project to find the appropriate solutions."**
+
+This strategy improves through **iterative discussion and refinement** at every level:
+- High-level system design
+- Project-specific approaches
+- Individual articles and posts
+- Cross-purpose considerations
+
+### How This Works
+
+**Not:** AI executes predefined plans  
+**Instead:** Len and AI collaborate to refine strategy through conversation
+
+**At Every Level:**
+1. **Discuss** the goal and context
+2. **Explore** multiple approaches
+3. **Refine** based on feedback
+4. **Iterate** as understanding deepens
+
+**Cross-Purpose Consideration:**
+- How does this article promote books?
+- How does this post drive website traffic?
+- How does this content serve multiple goals?
+- What connections can we make?
+
+### Application
+
+**When creating content:**
+- Discuss audience and goals first
+- Explore different approaches
+- Refine through conversation
+- Consider cross-promotion opportunities
+
+**When building systems:**
+- Discuss intent and requirements
+- Iterate on design
+- Test and adjust
+- Improve through feedback
+
+**This is not a one-time plan - it's an ongoing collaborative process.**
+
+---
+
 ## Implementation Notes
 
 **Current Status:** Planning phase  
