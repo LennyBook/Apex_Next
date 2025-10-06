@@ -1,7 +1,7 @@
 # Apex Next - Quick Context
 
-**Last Updated:** 2025-10-01 11:30 Slovakia time
-**Purpose:** Essential context for AI to load quickly (fits in 50 lines)
+**Last Updated:** 2025-10-06 18:24 Slovakia time
+**Purpose:** Essential context for AI to load quickly and start working immediately
 
 ---
 
@@ -15,63 +15,58 @@
 
 ---
 
-## Last Session
-
-**Date:** 01/10/2025
-**Time:** 03:00-09:00 Slovakia time (6 hours)
-**Status:** ✅ Complete - System designed, ready to implement
-
----
-
-## What We Built
-
-### **System Documentation (7 files):**
-1. ✅ Voice Profile System - AI writes in Len's voice
-2. ✅ Content Export System - Article → HTML/PDF/social
-3. ✅ Task Dependency System - Manage complex projects
-4. ✅ Session management - Start/end/refresh protocols
-5. ✅ Timezone context - Handle Slovakia/Australia time
-6. ✅ Quick Start Guide - Step-by-step workflow
-7. ✅ .zshrc config - Terminal shortcuts
-
-### **Templates Created:**
-- ✅ Article template (with export formats)
-- ✅ Session start/end prompts
-- ✅ Context refresh prompts
-- ✅ Health check prompts
-
----
-
 ## Current Status
 
-**✅ Complete:**
-- System architecture designed
-- Core documentation written
-- Templates created
-- Shell config updated
-- Ready to test workflow
+**Date:** 06/10/2025
+**System:** Apex_Next (Obsidian + IDE workflow)
+**Phase:** Data migration and onboarding
+**Progress:** 39/50 files processed (78% complete)
 
-**🔨 In Progress:**
-- Testing fresh session start
-- Verifying context loads correctly
+---
 
-**📋 Next Steps:**
-1. Create Quick_Context.md (this file)
-2. Set up Git repository
-3. Create remaining templates
-4. Begin content migration
+## What's Complete
+
+### **System Foundation:**
+- ✅ Folder structure finalized
+- ✅ Obsidian setup (plugins installed)
+- ✅ Session management (.zshrc commands with focus support)
+- ✅ Voice profile system (voice_profile.md, how_len_thinks.md)
+- ✅ AI mode system (6 modes: technical, creative, writing, social_media, game_design, reflection)
+- ✅ Workflow analysis (Old_Workflow_Analysis.md)
+- ✅ Crash recovery procedures
+
+### **Data Migration:**
+- ✅ 39 files processed from old Apex/Dropbox Paper
+- ⏳ Computer Work folder (client data, invoicing)
+- ⏳ Financial data (Numbers → CSV → Markdown)
+- ⏳ Remaining Dropbox Paper folders
+
+---
+
+## Next Steps
+
+**🔨 Immediate:**
+1. Complete Computer Work processing (client structure, invoicing)
+2. Process Financial data (master spreadsheet → markdown)
+3. Setup Bases in Obsidian (workflow management)
+
+**📋 Soon:**
+1. Begin actual project work (DSNNW, writing, client work)
+2. Test virgin session with multiple models
+3. Optimize model selection per task type
 
 ---
 
 ## Key Decisions
 
-**Platform:** Obsidian (free) + Windsurf ($20/month)
-**Philosophy:** Simple first, add complexity only when needed
-**Voice:** AI learns Len's style, writes as him (not generic)
-**Tasks:** Formal dependencies, visual graphs, AI suggests next
-**Context:** Health checks, manual refresh, end if degraded
-**Website:** Local dev → test → push to live
-**Git:** Local only, no GitHub needed
+**Platform:** Obsidian (free) + IDE (Windsurf or VS Code + Cline)
+**Workspace:** Single workspace (not multiple) - all projects accessible
+**Session Management:** Platform-agnostic (.zshrc prompts work with any AI)
+**Memory System:** Session summaries + Git commits (not relying on IDE "memories")
+**File Safety:** All files within /Users/len/Apex_Next/ (avoid external paths)
+**Naming:** Underscores for folders (Deep_Sea_NN_Wars, not DeepSeaNN-Wars)
+**Client Rates:** €110/hr standardized (computer + yoga, no distinction)
+**Invoice Format:** "Len Gillespie Consulting Services" (clean, professional)
 
 ---
 
@@ -101,22 +96,24 @@
 
 ---
 
-## Files to Reference
+## Key Files to Reference
 
-**For full details:**
-- `/Users/len/Apex_Next/Session_Summary_2025-10-01.md` (complete session log)
-- `/Users/len/Apex_Next/Session_Log_2025-10-01.md` (detailed decisions)
-- `/Users/len/Apex_Next/README.md` (system overview)
+**Session Context:**
+- `/Users/len/Apex_Next/Session_Summary_Latest.md` (most recent session)
+- `/Users/len/Apex_Next/System/Session_History/YYYY-MM-DD/` (historical sessions)
 
-**For rules:**
-- `/Users/len/windsurf_rules_for_len.md` (AI behavior rules)
-- `/Users/len/Apex_Next/Config/timezone_context.md` (time handling)
+**System Understanding:**
+- `/Users/len/Apex_Next/System/Documentation/Reference/windsurf_rules_for_len.md` (AI behavior)
+- `/Users/len/Apex_Next/System/Documentation/Reference/CRASH_RECOVERY_GUIDE.md` (error handling)
+- `/Users/len/Apex_Next/System/Documentation/Reference/COMMON_ERRORS.md` (prevention)
 
-**For prompts:**
-- `/Users/len/Apex_Next/System/Prompts/session_start.md`
-- `/Users/len/Apex_Next/System/Prompts/session_end.md`
-- `/Users/len/Apex_Next/System/Prompts/context_refresh.md`
-- `/Users/len/Apex_Next/System/Prompts/health_check.md`
+**Voice & Personality:**
+- `/Users/len/Apex_Next/Projects/_Voice/voice_profile.md` (writing style)
+- `/Users/len/Apex_Next/Projects/_Voice/how_len_thinks.md` (thinking patterns)
+
+**Project Status:**
+- `/Users/len/Apex_Next/PROJECT_STATUS.md` (what's done, what's next)
+- `/Users/len/Apex_Next/DECISIONS.md` (key decisions log)
 
 ---
 
