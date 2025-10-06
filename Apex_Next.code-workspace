@@ -1,0 +1,31 @@
+{
+  "folders": [
+    {
+      "name": "Apex Next",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "**/.DS_Store": true,
+      "**/.git": false
+    },
+    "search.exclude": {
+      "**/.git": true,
+      "**/node_modules": true
+    },
+    "editor.wordWrap": "on",
+    "editor.fontSize": 14,
+    "editor.tabSize": 2,
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 1000,
+    "markdown.preview.fontSize": 14,
+    "markdown.preview.lineHeight": 1.6
+  },
+  "extensions": {
+    "recommendations": [
+      "yzhang.markdown-all-in-one",
+      "shd101wyy.markdown-preview-enhanced"
+    ]
+  }
+}
