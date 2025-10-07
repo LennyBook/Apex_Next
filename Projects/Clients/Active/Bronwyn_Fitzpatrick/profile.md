@@ -50,9 +50,16 @@ Unit 7, 247 Raglan Street, Mosman NSW 2088
 ## Network & Services
 
 ### WiFi
+
+**Current (2025):**
+- **SSID:** Fitzpatrick
+- **Password:** 681dc27a8b
+- **Note:** QR code available in reference folder (Fitzpatrick Wi-Fi QR Code.svg/.pdf)
+
+**Previous (Old):**
 - **SSID:** Telstra6BC1F5
 - **Password:** p8zadmaqy72agsen
-- **Note:** QR code available in reference folder
+- **Note:** Keep for reference
 
 ### Email Accounts
 - **Apple Email:** bronwyn.fitzpatrick@icloud.com

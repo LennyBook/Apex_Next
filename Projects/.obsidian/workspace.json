@@ -209,6 +209,8 @@
   },
   "active": "082610f806d4c0d5",
   "lastOpenFiles": [
+    "Clients/HOW_TO_RUN_CLIENT_SESSION.md",
+    "Clients/CLIENT_WORKFLOW_PLAN.md",
     "Clients/TIMEZONE_HELPER.md",
     "Clients/Active/Bronwyn_Fitzpatrick/work_log_2025.md",
     "Clients/Active/Bronwyn_Fitzpatrick/profile.md",
@@ -242,8 +244,6 @@
     "Sessions/2025-10-02.md",
     "Sessions/2025-10-01.md",
     "_Templates/daily_note.md",
-    "_Content_Registry/articles_registry.md",
-    "_Content_Registry/social_registry.md",
-    "Untitled Kanban.md"
+    "_Content_Registry/articles_registry.md"
   ]
 }
