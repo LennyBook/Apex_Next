@@ -18,10 +18,14 @@
 - Git integration (commits track all changes)
 
 ### **🔨 In Progress:**
-- Data migration (39/50 files processed - 78%)
-- Computer Work processing (client structure, invoicing)
+- Client onboarding (Bronwyn structure complete, testing workflow)
 - Financial data migration (Numbers → CSV → Markdown)
 - Enhanced memory system (PROJECT_STATUS.md, DECISIONS.md, COMMON_ERRORS.md)
+
+### **📋 Planned:**
+- Bank statement automation (import saved statements, eliminate manual entry)
+- Old invoice processing (2,012 PDFs → data extraction)
+- Data migration completion (remaining Dropbox Paper files)
 
 ### **📋 Next:**
 - Complete remaining file processing (~11 files)
@@ -101,32 +105,36 @@
 - Define book structure
 - Identify which articles to expand
 - Create book project folders
-
 ---
 
 ## Client Work
 
 ### **✅ Complete:**
-- Standardized rate decided (€110/hr)
+- Standardized rate: $110 AUD/hr (billed in 15-min increments)
 - Invoice format decided ("Len Gillespie Consulting Services")
-- Work log structure decided (per year, auto-complete >6 months)
+- Work log structure (yearly files, monthly sections, collapsible)
+- Bronwyn Fitzpatrick structure complete:
+  - profile.md (contact, equipment, health, yoga notes)
+  - work_log_2025.md (17 sessions, template system)
+  - Folder structure (invoices/, reference/)
+  - Timezone helper (Slovakia → Sydney)
+  - Workflow documentation (session guide, automation plan)
 
 ### **🔨 In Progress:**
-- Client structure design (Bronwyn as template)
-- Invoice template creation
-- Processing client data from Dropbox Paper
+- Tasks List integration (copy/paste approach, testing Monday 14/10)
+- Blood Pressure tracking (CSV analysis, trend monitoring)
+- Session workflow refinement (rough notes → AI processing)
 
 ### **📋 Next:**
-- Complete client folder structure
-- Create time tracking system
-- Setup calendar integration (Slovakia ↔ Sydney timezone helper)
-- Process remaining clients (Tim, Elizabeth, Jennifer, Alison)
+- Test workflow with Monday 14/10/2025 session
+- Migrate Bronwyn's reference files (38 files, organize by category)
+- Create invoice template (markdown → PDF)
+- Implement appointment scheduling (Obsidian calendar)
+- Replicate structure for other clients (Tim, Alison, Elizabeth, Jennifer), Alison)
 
 ---
 
 ## Finance Management
-
-### **✅ Complete:**
 - Decision to migrate from Numbers to Markdown
 - CSV export approach decided
 
