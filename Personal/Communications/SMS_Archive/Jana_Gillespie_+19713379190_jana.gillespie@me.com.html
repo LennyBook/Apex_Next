@@ -1,0 +1,571 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><style>
+:root {
+    --border-radius: 25px;
+    --message-padding: 15px;
+    --opacity-medium: 0.6;
+    --opacity-high: 0.75;
+    --imessage-blue: #1982FC;
+    --sent-green: #65c466;
+    --received-gray: #d8d8d8;
+    --border-width: thin;
+
+    --background-color: transparent;
+    --text-color: black;
+    --muted-text: dimgray;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background: var(--background-color);
+    color: var(--text-color);
+}
+
+p {
+    margin: 0;
+}
+
+svg {
+    width: 100vw;
+    max-width: 100%;
+    height: auto;
+}
+
+a[href^="#"] {
+    text-decoration: none;
+    color: darkblue;
+}
+
+.message {
+    margin: 1%;
+    overflow-wrap: break-word;
+}
+
+.message .sent,
+.message .received {
+    border-radius: var(--border-radius);
+    padding: var(--message-padding);
+    max-width: 60%;
+    width: fit-content;
+}
+
+.message .sent {
+    background-color: var(--sent-green);
+    color: white;
+    margin-left: auto;
+    margin-right: 0;
+}
+
+.message .sent.iMessage,
+.message .sent.Satellite {
+    background-color: var(--imessage-blue);
+}
+
+.message .received {
+    background-color: var(--received-gray);
+    color: black;
+    margin-right: auto;
+    margin-left: 0;
+}
+
+.message .sent .replies .reply .message .sent {
+    border-style: solid;
+    border-color: white;
+    border-width: var(--border-width);
+}
+
+.message .received .replies .reply .message .received {
+    border-style: solid;
+    border-color: darkgray;
+    border-width: var(--border-width);
+}
+
+.message .received .replies {
+    border-left: dotted dimgray;
+    border-bottom: dotted dimgray;
+    border-bottom-left-radius: var(--border-radius);
+}
+
+.message .sent .replies {
+    border-left: dotted white;
+    border-bottom: dotted white;
+    border-bottom-left-radius: var(--border-radius);
+}
+
+.received .replies,
+.sent .replies {
+    margin-top: 1%;
+    padding-left: 1%;
+    padding-right: 1%;
+}
+
+.reply .received,
+.reply .sent {
+    max-width: 85%;
+    padding: var(--message-padding);
+}
+
+.app {
+    background: white;
+    border-radius: var(--border-radius);
+}
+
+.app a {
+    text-decoration: none;
+}
+
+.app_header {
+    border-top-left-radius: var(--border-radius);
+    border-top-right-radius: var(--border-radius);
+    color: black;
+}
+
+.app_header img {
+    border-top-left-radius: var(--border-radius);
+    border-top-right-radius: var(--border-radius);
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+}
+
+.app_header audio {
+    padding-bottom: 2%;
+}
+
+.app_header .image_title,
+.app_header .image_subtitle,
+.app_header .ldtext,
+.app_header .name {
+    padding: 1% var(--message-padding);
+    overflow: auto;
+}
+
+.app_header .name {
+    color: black;
+    font-weight: 600;
+}
+
+.app_footer {
+    display: grid;
+    grid-template-areas:
+        'caption trailing_caption'
+        'subcaption trailing_subcaption';
+    border-bottom-left-radius: var(--border-radius);
+    border-bottom-right-radius: var(--border-radius);
+    border-bottom-style: solid;
+    border-left-style: solid;
+    border-right-style: solid;
+    border-color: darkgray;
+    border-width: var(--border-width);
+    color: black;
+    background: lightgray;
+    padding-bottom: 1%;
+}
+
+.app_footer .caption,
+.app_footer .subcaption,
+.app_footer .trailing_caption,
+.app_footer .trailing_subcaption {
+    margin-top: 1%;
+    padding-left: var(--message-padding);
+    padding-right: var(--message-padding);
+    overflow: auto;
+}
+
+.app_footer .caption {
+    grid-area: caption;
+}
+
+.app_footer .subcaption {
+    grid-area: subcaption;
+}
+
+.app_footer .trailing_caption {
+    grid-area: trailing_caption;
+    text-align: right;
+}
+
+.app_footer .trailing_subcaption {
+    grid-area: trailing_subcaption;
+    text-align: right;
+}
+
+.timestamp a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.timestamp a:hover {
+    text-decoration: underline;
+}
+
+span.timestamp,
+span.reply_context,
+span.expressive,
+span.tapbacks,
+span.deleted,
+div.sticker_effect,
+div.sticker_name,
+div.genmoji_prompt {
+    opacity: var(--opacity-medium);
+}
+
+span.unsent,
+span.transcription {
+    opacity: var(--opacity-high);
+}
+
+span.reply_anchor,
+span.sender {
+    opacity: 1;
+}
+
+span.subject {
+    font-weight: 600;
+}
+
+span.bubble {
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+}
+
+div.translated::before {
+    content: "▼ Translated from";
+    display: block;
+    margin-top: 0.125rem;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    opacity: var(--opacity-high);
+}
+
+div.translated span.bubble {
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+    opacity: var(--opacity-medium);
+}
+
+div.tapbacks img {
+    max-width: 5em;
+    padding-right: 1em;
+}
+
+div.tapback {
+    display: flex;
+    align-items: center;
+}
+
+span[class^="animation"] {
+    text-shadow: #000 0 0 10px;
+}
+
+div.sticker img {
+    max-width: 5em;
+}
+
+.announcement {
+    text-align: center;
+    padding: 2vh 1vw;
+    word-wrap: break-word;
+    color: var(--muted-text);
+}
+
+img,
+video {
+    max-width: 100%;
+    max-height: 90vh;
+}
+
+audio {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+.sent table {
+    color: white;
+}
+
+.received table {
+    color: black;
+}
+
+.received .sent table {
+    color: white;
+}
+
+table {
+    border-collapse: collapse;
+    text-align: left;
+}
+
+thead {
+    border-bottom: 2px solid white;
+}
+
+td {
+    padding: 2px 5px;
+}
+
+.sent tbody,
+.received .sent tbody {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.received tbody {
+    color: rgba(0, 0, 0, 0.7);
+}
+
+.received .announcement {
+    color: black;
+}
+
+.sent .announcement {
+    color: white;
+}
+
+.poll-container {
+    color: black;
+}
+
+.poll-option {
+    padding: 10px;
+}
+
+.option-header {
+    font-weight: bold;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.vote-bar-container {
+    background: #e0e0e0;
+    height: 20px;
+    border-radius: 10px;
+    margin: 5px 0;
+    overflow: hidden;
+}
+
+.vote-bar {
+    height: 100%;
+    background: #F5BD61;
+    border-radius: 10px;
+    transition: none;
+}
+
+.vote-count {
+    background: var(--imessage-blue);
+    color: white;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.voters-list {
+    margin-top: 8px;
+    padding-left: 0;
+    list-style: none;
+}
+
+.voter {
+    background: #e8f4f8;
+    margin: 2px 0;
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-size: 14px;
+    display: inline-block;
+    margin-right: 5px;
+}
+
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --background-color: black;
+        --text-color: white;
+        --muted-text: lightgray;
+    }
+}
+</style><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=C92CD4DE-7917-4082-9299-99CC5DEF06C8">Nov 12, 2016  3:17:17 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<div class="attachment"><img src="/Users/len/Library/Messages/Attachments/f2/02/at_0_C92CD4DE-7917-4082-9299-99CC5DEF06C8/IMG_1583.JPG" loading="lazy"></div>
+</div>
+<hr><div class="message_part">
+<span class="bubble">Arrived home and it&apos;s not only Proofly that has been growing!😃</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=ABBA34CA-2260-4225-AA25-CE44B4E19E87">Nov 12, 2016  3:19:52 AM</a> (Read by you after 5 minutes, 24 seconds)</span>
+<span class="sender">jana.gillespie@me.com</span></p>
+<hr><div class="message_part">
+<div class="attachment"><img src="/Users/len/Library/Messages/Attachments/da/10/at_0_ABBA34CA-2260-4225-AA25-CE44B4E19E87/IMG_1206.JPG" loading="lazy"></div>
+</div>
+<hr><div class="message_part">
+<div class="attachment"><img src="/Users/len/Library/Messages/Attachments/db/11/at_1_ABBA34CA-2260-4225-AA25-CE44B4E19E87/IMG_1205.JPG" loading="lazy"></div>
+</div>
+<hr><div class="message_part">
+<span class="bubble">Proodles is HUGE he is sooo fat lol </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=AB956ADC-BFF1-41C0-9418-59879B4CFEA7">Nov 12, 2016  3:38:33 AM</a> (Read by you after 4 minutes, 31 seconds)</span>
+<span class="sender">+19713379190</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hahahaha oma fed him up</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=8DE6E3B6-7FB4-4488-9025-94EEF4941AA4">Nov 12, 2016  3:39:44 AM</a> (Read by you after 3 minutes, 20 seconds)</span>
+<span class="sender">+19713379190</span></p>
+<hr><div class="message_part">
+<div class="attachment"><img src="/Users/len/Library/Messages/Attachments/e7/07/at_0_8DE6E3B6-7FB4-4488-9025-94EEF4941AA4/50061115554__8DB423A7-6725-44C4-860D-1813301EFA8D.JPG.jpeg" loading="lazy"></div>
+</div>
+<hr><div class="message_part">
+<span class="bubble">Duncan&apos;s surprise job congratulation carrot cake </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=C3215391-E1CA-4DB6-83C7-645FB2B8A46E">Nov 12, 2016  3:41:25 AM</a> (Read by you after 1 minute, 39 seconds)</span>
+<span class="sender">jana.gillespie@me.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Did you make it?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=8A2A4123-4F17-4C9B-8C29-F25B8FBF9DC9">Nov 12, 2016  3:41:40 AM</a> (Read by you after 1 minute, 24 seconds)</span>
+<span class="sender">+19713379190</span></p>
+<hr><div class="message_part">
+<span class="bubble">Ofc</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=C00F03A1-00FB-4367-91FB-79714963492B">Nov 12, 2016  3:41:41 AM</a> (Read by you after 1 minute, 23 seconds)</span>
+<span class="sender">+19713379190</span></p>
+<hr><div class="message_part">
+<span class="bubble">Of course**</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=021B3A71-E501-477D-A356-019FD362B0A1">Nov 12, 2016  3:42:09 AM</a> (Read by you after 55 seconds)</span>
+<span class="sender">jana.gillespie@me.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">You made a typo lol congats 😄</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=13C9A727-22A8-45B7-B8FA-217EA363193C">Nov 12, 2016  3:42:32 AM</a> (Read by you after 32 seconds)</span>
+<span class="sender">+19713379190</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hahahahshhahshs </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=EDFCB062-A3BA-436E-8969-ADC00E24F095">Nov 12, 2016  3:42:40 AM</a> (Read by you after 24 seconds)</span>
+<span class="sender">jana.gillespie@me.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Intel wife typo</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=03385BD6-9CB9-4FE1-AC42-753337F3709E">Nov 12, 2016  3:42:44 AM</a> (Read by you after 20 seconds)</span>
+<span class="sender">+19713379190</span></p>
+<hr><div class="message_part">
+<span class="bubble">Omg thanks for letting me know Duncan isn&apos;t home yet </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=9B740686-7A73-448D-9F02-E8980F31ADDD">Nov 12, 2016  3:43:05 AM</a> </span>
+<span class="sender">jana.gillespie@me.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Looks amazing </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=C027AB0C-EABD-40DD-BC23-3D2EAB760476">Nov 12, 2016  3:43:07 AM</a> (Read by you after 1 second)</span>
+<span class="sender">+19713379190</span></p>
+<hr><div class="message_part">
+<span class="bubble">I got a pack of 4 and practiced and then obviously fed it up </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=3BCA4D9F-F4C4-4C0E-9D4A-4C1BCFDAC139">Nov 12, 2016  3:43:54 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">#intelwife</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=A660076E-5A4C-4E64-8E4D-612637F46ED3">Nov 12, 2016  3:44:00 AM</a> </span>
+<span class="sender">jana.gillespie@me.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">I bet it has pineapple </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=FF9E2C16-B98C-4CFA-B20D-3BC2BEF9BF86">Nov 12, 2016  3:45:06 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Looks really nice. You have no idea how pleased I am with your bread and goulash and cakes 😁</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=DEECE94E-9345-4747-A7E7-0D9A16488C66">Nov 12, 2016  3:55:37 AM</a> (Read by you after 1 minute, 12 seconds)</span>
+<span class="sender">+19713379190</span></p>
+<hr><div class="message_part">
+<div class="attachment"><img src="/Users/len/Library/Messages/Attachments/ef/15/at_0_DEECE94E-9345-4747-A7E7-0D9A16488C66/50061212580__14ACD4C6-B76E-4256-B030-504B31297463.JPG.jpeg" loading="lazy"></div>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=35ACF609-6F4B-4999-877E-CDCE4870DDAE">Nov 12, 2016  3:56:59 AM</a> (Read by you after 14 minutes, 46 seconds)</span>
+<span class="sender">+19713379190</span></p>
+<hr><div class="message_part">
+<span class="bubble">Yep. Pineapple and wallnutts inside cream cheese icing and walnuts and glazed pecans to decorate. </span>
+</div>
+</div>
+</div>
+</body></html>

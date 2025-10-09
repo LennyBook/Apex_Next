@@ -1,0 +1,1987 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><style>
+:root {
+    --border-radius: 25px;
+    --message-padding: 15px;
+    --opacity-medium: 0.6;
+    --opacity-high: 0.75;
+    --imessage-blue: #1982FC;
+    --sent-green: #65c466;
+    --received-gray: #d8d8d8;
+    --border-width: thin;
+
+    --background-color: transparent;
+    --text-color: black;
+    --muted-text: dimgray;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background: var(--background-color);
+    color: var(--text-color);
+}
+
+p {
+    margin: 0;
+}
+
+svg {
+    width: 100vw;
+    max-width: 100%;
+    height: auto;
+}
+
+a[href^="#"] {
+    text-decoration: none;
+    color: darkblue;
+}
+
+.message {
+    margin: 1%;
+    overflow-wrap: break-word;
+}
+
+.message .sent,
+.message .received {
+    border-radius: var(--border-radius);
+    padding: var(--message-padding);
+    max-width: 60%;
+    width: fit-content;
+}
+
+.message .sent {
+    background-color: var(--sent-green);
+    color: white;
+    margin-left: auto;
+    margin-right: 0;
+}
+
+.message .sent.iMessage,
+.message .sent.Satellite {
+    background-color: var(--imessage-blue);
+}
+
+.message .received {
+    background-color: var(--received-gray);
+    color: black;
+    margin-right: auto;
+    margin-left: 0;
+}
+
+.message .sent .replies .reply .message .sent {
+    border-style: solid;
+    border-color: white;
+    border-width: var(--border-width);
+}
+
+.message .received .replies .reply .message .received {
+    border-style: solid;
+    border-color: darkgray;
+    border-width: var(--border-width);
+}
+
+.message .received .replies {
+    border-left: dotted dimgray;
+    border-bottom: dotted dimgray;
+    border-bottom-left-radius: var(--border-radius);
+}
+
+.message .sent .replies {
+    border-left: dotted white;
+    border-bottom: dotted white;
+    border-bottom-left-radius: var(--border-radius);
+}
+
+.received .replies,
+.sent .replies {
+    margin-top: 1%;
+    padding-left: 1%;
+    padding-right: 1%;
+}
+
+.reply .received,
+.reply .sent {
+    max-width: 85%;
+    padding: var(--message-padding);
+}
+
+.app {
+    background: white;
+    border-radius: var(--border-radius);
+}
+
+.app a {
+    text-decoration: none;
+}
+
+.app_header {
+    border-top-left-radius: var(--border-radius);
+    border-top-right-radius: var(--border-radius);
+    color: black;
+}
+
+.app_header img {
+    border-top-left-radius: var(--border-radius);
+    border-top-right-radius: var(--border-radius);
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+}
+
+.app_header audio {
+    padding-bottom: 2%;
+}
+
+.app_header .image_title,
+.app_header .image_subtitle,
+.app_header .ldtext,
+.app_header .name {
+    padding: 1% var(--message-padding);
+    overflow: auto;
+}
+
+.app_header .name {
+    color: black;
+    font-weight: 600;
+}
+
+.app_footer {
+    display: grid;
+    grid-template-areas:
+        'caption trailing_caption'
+        'subcaption trailing_subcaption';
+    border-bottom-left-radius: var(--border-radius);
+    border-bottom-right-radius: var(--border-radius);
+    border-bottom-style: solid;
+    border-left-style: solid;
+    border-right-style: solid;
+    border-color: darkgray;
+    border-width: var(--border-width);
+    color: black;
+    background: lightgray;
+    padding-bottom: 1%;
+}
+
+.app_footer .caption,
+.app_footer .subcaption,
+.app_footer .trailing_caption,
+.app_footer .trailing_subcaption {
+    margin-top: 1%;
+    padding-left: var(--message-padding);
+    padding-right: var(--message-padding);
+    overflow: auto;
+}
+
+.app_footer .caption {
+    grid-area: caption;
+}
+
+.app_footer .subcaption {
+    grid-area: subcaption;
+}
+
+.app_footer .trailing_caption {
+    grid-area: trailing_caption;
+    text-align: right;
+}
+
+.app_footer .trailing_subcaption {
+    grid-area: trailing_subcaption;
+    text-align: right;
+}
+
+.timestamp a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.timestamp a:hover {
+    text-decoration: underline;
+}
+
+span.timestamp,
+span.reply_context,
+span.expressive,
+span.tapbacks,
+span.deleted,
+div.sticker_effect,
+div.sticker_name,
+div.genmoji_prompt {
+    opacity: var(--opacity-medium);
+}
+
+span.unsent,
+span.transcription {
+    opacity: var(--opacity-high);
+}
+
+span.reply_anchor,
+span.sender {
+    opacity: 1;
+}
+
+span.subject {
+    font-weight: 600;
+}
+
+span.bubble {
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+}
+
+div.translated::before {
+    content: "▼ Translated from";
+    display: block;
+    margin-top: 0.125rem;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    opacity: var(--opacity-high);
+}
+
+div.translated span.bubble {
+    white-space: pre-wrap;
+    overflow-wrap: break-word;
+    opacity: var(--opacity-medium);
+}
+
+div.tapbacks img {
+    max-width: 5em;
+    padding-right: 1em;
+}
+
+div.tapback {
+    display: flex;
+    align-items: center;
+}
+
+span[class^="animation"] {
+    text-shadow: #000 0 0 10px;
+}
+
+div.sticker img {
+    max-width: 5em;
+}
+
+.announcement {
+    text-align: center;
+    padding: 2vh 1vw;
+    word-wrap: break-word;
+    color: var(--muted-text);
+}
+
+img,
+video {
+    max-width: 100%;
+    max-height: 90vh;
+}
+
+audio {
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+.sent table {
+    color: white;
+}
+
+.received table {
+    color: black;
+}
+
+.received .sent table {
+    color: white;
+}
+
+table {
+    border-collapse: collapse;
+    text-align: left;
+}
+
+thead {
+    border-bottom: 2px solid white;
+}
+
+td {
+    padding: 2px 5px;
+}
+
+.sent tbody,
+.received .sent tbody {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.received tbody {
+    color: rgba(0, 0, 0, 0.7);
+}
+
+.received .announcement {
+    color: black;
+}
+
+.sent .announcement {
+    color: white;
+}
+
+.poll-container {
+    color: black;
+}
+
+.poll-option {
+    padding: 10px;
+}
+
+.option-header {
+    font-weight: bold;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.vote-bar-container {
+    background: #e0e0e0;
+    height: 20px;
+    border-radius: 10px;
+    margin: 5px 0;
+    overflow: hidden;
+}
+
+.vote-bar {
+    height: 100%;
+    background: #F5BD61;
+    border-radius: 10px;
+    transition: none;
+}
+
+.vote-count {
+    background: var(--imessage-blue);
+    color: white;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.voters-list {
+    margin-top: 8px;
+    padding-left: 0;
+    list-style: none;
+}
+
+.voter {
+    background: #e8f4f8;
+    margin: 2px 0;
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-size: 14px;
+    display: inline-block;
+    margin-right: 5px;
+}
+
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --background-color: black;
+        --text-color: white;
+        --muted-text: lightgray;
+    }
+}
+</style><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=A5A39DF0-BBD3-4EE2-98F5-E34EAEC38FD3">Nov 23, 2014  7:24:00 AM</a> (Read by you after 3 minutes, 20 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<div class="attachment"><img src="/Users/len/Library/Messages/Attachments/36/06/at_0_A5A39DF0-BBD3-4EE2-98F5-E34EAEC38FD3/IMG_1605.JPG" loading="lazy"></div>
+</div>
+<hr><div class="message_part">
+<span class="bubble">We have fridge :D</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=8C76363C-13D5-45A4-8893-582D771EF69E">Nov 23, 2014  7:28:40 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">😄 Congratulations! We just got back from doors plus - so well soon have some doors! 😮</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=ADD17508-9F97-424F-8001-EB4EE3D83B84">Nov 23, 2014  7:28:55 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Haha awesome</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=535E5248-64FD-47B3-B1EC-7F45F9163C2B">Nov 23, 2014  8:03:37 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">So white.... So shiny 😍... Love Muttie 👍💋💋💋💋</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=6BD984E4-3C53-426F-B508-ECE1F6D7E424">Nov 23, 2014  9:17:04 AM</a> (Read by you after 2 hours, 43 minutes, 7 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<div class="attachment"><img src="/Users/len/Library/Messages/Attachments/ed/13/at_0_6BD984E4-3C53-426F-B508-ECE1F6D7E424/IMG_1607.JPG" loading="lazy"></div>
+</div>
+<hr><div class="message_part">
+<span class="bubble">It&apos;s getting there :D</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=A31DA339-5A15-4C46-ABDC-BB6B2628453F">Nov 23, 2014 12:03:28 PM</a> (Read by you after 17 minutes, 11 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<div class="attachment"><img src="/Users/len/Library/Messages/Attachments/e0/00/at_0_A31DA339-5A15-4C46-ABDC-BB6B2628453F/IMG_7462.jpeg" loading="lazy"></div>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=E4A9AAC0-DE2F-4D51-A20A-920124FC9F25">Nov 23, 2014 12:03:43 PM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Looking good!! 👍</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=79D26D19-A4DC-41C3-94D1-27BEE1A56541">Nov 24, 2014  8:32:16 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<div class="attachment"><img src="/Users/len/Library/Messages/Attachments/cf/15/at_0_79D26D19-A4DC-41C3-94D1-27BEE1A56541/IMG_1396.jpeg" loading="lazy"></div>
+</div>
+<hr><div class="message_part">
+<span class="bubble">Our ikea chair and dining table </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=79F3B67B-734F-40FF-970F-7A8C372A62D8">Nov 24, 2014  8:33:43 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">You making Duncino Stand? lol!</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=6AD26504-11C9-43F3-B6F4-6AE0B532ADB4">Nov 24, 2014  8:33:49 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Haha yep</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=F4177487-2DE0-4480-ABC0-969ACEFFDA54">Nov 24, 2014  8:34:01 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">We have two dining chairs</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=002835C8-9D79-42E7-A19E-F6DAF1DE59FB">Nov 24, 2014  8:34:16 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">😊 And you can buy more if/as needed from IKEA?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=707280DF-6ABC-46A2-BAAF-9FB97DA098EA">Nov 24, 2014  8:34:24 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Yep they are a $100 each so we haven&apos;t bought more than two for now. </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=D9B530A1-4059-495E-AC79-8980B258035C">Nov 24, 2014  8:35:45 AM</a> (Read by them after 3 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Good thinking - I have a little iPhoto Library of your pictures - so keep sending them through and we can show Oma and Opa on your B’Day on the TV....</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=72EEAB3A-BB88-4125-B65E-C7315AD73FDD">Nov 24, 2014  8:36:04 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Okies sounds good :D</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=769BDFFB-3E73-471D-A612-76CD80695169">Nov 27, 2014  1:19:01 AM</a> (Read by them after 34 minutes, 9 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hi Em. Ozsale delivery is here. 👍</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=81E7C3BD-EA7D-49B4-BBD8-09A48FE66421">Nov 27, 2014  1:53:20 AM</a> (Read by you after 23 minutes, 28 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Thanks x</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=BD08095D-2EF7-4A4C-97D5-792802D2313A">Nov 27, 2014  9:42:40 AM</a> (Read by you after 3 hours, 15 minutes, 12 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<div class="attachment"><img src="/Users/len/Library/Messages/Attachments/c3/03/at_0_BD08095D-2EF7-4A4C-97D5-792802D2313A/IMG_9046.jpeg" loading="lazy"></div>
+</div>
+<hr><div class="message_part">
+<span class="bubble">Duncan has a bean bag now :D</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=6E3EC236-1275-4A48-B065-F4574AB5A46A">Nov 29, 2014  5:57:15 AM</a> (Read by you after 35 minutes, 36 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">All done!!!! I survived</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=0F125AB6-F598-4295-BB02-D4C820E3B831">Nov 29, 2014  6:33:31 AM</a> (Read by them after 8 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Congratulations sweetheart 👍💑</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=1A357A18-E8A2-435A-88C7-3288F2C0D6A1">Nov 30, 2014 12:46:08 PM</a> (Read by them after 8 days, 1 hour, 47 minutes, 20 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">All working? Having fun?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=415C0FF5-2067-4689-B1A9-5787222E90C6">Nov 30, 2014 12:48:16 PM</a> (Read by them after 8 days, 1 hour, 45 minutes, 12 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">😊 Great - have a good time sweetie. Game runs well and is great so far - lots of interesting characters. We’re off to bed now so Goodnight!</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=A8FB016E-CC44-4CF5-9597-58CA8A49AA70">Dec 03, 2014  2:06:08 AM</a> (Read by them after 5 days, 12 hours, 27 minutes, 20 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">😊 Send me a picture of it….</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=AA125A2E-412D-4400-BC41-C3359EA47438">Dec 03, 2014  4:26:50 AM</a> (Read by them after 5 days, 10 hours, 6 minutes, 38 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Love the couch Em + your Coffee Table 😊 - Good view into the kitchen and nice to see the purple!!! Was thinking of you when I saw Breaking Bad Marie and her purpleness….</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=3B88BFBE-0A42-42BC-84A1-C92BB44ECBD6">May 06, 2016  2:05:40 AM</a> (Read by them after 2 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hulloooooo</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=126C2CF5-3DD6-4076-B5C0-A5B95F7ED889">May 06, 2016  2:05:55 AM</a> (Read by you after 8 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Gigi</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=D51F4030-5287-4CBD-8B29-AFBA2B255CC4">May 06, 2016  2:06:01 AM</a> (Read by you after 2 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hihi**</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=E5039866-EBD3-42BA-AFD7-BA724A05840C">May 06, 2016  2:06:29 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Have an afternoon Capachino?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=ED497A2E-2A6B-41D2-B1EF-EBBE45F7EB59">May 06, 2016  2:07:42 AM</a> (Read by you after 2 minutes, 49 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Quick one should be ok but you are offline e </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=29BBB50F-A8C3-4627-BD42-C0A08063319A">May 06, 2016  2:10:46 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">You’d like to Skype for a bit?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=FE213100-80A0-4721-9AFA-DDF42183B54B">May 06, 2016  2:10:59 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Give me 10 mins to clear a couple things?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=E48528E7-2423-4EFD-BC98-897C0524AFD9">May 06, 2016  2:11:48 AM</a> (Read by you after 10 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">I might need to leave to check out mattresses coz Duncan is finishing off work will let you know In a sec</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=6741517C-942D-4151-96C6-BCF789C60608">May 06, 2016  2:12:37 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Yeah no worries - I know your busy so whenever it works for you - <u>today</u> is pretty cruizey for me so whenever</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=136EB3C6-B8AA-43D9-A6C2-AD4286E1A626">May 06, 2016  2:36:54 AM</a> (Read by you after 18 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hallo</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=652B6094-74F8-404A-8899-16FAFEF994CD">May 06, 2016  2:37:20 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hulloo my darling</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=95D4091D-B737-421E-8642-A570DF1F9819">May 06, 2016  2:37:26 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hows matress hunting going?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=D1088788-60A7-4D1E-BDD4-1F3830C99466">May 06, 2016  2:37:39 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">I&apos;ve stayed home </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=7088BB75-4CA0-4EFD-9586-801FA338B224">May 06, 2016  2:38:26 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">I’ll just clear some things off my plate so to speak and we can have a chat if you like…..</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=B5F2FAC6-0DC4-48B5-808C-B25CB66870D1">May 06, 2016  2:38:35 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Sounds good</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=A60FD5B8-DE05-4795-BDE1-284C7F5690DF">May 06, 2016  3:02:34 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hey Hey</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=74962162-1CD7-4AEE-977E-5EA6251EAEAC">May 06, 2016  3:02:36 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">I have an idea</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=0A55AA5D-B207-447F-BB93-50645AF340B0">May 06, 2016  3:03:38 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Would you like to talk to Oma and Opa? I can skype with you and have them on speaker phone 😊</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=95BAA462-B8B0-4296-9C90-A46AF9A5D93F">May 06, 2016  3:04:20 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Maybe <u>tomorrow</u> just talking with Duncan about stuff and organising for sat.   </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=476252A2-522C-46F7-9C70-E70AFB219509">May 06, 2016  3:05:28 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">no problemo - I jus doing some remote work and bits and pieces - if you get some time in the next 5 hours or so it could work</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=3CB818D6-1FF3-4FD6-AAAB-EE5C5AF5716D">May 06, 2016  3:48:15 AM</a> (Read by you after 5 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Can I get the ammex please so we can purchase a bed :D</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=8D3703FC-B9F9-44E8-A8EC-3F518CD07046">May 06, 2016  3:49:27 AM</a> (Read by them after 3 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<div class="attachment"><a href="/Users/len/Library/Messages/Attachments/f1/01/at_0_8D3703FC-B9F9-44E8-A8EC-3F518CD07046/1Password - Amex - Jana.pdf">Click to download 1Password - Amex - Jana.pdf (37.82 KB)</a></div>
+</div>
+<hr><div class="message_part">
+<span class="bubble">😊
+</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=C1D3F72A-E728-4690-B805-1A3DAF078D7D">May 06, 2016  3:51:18 AM</a> (Read by you after 12 minutes, 44 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Thanks so much xxxx</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=CB1AF3BA-8A6F-4619-A368-3376697F355B">May 06, 2016  4:03:38 AM</a> (Read by you after 24 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Is the security code 3 number </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=8CEED06E-FF5B-41F6-BDDF-0C67B87DFB98">May 06, 2016  4:04:06 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">3003</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=805A8B26-CB48-4640-B165-D5F7D54620B3">May 06, 2016  4:09:40 AM</a> (Read by you after 2 minutes, 49 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">It&apos;s not working do you have some kind of thing to allow it to work overseas?? </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=1BF150F0-F9DC-4AC0-93A8-9DF8FCEFF865">May 06, 2016  4:12:45 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hi. Sorry was on the phone.</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=4134327A-1AA0-4B87-A6F9-FCE661776505">May 06, 2016  4:12:54 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Ok so whats happening? Doesnt accept code?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=78A975EC-5CE0-4230-9D8C-50B9EFFEE886">May 06, 2016  4:13:32 AM</a> (Read by you after 2 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Doesn&apos;t go through so it might be a thing on the card bag prevents overseas transactions </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=2F734F5D-FFE6-4327-9DB9-1C25E35C24F6">May 06, 2016  4:14:20 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">hmmmm - could be - Im a secondary card hold so I’ll get in touch with Mum and get her to sus out - see if we can lift the restriction - what amount are you trying to process and where so we can tell AMEX to let it go through</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=1670B31C-B130-4D34-818C-BE705A0F625A">May 06, 2016  4:14:38 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">It&apos;s 899 use</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=DA3C0C2D-2705-4095-86D8-6C1B98A177A9">May 06, 2016  4:14:43 AM</a> (Read by you after 10 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Usd**</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=CD9F9F89-F9E2-4313-A799-C22EDEF336EC">May 06, 2016  4:15:02 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">OK calling mum</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=F181C7CE-096F-4A28-961B-DF000506AA6C">May 06, 2016  4:15:05 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">I know certain cards have it blocked I&apos;m sure it&apos;s that kind of thing </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=E088FD48-7E00-46BC-8827-3CF3545E54DB">May 06, 2016  4:15:08 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Thanks xx</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=8DB96BE8-B7EC-4BF8-87A4-B6DB5D25CF53">May 06, 2016  4:15:53 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Whats the shop?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=FEF72290-3BD7-425F-80D5-9AEB6836D708">May 06, 2016  4:16:02 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Sleep train </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=492A2AAE-41DC-47C1-982B-F9AB13FB03ED">May 06, 2016 11:16:29 PM</a> (Read by you after 1 hour, 36 minutes, 16 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Wow Americans really have customer service down to an art. The bed people are awesome </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=CF9E1AF9-741D-42EC-B6B0-A3B43C56FA59">May 07, 2016  1:36:06 AM</a> (Read by them after 2 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">😉 I&apos;m guessing you have it then? Let me know if there is a window for a Skype <u>today</u>. </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=65C36CA7-BBA8-49EF-90BF-B89DFDD3BCA4">May 07, 2016  1:36:32 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Will be delivered <u>tomorrow</u> once we get our keys </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=7ABF3272-BC9E-4158-8409-7ABD54BB441B">May 07, 2016  1:39:14 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Ah yes I&apos;m ahead of myself as its only <u>Friday</u> for you guys. Idiot Sydney is back burning I can hardly breathe and have to stay inside with air con. People are so pissed as there is never warning and s still weekend is always chosen 😆. </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=B1698D22-E98C-4C28-AFAB-911EE7325350">May 07, 2016  1:39:47 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Oh noes</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=A81CC2BE-A515-4466-914A-ED7F03C07114">May 07, 2016  1:40:12 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">You can prolly see a pic online</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=1966197E-0A21-42CC-9172-5C34977A1ECD">May 07, 2016  3:11:13 AM</a> (Read by them after 3 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hullooo - how you doing lovelies?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=FB1C6EE1-E15E-49C2-89BF-BBC7D03689D4">May 07, 2016  3:14:39 AM</a> (Read by you after 5 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Duncan is in Santa Clara and I went to deposit money. </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=70116729-8DBF-46B1-95F4-6CC85D988544">May 07, 2016  3:15:22 AM</a> (Read by them after 3 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">He flew there this morning?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=D859A87E-85A8-462D-9879-BFC2EA6C01DE">May 07, 2016  3:15:55 AM</a> (Read by you after 23 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Yeah left home <u>at 6:30</u> will be landing back in Hillsboro at 815</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=D553C5A8-A61D-451E-8DA3-CE9B926078A7">May 07, 2016  3:16:26 AM</a> (Read by them after 3 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble"><u>6:30AM</u> and back in about 2 hours <u>tonight</u>?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=2FBC0C09-E78F-427A-99FB-7FF25FA3F25A">May 07, 2016  3:16:49 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Nah this morning </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=65780DE9-3906-4C40-B846-C121499B8376">May 07, 2016  3:17:20 AM</a> (Read by them after 3 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">now im more confused - he’s back <u>tomorrow morning</u>?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=EB2E0B86-0A6E-4871-A599-7982C41394E1">May 07, 2016  3:17:40 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">No in 2 hrs from now </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=4D1DC870-E9C1-445D-9CD2-7FF9C204C689">May 07, 2016  3:18:03 AM</a> (Read by you after 5 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble"><u>8pm tonight</u> </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=BA79B6C5-A7DD-4BB6-80A8-47359C7B2FE3">May 07, 2016  3:18:19 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">thats what I meant - its about <u>6:00pm</u> ish now right</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=8E760544-B33F-4E50-88D7-B781BDDC3EC3">May 07, 2016  3:18:25 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Yeah </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=D27F58A7-47BA-4858-ACED-D23647B41CBC">May 07, 2016  3:18:37 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Would you like to say hello to Oma and Opa?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=567AC209-5936-4B02-A7C9-270D4EFDAB4B">May 07, 2016  3:18:47 AM</a> (Read by them after 4 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">I know they are really missing you</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=4C874122-A9B5-4923-A220-49874A3AAF47">May 07, 2016  3:19:16 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">I&apos;m out now might have to be over the weekend </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=3D59B0CF-FA5F-4C92-B857-7F8B125A31DF">May 07, 2016  3:22:26 AM</a> (Read by them after 9 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">OK sweetheart have a great night and I’ll talk to you at some point over the weekend</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=D8948D11-3247-4C5E-B282-978EEC57DBF8">May 07, 2016  3:24:27 AM</a> (Read by you after 7 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Super busy organising all the stuff tor the apartment and I&apos;m doing it all by myself and without a car so its quite full on</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=6D2EB27D-4E46-490F-9571-8405AAF46029">May 07, 2016  3:25:14 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">At least it&apos;s late night shopping every night </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=ADC7A876-ED51-4703-BA23-E7C4F61FC979">May 07, 2016  3:25:37 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">I can imagine. Just take it one thing at a time and you’ll get there. Don’t forget to enjoy the process - you were in Shidney only last week working at the hospital! 😊</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=C0159C14-812F-4AD1-8236-72EDDB05375F">May 07, 2016  3:25:52 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">It&apos;s crazy </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=0B9C4B09-4209-4E28-A95F-00B510EA2C67">May 07, 2016  3:26:08 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">I feel like I&apos;ve been here forever </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=AE35DCA3-905D-4E85-9ACC-0730C6A8096A">May 07, 2016  3:26:10 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">So are you hunting for home things now?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=A7BBC242-DDA1-4711-B32B-6C5F4D69E2B4">May 07, 2016  3:26:16 AM</a> (Read by them after 8 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">It goes fast doesn’t it</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=3AE38376-C39C-4ABD-9F19-FC58971F8B8E">May 07, 2016  3:27:03 AM</a> (Read by you after 34 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Yeah we only have sheets and towels and a hair dryer lol</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=545E7E0F-BB14-49D4-9B07-9C2FBA71F50E">May 07, 2016  3:27:52 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Luckily none of Oma&apos;s tea towels </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=D81916B2-EC15-4E17-96CF-265AFAF9B426">May 07, 2016  3:28:26 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">I’d be happy to ship you some if you like….</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=AA34CA78-54DC-407A-8EE6-D27CDCD5A658">May 07, 2016  3:28:31 AM</a> (Read by them after 2 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Still have a few left</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=025BEF45-B0C6-4C6B-BE7C-5A11C4B300CD">May 07, 2016  3:29:01 AM</a> (Read by you after 8 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hahaha thank you for the kind thought but maybe not :P</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=FE646C30-467D-4794-BB66-8D2FAFB19169">May 07, 2016  3:29:22 AM</a> (Read by them after 3 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">I don’t know - sometimes you just can’t even give things away….</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=14AE3C51-A65E-4FEA-9D09-7BCAE03F9A4F">May 07, 2016  3:37:52 AM</a> (Read by you after 4 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">:P</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=3368FADA-34C1-4FAC-944E-C742CBB203EE">May 07, 2016  3:39:24 AM</a> (Read by them after 2 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">I’m watching ugly house to nice house 😊</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=8355F937-7DDD-450D-B657-853852D50E12">May 07, 2016  4:17:42 AM</a> (Read by you after 21 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">I&apos;ve been watching a channel they is <u>24/7</u> house Reno and buying shows lol the cooking channel became too annoying </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=28620730-47E6-4159-9E5E-A85A64B8EB6A">May 07, 2016  4:18:29 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Is weird it&apos;s apparently 28 celcius but with a cool wind love it!!</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=306E026F-2D62-4E9B-A702-4348EA7B0C8C">May 07, 2016  4:40:28 AM</a> (Read by them after 3 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">😊 You should check out Portlandia - very funny and I think they have captured the vibe really well</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=9517CCE6-B873-480D-B099-36CFFCB2B721">May 07, 2016  4:41:01 AM</a> (Read by you after 1 minute, 53 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Can&apos;t wait to have proper Internet!! </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=DBBC93C6-4D64-4184-8886-E3510130383E">May 07, 2016  4:41:04 AM</a> (Read by you after 1 minute, 50 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Will download all the rings </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=912CDF72-E20D-4771-82D2-F6C4EE338370">May 07, 2016  4:41:08 AM</a> (Read by you after 1 minute, 46 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Things**</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=3111C582-31E8-4097-B470-92A541C5F0F8">May 07, 2016  4:43:28 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">The boa is apparently 1.5 k from this station lol oh well </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=8417AEF0-8125-46FA-BA00-1F60364A7080">May 07, 2016  4:43:28 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Have you organised who with? - internets?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=ABC13039-8138-46CB-89DA-31922914C872">May 07, 2016  4:43:43 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Oops meant that for Duncan </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=00B0D59B-671A-4659-83E6-DEA2AD6CC160">May 07, 2016  4:44:19 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">as long as boa isn’t street for heroin i’m fine 😊</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=C43C1F45-EB76-4B0F-9804-28A63263F40A">May 07, 2016  4:44:34 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hahaha Bank of America </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=4C9F99F0-42FF-430C-883C-1D4F35BB11B3">May 07, 2016  4:45:11 AM</a> (Read by them after 3 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Ohhhh those times when you NEED a car (Need a woman) so you can use the drive <u>thu</u> ATM 😊</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=03CA05D3-CC52-49F4-8E33-11762E151C22">May 07, 2016  8:50:21 AM</a> (Read by you after 38 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hallo </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=C00CCEE5-F5F8-476C-94C5-F8A7FB76A95C">May 07, 2016  8:51:17 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">hello mutti here wanna skype?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=E34BC137-F60B-453C-B3A2-027C9DEE1F0E">May 07, 2016  8:52:12 AM</a> (Read by you after 4 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Yeah Duncan&apos;s asleep but I&apos;ll give it a go</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=5BFE699D-FF45-4D45-81AF-B7BC2821527D">May 08, 2016 12:55:08 AM</a> (Read by them after 5 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hi sweetie how are things running with your move in <u>today</u></span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=3176E99B-FDDC-46CA-A9A1-4A26D16EC717">May 08, 2016  3:18:16 AM</a> (Read by you after 1 minute, 26 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<div class="attachment"><video controls> <source src="/Users/len/Library/Messages/Attachments/04/04/at_0_3176E99B-FDDC-46CA-A9A1-4A26D16EC717/IMG_2457.MOV.mov" type="quicktime"> <source src="/Users/len/Library/Messages/Attachments/04/04/at_0_3176E99B-FDDC-46CA-A9A1-4A26D16EC717/IMG_2457.MOV.mov"> </video></div>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=A4D53B70-35C2-4FF9-A318-5276FD2B4C91">May 08, 2016  3:35:18 AM</a> (Read by them after 19 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<div class="attachment"><img src="/Users/len/Library/Messages/Attachments/d0/00/at_0_A4D53B70-35C2-4FF9-A318-5276FD2B4C91/IMG_0908.jpg" loading="lazy"></div>
+</div>
+<hr><div class="message_part">
+<span class="bubble">Just wondering if Duncino has a pod at Intel?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=22BAA0BD-BF0B-4319-946B-584EB8F86A67">May 08, 2016  9:06:25 AM</a> (Read by them after 3 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">You guys still up? We are at Omas</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=D041F6AD-C982-4974-BECB-89A4BA4ADE7F">May 27, 2016  4:56:44 AM</a> (Read by them after 14 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<div class="attachment"><audio controls src="/Users/len/Library/Messages/Attachments/28/08/at_0_D041F6AD-C982-4974-BECB-89A4BA4ADE7F/Compulsion.mp3" type="mpeg" </audio></div>
+</div>
+<hr><div class="message_part">
+<span class="bubble">Martin Gore song 😊</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=FA9D4114-FF7F-443E-86BF-4C12F474EF20">May 30, 2016  2:45:41 AM</a> (Read by them after 6 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">McQuar!</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=A1127022-1A7D-43C6-8E08-A18EA414471E">Jun 01, 2016  3:23:09 AM</a> (Read by them after 3 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hullooo!!!!!!</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=6DEB79E0-DC38-46EA-8E82-BBC444CFCF15">Jun 01, 2016  3:23:53 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hullloooooo!!!</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=731438A9-8BFE-498E-A05C-21ED367CCAF5">Jun 01, 2016  3:33:25 AM</a> (Read by them after 3 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Im home if you want to try calling again 😊</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=15593A80-4E37-4C04-8EF5-CA06B7B59955">Jun 01, 2016  4:11:34 AM</a> (Read by you after 38 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Sorry I missed you dinner time now xx </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=9421B1FA-4F7F-4F16-A770-E2948FE42928">Jun 01, 2016  4:14:36 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">No Problemo sweetheart. I’m about for the next couple of hours so if it works out great. <u>Tomorrow</u> I should be home from about 11:00ish as well 😊</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=261B6867-09BE-4BC9-A18D-A6DC1C1478C8">Jun 07, 2016  9:58:52 AM</a> (Read by them after 8 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">FYI
+
+<a href="http://www.healthnutnews.com/fluoride-comes-china-laced-heavy-metals/">www.healthnutnews.com/fluoride-comes-china-laced-heavy-metals/</a></span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=0F266C2A-2F7A-461D-ACAA-0C2EA1F02AD9">Jun 29, 2016  4:02:01 AM</a> (Read by them after 9 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<div class="attachment"><img src="/Users/len/Library/Messages/Attachments/01/01/at_0_0F266C2A-2F7A-461D-ACAA-0C2EA1F02AD9/IMG_0731.JPG" loading="lazy"></div>
+</div>
+<hr><div class="message_part">
+<span class="bubble">This one 🙂</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=8F048F7B-5DA0-4E39-9B12-857C5E014C33">Jun 29, 2016  4:02:32 AM</a> (Read by you after 6 minutes, 33 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Haha awesome </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=F68A1278-4AA1-4F70-BF38-B8E11FFB9037">Jun 29, 2016  4:02:45 AM</a> (Read by you after 6 minutes, 20 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<div class="attachment"><img src="/Users/len/Library/Messages/Attachments/e4/04/at_0_F68A1278-4AA1-4F70-BF38-B8E11FFB9037/IMG_2918.JPG" loading="lazy"></div>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=BCD5EB9E-BF74-494F-A2CF-8A368FDFD50E">Jun 29, 2016  4:09:16 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">nyooooooooh</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=07E51FF4-0613-43C9-A1B1-2EAEBA1AE204">Jun 29, 2016  4:12:48 AM</a> (Read by them after 11 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<div class="attachment"><img src="/Users/len/Library/Messages/Attachments/d2/02/at_1_07E51FF4-0613-43C9-A1B1-2EAEBA1AE204/IMG_0732.JPG" loading="lazy"></div>
+</div>
+<hr><div class="message_part">
+<div class="attachment"><img src="/Users/len/Library/Messages/Attachments/d1/01/at_0_07E51FF4-0613-43C9-A1B1-2EAEBA1AE204/IMG_0733.JPG" loading="lazy"></div>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=7A0F844A-0868-434B-BAB8-670F0FAD82CF">Jun 29, 2016  4:40:53 AM</a> (Read by you after 4 minutes, 36 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hahahaha the face so cute </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=595EDABE-B9CD-45F1-9543-4A9943D459C2">Jun 29, 2016  4:45:49 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">I know! Turned it over and there it was! 😊</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=605262F2-72AA-4A4C-850F-2B6E505DE9FC">Jun 30, 2016  6:11:22 AM</a> (Read by them after 4 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Happy 1/2 Anniversary Honey Babies! 😊</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=3D726E18-1293-4F9C-9CCC-CF06002F00D1">Jun 30, 2016  6:12:00 AM</a> (Read by you after 9 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Yay :D thanks it was an excuse for sake and cake gags </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=808DBEDC-22EA-4F57-8890-F71E972C20D5">Jun 30, 2016  6:12:05 AM</a> (Read by you after 4 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Haha**</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=20814AF5-B6BE-46B5-B3D8-D3CAD439D306">Jun 30, 2016  6:12:33 AM</a> (Read by them after 3 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">😊 Having fun?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=F7EA899E-6FFF-4413-B23C-8D864C40E9CD">Jun 30, 2016  6:12:52 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">We had delicious Japanese food </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=919646D8-6AE8-48CC-B1B5-359685FD64EA">Jun 30, 2016  6:13:24 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Duncan is about to have his weekly meeting where he can report on some great progress so it&apos;s going well :) </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=4804F582-0419-4B20-B3B2-45641252EF71">Jun 30, 2016  6:13:44 AM</a> (Read by them after 2 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Great to hear 😊 - on both counts</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=DCFD959C-1F52-4A40-B5AD-65DEDE33D053">Jun 30, 2016  6:21:17 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">What was that video you reacted too on the facebooks - like a play school political thing - i cant find it </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=CF6214EC-CDF7-4804-B4D2-5C3300A9C96B">Jun 30, 2016  6:24:04 AM</a> (Read by you after 5 minutes, 17 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Sent on Facebook x</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=9FDD6BEE-C657-4E28-B86D-20BF0B3E168C">Jun 30, 2016  6:29:35 AM</a> (Read by them after 2 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Fricken hillarious</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=592DDEA3-DC97-4443-A3B7-09C48F5A79CA">Jun 30, 2016 11:58:13 PM</a> (Read by you after 1 hour, 9 minutes, 33 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<div class="attachment"><img src="/Users/len/Library/Messages/Attachments/fc/12/at_0_592DDEA3-DC97-4443-A3B7-09C48F5A79CA/IMG_2940.JPG.jpeg" loading="lazy"></div>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=BE4C3799-666E-4AAE-808F-7FA00E38CEC1">Jul 01, 2016  6:22:30 AM</a> (Read by them after 5 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">😊 Bit disappointed that its not 24 hour - but its a start! LOL!</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=F4B33892-E804-417A-AEE1-99450930020B">Jul 01, 2016  6:55:52 AM</a> (Read by you after 21 minutes, 10 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Haha</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=BBDA16AB-5897-4794-8C0C-C3AB0CF230E5">Jul 01, 2016  6:56:04 AM</a> (Read by you after 20 minutes, 58 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Tehy had heaps of oils for you </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=60E15E82-1E9F-4E7B-96D7-BC50BBC4B24A">Jul 01, 2016  6:56:08 AM</a> (Read by you after 20 minutes, 54 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">They** </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=64F33233-4BE8-4D10-8E8C-7BD692824592">Jul 01, 2016  7:17:58 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Nice. Just getting mum now and happy to chat a little of you have time </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=0007F1DF-EC20-49EB-9AAA-004F96571280">Jul 15, 2016  1:47:55 AM</a> (Read by them after 5 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">27th Vodding Versary <u>today</u> 😊 - Mummy is not feeling well - blocked up and shnuffly….</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=E108CF88-0995-4C11-B632-BFD3B7768E14">Jul 26, 2016  2:25:14 AM</a> (Read by them after 3 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hello Sweetheart. I would like to talk with you if you have some time. I’m about <u>around 1:00PM</u> for the afternoon. Here now about 1/2 hour. Dad.</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=C0FB443B-AD02-474E-AE96-E144560C8EE0">Jul 27, 2016  2:27:31 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hulloooooo!!!!</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=85A5E395-2335-4516-B229-68AD0CDE867F">Jul 27, 2016  3:05:11 AM</a> (Read by you after 4 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hallo making dinner at the moment how are you xx</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=F4677DA9-F14A-4A32-A42E-35A88DBC7F20">Jul 27, 2016  3:05:37 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Good my darling 😊 Like to chat if you have time.</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=B6A43D41-F53C-4E8C-9AB3-E6CFBEC152EC">Jul 28, 2016  1:41:59 AM</a> (Read by them after 1 second)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hullooo?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=66AF48D2-617B-4A1C-8AAC-419B2F2829FD">Jul 28, 2016  2:01:58 AM</a> (Read by you after 6 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hallo out walking at the moment xxx what are you up to</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=2C394C3A-58E5-4791-8650-A32E94B29412">Jul 28, 2016  2:03:00 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hi honey baby. Just doing some remote work from home. If you have time when you get home I’d like to discuss Oma and Opa with you - we had a pretty interesting talk with them over the weekend …..</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=82FD524D-AEF2-4940-AC49-DB49CC190ECB">Jul 28, 2016  2:03:15 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Mum mentioned hehe </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=A418E6FB-EDE9-4DC6-9BB3-3CFB876F259E">Aug 01, 2016  1:55:17 AM</a> (Read by them after 5 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hullooooooo!</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=AB8AD2A2-FF1D-4F43-BDC7-82E42F2326A0">Aug 26, 2016  1:44:59 AM</a> (Read by them after 21 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<div class="attachment"><img src="/Users/len/Library/Messages/Attachments/00/00/at_0_AB8AD2A2-FF1D-4F43-BDC7-82E42F2326A0/IMG_0783.JPG" loading="lazy"></div>
+</div>
+<hr><div class="message_part">
+<span class="bubble">Still have mine and he is watching over the Avocados 😆</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=F890C164-044F-4B4F-A2EE-FD3CF0EC51E0">Aug 26, 2016  2:08:05 AM</a> (Read by you after 1 second)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Haha</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=F7151F00-8289-49E2-A28E-5F4D27ED423D">Aug 26, 2016  2:08:07 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Home now</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=95771D1D-29B6-43C5-AAFF-A8FF3E47EEA6">Oct 21, 2016 10:00:36 PM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<div class="app"><div class="app_header"></div><a href="https://www.youtube.com/watch?v=Uy3R65VW1-o"></a></div>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=55C65B5F-7580-464C-80C5-1BAA187A9E34">Nov 03, 2016 12:46:50 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">How you guys running? I’m going out for a short walk.</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=0CE248D1-37F0-4F0F-AF0C-D585A848BDC1">Nov 04, 2016 11:38:27 PM</a> (Read by them after 5 seconds)</span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">How you guys running?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=604102A8-F757-4AD0-8E67-9011803812AE">Nov 05, 2016  1:24:36 AM</a> (Read by you after 26 seconds)</span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">Are you home</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=4342EEFC-5BE0-431E-9C4C-142D59A80135">Nov 05, 2016  1:25:08 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">I am - how you going?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="received">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=30D6D491-EEF3-4C86-A7AF-EF9DB43708F7">Nov 05, 2016  1:25:19 AM</a> </span>
+<span class="sender">gillespie.e.j@gmail.com</span></p>
+<hr><div class="message_part">
+<span class="bubble">We are on our way </span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=70BD0B89-CD5F-4706-A330-F4B0A70A3F72">Nov 05, 2016  1:25:36 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">okie dokie - did you win?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=8FD30787-F087-47ED-A4A3-0CB0DC07261B">Nov 08, 2016  7:52:37 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hello Em. We are at our appartment now and want to know how you are doing. We can Skype if you like</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=F883876A-D8E2-4FD3-9F57-A8979D0BEAA5">Feb 02, 2018  2:10:05 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hullooo!!!! Could you call my mobile as a test?</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent SMS">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=DA9834E3-88B1-4E8C-AAAE-7B53C7667661">Jul 02, 2018  7:22:30 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hi Em. Did you confirm what time you are going to Oma <u>tomorrow</u>? She left a message for you <u>today</u>.</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent SMS">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=92C82BFB-54F6-47DC-B64D-7B46DF04CBDA">Jul 06, 2018  1:35:39 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Happy Flightings</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent SMS">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=D00E4C03-FF35-43C3-9BBB-25ACD0827732">Jul 31, 2018  2:44:12 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Hi Em. Can you call me when you get this? Dad</span>
+</div>
+</div>
+</div>
+<div class="message">
+<div class="sent iMessage">
+<p><span class="timestamp"><a title="Reveal in Messages app" href="sms://open?message-guid=20E1760B-3208-4FF8-83AB-C4B950090C6F">Aug 08, 2018  1:43:55 AM</a> </span>
+<span class="sender">Me</span></p>
+<hr><div class="message_part">
+<span class="bubble">Happy Flightings </span>
+</div>
+</div>
+</div>
+</body></html>
