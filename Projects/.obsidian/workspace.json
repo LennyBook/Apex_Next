@@ -206,8 +206,10 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "082610f806d4c0d5",
+  "active": "9b279d9253800f73",
   "lastOpenFiles": [
+    "_Content_Registry/social_registry.md",
+    "_Dashboard.md",
     "Consulting/SMS_REORGANIZATION_SUMMARY.md",
     "Consulting/Clients/Inactive/Rachel_Hole/communications/sms/Rachel_Hole_+61438821096.html",
     "Consulting/Reference/Computer_Work_2025.md",
@@ -251,8 +253,6 @@
     "_Voice/worldview_core.md",
     "_Voice/how_len_thinks.md",
     "_Voice/content_analysis_framework.md",
-    "_Voice/voice_profile.md",
-    "Writing/Social_Media/_Hub.md",
-    "Writing/Social_Media/Tasks.md"
+    "_Voice/voice_profile.md"
   ]
 }
