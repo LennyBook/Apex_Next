@@ -1,6 +1,6 @@
 # Project Status - Apex Next
 
-**Last Updated:** 2025-10-06 18:24 Slovakia time  
+**Last Updated:** 2025-10-09 15:16 Slovakia time  
 **Purpose:** Track progress across all projects and system components
 
 ---
@@ -16,16 +16,19 @@
 - Workflow analysis (Old_Workflow_Analysis.md from Dropbox Paper)
 - Crash recovery procedures (CRASH_RECOVERY_GUIDE.md)
 - Git integration (commits track all changes)
+- Client data onboarding (6 clients: 5 active + 1 archived)
+- SMS export system (fresh Oct 2025 data, 3,534 recent messages extracted)
+- Client structure reorganization (flat hierarchy, Archives separate)
 
 ### **🔨 In Progress:**
-- Client onboarding (Bronwyn structure complete, testing workflow)
+- Client profile creation (Tim, Alison, Jennifer, Elizabeth - using Bronwyn template)
 - Financial data migration (Numbers → CSV → Markdown)
 - Enhanced memory system (PROJECT_STATUS.md, DECISIONS.md, COMMON_ERRORS.md)
 
 ### **📋 Planned:**
 - Bank statement automation (import saved statements, eliminate manual entry)
 - Old invoice processing (2,012 PDFs → data extraction)
-- Data migration completion (remaining Dropbox Paper files)
+- Email integration (Smart Mailboxes for each client)
 
 ### **📋 Next:**
 - Complete remaining file processing (~11 files)
@@ -113,24 +116,41 @@
 - Standardized rate: $110 AUD/hr (billed in 15-min increments)
 - Invoice format decided ("Len Gillespie Consulting Services")
 - Work log structure (yearly files, monthly sections, collapsible)
-- Bronwyn Fitzpatrick structure complete:
-  - profile.md (contact, equipment, health, yoga notes)
-  - work_log_2025.md (17 sessions, template system)
-  - Folder structure (invoices/, reference/)
-  - Timezone helper (Slovakia → Sydney)
-  - Workflow documentation (session guide, automation plan)
+- **All 6 clients onboarded:**
+  - Bronwyn Fitzpatrick (complete: profile, work_log, SMS, history)
+  - Tim Boyce (SMS + history onboarded)
+  - Alison Hickey (SMS + history onboarded)
+  - Jennifer Hole (SMS + history onboarded)
+  - Elizabeth Calnan (SMS + history onboarded)
+  - Rachel Hole (archived: SMS + history onboarded)
+- **SMS communication system:**
+  - Fresh exports with Oct 2025 data
+  - 3,534 recent messages extracted (2024-2025)
+  - Python extraction tool created
+  - All messages formatted as readable markdown
+- **Dropbox Paper migration:**
+  - All client histories onboarded (6 files)
+  - Preserved as dropbox_paper_history.md in each folder
+- **Structure reorganization:**
+  - Flat Clients/ folder (removed Active/Inactive)
+  - Archives/ separate (Rachel Hole moved)
+  - Clean, scalable structure
 
 ### **🔨 In Progress:**
+- Client profiles for Tim, Alison, Jennifer, Elizabeth (using Bronwyn template)
+- Work logs for remaining clients (extract from dropbox_paper_history.md)
 - Tasks List integration (copy/paste approach, testing Monday 14/10)
 - Blood Pressure tracking (CSV analysis, trend monitoring)
 - Session workflow refinement (rough notes → AI processing)
 
 ### **📋 Next:**
 - Test workflow with Monday 14/10/2025 session
+- Create profiles for 4 remaining clients
+- Create work_log files for 4 remaining clients
 - Migrate Bronwyn's reference files (38 files, organize by category)
 - Create invoice template (markdown → PDF)
+- Email integration (Smart Mailboxes)
 - Implement appointment scheduling (Obsidian calendar)
-- Replicate structure for other clients (Tim, Alison, Elizabeth, Jennifer), Alison)
 
 ---
 
@@ -165,20 +185,25 @@
 ## Summary
 
 **Overall Progress:**
-- **System Foundation:** 85% complete
-- **Data Migration:** 78% complete
-- **Project Setup:** 60% complete
-- **Active Work:** 0% (waiting for setup)
+- **System Foundation:** 90% complete
+- **Data Migration:** 85% complete (client data fully onboarded)
+- **Project Setup:** 70% complete
+- **Active Work:** 10% (client system ready for testing)
 
 **Estimated Time to "Production Ready":**
-- Complete data migration: 2-3 sessions
-- Setup Bases in Obsidian: 1 session
-- Begin actual project work: Next week
+- Complete client profiles/work logs: 1-2 sessions
+- Test workflow with real session: Monday 14/10
+- Email integration: 1 session
+- Begin regular client work: This week
 
-**Current Bottleneck:**
-- Data migration (must complete before starting actual work)
+**Current Status:**
+- Client data migration: ✅ Complete (6 clients onboarded)
+- SMS system: ✅ Complete (3,534 messages extracted)
+- Structure: ✅ Complete (reorganized and clean)
+- Ready for workflow testing
 
 **Next Session Priority:**
-1. Complete Computer Work processing
-2. Process Financial data
-3. Setup first Base in Obsidian (test workflow)
+1. Create client profiles for remaining 4 clients
+2. Test workflow with Monday 14/10 Bronwyn session
+3. Email integration (Smart Mailboxes)
+4. Invoice template creation
