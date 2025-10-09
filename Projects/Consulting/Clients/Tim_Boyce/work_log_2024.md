@@ -1,0 +1,43 @@
+# 2024
+## October
+[ ] **Quarterly Updates Start of October.**
+## July
+[ ] **Quarterly Updates Late September - When will new OS come out?**
+[ ] 27/08/2024 Ann emailed financial issues and her Family will help her with computer when in Perth.
+[ ] 27/07/24 1.25 hours via Remote. Ann was having some issues with Private Browsing/VPN in Safari. I have disabled and did a few updates. Asked her to let me know how she goes…
+[ ] 08/07/2024 1.25 hours via Remote. Sent SMS follow up: Hello Ann. Just checking in regarding the backup drive on your iMac. Please let me know when you have it hooked up and I’ll give it a once over. Len.
+[ ] 03/07/2024 1.5 hours on Skype/Remote. Quarterly Updates Start of July. Go through Credit card setup re: Apple, 1Password, etc. Ensure portables AOK and updated, etc. Turn on Backup drive so I can test it and do a full backup of everything. Problem with connection speed of internet although Skype was working fine. Internet speed reporting around 500kb only. Backup drive is not connected. Ann will put it on top of her stereo.
+[ ] 26/06/2024 5.25 hours total. Update iMac + Update MacBook. iMac and MacBook both updated to latest OSX 14.5 + All Apps. Need to get backup drive turned on on Ann’s iMac so I can do a full backup but otherwise all AOK.
+[ ] 25/06/24 Sent email follow up re: Updates, etc.
+[x] **TBA Ann When the time is right, Ensure all Carr old Data is AOK with Ann and then wipe the iMac to pass on to other Family. Ann has given Carr’s old system to Andrew in WA. He will get in touch if he needs help but he’s likely fine on his own.**
+[x] **Note: Feb > April 2024 - CANCELLED. Ann will travel overseas on a cruise to Japan. She’ll take the MacBook to use for Photo syncing, etc. Ensure iPhone and iPad are working well before this trip. Can have a lesson on Photos, etc.**
+[x] Idea is to move to Perth in early 2025. Trip to Perth around Mid June. Get in touch at the beginning of the month re: Updates and to see if I will wipe Carr’s old iMac.
+[x] **03/06/2024 1.25 hours via remote and email re: Ann’s SMS queries. TBA Ann**
+## April
+[x] **Wednesday 17/04/2024 @ 9:00AM> as needed. Just over 1/2 hour on Skype to discuss network with Ann and Geoffrey. 1.75 hours total. They will lose power tomorrow as Ausgrid are doing work in the street. I advised that they shutdown and power off the iMacs - but other wise all else should be fine. Made clear the WiFi setup re: Band and Signal strength. All seems to be working well. Updated the system via remote.**
+[x] 16/04/2024 Can talk to Geoffrey this week or next. Ann wants to disable Email follow up suggestions.
+
+On Mac: 1) Go into Mail.
+2) Click Mail and choose Settings.
+3) On the General tab you will see the option to check or uncheck "Enable message follow up suggestions"
+4) Uncheck it if you want to disable the behavior.
+On iPhone: Mail, Messages, Disable Follow-Up Suggestions.
+
+[x] 02/04/2024 4 hours via Remote today. Followed up with Ann and have remote connected to go through the Network setup. I emailed Rod to ask about the Booster and how things are currently setup. I can see Rod has disabled WiFi on Ann’s iMac and setup a fixed IP: 192.1168.0.12. Speed is now 110MB per second. MacBook is: DHCP, Carr iMac is: 192.168.0.11. Did some updates as needed. WiFi on 5G is not great but on 2.4 is fine. I think the Booster is gone? Will need to see how WiFi is for Geoffrey once he is back home and feeling better. Don’t know what the deal with ARP - a was in terms of extra devices but things look fine given the number of systems and phones and iPad + Printers on WiFi. Email Ann that all is setup well and updated and to let me know when Geoffrey is back home so I can check a few things with him.
+[x]  19/03/2024 Follow up re: below. Ann’s printer is dead. She purchased from Office Works and will give them a call re: warranty, repair, etc.
+[x] 12/03/2024 1.5 hours via remote/emailing, etc. Updated a few things I noticed while I was at it such as Skype. Testing Backup and did a full backup. Reinstalled the printing and scanning software. New versions and working correctly. Ann needs to test a scan herself and let me know how she goes. Ink needs replacing. 
+[x] Rod visited and will return to install some kind of booster. Ann’s printer is not working but she now has Carr’s setup on her computer. I emailed her to check on warranty, etc. I will remote in and ensure setup is correct. Ann will let me know once Rod has done his bit and I will then overhaul security, lock down WiFi setup and ensure all working correctly.
+[x] 09/03/2024 1 hour including below. Carr’s Printer shared on Ann’s iMac so she can print while hers is not working.
+[x] Ann Printer is not working. She has a hub connected to her iMac that the printer connects too. Car has the same hub but never used it. His printer (same as Ann’s) connects directly to the back of his iMac. Tests. Use Carr’s cable on Ann’s iMac. Does it work? Plug Carr’s Printer into Ann’s computer. Does it work?
+[x] 09/03/2024 Optus went down. Its back up and running now but reception is not great with the WiFi in Carr’s old Office. Emailed Rod Duckworth about getting in touch with Ann to organise a visit to change this. Also emailed Rod again to let him know about Carr’s Passing. Remote in to look at Ann printer is not working. I asked her to turn off for a while and back on and plugin USB to iMac.
+[x] Friday 08/03/2024 Check in to see how things are going with Optus.
+[x] 05/03/2024 7:30PM (9:30AM>2:00PM including security/Modem Config and some system updates. ) Skype call. Sim Card in new Modem is for backup if the NBN goes down. To setup the new Modem, we will need to turn on the new modem and login to it using the WiFi details below. Check if Ann iMac has a network cable plugged into the back or is just on WiFi. Can use Carr’s iMac if hers is not cabled. Basically we will need to unplug the cable from the NBN box and Tesltra Modem and plug it into the Red WAN port on the new Modem. It should then auto connect and be good to go. I can then configure the WiFi to match the old Telstra Setup - again I need a system connected via LAN cable to do this. Can discuss with Geoffrey if it will make it easier for Ann.
+[x] 04/03/2024 .5 hours emails/remote testing. Ann has vetoed Telstra. She has a new Optus Modem with a SIM but not setup yet. At home she is connected to her Telstra Modem as usual but IP checks show the service is provided by Optus. Her mobile phone has been transferred across and has the same number. I emailed her asking some questions and to organise a call when convenient to discuss.
+[x] 19/02/2024 Sorted email issue. Set Carr iMac to Safari with 1Password logged in as Ann. All Apps, etc. updated - including latest Sonoma. 3 hours total.
+[x] 19/02/2024 Ann had an injury and spent two weeks in the SAN. Cruise is cancelled. She has a small email issue and so I will remote in to take a look tonight.
+[x] 14/02/2024 Sent follow up email
+[x] 06/02/2024 Sent SMS: Hello Ann. Just wanted to check in and see how you are doing and how everything is running. Did you manage to get the project you were working on in Memento done?
+[x] 25/01/2024 Received payment for December account.
+[x] **Booking Tuesday 16/01/2024 @ 9:00AM - Send SMS when ready. 1.5 hours on Skype + Remote. Total 2.5 hours for today. Sorted MyGov login issue and got Covid and Vaccination certificates for travel. Ann has lots a file she was working on in her Memento program - Called Carr Memory/ial Book. Try to find it. Send Ann a link to Apple Airpods so she can use them to listen to music on her iPhone/iPad/Computer vs her old iPod and fixed line headphones. The added noise cancelling would be good for travel in planes or any noisy environment. Telstra have still not setup her message bank for her iPhone - something to do with the account? She’ll need to go into a Telstra shop again to sort it and she has had enough of them and will probably just leave it as is. Not using roaming for calls when travelling as the Family will email/SMS her if/as needed.**
+[x] 15/01/24 Sent email follow up re: outstanding issues. Will have a Skype call tomorrow
+[x] 09/01/24 1.25 hours today. Ann thought her Telstra bill had gone up but its actually for 2 months of internet. She changed her Telstra login password and I couldn’t get in so I reset it and updated her 1Password and my 1Password records. She says 1Password was not working but it was fine. I updated it to latest version and test it as working both Safari and Brave on her iMac. I’ve asked her to test it on her other devices. I suggested she drop Foxtel if not using it much to reduce the Telstra Bill. Will follow up again after my break away.

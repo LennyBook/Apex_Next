@@ -1,0 +1,22 @@
+# 2025
+## October
+## TBA 09 October 2025 Post Upgrade to Tahoe call. Upgrade iPhone/iPad - discuss Hearing aids, etc as per below.
+[ ] Details here
+[ ] Details here
+## 06-07/10/2025 = 5.50.
+[ ] 07/10/2025 Finalised upgrade and systems configuration. Asked Tim when we can have our call
+****[ ] 06/10/2025 Upgraded system to Tahoe overnight
+## September
+[ ] 26/09/2025 Sent email follow up re: OSX Tahoe.
+[ ] 25/09/2025 Sent email follow up to confirm if OK to update next week.
+## July
+[ ] **25/07/2025 1.75 hours Facetime call to go through iMac, Printer, iPad and iPhone updates, etc. Tim will buy a new iPhone 16 and have Apple/Telstra/her grandaughter help set it up. She has new hearing aids called Opticon and they are MFI. Battery is going down very quickly on her iPhone XR so she will get a new one.**
+[ ] 22/07/2025 Updated iMac.
+[ ] 16/07/2025 Sent email follow up to confirm if OK to update next week.
+## April
+[ ] 1.5 hours via Skype. 01 May 2025 Post updates. Ensure we can use Facetime + Remote control using it. Discuss 1Password, security - two factor and beyond, ensuring we can log into everything as needed, etc. Expect a chat of around 2+ hours/as needed.
+[ ] 2.75 hours today. 23 April 2025  April OSX Updates
+## January
+[ ] 0.75 via FaceTime. Friday 31/01/2025 Use Facetime for our call
+[ ] Remote updates. Note: App Store shows apps updated today. Is it automatic based on auto download on other devices settings that come from here iPhone which he updates herself? Probably. 28/01/2024 SMS Tim re: Remote updates, security, etc.
+[ ] 09/01/2025 Sent SMS Follow up.
