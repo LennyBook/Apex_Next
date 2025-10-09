@@ -1,9 +1,13 @@
 # 2025
 ## October
-## TBA 09 October 2025 Post Upgrade to Tahoe call. Upgrade iPhone/iPad - discuss Hearing aids, etc as per below.
-[ ] Details here
-[ ] Details here
-## 06-07/10/2025 = 5.50.
+## 09 October 2025 1.75 hours call. Post Upgrade to Tahoe call.
+[x] Update iPhone to iOS 26
+[x] Update iPad to iOS 26
+[x] Sort issue with Bigpond email on iPad and iPhone
+[x] Dicuss spam/junk emails
+[x] Show her the new Tahoe features
+[x] Discussed hearing aids and calls
+## 06-07/10/2025 = 5.75 hours
 [ ] 07/10/2025 Finalised upgrade and systems configuration. Asked Tim when we can have our call
 ****[ ] 06/10/2025 Upgraded system to Tahoe overnight
 ## September

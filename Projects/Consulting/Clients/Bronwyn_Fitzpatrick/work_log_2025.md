@@ -1,3 +1,74 @@
+# 2025
+## Notes
+- When doing next Tax Telstra Single holding HIN Number is different in a letter received in late March 2024 asking Bronwyn to update her info with Telstra so that she can receive the correspondence via email. Note: The last email received was from September 2023.
+- Find a way to control the iPad remotely
+- How to get control centre using iPhone Mirroring? You could try using airplay from control centre itself to show the screen on another display?
+- Note: New iMac’s from 2025 have a Deskview Camera as well as standard forward facing camera. Settings for sound and video can be controlled via the iMac settings - per application. Whatever Comms App is running will show up in the Purple Video/Audio Icon when there is an active video call of some kind.
+- Use a new version of the Tasks 2025 file for each year. Calendar will refer to this file. Notes can be used for entries needed while mobile.
+# October
+[ ] **TBA xxx**
+[ ] Good evening Bronwyn. Just checking in to see how you are doing ahead of the weekend.
+## TBA 27/10/2025 xxx = xxx + Remote xxx. Total = xxx.
+## TBA 20/10/2025 xxx = xxx + Remote xxx. Total = xxx.
+## TBA 13/10/2025 xxx = xxx + Remote xxx. Total = xxx.
+****[ ] Turn off Collaboration when using Facetime - I disabled shareplay at my end - see what happens during our next call.
+[ ] Organise Health Diary and what is linked and referenced in the file
+[ ] Think about central technical information storage and how to best manage it. I mentioned that there are other ways to manage data depending on needs but for now we will keep it simple.
+[ ] Hearing Aids connect to PC for Facetime Calls
+[ ] Cremorne Medical Centre Health
+[ ] PASSKEYS (Telstra + possibly others)
+## 08/10/2025 Remote 1.25. Total = 1.25.
+[ ] SMS’s Bronwyn to see how she was going with the Task List. She had not done much. I needed to update her Tasks List and Blood Pressure files and then setup better remote access to them via iCloud.
+[ ]  Need to bring in SMS/Email communications records into this file. Perhaps Full text for SMS and the subject of emails for future reference.
+## 06/10/2025 7-12 = 5.00 + Remote .25. Total = 5.25.
+****[ ] Session focussed on re-organising and learning about Primary Tasks File and how to organise and manage data.
+[ ] Apple payment for data went through as normal - November payment will ensure the credit card update is working as expected.
+[ ] Mentioned Apple Watch ability to track BP, etc. which could prove useful - but that we need to keep things simple and not get into the habit of tracking everything for the sake of it as it can become overwhelming.
+## 03 October 2025 - 7:05 AM>8:45PM = 5.50 + Remote 1.25 = 6.75.
+****[x] Bank Login/Payment issue - should be sorted.
+[x] QR Code for Home Wifi - check 1Password iPad open/collapse sidebar is black. Reset WiFi to Fitzpatrick with combo 2.4 and 5G.
+[x] Tasks file input issues - Fixed it via Remote + Prepped blood pressure reading for the weekend
+# September
+[x] 24 September 2025 8:09AM > 12:55PM = 4.75 Setup and show her control centre, Apps, HOVER TEXT!!!! Spotlight Search, Phone App, Photos - pin items.
+[x] 22 September 2025 7:09AM > 1:00PM = 5.75 + Remote (Upgrade + All software + Updates = 4.50 = xxx.
+[x] 15 September 2025 8:00AM - 12:30 PM = 4.5 hours + Remote 1 hour = 5.7 5. YOGA IMPORTANT TO RELAX!!!! + transfer blood pressure readings into Spreadsheet for Blood Pressure. Update iPad. Attend to Bronwyn’s items. Attend to points below.
+[x] Cremorne medical practice - paperwork + check meds, new credit card update 1Password + billing, Wallet, Apple Pay < Revisit all these in November when the first payment of the apple data uses the new credit card. If it goes through we should be AOK - if not then we need to speculate.
+- NDIS Info to show Melanie - Practice.
+- Some NDIS details
+- Photocopy
+- blood pressure
+
+
+[x] 08 September 2025 7:00 AM>12:15 PM = 5.25  + Ensure Bronwyn is OK with using the new Pages file for tracking tasks 
+[x] 01 September 2025 7:10AM>12:50 PM = 5.50 Ensure Bronwyn is OK with using the new Pages file for tracking tasks + Spreadsheet for Blood Pressure. Attend to points below.
+[x] 4th September pysio lady and practice sent in email.
+[x] Form to fill out for new pysio 17th
+[x] Blood pressure readings shared with Endocronologist. New medication 1/2 tablet  - blood suger OK, cholesterol OK. Anadipene - new. Ramopril
+****[x] New Bed, Wedge, Pillows, Get up to date Health Info from Mosman Medical Centre, Get  Health History from Medicare. BP Meds need adjusting.
+[x] Expecting to visit specialist in a few weeks. Mentioned endocronologist that she believes can help with multiple issues.
+[x] Medicare App - Old and New iPhone
+[x] Music on iPad check+
+[x] Check sounds for ring tones
+# August
+[ ] 25/08/2025 7:10AM AM>13:07 PM = 6.00 + Remote 1.0 = 7.00. Ensure Bronwyn is OK with using the new Pages file for tracking tasks. Attend to points below.
+[ ] Monday doctor check OK. Prolia + Vaccine Pneumonia, Thurs High - Friday 1/2?, Saturday xxx, Sunday 1.0, Monday No tablet 1.25mg of Ramapril active ingedient 1/2 or 1 tablet
+[ ] 20/08/2025 7:08AM>12:24PM = 5.25 + Remote 1.00 = 6.25  Ensure Bronwyn is OK with using the new Pages file for tracking tasks. Attend to points below.
+[ ] 11 August 2025 7:09AM>12:43PM = 5.5 hours.  Look at onscreen keyboard settings at login and ensure I can remote connect without it.
+[x] Taxi Transport Subsidy Card (photo) Expires August 2025. Done.
+[x] Add in Mobility Parking Scheme 23/07/2026 Expiry - Add it into 1Password - Website.
+[x] Photo ID Card Expires early July. Get that process underway via online
+[x] Pensioner Card add to 1Password
+[x] Fake emails sharing photos
+[x] 09/08/2025 Invoice for 04/08/2025 emailed.
+[x] TBA 04 August 6.00 hours  including Remote updates and planning for mannaging ongoing tasks. We can try a combination of calendar and notes and or pages files. I need to find out an easy way to link to multiple documents using hyperlinks that can be managed via a master to do list. If files are attached to calendar entries it makes a copy rather than linking to the original file which is not good when a file needs to be used on an ongoing basis. If I can work out how to link pages files to other pates files and then just mention the master pages file in an ongoing calendar entry as a reminder - this might be adequate.
+# July
+[ ] Note: 28/07/2025 Bronwyn was given a new lying down version of the sommersault maneuvre and she will see how it goes. She did not say too much to the physio except that she has had treatments in the past. Another local physio has given her massage in the past and might be a good person to visit to discuss pillows and/or a wedge to proper her up as the most recent physio visit suggested it to here. Part of this is to consider getting a new propped up bed - but she needs to better store some things she has inside her apartment first so she is not keen. I suggest she look at some better pillows - memory foam that can be used in different directions to support her neck when on her back or on her side
+[ ] 5.0 hours on Facetime + 1.25 Remote 28/07/2025 Start with YOGA IMPORTANT. Somersault - ensure Bronwyn does it correctly. Do some breathing exercises. and then attend to other items. Note: in Late July 21st? Bronwyn is going to visit a specialist Physio (recommended by her GP) to treat her dizzy spells)
+[x] **Blind Bowl Application - PDF & Fill in - we need to work through this together**
+[x] From Thursday 24/07/2025 Bronwyn is due to visit the Physio, she was referred by her GP re: Dizziness. I suggested she disuss the somersault maneuvre and her medications, etc.
+[ ] 4.75 + .75 remote 21/07/2025 Start with YOGA IMPORTANT. Somersault - ensure Bronwyn does it correctly. Do some breathing exercises. and then attend to other items. Note: in Late July 21st? Bronwyn is going to visit a specialist Physio (recommended by her GP) to treat her dizzy spells)
+[x] Photo ID - Booking to organise at Office, Mobility Parking (in July), Vpermit (In August), Taxi Transport - waiting for it to turn up.
+[ ] 5.25 Hours + xxx Remote update to Chrome/Security 14/07/2025 Overhauled filing system and updated records in 1Password. MyGov, Scanning, etc.
 # Jan - June
 [ ] 6.25 hours today (5 + 1.25) 30/06/2025 Start with YOGA IMPORTANT. Somersault - ensure Bronwyn does it correctly. Do some breathing exercises. and then attend to other items. Note: in Late July 21st? Bronwyn is going to visit a specialist Physio (recommended by her GP) to treat her dizzy spells)
 [ ] Photo ID - Booking to organise at Office, Mobility Parking (in July), Vpermit (In August), Taxi Transport - waiting for it to turn up.

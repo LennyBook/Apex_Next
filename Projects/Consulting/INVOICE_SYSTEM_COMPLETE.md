@@ -99,7 +99,6 @@ python3 extract_invoice_data.py \
 - Recent activity
 - Client retention analysis
 
-**Uses:** Obsidian Dataview plugin to query CSV
 
 ---
 
@@ -109,8 +108,9 @@ python3 extract_invoice_data.py \
 
 1. **Install Dependencies:**
 ```bash
-# For PDF generation
-brew install pandoc wkhtmltopdf
+# For PDF generation (weasyprint instead of discontinued wkhtmltopdf)
+brew install pandoc
+pip3 install weasyprint
 
 # For PDF extraction
 pip3 install pdfplumber
@@ -120,12 +120,12 @@ pip3 install pdfplumber
 ```bash
 cd /Users/len/Apex_Next/Projects/Consulting/scripts
 
-# Generate invoice from work log
-python3 generate_invoice.py \
-  ../Clients/Tim_Boyce/work_log_2025.md
+# Generate invoice (already done!)
+python3 test_invoice_generation.py
 
-# Convert to PDF
-pandoc invoice_10102025Boyce.md -o invoice_10102025Boyce.pdf
+# Convert to PDF using weasyprint
+cd ../Invoices
+pandoc invoice_10102025Boyce.md -o invoice_10102025Boyce.pdf --pdf-engine=weasyprint
 ```
 
 3. **Compare with Your Example:**
