@@ -100,41 +100,71 @@ class InvoiceGenerator:
         
         return client_info
     
-    def generate_invoice_markdown(self, client_info, line_items, invoice_number):
+    def generate_invoice_markdown(self, client_info, line_items, invoice_number, invoice_date=None):
         """Generate invoice in markdown format matching the template"""
         
         # Calculate totals
         total_hours = sum(item['hours'] for item in line_items)
         total_amount = sum(item['hours'] * self.rate for item in line_items)
         
-        # Get today's date
-        today = datetime.now().strftime('%d/%m/%Y')
+        # Get invoice date
+        if not invoice_date:
+            invoice_date = datetime.now().strftime('%d/%m/%Y')
         
-        # Build markdown
-        md = f"""# Len Gillespie Consulting Services
+        # Build address string
+        address_lines = '\n'.join(client_info['address'])
+        
+        # Build markdown with exact template format
+        md = f"""<style>
+.header-box {{
+    background-color: #E8F4A3;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 5px;
+}}
+.invoice-table {{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}}
+.invoice-table th {{
+    background-color: #E8E8E8;
+    padding: 10px;
+    text-align: left;
+}}
+.invoice-table td {{
+    padding: 10px;
+    border-bottom: 1px solid #E8E8E8;
+}}
+.total-section {{
+    text-align: right;
+    margin-top: 20px;
+}}
+</style>
 
-## Invoice Details
+# Len Gillespie Consulting Services
 
-**Date:** {today}  
-**Invoice:** {invoice_number}  
+<table width="100%" style="margin: 20px 0;">
+<tr>
+<td width="50%" style="background-color: #E8F4A3; padding: 15px; vertical-align: top;">
+
+**Date:** {invoice_date}  
 **Terms:** Net 30
-
----
-
-## From
 
 **Len Gillespie**  
 Online Banking:  
-Account Number: 205460753  
-BSB Code: 774-001  
+Account Number 205460753  
+BSB Code 774-001
+
 Email: len.gillespie@me.com
 
----
+</td>
+<td width="50%" style="background-color: #E8F4A3; padding: 15px; vertical-align: top;">
 
-## To
+**Invoice:** {invoice_number}
 
 **{client_info['name']}**  
-{chr(10).join(client_info['address'])}  
+{address_lines}  
 """
         
         if client_info['phone']:
@@ -144,22 +174,38 @@ Email: len.gillespie@me.com
         if client_info['email']:
             md += f"Email: {client_info['email']}  \n"
         
-        md += "\n---\n\n## Services\n\n"
-        md += "| Hours | Details | Rate | Amount |\n"
-        md += "|-------|---------|------|--------|\n"
+        md += """
+</td>
+</tr>
+</table>
+
+---
+
+| Hours | Details | Rate | Amount |
+|:------|:--------|-----:|-------:|
+"""
         
         for item in line_items:
             amount = item['hours'] * self.rate
-            # Truncate description if too long
-            desc = item['description'][:100] + '...' if len(item['description']) > 100 else item['description']
+            desc = item['description']
             md += f"| {item['hours']:.2f} | {item['date']} {desc} | ${self.rate} | ${amount:.2f} |\n"
         
-        md += f"\n---\n\n"
-        md += f"**Total Hours:** {total_hours:.2f}  \n"
-        md += f"**Total Amount:** ${total_amount:.2f}  \n"
-        md += f"**Paid:** $0.00  \n"
-        md += f"**Due:** ${total_amount:.2f}  \n"
-        md += f"\n*Thank you for your business!*\n"
+        md += f"""
+---
+
+<div style="text-align: right; margin-top: 30px; font-size: 14pt;">
+
+**Paid:** $0.00  
+**Due:** ${total_amount:.2f}
+
+</div>
+
+---
+
+<div style="text-align: center; margin-top: 40px; font-style: italic;">
+Thank you for your Business!
+</div>
+"""
         
         return md
     
