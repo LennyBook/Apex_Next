@@ -2,14 +2,23 @@
 
 **Purpose:** Ensure AI checks all relevant context before starting work  
 **Created:** 2025-10-11  
+**Updated:** 2025-10-11 (integrated with .zshrc system)  
 **Use:** AI should follow this checklist at start of every session
 
 ---
 
 ## 🎯 **Overview**
 
+**User has `.zshrc` session management system:**
+- `ss [focus]` - Generates session start prompt (auto-filled with time/date)
+- `se [focus]` - Generates session end prompt (auto-filled)
+- `cr` - Context refresh
+- `hc` - Health check
+
+**This checklist is for AI to follow internally** after user runs `ss` command.
+
 This checklist ensures AI:
-1. Loads relevant context
+1. Loads relevant context (from `ss` command)
 2. Understands current state
 3. Reviews active tasks
 4. Checks documentation
