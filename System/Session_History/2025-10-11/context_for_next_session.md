@@ -61,7 +61,16 @@ Enhanced your existing `.zshrc` session management system with:
 
 ## 🚀 **Next Steps (Priority Order)**
 
-### **Immediate (Consulting - Phase 1):**
+### **Critical Insight:**
+Consulting workflow (Phase 2 & 3) **depends on** system-level Obsidian setup:
+- Shell Commands plugin → "Generate Invoice" button
+- Buttons plugin → One-click actions
+- Bases → Client tracking, invoice management
+- Calendar → Appointment scheduling
+
+**Recommendation:** Consider doing Apex system setup first (Bases, plugins) OR continue with Consulting Phase 1 (which doesn't need plugins yet).
+
+### **Option A: Continue Consulting (Phase 1):**
 1. **Parse work_log_2025.md automatically** (2-3 hours)
    - Build Python parser for work log entries
    - Extract billable entries by date range
@@ -80,6 +89,27 @@ Enhanced your existing `.zshrc` session management system with:
    - Convert to PDF (browser print)
    - Draft email
    - Send after review
+
+### **Option B: Apex System Setup (Benefits ALL Projects):**
+1. **Enable and test Bases plugin** (30 min)
+   - Create test Base
+   - Test embedding and inline editing
+
+2. **Add properties to hub files** (1 hour)
+   - Add frontmatter to all _Hub.md files
+   - Properties: type, status, priority, progress
+
+3. **Create Master Projects Base** (1 hour)
+   - Aggregate all projects
+   - Views: Active, Planning, On Hold, Completed
+
+4. **Create Master Tasks Base** (1 hour)
+   - Aggregate all tasks across projects
+   - Views: Today, This Week, High Priority
+
+5. **Install Shell Commands + Buttons** (30 min)
+   - Required for consulting automation
+   - Required for all project workflows
 
 ### **Optional (Website):**
 4. **Test voice input workflow**

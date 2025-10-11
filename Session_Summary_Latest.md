@@ -79,6 +79,17 @@
 - Progress tracking (Phase 1: 40% complete)
 - Dependencies and related documents
 - User preferences and technical decisions
+- **Added dependencies** on apex_system_tasks (Shell Commands, Buttons, Calendar)
+
+**apex_system_tasks.md:** (NEW - Critical addition)
+- System-level tasks that benefit ALL projects
+- Obsidian Bases setup (Master Projects, Master Tasks)
+- Missing plugins (Shell Commands, Buttons) required for automation
+- Project-specific Bases (Consulting, Writing, Games)
+- Dashboard redesign with interactive Bases
+- Workflow integration (Calendar, Templates)
+- Cross-platform portability
+- Shows how consulting, writing, games all need same foundation
 
 **context_for_next_session.md:**
 - Summary of today's work
@@ -91,13 +102,14 @@
 
 ## 📁 **Files Created/Modified**
 
-### **Created (6 files):**
+### **Created (7 files):**
 1. `/System/Documentation/OBSIDIAN_RELATIONSHIPS_AND_WORKFLOWS.md` (1,719 lines)
 2. `/System/Tasks/website_tasks.md` (400+ lines)
 3. `/System/Tasks/consulting_tasks.md` (300+ lines)
-4. `/System/Prompts/session_start_checklist.md` (400+ lines)
-5. `/System/Prompts/session_end_checklist.md` (500+ lines)
-6. `/System/Session_History/2025-10-11/context_for_next_session.md` (200+ lines)
+4. `/System/Tasks/apex_system_tasks.md` (500+ lines) ← NEW
+5. `/System/Prompts/session_start_checklist.md` (400+ lines)
+6. `/System/Prompts/session_end_checklist.md` (500+ lines)
+7. `/System/Session_History/2025-10-11/context_for_next_session.md` (200+ lines)
 
 ### **Modified (2 files):**
 1. `/Users/len/.zshrc` (enhanced ss and se functions)
@@ -109,8 +121,10 @@
 
 1. **4337fe4** - Comprehensive workflow documentation: Obsidian relationships, voice input, website workflow & task management
 2. **2d2e96d** - Enhanced session management: Integrated .zshrc with task tracking
+3. **b70d04e** - Session summary and latest update
+4. **20dc7e3** - Added Apex system tasks: Obsidian Bases, plugins, cross-project workflows
 
-**Total:** 2 commits, ~3,500+ lines of documentation
+**Total:** 4 commits, ~4,500+ lines of documentation
 
 ---
 
@@ -188,16 +202,41 @@ AI: Follows 7-step protocol automatically
 
 ## 🚀 **Next Steps**
 
+### **Critical Decision:**
+Consulting Phase 2 & 3 **depend on** Apex system setup (Bases, Shell Commands, Buttons, Calendar).
+
+**Option A: Continue Consulting (Phase 1 only)**
+- Work log parsing (doesn't need plugins)
+- AppleScript for Mail.app
+- End-to-end testing
+- **Then** do Apex system setup before Phase 2
+
+**Option B: Do Apex System Setup First (Recommended)**
+- Benefits ALL projects (consulting, writing, games)
+- Enables advanced workflows
+- Foundation for automation
+- 3-4 hours total
+- **Then** return to consulting with full capabilities
+
 ### **For Next Session:**
-1. **Use enhanced system:** Run `ss consulting` in terminal
-2. **Test integration:** Verify all files load correctly
-3. **Continue Phase 1:** Work log parsing (2-3 hours)
-4. **Build AppleScript:** Mail.app integration (1 hour)
-5. **Test workflow:** End-to-end invoice generation (1 hour)
+
+**If Option A (Consulting):**
+1. Run `ss consulting` in terminal
+2. Continue Phase 1: Work log parsing (2-3 hours)
+3. Build AppleScript: Mail.app integration (1 hour)
+4. Test workflow: End-to-end invoice generation (1 hour)
+
+**If Option B (Apex System - Recommended):**
+1. Run `ss apex` in terminal
+2. Enable and test Bases plugin (30 min)
+3. Add properties to hub files (1 hour)
+4. Create Master Projects Base (1 hour)
+5. Create Master Tasks Base (1 hour)
+6. Install Shell Commands + Buttons (30 min)
 
 ### **Optional:**
-6. **Test voice input:** Try built-in dictation
-7. **Test website workflow:** Screenshot + voice + AI
+- **Test voice input:** Try built-in dictation
+- **Test website workflow:** Screenshot + voice + AI
 
 ---
 
@@ -220,11 +259,12 @@ AI: Follows 7-step protocol automatically
 
 ## 📈 **Statistics**
 
-**Time Invested:** ~4 hours (09:55-14:05)  
-**Files Created:** 6 major documentation files  
-**Lines of Documentation:** 3,500+  
-**Git Commits:** 2  
+**Time Invested:** ~4.5 hours (09:55-14:15)  
+**Files Created:** 7 major documentation files  
+**Lines of Documentation:** 4,500+  
+**Git Commits:** 4  
 **Shell Functions Enhanced:** 2 (ss, se)  
+**Focus Modes Added:** 1 (apex/system)  
 **Task Files Created:** 2 (consulting, website)
 
 ---
@@ -235,6 +275,7 @@ AI: Follows 7-step protocol automatically
 - OBSIDIAN_RELATIONSHIPS_AND_WORKFLOWS.md
 - website_tasks.md
 - consulting_tasks.md
+- apex_system_tasks.md ← NEW
 - session_start_checklist.md
 - session_end_checklist.md
 - context_for_next_session.md
