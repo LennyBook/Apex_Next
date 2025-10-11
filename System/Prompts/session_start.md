@@ -1,21 +1,16 @@
-# Session Start Prompt
+# Session Start Protocol
 
-**Purpose:** Load context and begin working session
+**Purpose:** Ensure smooth session handoff and context continuity
 
 ---
 
-## Copy/Paste This to Start New Session:
+## **Quick Orientation**
 
-```
-/start
-
-Current time: [YOUR TIME] Slovakia time
-Current date: [DD/MM/YYYY]
-Session type: [New session / Continuing from yesterday]
-
-Read these files (FULL CONTENT):
-1. /Users/len/Apex_Next/Quick_Context.md
-2. /Users/len/windsurf_rules_for_len.md
+### **First, Check:**
+1. What was the last session about?
+2. What was completed?
+3. What's pending?
+4. Any blockers?
 
 For reference (if needed):
 3. /Users/len/Apex_Next/Session_Summary_Latest.md
