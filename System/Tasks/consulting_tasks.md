@@ -44,8 +44,15 @@ Client management workflow with Obsidian as central dashboard. Focus on invoice 
 ## 📋 **Medium Priority (Next Week)**
 
 ### **Phase 2: Email Automation**
+
+**⚠️ DEPENDS ON:** [[apex_system_tasks]] - Shell Commands and Buttons plugins
+
 - [ ] Install Obsidian Shell Commands plugin
+  - **Note:** See [[apex_system_tasks#Obsidian Plugins - Missing Essentials]]
+  - Required for all projects, not just consulting
 - [ ] Install Obsidian Buttons plugin
+  - **Note:** See [[apex_system_tasks#Obsidian Plugins - Missing Essentials]]
+  - Required for all projects, not just consulting
 - [ ] Create button configurations
   - "Generate Invoice" button
   - "Send Quarterly Follow-up" button
@@ -54,9 +61,15 @@ Client management workflow with Obsidian as central dashboard. Focus on invoice 
   - Next quarterly follow-ups
   - Pending invoices
   - Recent communications
+  - **Note:** See [[apex_system_tasks#Dashboard Redesign]] for system-wide dashboard work
 
 ### **Phase 3: Calendar Integration**
+
+**⚠️ DEPENDS ON:** [[apex_system_tasks]] - Calendar plugin configuration
+
 - [ ] Research Obsidian Calendar plugin capabilities
+  - **Note:** Calendar plugin already installed, needs configuration
+  - See [[apex_system_tasks#Workflow Integration]]
 - [ ] Design calendar sync approach (Apple Calendar ↔ Obsidian)
 - [ ] Create appointment scheduling workflow
 - [ ] Build reminder system
