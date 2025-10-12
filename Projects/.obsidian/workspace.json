@@ -208,6 +208,8 @@
   },
   "active": "9b279d9253800f73",
   "lastOpenFiles": [
+    "Consulting/Invoices/BASES_SETUP_GUIDE.md",
+    "Consulting/Invoices/invoice_tracker.md",
     "Consulting/Clients/Tim_Boyce/work_log_2025.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/work_log_2025.md",
     "Consulting/Clients/Elizabeth_Calnan/work_log_2025.md",
@@ -251,8 +253,6 @@
     "Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Bronwyn SMS 2.png",
     "Clients/Active/Bronwyn_Fitzpatrick/TASKS_AND_HEALTH_ANALYSIS.md",
     "Clients/HOW_TO_RUN_CLIENT_SESSION.md",
-    "Clients/CLIENT_WORKFLOW_PLAN.md",
-    "Clients/TIMEZONE_HELPER.md",
-    "Clients/Active/Bronwyn_Fitzpatrick/work_log_2025.md"
+    "Clients/CLIENT_WORKFLOW_PLAN.md"
   ]
 }
