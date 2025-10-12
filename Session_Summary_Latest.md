@@ -57,7 +57,6 @@
 - AI protocol for starting sessions
 - Integrated with .zshrc system
 - Check context documents
-- Review active tasks
 - Check documentation
 - Understand current state
 - Confirm with user
@@ -70,10 +69,6 @@
 - Commit changes (with template)
 - Create session summary (for major sessions)
 - Pre-commit checklist
-
-**consulting_tasks.md:**
-- Current state from checkpoint
-- Phase 1/2/3 breakdown (Invoice → Email → Calendar)
 - High/Medium/Low priority sections
 - Completed items logged (2025-10-09 to 2025-10-11)
 - Progress tracking (Phase 1: 40% complete)
