@@ -65,14 +65,14 @@ Would appreciate your help.
 
 [ ] xxx
 ## August
-[ ] 26/08/2025 Via SMS:
+[x] 26/08/2025 Via SMS:
 
 Hi Jennifer. If you wanted to use somebody else’s computer to access NAB you would need a hardcopy of the login details to refer to (as you have been historically using) Now you would simply refer to the details stored in 1Password on either your iPhone or iPad and enter them manually into the login fields. It would need to be a computer you trust though - because you would no want any of these details saved on it - therefore its not ideal. Best would be you take your MacBook with you and do it from there, letting 1Password fill in the details. Another option is for you to use the NAB App on your iPhone - or Open the NAB website from your iPad, or iPhone and have 1Password fill in the details like it does on the MacBook. Generally speaking you always use your personal devices in order of screen size - with the dedicated NAB app on your iPhone being the easier way - most likely - if you are using the smallest screen. Let me know if you need to go through any of this with me. Len.
 All is well Len. Received the same scam email from NAB. If I was using a different computer overseas and without any of my devices, how would One Password work for me if I didn’t have a copy of the password which as I get more confident I shouldn’t have.
 
-[ ] 21/08/2025 @ 5:00PM. 2.25 hours remote + 1.25 hours remove = 3.5 hours. Discuss 1Password and how it works. Ensure iPhone and iPad are setup correctly. Need to hook up backup drive that has not been connected for ages.
-[ ] 20/08/2025 20 mins on the phone. 2.5 Will get together tomorrow 5:00PM. Remote updates to her system -including new OS update, 1Password, Zoom, etc. + Security in Chrome.
-[ ]  Email **to/from** Jennifer:
+[x] 21/08/2025 @ 5:00PM. 2.25 hours remote + 1.25 hours remove = 3.5 hours. Discuss 1Password and how it works. Ensure iPhone and iPad are setup correctly. Need to hook up backup drive that has not been connected for ages.
+[x] 20/08/2025 20 mins on the phone. 2.5 Will get together tomorrow 5:00PM. Remote updates to her system -including new OS update, 1Password, Zoom, etc. + Security in Chrome.
+[x]  Email **to/from** Jennifer:
 
 Hello Jennifer. Len here. Just checking your system with regard to the NAB issue.
 
@@ -115,21 +115,21 @@ Len.
      Regards, your idiot client Jennifer.
 
 ## July
-[ ] 23/07/2025 1.5 hours on FaceTime. Updated iPad and iPhone Appx and cleaned things up. Sorted display issue with email on iPad. Dicussed Apple Music, Apple TV, etc. Jennifer will get the TV/Audio guys in to check what they have and advise.
-[ ] We need to get her printer working. It says Idle on the MacBook but the printer says not connected to WiFi. I believe it might be setup on the WiFi at Hopetoun but not on the Wifi at the Apartment. Jennifer has a hub somewhere at Hopetoun and will look for it. She only has the power cord for the printer at the moment. Lynn added it to the WiFi.
-[ ] Jennifer will email me to confirm a date/time. I pencilled in Wednesday from 5:00PM.
-[ ] Cleaned up email and desktop. Show here the drafts folder and discuss email
-[ ] Ensure Backup drive is connected
-[ ] Check iPad - Email categories, iPhone
-[ ] Update iPhone and iPad?
-[ ] Ask about Garmin Express (Background App) - MBW Motorrad Navigator VI - is this for a car?
-[ ] 17/07/2025 Update computer and then get together next week. Removed corrupted Brave. Updated Firefox. Safari is another backup. Removed CleanMyMac.app as it was not function and is bullshit.
+[x] 23/07/2025 1.5 hours on FaceTime. Updated iPad and iPhone Appx and cleaned things up. Sorted display issue with email on iPad. Dicussed Apple Music, Apple TV, etc. Jennifer will get the TV/Audio guys in to check what they have and advise.
+[x] We need to get her printer working. It says Idle on the MacBook but the printer says not connected to WiFi. I believe it might be setup on the WiFi at Hopetoun but not on the Wifi at the Apartment. Jennifer has a hub somewhere at Hopetoun and will look for it. She only has the power cord for the printer at the moment. Lynn added it to the WiFi.
+[x] Jennifer will email me to confirm a date/time. I pencilled in Wednesday from 5:00PM.
+[x] Cleaned up email and desktop. Show here the drafts folder and discuss email
+[x] Ensure Backup drive is connected
+[x] Check iPad - Email categories, iPhone
+[x] Update iPhone and iPad?
+[x] Ask about Garmin Express (Background App) - MBW Motorrad Navigator VI - is this for a car?
+[x] 17/07/2025 Update computer and then get together next week. Removed corrupted Brave. Updated Firefox. Safari is another backup. Removed CleanMyMac.app as it was not function and is bullshit.
 ## April
-[ ] 28 April 2025 Call to discuss Docusign. 1 hour. + Remote 1.25 hours.
-[ ] 1.25 hours on Facetime. 16 April 2025 to discuss Security, 1Password, Chrome, etc post system updates. Went through security. Jennifer was very tired so we keep it brief.
-[ ] 2.75 hours 09 April 2025 Update system overnight and organise a get together when Jennifer has time. Note: Need to check Watchtower and get her backup drive hooked up for a full backup.
-[ ] 09 April 2025 1 hour on a Facetime call. We got the Visa application sorted to the point that we have a full printout of the application and the section with the barcode with the application number to use during the interview process. Jennifer will follow up to see how to make an appointment.
-[ ]  09 April 2025 From email:
+[x] 28 April 2025 Call to discuss Docusign. 1 hour. + Remote 1.25 hours.
+[x] 1.25 hours on Facetime. 16 April 2025 to discuss Security, 1Password, Chrome, etc post system updates. Went through security. Jennifer was very tired so we keep it brief.
+[x] 2.75 hours 09 April 2025 Update system overnight and organise a get together when Jennifer has time. Note: Need to check Watchtower and get her backup drive hooked up for a full backup.
+[x] 09 April 2025 1 hour on a Facetime call. We got the Visa application sorted to the point that we have a full printout of the application and the section with the barcode with the application number to use during the interview process. Jennifer will follow up to see how to make an appointment.
+[x]  09 April 2025 From email:
 
 Hi Jennifer,
 Happy to help. Would you be available in around 2 hours from now?
@@ -142,9 +142,9 @@ Len.
 >     I am trying to get a US visa application done. I am at the stage of loading a photo and need help.
 > It isn’t urgent but I have sent hours answering questions and am thoroughly frustrated with the process. Can you help when you have time?  I know we are due for a session next week.
 >     Jennifer.
-[ ] Check below. 1Password, Chrome, System updates, etc.
+[x] Check below. 1Password, Chrome, System updates, etc.
 ## February
-[ ] 1 hour via FaceTime + 1.25 hours to Update iPhone, etc. We had another quick call so I could show her Service NSW login, etc.
-[ ] 06/02/2025 MyGov, Security, Logins, etc. Reset pin for Service NSW and setup two factor authentication that uses the iPhone App to authenticate logins to the main website. Updated 1Password info
-[ ] 03/02/2025 MacBook Updates. Note: Tried to update iPhone but did not have the 6 digit code. Ask Jennifer what it is when we talk so I can help with it in the future
-[ ] 09/01/2025 Sent SMS Follow up.
+[x] 1 hour via FaceTime + 1.25 hours to Update iPhone, etc. We had another quick call so I could show her Service NSW login, etc.
+[x] 06/02/2025 MyGov, Security, Logins, etc. Reset pin for Service NSW and setup two factor authentication that uses the iPhone App to authenticate logins to the main website. Updated 1Password info
+[x] 03/02/2025 MacBook Updates. Note: Tried to update iPhone but did not have the 6 digit code. Ask Jennifer what it is when we talk so I can help with it in the future
+[x] 09/01/2025 Sent SMS Follow up.

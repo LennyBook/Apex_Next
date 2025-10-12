@@ -1,7 +1,31 @@
-# Invoice Viewing & Printing Guide
+# Invoice System - Central Reference
 
 **Date:** 12/10/2025  
-**Purpose:** How to view and print invoices
+**Purpose:** Invoice organization and viewing guide
+
+---
+
+## 📁 **Invoice Location**
+
+**Invoices are stored per-client:**
+
+```
+Projects/Consulting/Clients/
+  ├── Tim_Boyce/invoices/
+  ├── Bronwyn_Fitzpatrick/invoices/
+  ├── Elizabeth_Calnan/invoices/
+  └── [Other clients]/invoices/
+```
+
+**Why per-client?**
+- All client data in one place
+- Easy to find client's invoice history
+- Logical organization
+
+**This folder** (`Projects/Consulting/Invoices/`) is for:
+- Invoice templates
+- Documentation
+- Reference
 
 ---
 
