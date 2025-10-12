@@ -47,15 +47,6 @@ alias apexnext="cd $APEX_NEXT && ls -la"
 alias projects="cd $PROJECTS && ls -la"
 alias work="cd $PROJECTS && ls -la"
 
-# --- AI Mode Prompts ---
-alias ai-technical="cat $APEX_NEXT/System/Prompts/technical_mode.txt | pbcopy && echo '✅ Technical mode prompt copied to clipboard'"
-alias ai-creative="cat $APEX_NEXT/System/Prompts/creative_mode.txt | pbcopy && echo '✅ Creative mode prompt copied to clipboard'"
-alias ai-writing="cat $APEX_NEXT/System/Prompts/writing_mode.txt | pbcopy && echo '✅ Writing mode prompt copied to clipboard'"
-alias ai-social="cat $APEX_NEXT/System/Prompts/social_media_mode.txt | pbcopy && echo '✅ Social media mode prompt copied to clipboard'"
-alias ai-game="cat $APEX_NEXT/System/Prompts/game_design_mode.txt | pbcopy && echo '✅ Game design mode prompt copied to clipboard'"
-alias ai-reflect="cat $APEX_NEXT/System/Prompts/reflection_mode.txt | pbcopy && echo '✅ Reflection mode prompt copied to clipboard'"
-alias ai-modes="cat $APEX_NEXT/System/Prompts/modes_reference.md"
-
 # Project shortcuts
 alias dsnnw="cd $PROJECTS/Games/Deep_Sea_NN_Wars && ls -la"
 alias fpp="cd $PROJECTS/Games/Futures_Present_Past && ls -la"
@@ -126,7 +117,7 @@ alias gba="git branch -a"
 # --- File Operations ---
 alias vhub="vim _Hub.md"
 alias vtasks="vim Tasks/tasks.md"
-alias vsummary="vim System/Session_History/\$(date +%Y-%m-%d)/*.md"
+alias vsummary="vim Sessions/\$(date +%Y-%m-%d)-*.md"
 
 # --- Session Management ---
 alias start-session="cat $APEX_NEXT/System/Prompts/session_start.md | less"
@@ -264,7 +255,69 @@ show-prompts() {
 ss() {
     local current_time=$(date +"%H:%M")
     local current_date=$(date +"%d/%m/%Y")
-    local session_type="${1:-New session}"
+    local focus="${1:-general}"
+    local session_type="${2:-New session}"
+    
+    # Determine mode and project hub based on focus
+    local mode_file=""
+    local project_hub=""
+    local task_file=""
+    local context_file=""
+    local focus_name="General"
+    
+    case $focus in
+        apex|apex-dev|apex-system|system)
+            mode_file="System/Prompts/technical_mode.txt"
+            task_file="System/Tasks/apex_system_tasks.md"
+            project_hub=""
+            focus_name="Apex System Setup"
+            ;;
+        consulting|client|clients)
+            mode_file="System/Prompts/technical_mode.txt"
+            project_hub="Projects/Consulting/_Hub.md"
+            task_file="System/Tasks/consulting_tasks.md"
+            context_file="System/Prompts/consulting_workflow_context.md"
+            focus_name="Consulting"
+            ;;
+        website|web)
+            mode_file="System/Prompts/technical_mode.txt"
+            task_file="System/Tasks/website_tasks.md"
+            focus_name="Website Development"
+            ;;
+        writing-x|x-posts|social)
+            mode_file="System/Prompts/social_media_mode.txt"
+            project_hub="Projects/Writing/Social_Media/_Hub.md"
+            focus_name="Writing - X Posts"
+            ;;
+        writing-article|articles)
+            mode_file="System/Prompts/writing_mode.txt"
+            project_hub="Projects/Writing/Articles/_Hub.md"
+            focus_name="Writing - Articles"
+            ;;
+        client-*)
+            mode_file="System/Prompts/technical_mode.txt"
+            client_name="${focus#client-}"
+            project_hub="Projects/Consulting/Clients/${client_name^}/_Hub.md"
+            task_file="System/Tasks/consulting_tasks.md"
+            context_file="System/Prompts/consulting_workflow_context.md"
+            focus_name="Client - ${client_name^}"
+            ;;
+        dsnnw|game-dsnnw)
+            mode_file="System/Prompts/game_design_mode.txt"
+            project_hub="Projects/Games/Deep_Sea_NN_Wars/_Hub.md"
+            focus_name="Game - DSNNW"
+            ;;
+        fpp|game-fpp)
+            mode_file="System/Prompts/game_design_mode.txt"
+            project_hub="Projects/Games/Futures_Present_Past/_Hub.md"
+            focus_name="Game - FPP"
+            ;;
+        *)
+            mode_file=""
+            project_hub=""
+            focus_name="General"
+            ;;
+    esac
     
     echo ""
     echo "=== 📋 COPY THIS BLOCK ==="
@@ -275,32 +328,68 @@ ss() {
 Current time: ${current_time} Slovakia time
 Current date: ${current_date}
 Session type: ${session_type}
+Focus: ${focus_name}
 
 Read these files (FULL CONTENT):
 1. /Users/len/Apex_Next/Quick_Context.md
-2. /Users/len/windsurf_rules_for_len.md
+2. /Users/len/Apex_Next/System/Documentation/Reference/AI_COLLABORATION_GUIDE.md
+3. /Users/len/Apex_Next/Projects/_Voice/voice_profile.md
+4. /Users/len/Apex_Next/Projects/_Voice/how_len_thinks.md
+5. /Users/len/Apex_Next/Session_Summary_Latest.md
+6. /Users/len/Apex_Next/PROJECT_STATUS.md
+7. /Users/len/Apex_Next/DECISIONS.md
+EOF
 
-For reference (if needed):
-3. /Users/len/Apex_Next/Session_Summary_Latest.md
-4. /Users/len/Apex_Next/System/Config/timezone_context.md
+    local file_num=8
+    
+    if [ -n "$context_file" ]; then
+        echo "${file_num}. /Users/len/Apex_Next/${context_file}"
+        ((file_num++))
+    fi
+    
+    if [ -n "$task_file" ]; then
+        echo "${file_num}. /Users/len/Apex_Next/${task_file}"
+        ((file_num++))
+    fi
+    
+    if [ -n "$mode_file" ]; then
+        echo "${file_num}. /Users/len/Apex_Next/${mode_file}"
+        ((file_num++))
+    fi
+    
+    if [ -n "$project_hub" ]; then
+        echo "${file_num}. /Users/len/Apex_Next/${project_hub}"
+        ((file_num++))
+    fi
+    
+    cat << EOF
 
-Please confirm:
-- My name
-- My language preference (British English)
-- My date format (DD/MM/YYYY)
-- My current time and date
-- What icons you should use (✅ 🔨 📋 ⚠️ 💡)
-- What we accomplished last session
-- What we're working on today
+Please confirm (context health check):
+- My name: [Len]
+- Language: [British English]
+- Date format: [DD/MM/YYYY]
+- Current time & date: [${current_time} Slovakia time, ${current_date}]
+- Icons to use: [✅ 🔨 📋 ⚠️ 💡 🎯 🔄]
+- Current focus: [${focus_name}]
+- What we accomplished last session: [brief summary]
+- What we're working on today: [current task]
 
-Ready to continue Apex Next work.
+If any of the above is incorrect or missing, STOP and reload context files.
+
+Ready to continue.
 EOF
     echo ""
     echo "=== END COPY BLOCK ==="
     echo ""
     echo "💡 Usage:"
-    echo "   ss                    - New session"
-    echo "   ss 'Continuing'       - Continuing session"
+    echo "   ss                    - General session"
+    echo "   ss apex               - Apex system setup (Obsidian, Bases, plugins)"
+    echo "   ss consulting         - Consulting work (includes tasks + context)"
+    echo "   ss website            - Website development (includes tasks)"
+    echo "   ss writing-x          - X posts session"
+    echo "   ss writing-article    - Articles session"
+    echo "   ss client-bronwyn     - Client session"
+    echo "   ss dsnnw              - DSNNW game session"
     echo ""
 }
 
@@ -309,6 +398,27 @@ se() {
     local current_time=$(date +"%H:%M")
     local current_date=$(date +"%d/%m/%Y")
     local today=$(date +"%Y-%m-%d")
+    local focus="${1:-general}"
+    
+    # Determine task file based on focus
+    local task_file=""
+    case $focus in
+        apex|apex-dev|apex-system|system)
+            task_file="System/Tasks/apex_system_tasks.md"
+            ;;
+        consulting|client|clients)
+            task_file="System/Tasks/consulting_tasks.md"
+            ;;
+        website|web)
+            task_file="System/Tasks/website_tasks.md"
+            ;;
+        dsnnw|game-dsnnw)
+            task_file="System/Tasks/dsnnw_tasks.md"
+            ;;
+        fpp|game-fpp)
+            task_file="System/Tasks/fpp_tasks.md"
+            ;;
+    esac
     
     echo ""
     echo "=== 📋 COPY THIS BLOCK ==="
@@ -318,21 +428,59 @@ se() {
 
 Current time: ${current_time} Slovakia time
 Current date: ${current_date}
+Focus: ${focus}
 
-Please:
-1. Create session summary: Session_Summary_${today}.md
-2. Summarize what we accomplished today
-3. Note any incomplete tasks
-4. Suggest what to focus on next session
-5. After creating summary, I'll update Session_Summary_Latest.md
+Please complete session end protocol:
+
+1. UPDATE TASKS:
+EOF
+
+    if [ -n "$task_file" ]; then
+        echo "   - Open ${task_file}"
+    fi
+    
+    cat << EOF
+   - Mark completed tasks (move to ✅ Completed section with date)
+   - Add new tasks discovered during session
+   - Update in-progress tasks with current status
+   - Note any blockers
+
+2. CREATE CONTEXT FOR NEXT SESSION:
+   - File: System/Session_History/${today}/context_for_next_session.md
+   - Include: Where we are, what's completed, what's next, blockers, questions
+
+3. CREATE SESSION SUMMARY:
+   - File: System/Session_History/${today}/Session_Summary_${today}.md
+   - Include: Accomplishments, files created/modified, decisions, next steps
+
+4. UPDATE SESSION_SUMMARY_LATEST:
+   - Copy: System/Session_History/${today}/Session_Summary_${today}.md
+   - To: Session_Summary_Latest.md
+
+5. UPDATE PROJECT_STATUS.md:
+   - Update relevant project sections
+   - Mark completed items
+   - Update progress percentages
+
+6. COMMIT TO GIT:
+   - Command: git add -A && git commit -m "Session ${today}: [brief description]"
+   - Include: What was accomplished, files created, what's next
+
+7. CONFIRM COMPLETION:
+   - ✅ Tasks updated
+   - ✅ Context created
+   - ✅ Summary created
+   - ✅ Latest updated
+   - ✅ PROJECT_STATUS updated
+   - ✅ Git committed
 
 Thank you!
 EOF
     echo ""
     echo "=== END COPY BLOCK ==="
     echo ""
-    echo "💡 After AI creates Session_Summary_${today}.md, run:"
-    echo "   update-latest"
+    echo "💡 AI will handle everything (tasks, context, summary, commit)"
+    echo "💡 No manual commands needed"
     echo ""
 }
 
@@ -366,20 +514,27 @@ EOF
 
 # Quick health check
 hc() {
+    local current_time=$(date +"%H:%M")
+    
     echo ""
     echo "=== 📋 COPY THIS BLOCK ==="
     echo ""
     cat << EOF
 /health-check
 
-Quick verification:
+Current time: ${current_time} Slovakia time
+
+Quick verification (use icons in response):
 - What's my name?
 - What's my language preference?
 - What date format do I use?
+- What icons should you use?
+- What's our current focus?
 - What are we working on right now?
 - What was the last thing we discussed?
 
-Just a quick check to ensure context is intact.
+If you can answer all of these correctly with icons, context is healthy.
+If not, we need to refresh context.
 EOF
     echo ""
     echo "=== END COPY BLOCK ==="
