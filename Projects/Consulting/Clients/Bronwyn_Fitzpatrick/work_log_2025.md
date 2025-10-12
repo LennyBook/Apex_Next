@@ -11,19 +11,19 @@
 ## TBA 27/10/2025 xxx = xxx + Remote xxx. Total = xxx.
 ## TBA 20/10/2025 xxx = xxx + Remote xxx. Total = xxx.
 ## TBA 13/10/2025 xxx = xxx + Remote xxx. Total = xxx.
-****[ ] Turn off Collaboration when using Facetime - I disabled shareplay at my end - see what happens during our next call.
+****[ ] Turn off Collaboration when using Facetime - I disabled shareplay at my end - see what happens during our next call. The little collaboration box should not pop up.
 [ ] Organise Health Diary and what is linked and referenced in the file
 [ ] Think about central technical information storage and how to best manage it. I mentioned that there are other ways to manage data depending on needs but for now we will keep it simple.
 [ ] Hearing Aids connect to PC for Facetime Calls
 [ ] Cremorne Medical Centre Health
 [ ] PASSKEYS (Telstra + possibly others)
-## 08/10/2025 Remote 1.25. Total = 1.25.
-[ ] SMS’s Bronwyn to see how she was going with the Task List. She had not done much. I needed to update her Tasks List and Blood Pressure files and then setup better remote access to them via iCloud.
 [ ]  Need to bring in SMS/Email communications records into this file. Perhaps Full text for SMS and the subject of emails for future reference.
+## 08/10/2025 Remote 1.25. Total = 1.25.
+[x] SMS’s Bronwyn to see how she was going with the Task List. She had not done much. I needed to update her Tasks List and Blood Pressure files and then setup better remote access to them via iCloud.
 ## 06/10/2025 7-12 = 5.00 + Remote .25. Total = 5.25.
-****[ ] Session focussed on re-organising and learning about Primary Tasks File and how to organise and manage data.
-[ ] Apple payment for data went through as normal - November payment will ensure the credit card update is working as expected.
-[ ] Mentioned Apple Watch ability to track BP, etc. which could prove useful - but that we need to keep things simple and not get into the habit of tracking everything for the sake of it as it can become overwhelming.
+****[x] Session focussed on re-organising and learning about Primary Tasks File and how to organise and manage data.
+[x] Apple payment for data went through as normal - November payment will ensure the credit card update is working as expected.
+[x] Mentioned Apple Watch ability to track BP, etc. which could prove useful - but that we need to keep things simple and not get into the habit of tracking everything for the sake of it as it can become overwhelming.
 ## 03 October 2025 - 7:05 AM>8:45PM = 5.50 + Remote 1.25 = 6.75.
 ****[x] Bank Login/Payment issue - should be sorted.
 [x] QR Code for Home Wifi - check 1Password iPad open/collapse sidebar is black. Reset WiFi to Fitzpatrick with combo 2.4 and 5G.

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Dashboard.md",
+                "file": "Consulting/Clients/Bronwyn_Fitzpatrick/work_log_2025.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "_Dashboard"
+              "title": "work_log_2025"
             }
           }
         ]
@@ -208,8 +208,10 @@
   },
   "active": "9b279d9253800f73",
   "lastOpenFiles": [
-    "_Content_Registry/social_registry.md",
     "_Dashboard.md",
+    "Clients/_Clients_Hub.md",
+    "Clients",
+    "_Content_Registry/social_registry.md",
     "Consulting/SMS_REORGANIZATION_SUMMARY.md",
     "Consulting/Clients/Inactive/Rachel_Hole/communications/sms/Rachel_Hole_+61438821096.html",
     "Consulting/Reference/Computer_Work_2025.md",
@@ -221,7 +223,6 @@
     "Consulting/Clients/Inactive/Rachel_Hole/communications/sms",
     "Consulting/Clients/Inactive/Rachel_Hole/communications",
     "Consulting/Clients/Inactive/Rachel_Hole",
-    "Consulting/Clients/Active/Elizabeth_Calnan/communications/sms/Elizabeth_Calnan_+61409946941.html",
     "Consulting/Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Tasks List page 3-4.png",
     "Consulting/Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Tasks List page 1-2.png",
     "Consulting/Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Bronwyn SMS 2.png",
@@ -252,7 +253,6 @@
     "_Voice/worldview_july_2025_snapshot.md",
     "_Voice/worldview_core.md",
     "_Voice/how_len_thinks.md",
-    "_Voice/content_analysis_framework.md",
-    "_Voice/voice_profile.md"
+    "_Voice/content_analysis_framework.md"
   ]
 }
