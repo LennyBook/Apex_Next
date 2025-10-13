@@ -1,11 +1,11 @@
 # 📊 Consulting Dashboard
 
 **Last Updated:** 13/10/2025  
-**Purpose:** Central command center for all client work
+**Purpose:** Central Command Center for all Client Work. Provides quick access to active clients, upcoming sessions, and monthly summaries. Each project in Apex_Next uses a similar dashboard structure for consistent navigation and workflow management.
 
 ---
 
-## 👥 **Active Clients - Quick Access**
+## 👥 **Client Quick Access**
 
 ### **Bronwyn Fitzpatrick**
 - **Last Session:** [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Week of 13/10/2025|13/10/2025 (6.75 hours)]]
@@ -13,7 +13,6 @@
 - **Tasks:** [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025|📝 Tasks 2025]]
 - **Invoices:** [[Bronwyn_Fitzpatrick/💰 Invoices|💰 Invoices]]
 - **Profile:** [[Bronwyn_Fitzpatrick/👤 Profile|👤 Profile]]
-- **Status:** Active
 
 ### **Tim Boyce**
 - **Last Session:** [[Tim_Boyce/📝 Tim_Tasks_2025#09/10/2025|09/10/2025 (1.75 hours)]]
@@ -21,7 +20,6 @@
 - **Tasks:** [[Tim_Boyce/📝 Tim_Tasks_2025|📝 Tasks 2025]]
 - **Invoices:** [[Tim_Boyce/💰 Invoices|💰 Invoices]]
 - **Profile:** [[Tim_Boyce/👤 Profile|👤 Profile]]
-- **Status:** Active
 
 ### **Elizabeth Calnan**
 - **Last Session:** TBA
@@ -29,7 +27,6 @@
 - **Tasks:** [[Elizabeth_Calnan/📝 Elizabeth_Tasks_2025|📝 Tasks 2025]]
 - **Invoices:** [[Elizabeth_Calnan/💰 Invoices|💰 Invoices]]
 - **Profile:** [[Elizabeth_Calnan/👤 Profile|👤 Profile]]
-- **Status:** Active
 
 ### **Jennifer Hole**
 - **Last Session:** TBA
@@ -37,7 +34,6 @@
 - **Tasks:** [[Jennifer_Hole/📝 Jennifer_Tasks_2025|📝 Tasks 2025]]
 - **Invoices:** [[Jennifer_Hole/💰 Invoices|💰 Invoices]]
 - **Profile:** [[Jennifer_Hole/👤 Profile|👤 Profile]]
-- **Status:** Active
 
 ### **Alison Hickey**
 - **Last Session:** TBA
@@ -45,24 +41,26 @@
 - **Tasks:** [[Alison_Hickey/📝 Alison_Tasks_2025|📝 Tasks 2025]]
 - **Invoices:** [[Alison_Hickey/💰 Invoices|💰 Invoices]]
 - **Profile:** [[Alison_Hickey/👤 Profile|👤 Profile]]
-- **Status:** Active
 
 ---
 
-## 📅 **Upcoming Sessions with Direct Links**
+## 📅 **Upcoming Sessions**
 
-### **This Week**
-- [ ] [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Week of 20/10/2025|Bronwyn - Session 20/10/2025 07:00 (7:00 AM / 3:00 PM Sydney)]] (@2025-10-20 07:00)
+### **Bronwyn Fitzpatrick**
+- [ ] [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Week of 20/10/2025|Session 20/10/2025 - 7:00 AM / 3:00 PM Sydney]] (@2025-10-20 07:00)
+- [ ] [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Week of 27/10/2025|Session 27/10/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-10-27 06:00)
 
-### **Next Week**
-- [ ] [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Week of 27/10/2025|Bronwyn - Session 27/10/2025 06:00 (6:00 AM / 4:00 PM Sydney)]] (@2025-10-27 06:00)
+### **Tim Boyce**
+- [ ] TBA
 
----
+### **Elizabeth Calnan**
+- [ ] TBA
 
-## 🔔 **Follow-ups Needed with Direct Links**
+### **Jennifer Hole**
+- [ ] TBA
 
-- [ ] [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Ongoing Tasks|Bronwyn - Appetite for Change appointment]] (@2025-10-14)
-- [ ] [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Ongoing Tasks|Bronwyn - Mosman Medical Info for Health]] (@2025-10-15)
+### **Alison Hickey**
+- [ ] TBA
 
 ---
 
