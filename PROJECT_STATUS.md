@@ -1,6 +1,6 @@
 # Project Status - Apex Next
 
-**Last Updated:** 2025-10-09 15:16 Slovakia time  
+**Last Updated:** 2025-10-13 20:24 Slovakia time  
 **Purpose:** Track progress across all projects and system components
 
 ---
@@ -117,7 +117,7 @@
 - Invoice format decided ("Len Gillespie Consulting Services")
 - Work log structure (yearly files, monthly sections, collapsible)
 - **All 6 clients onboarded:**
-  - Bronwyn Fitzpatrick (complete: profile, work_log, SMS, history)
+  - Bronwyn Fitzpatrick (complete: profile, tasks, SMS, history)
   - Tim Boyce (SMS + history onboarded)
   - Alison Hickey (SMS + history onboarded)
   - Jennifer Hole (SMS + history onboarded)
@@ -135,22 +135,41 @@
   - Flat Clients/ folder (removed Active/Inactive)
   - Archives/ separate (Rachel Hole moved)
   - Clean, scalable structure
+- **Bronwyn workflow (2025-10-13):**
+  - Tasks file restructured (reverse chronological: Dec → Nov → Oct → past)
+  - Full year scheduling (11 Monday sessions through end of year)
+  - Time tracking format for invoice automation
+  - Timezone info (Slovakia / Sydney with DST changes)
+  - All section links working (reminders → specific weeks)
+  - Ongoing Tasks section with internal links
+- **Dashboard refinements (2025-10-13):**
+  - Updated all links to match new Tasks structure
+  - Removed redundant text ("Status: Active", "Direct Links")
+  - Applied Camel Case to descriptive text
+  - Organized Upcoming Sessions by client (all 5 clients)
+  - Organized Monthly Summary by client with headings
+  - Consistent format across all clients
+  - Links show actual filenames
+- **File naming consistency (2025-10-13):**
+  - Client-specific filenames established
+  - Pattern: `📝 [FirstName]_Tasks_2025.md`, `👤 [FirstName]_Profile.md`
+  - Invoice scripts consolidated (generate_invoice.py)
+- **Documentation (2025-10-13):**
+  - TASKS_FILE_STRUCTURE_GUIDE.md created
+  - Complete specification for invoice-ready format
+  - Template for other clients
 
 ### **🔨 In Progress:**
-- Client profiles for Tim, Alison, Jennifer, Elizabeth (using Bronwyn template)
-- Work logs for remaining clients (extract from dropbox_paper_history.md)
-- Tasks List integration (copy/paste approach, testing Monday 14/10)
-- Blood Pressure tracking (CSV analysis, trend monitoring)
-- Session workflow refinement (rough notes → AI processing)
+- Invoice generation testing (next session)
+- Client profiles for Tim, Alison, Jennifer, Elizabeth
+- Apply Bronwyn task structure to other clients
 
 ### **📋 Next:**
-- Test workflow with Monday 14/10/2025 session
-- Create profiles for 4 remaining clients
-- Create work_log files for 4 remaining clients
-- Migrate Bronwyn's reference files (38 files, organize by category)
-- Create invoice template (markdown → PDF)
+- Test invoice generation with Bronwyn's October data
+- Apply Bronwyn task structure to remaining clients
+- Generate invoices for all clients
 - Email integration (Smart Mailboxes)
-- Implement appointment scheduling (Obsidian calendar)
+- Automation setup (Buttons + Shell Commands plugins)
 
 ---
 
@@ -185,25 +204,27 @@
 ## Summary
 
 **Overall Progress:**
-- **System Foundation:** 90% complete
-- **Data Migration:** 85% complete (client data fully onboarded)
-- **Project Setup:** 70% complete
-- **Active Work:** 10% (client system ready for testing)
+- **System Foundation:** 95% complete
+- **Data Migration:** 90% complete (client data fully onboarded)
+- **Project Setup:** 75% complete
+- **Active Work:** 30% (Bronwyn workflow complete, ready for invoice testing)
 
 **Estimated Time to "Production Ready":**
-- Complete client profiles/work logs: 1-2 sessions
-- Test workflow with real session: Monday 14/10
-- Email integration: 1 session
-- Begin regular client work: This week
+- Invoice generation testing: Next session
+- Apply structure to other clients: 1-2 sessions
+- Automation setup (Buttons + Shell Commands): 1 session
+- Begin automated invoice workflow: 1-2 weeks
 
 **Current Status:**
 - Client data migration: ✅ Complete (6 clients onboarded)
 - SMS system: ✅ Complete (3,534 messages extracted)
 - Structure: ✅ Complete (reorganized and clean)
-- Ready for workflow testing
+- Bronwyn workflow: ✅ Complete (invoice-ready format)
+- Dashboard: ✅ Complete (consistent structure)
+- Ready for invoice generation testing
 
 **Next Session Priority:**
-1. Create client profiles for remaining 4 clients
-2. Test workflow with Monday 14/10 Bronwyn session
-3. Email integration (Smart Mailboxes)
-4. Invoice template creation
+1. Test invoice generation with Bronwyn's October data
+2. Apply Bronwyn task structure to other clients
+3. Generate invoices for all clients
+4. Automation setup (Buttons + Shell Commands plugins)

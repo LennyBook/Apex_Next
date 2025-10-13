@@ -1,8 +1,8 @@
 ---
 project: Consulting
-last_updated: 2025-10-11
+last_updated: 2025-10-13
 priority: high
-status: Phase 1 in progress
+status: Phase 1 in progress - Bronwyn workflow complete
 ---
 
 # Consulting Project Tasks
@@ -122,7 +122,7 @@ Client management workflow with Obsidian as central dashboard. Focus on invoice 
   - Quarterly follow-up template
   - OS upgrade notification template
 
-### **2025-10-11 (Current session)**
+### **2025-10-11**
 - [x] Obsidian relationships documentation
   - OBSIDIAN_RELATIONSHIPS_AND_WORKFLOWS.md
   - Wikilinks, frontmatter, dataview explained
@@ -136,6 +136,32 @@ Client management workflow with Obsidian as central dashboard. Focus on invoice 
   - ss command now includes task files
   - se command includes full protocol
   - Consulting and website focus modes
+
+### **2025-10-13**
+- [x] Bronwyn Tasks file restructured (2025-10-13)
+  - Moved to reverse chronological order (December → November → October → September...)
+  - Added full year scheduling (11 Monday sessions through end of year)
+  - Implemented time tracking format for invoice automation
+  - Added timezone info (Slovakia / Sydney with DST changes)
+  - All section links working (reminders jump to specific weeks)
+  - Ongoing Tasks section with internal links
+- [x] Dashboard refinements (2025-10-13)
+  - Updated all links to match new Tasks file structure
+  - Removed redundant text ("Status: Active", "Direct Links")
+  - Applied Camel Case to descriptive text
+  - Organized Upcoming Sessions by client
+  - Organized Monthly Summary by client with headings
+  - All clients now have consistent format
+  - Links show actual filenames (📝 Bronwyn_Tasks_2025)
+- [x] File naming consistency (2025-10-13)
+  - Renamed Profile.md → Bronwyn_Profile.md
+  - Consolidated invoice scripts (v2 → generate_invoice.py)
+  - Established client-specific naming convention
+- [x] Tasks File Structure Guide created (2025-10-13)
+  - Complete documentation for invoice-ready format
+  - Time tracking format specification
+  - Before/after session workflow
+  - Will be template for other clients
 
 ---
 
