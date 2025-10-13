@@ -1,7 +1,7 @@
 # 📊 Consulting Dashboard
 
 **Last Updated:** 13/10/2025  
-**Purpose:** Central Command Center for all Client Work. Provides quick access to active clients, upcoming sessions, and monthly summaries. Each project in Apex_Next uses a similar dashboard structure for consistent navigation and workflow management.
+**Purpose:** Central Command Center for all Client Work. Provides Quick Access to Active Clients, Upcoming Sessions, and Monthly Summaries. Each Project in Apex_Next uses a Similar Dashboard Structure for Consistent Navigation and Workflow Management.
 
 ---
 
@@ -10,35 +10,35 @@
 ### **Bronwyn Fitzpatrick**
 - **Last Session:** [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Week of 13/10/2025|13/10/2025 (6.75 hours)]]
 - **Next Session:** [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Week of 20/10/2025|20/10/2025 07:00]]
-- **Tasks:** [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025|📝 Tasks 2025]]
+- **Tasks:** [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025|📝 Bronwyn_Tasks_2025]]
 - **Invoices:** [[Bronwyn_Fitzpatrick/💰 Invoices|💰 Invoices]]
 - **Profile:** [[Bronwyn_Fitzpatrick/👤 Profile|👤 Profile]]
 
 ### **Tim Boyce**
 - **Last Session:** [[Tim_Boyce/📝 Tim_Tasks_2025#09/10/2025|09/10/2025 (1.75 hours)]]
 - **Next Session:** TBA
-- **Tasks:** [[Tim_Boyce/📝 Tim_Tasks_2025|📝 Tasks 2025]]
+- **Tasks:** [[Tim_Boyce/📝 Tim_Tasks_2025|📝 Tim_Tasks_2025]]
 - **Invoices:** [[Tim_Boyce/💰 Invoices|💰 Invoices]]
 - **Profile:** [[Tim_Boyce/👤 Profile|👤 Profile]]
 
 ### **Elizabeth Calnan**
 - **Last Session:** TBA
 - **Next Session:** TBA
-- **Tasks:** [[Elizabeth_Calnan/📝 Elizabeth_Tasks_2025|📝 Tasks 2025]]
+- **Tasks:** [[Elizabeth_Calnan/📝 Elizabeth_Tasks_2025|📝 Elizabeth_Tasks_2025]]
 - **Invoices:** [[Elizabeth_Calnan/💰 Invoices|💰 Invoices]]
 - **Profile:** [[Elizabeth_Calnan/👤 Profile|👤 Profile]]
 
 ### **Jennifer Hole**
 - **Last Session:** TBA
 - **Next Session:** TBA
-- **Tasks:** [[Jennifer_Hole/📝 Jennifer_Tasks_2025|📝 Tasks 2025]]
+- **Tasks:** [[Jennifer_Hole/📝 Jennifer_Tasks_2025|📝 Jennifer_Tasks_2025]]
 - **Invoices:** [[Jennifer_Hole/💰 Invoices|💰 Invoices]]
 - **Profile:** [[Jennifer_Hole/👤 Profile|👤 Profile]]
 
 ### **Alison Hickey**
 - **Last Session:** TBA
 - **Next Session:** TBA
-- **Tasks:** [[Alison_Hickey/📝 Alison_Tasks_2025|📝 Tasks 2025]]
+- **Tasks:** [[Alison_Hickey/📝 Alison_Tasks_2025|📝 Alison_Tasks_2025]]
 - **Invoices:** [[Alison_Hickey/💰 Invoices|💰 Invoices]]
 - **Profile:** [[Alison_Hickey/👤 Profile|👤 Profile]]
 
