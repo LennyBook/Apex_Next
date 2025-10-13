@@ -22,6 +22,108 @@
         "time": "2025-10-31",
         "rowNumber": 27
       }
+    ],
+    "Consulting/REMINDERS_AND_DATES_GUIDE.md": [
+      {
+        "title": "Task description",
+        "time": "2025-10-20",
+        "rowNumber": 11
+      },
+      {
+        "title": "Task with time",
+        "time": "2025-10-20 07:00",
+        "rowNumber": 12
+      },
+      {
+        "title": "Session with Bronwyn",
+        "time": "2025-10-20 07:00",
+        "rowNumber": 19
+      },
+      {
+        "title": "Follow-up call",
+        "time": "2025-10-27",
+        "rowNumber": 20
+      },
+      {
+        "title": "Monthly review",
+        "time": "2025-10-31",
+        "rowNumber": 21
+      },
+      {
+        "title": "Quarterly check-in",
+        "time": "2025-12-15 14:00",
+        "rowNumber": 22
+      },
+      {
+        "title": "20/10/2025 - Session with Bronwyn",
+        "time": "2025-10-20 07:00",
+        "rowNumber": 51
+      },
+      {
+        "title": "27/10/2025 - Follow-up call",
+        "time": "2025-10-27 07:00",
+        "rowNumber": 52
+      },
+      {
+        "title": "Bronwyn - 20/10/2025 07:00",
+        "time": "2025-10-20 07:00",
+        "rowNumber": 73
+      },
+      {
+        "title": "Tim - 22/10/2025 14:00",
+        "time": "2025-10-22 14:00",
+        "rowNumber": 74
+      },
+      {
+        "title": "Bronwyn - 27/10/2025 07:00",
+        "time": "2025-10-27 07:00",
+        "rowNumber": 77
+      },
+      {
+        "title": "Elizabeth - 29/10/2025 10:00",
+        "time": "2025-10-29 10:00",
+        "rowNumber": 78
+      },
+      {
+        "title": "Bronwyn - Appetite for Change",
+        "time": "2025-10-14",
+        "rowNumber": 81
+      },
+      {
+        "title": "Tim - OS upgrade",
+        "time": "2025-10-15",
+        "rowNumber": 82
+      },
+      {
+        "title": "20/10/2025 - Session with Bronwyn",
+        "time": "2025-10-20 07:00",
+        "rowNumber": 162
+      },
+      {
+        "title": "27/10/2025 - Follow-up call",
+        "time": "2025-10-27 07:00",
+        "rowNumber": 163
+      },
+      {
+        "title": "Bronwyn - 20/10 07:00",
+        "time": "2025-10-20 07:00",
+        "rowNumber": 225
+      },
+      {
+        "title": "Tim - 22/10 14:00",
+        "time": "2025-10-22 14:00",
+        "rowNumber": 226
+      },
+      {
+        "title": "Bronwyn - Session 20/10/2025 07:00",
+        "time": "2025-10-20 07:00",
+        "rowNumber": 325
+      },
+      {
+        "title": "Tim - OS Upgrade 22/10/2025",
+        "time": "2025-10-22",
+        "rowNumber": 326
+      }
     ]
   },
   "debug": false,

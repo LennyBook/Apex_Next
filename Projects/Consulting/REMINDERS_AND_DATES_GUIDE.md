@@ -294,4 +294,37 @@ After completing a session:
 
 ---
 
-**Would you like me to create a dashboard file for you?**
+---
+
+## ✅ **UPDATE: Dashboard Created!**
+
+**File:** `/Projects/Consulting/_Dashboard.md`
+
+**Features:**
+- Central view of all upcoming sessions
+- Organized by timeframe (this week, next week, this month)
+- Follow-ups needed section
+- Active clients with clickable links
+- Monthly summary
+- Instructions for use
+
+**File Naming Updated:**
+- All client files renamed: `[FirstName]_Tasks_2025.md`
+- Bronwyn_Tasks_2025.md
+- Tim_Tasks_2025.md
+- Elizabeth_Tasks_2025.md
+- Jennifer_Tasks_2025.md
+- Alison_Tasks_2025.md
+
+**Benefits:**
+- Unique filenames (not all "work_log_2025")
+- Reminder sidebar links now show which client
+- Better reflects dual purpose (planning + completed work)
+
+**Reminder Format Updated:**
+```markdown
+- [ ] Bronwyn - Session 20/10/2025 07:00 (@2025-10-20 07:00)
+- [ ] Tim - OS Upgrade 22/10/2025 (@2025-10-22)
+```
+
+**Now includes client name in description for clarity!**
