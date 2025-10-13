@@ -19,11 +19,13 @@
 - [ ] Future task 1
 - [ ] Future task 2
 - [ ] Future task 3
+- [ ] 13-10-2025 - Task description
 
 ### 📅 Upcoming Sessions (with reminders)
-- [ ] Session with Bronwyn (@2025-10-20 07:00)
-- [ ] Follow-up call (@2025-10-27 07:00)
-- [ ] Monthly review (@2025-10-31)
+- [ ] Bronwyn - Session 20/10/2025 (@2025-10-20 07:00)
+- [ ] Bronwyn - Follow-up call 27/10/2025 (@2025-10-27 07:00)
+- [ ] Bronwyn - Monthly review 31/10/2025 (@2025-10-31)
+- [ ] New thing (@2025-10-31)
 
 **Notes:**
 - Use `(@YYYY-MM-DD)` or `(@YYYY-MM-DD HH:MM)` for reminders
