@@ -8,7 +8,7 @@
 ## 👥 **Active Clients - Quick Access**
 
 ### **Bronwyn Fitzpatrick**
-- **Last Session:** 13/10/2025 (6.75 hours)
+- **Last Session:** [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Week of 13/10/2025|13/10/2025 (6.75 hours)]]
 - **Next Session:** [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Week of 20/10/2025|20/10/2025 07:00]]
 - **Tasks:** [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025|📝 Tasks 2025]]
 - **Invoices:** [[Bronwyn_Fitzpatrick/💰 Invoices|💰 Invoices]]
@@ -16,7 +16,7 @@
 - **Status:** Active
 
 ### **Tim Boyce**
-- **Last Session:** 09/10/2025 (1.75 hours)
+- **Last Session:** [[Tim_Boyce/📝 Tim_Tasks_2025#09/10/2025|09/10/2025 (1.75 hours)]]
 - **Next Session:** TBA
 - **Tasks:** [[Tim_Boyce/📝 Tim_Tasks_2025|📝 Tasks 2025]]
 - **Invoices:** [[Tim_Boyce/💰 Invoices|💰 Invoices]]
