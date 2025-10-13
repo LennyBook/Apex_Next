@@ -1,6 +1,24 @@
 {
-  "scanned": false,
-  "reminders": {},
+  "scanned": true,
+  "reminders": {
+    "Consulting/Clients/Bronwyn_Fitzpatrick/work_log_2025.md": [
+      {
+        "title": "Session with Bronwyn",
+        "time": "2025-10-20 07:00",
+        "rowNumber": 23
+      },
+      {
+        "title": "Follow-up call",
+        "time": "2025-10-27 07:00",
+        "rowNumber": 24
+      },
+      {
+        "title": "Monthly review",
+        "time": "2025-10-31",
+        "rowNumber": 25
+      }
+    ]
+  },
   "debug": false,
   "settings": {
     "reminderTime": "09:00",

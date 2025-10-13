@@ -14,8 +14,9 @@
               "type": "markdown",
               "state": {
                 "file": "Consulting/Clients/Bronwyn_Fitzpatrick/work_log_2025.md",
-                "mode": "source",
-                "source": true
+                "mode": "preview",
+                "source": true,
+                "backlinks": false
               },
               "icon": "lucide-file",
               "title": "work_log_2025"
@@ -94,7 +95,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Dashboard.md",
+                "file": "Consulting/Clients/Bronwyn_Fitzpatrick/work_log_2025.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +105,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for _Dashboard"
+              "title": "Backlinks for work_log_2025"
             }
           },
           {
@@ -113,12 +114,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Dashboard.md",
+                "file": "Consulting/Clients/Bronwyn_Fitzpatrick/work_log_2025.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from _Dashboard"
+              "title": "Outgoing links from work_log_2025"
             }
           },
           {
@@ -142,13 +143,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Dashboard.md",
+                "file": "Consulting/Clients/Bronwyn_Fitzpatrick/work_log_2025.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of _Dashboard"
+              "title": "Outline of work_log_2025"
             }
           },
           {
@@ -190,8 +191,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -208,6 +208,7 @@
   },
   "active": "9b279d9253800f73",
   "lastOpenFiles": [
+    "Consulting/REMINDERS_AND_DATES_GUIDE.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/communications/sms_recent_2024-2025.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/work_log_2025.md",
     "Consulting/Invoices/BASES_SETUP_GUIDE.md",
@@ -252,7 +253,6 @@
     "Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Blood Pressure Readings Page 1.png",
     "Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Bronwyn SMS 1.png",
     "Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Bronwyn SMS 2.png",
-    "Clients/Active/Bronwyn_Fitzpatrick/TASKS_AND_HEALTH_ANALYSIS.md",
-    "Clients/HOW_TO_RUN_CLIENT_SESSION.md"
+    "Clients/Active/Bronwyn_Fitzpatrick/TASKS_AND_HEALTH_ANALYSIS.md"
   ]
 }

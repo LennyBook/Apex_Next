@@ -12,15 +12,23 @@
 
 ### Present (Work on during today's session)
 - [ ] Test task 1 - Click to mark complete
-- [ ] Test task 2 - Double-click line, then drag to move
 - [ ] Test task 3 - Can also use strikethrough: ~~Done task~~
+- [ ] Test task 2 - Double-click line, then drag to move
 
 ### Future (For next session)
 - [ ] Future task 1
 - [ ] Future task 2
 - [ ] Future task 3
 
+### 📅 Upcoming Sessions (with reminders)
+- [ ] Session with Bronwyn (@2025-10-20 07:00)
+- [ ] Follow-up call (@2025-10-27 07:00)
+- [ ] Monthly review (@2025-10-31)
+
 **Notes:**
+- Use `(@YYYY-MM-DD)` or `(@YYYY-MM-DD HH:MM)` for reminders
+- These will appear in Reminder sidebar
+- Can add time for specific appointments
 - Simple headings: "Present" and "Future"
 - No priorities, no dates (unless you want them)
 - Just drag tasks between sections
@@ -58,16 +66,15 @@
 - [x] QR Code for Home Wifi - check 1Password iPad open/collapse sidebar is black. Reset WiFi to Fitzpatrick with combo 2.4 and 5G.
 - [x] Tasks file input issues - Fixed it via Remote + Prepped blood pressure reading for the weekend
 # September
+## Tasks
 - [x] 24 September 2025 8:09AM > 12:55PM = 4.75 Setup and show her control centre, Apps, HOVER TEXT!!!! Spotlight Search, Phone App, Photos - pin items.
 - [x] 22 September 2025 7:09AM > 1:00PM = 5.75 + Remote (Upgrade + All software + Updates = 4.50 = xxx.
 - [x] 15 September 2025 8:00AM - 12:30 PM = 4.5 hours + Remote 1 hour = 5.7 5. YOGA IMPORTANT TO RELAX!!!! + transfer blood pressure readings into Spreadsheet for Blood Pressure. Update iPad. Attend to Bronwyn’s items. Attend to points below.
-- [x] Cremorne medical practice - paperwork + check meds, new credit card update 1Password + billing, Wallet, Apple Pay < Revisit all these in November when the first payment of the apple data uses the new credit card. If it goes through we should be AOK - if not then we need to speculate.
-- NDIS Info to show Melanie - Practice.
-- Some NDIS details
-- Photocopy
-- blood pressure
-
-
+- [ ] Cremorne medical practice - paperwork + check meds, new credit card update 1Password + billing, Wallet, Apple Pay < Revisit all these in November when the first payment of the apple data uses the new credit card. If it goes through we should be AOK - if not then we need to speculate.
+- [ ] NDIS Info to show Melanie - Practice.
+- [ ] Some NDIS details
+- [ ] Photocopy
+- [ ] blood pressure
 - [x] 08 September 2025 7:00 AM>12:15 PM = 5.25  + Ensure Bronwyn is OK with using the new Pages file for tracking tasks 
 - [x] 01 September 2025 7:10AM>12:50 PM = 5.50 Ensure Bronwyn is OK with using the new Pages file for tracking tasks + Spreadsheet for Blood Pressure. Attend to points below.
 - [x] 4th September pysio lady and practice sent in email.
@@ -79,6 +86,7 @@
 - [x] Music on iPad check+
 - [x] Check sounds for ring tones
 # August
+## Tasks
 - [x] 25/08/2025 7:10AM AM>13:07 PM = 6.00 + Remote 1.0 = 7.00. Ensure Bronwyn is OK with using the new Pages file for tracking tasks. Attend to points below.
 - [x] Monday doctor check OK. Prolia + Vaccine Pneumonia, Thurs High - Friday 1/2?, Saturday xxx, Sunday 1.0, Monday No tablet 1.25mg of Ramapril active ingedient 1/2 or 1 tablet
 - [x] 20/08/2025 7:08AM>12:24PM = 5.25 + Remote 1.00 = 6.25  Ensure Bronwyn is OK with using the new Pages file for tracking tasks. Attend to points below.
@@ -91,6 +99,7 @@
 - [x] 09/08/2025 Invoice for 04/08/2025 emailed.
 - [x] TBA 04 August 6.00 hours  including Remote updates and planning for mannaging ongoing tasks. We can try a combination of calendar and notes and or pages files. I need to find out an easy way to link to multiple documents using hyperlinks that can be managed via a master to do list. If files are attached to calendar entries it makes a copy rather than linking to the original file which is not good when a file needs to be used on an ongoing basis. If I can work out how to link pages files to other pates files and then just mention the master pages file in an ongoing calendar entry as a reminder - this might be adequate.
 # July
+## Tasks
 - [x] Note: 28/07/2025 Bronwyn was given a new lying down version of the sommersault maneuvre and she will see how it goes. She did not say too much to the physio except that she has had treatments in the past. Another local physio has given her massage in the past and might be a good person to visit to discuss pillows and/or a wedge to proper her up as the most recent physio visit suggested it to here. Part of this is to consider getting a new propped up bed - but she needs to better store some things she has inside her apartment first so she is not keen. I suggest she look at some better pillows - memory foam that can be used in different directions to support her neck when on her back or on her side
 - [x] 5.0 hours on Facetime + 1.25 Remote 28/07/2025 Start with YOGA IMPORTANT. Somersault - ensure Bronwyn does it correctly. Do some breathing exercises. and then attend to other items. Note: in Late July 21st? Bronwyn is going to visit a specialist Physio (recommended by her GP) to treat her dizzy spells)
 - [x] **Blind Bowl Application - PDF & Fill in - we need to work through this together**
@@ -98,7 +107,8 @@
 - [x] 4.75 + .75 remote 21/07/2025 Start with YOGA IMPORTANT. Somersault - ensure Bronwyn does it correctly. Do some breathing exercises. and then attend to other items. Note: in Late July 21st? Bronwyn is going to visit a specialist Physio (recommended by her GP) to treat her dizzy spells)
 - [x] Photo ID - Booking to organise at Office, Mobility Parking (in July), Vpermit (In August), Taxi Transport - waiting for it to turn up.
 - [x] 5.25 Hours + xxx Remote update to Chrome/Security 14/07/2025 Overhauled filing system and updated records in 1Password. MyGov, Scanning, etc.
-# Jan - June
+# June
+## Tasks
 - [x] 6.25 hours today (5 + 1.25) 30/06/2025 Start with YOGA IMPORTANT. Somersault - ensure Bronwyn does it correctly. Do some breathing exercises. and then attend to other items. Note: in Late July 21st? Bronwyn is going to visit a specialist Physio (recommended by her GP) to treat her dizzy spells)
 - [x] Photo ID - Booking to organise at Office, Mobility Parking (in July), Vpermit (In August), Taxi Transport - waiting for it to turn up.
 - [x] 7:15AM>12:07PM 30/06/2025 Start with YOGA IMPORTANT. Somersault - ensure Bronwyn does it correctly. Do some breathing exercises. and then attend to other items.
@@ -106,14 +116,16 @@
 - [x] 6.0 hours hours Monday 23/06/2025 
 - [x] 5.25 via Facetime (3:00PM-8:15PM) + 1.25 hours via remote. Monday 16/06/2025 7:00AM (3:00PM) As per Below + **YOGA IMPORTANT. Somersault - ensure Bronwyn does it correctly. Do some breathing exercises.**
 - [x] 5 hours. TBA Monday 02/06/2025 7:00AM (3:00PM) As per Below + YOGA IMPORTANT. Somersault - ensure Bronwyn does it correctly. Do some breathing exercises.
-## May
+# May
+## Tasks
 - [x] 4.5 hours. Monday 26/05/2025 8:00AM (4:00PM) As per Below. Discussed health, sorted hearing aid issues on iPhone and documented how to repair them when needed. Note: Not seen in the Hearing Australia App despite being added via the accessibility/hearing devices area. Look at this next week + setup some shorcuts to enable getting to the hearaing aid settings in the most convenient way.
 - [x] 4.25 + Remote 1.5 hours = 5.75. 21/05/2025 8:00AM (3:00PM) As per Below + YOGA IMPORTANT. Somersault - ensure bronwyn does it correctly. Do some breathing exercises.
 - [x] 4 hours. 12/05/2025 7:00AM (3:00PM) As per Below various things - calendar banking.
 - [x] iPad passekey re: Telstra. Chrome passkey on iPhone re: Telstra.
 - [x] 4 hours. 05/05/2025 8:00AM (3:0PM) As per Below + YOGA IMPORTANT. Somersault - ensure bronwyn does it correctly. Do some breathing exercises.
 - [x] Copy to iPhone from iMac - Clipboard is not copying what the standard clipboard copies - example copy password from 1password into notes on local machine works, but coppying same cliboard entry from computer to iPhone give something else.
-## April
+# April
+## Tasks
 - [x] Good evening Bronwyn. Just checking in to see how you are doing ahead of the weekend.
 - [x] IKEA/Harvey Norman - furniture. Discussed keeping things clean and organised. Suggested smaller but function to suit here everyday and visitors can work it on those odd occasions.
 - [x] 4 hours today. 30/04/2025 7:00AM (3:0PM) As per Below + **YOGA IMPORTANT.**
@@ -128,7 +140,8 @@
 - [x] 01/04/2025 Note: Wedding was last week on Thursday and Bronwyn back on Saturday. All went well. She is glad to be back home and on to other things.
 - [x] 2.5 hours today. 01/04/2025 Helped bronwyn with printing and discussed the stair climber. Suggest to tell her neighbour to take care of it - especially as she is the only one using it and does not look after it properly. Updated iMac to 15.4.
 - [x] **Check Guide dogs Docusign.**
-## March
+# March
+## Tasks
 - [x] Good evening Bronwyn. Just checking in to see how you are doing ahead of the weekend.
 - [x] 31/03/2025 7:00AM (4:00PM) 4 hours. Sorted Bank issue. Check and ajusted other websites re: Chrome/1Password - losing remember me settings in Browser. Wedding was on Thursday and Bronwyn back on Saturday. All went well. She is glad to be back home and on to other things.
 - [x] 26/03/2025 Via email:
@@ -155,7 +168,8 @@ Regards Bronwyn
 - [x] Docusign for Guide Dogs
 - [x] MyGov 
 - [x] Macquarie
-## February
+# February
+## Tasks
 - [x] 24/02/2025 4.5 hours + Remote TBA xxx, As per Below + **YOGA IMPORTANT.**
 - [x] 5 hours via Facetime + 1.50 hours via Remote.  17/02/2025 As per Below + Yoga.
 - [x] MacQuarie Login/App, Service NSW, Telstra (Fake?)
@@ -168,7 +182,8 @@ Regards Bronwyn
 - [x] I can control my iPhone from Jana iPad - but not the reverse - the remote control icon is not visible. Apparently it is only Mac to Mac and iOS to IOS. I should be able to control Bronwyn iPad from my iPad but it will show Jana is calling. From my iPhone it is too small a screen. Could try facetime calling Bronwyn's iPad from her iPhone and see if that allows control or not. Otherwise try my iPad to Bronwyn’s iPad…
 - [x] 4 hours. Monday 03/02/2025 YOGA! + The below. iOS 18.3.
 - [x] Find out why the mouse control needs toggling off and then back on to light up the cursor at my end to request control. Unless it is toggled at the client end it doesn't work. Bug?
-## January
+# January
+## Tasks
 - [x] 27/01/2025 4.25 hours + 1.25 hours remote (Updated Chrome, 1Password, Zoom, Safari, plugins, cleaned up some control centre items on top bar, disk checks.  Yoga.
 - [x] Remote connection not running - try to share screen via Facetime so I can talk her through it. I had this issue with Alison and it’s likely to have occured everywhere in a recent update. Note: When controlling system via FaceTime, Bronwyn can Zoom in it does not Zoom for me so its like CRD used to be. We might start using this now instead for when we are doing things together. Chrome will be good for when I am working on the system on my own. Note: There should be a popup that appears to allow mouse control. We had to toggle it on and off and then when its lit up for me make the request and click the popup. A little slow on occasion with the redraw but working well in terms of the Zoom.
 - [x] Ensure all Apps are logged in on iPhone - All should be logged in now.
