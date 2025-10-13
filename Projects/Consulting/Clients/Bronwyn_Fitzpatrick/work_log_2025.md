@@ -10,6 +10,41 @@
 ## 🧪 TEST SECTION - Priority & Date Examples
 **Delete this section after testing**
 
+### 📋 AUTO-SORTED VIEW - Today's Priorities
+**This view automatically shows tasks sorted by priority and date:**
+
+```tasks
+not done
+path includes Bronwyn_Fitzpatrick
+sort by priority
+sort by due
+limit 20
+```
+
+### 📅 AUTO-SORTED VIEW - Due This Week
+**Tasks due in the next 7 days:**
+
+```tasks
+not done
+path includes Bronwyn_Fitzpatrick
+due before 2025-10-20
+sort by due
+```
+
+### ⏫ AUTO-SORTED VIEW - High Priority Only
+**Only high priority tasks:**
+
+```tasks
+not done
+path includes Bronwyn_Fitzpatrick
+(priority is high) OR (priority is highest)
+sort by due
+```
+
+---
+
+### Manual Task Lists Below (for comparison)
+
 ### High Priority Tasks
 - [ ] URGENT: Test high priority task ⏫ 📅 2025-10-14
 - [ ] Critical medical appointment 🔺 📅 2025-10-15
