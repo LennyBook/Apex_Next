@@ -12,8 +12,9 @@
 - **Next Session:** [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Week of 20/10/2025|20/10/2025 07:00]]
 - **Quick Links:**
   - [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Ongoing Tasks|📝 Ongoing Tasks]]
-  - [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#October|📝 October Work]]
-  - [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#December|📝 December (Future)]]
+  - [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#December|📝 December]]
+  - [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#November|📝 November]]
+  - [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#October|📝 October]]
   - [[Bronwyn_Fitzpatrick/💰 Invoices|💰 Invoices]]
   - [[Bronwyn_Fitzpatrick/👤 Profile|👤 Profile]]
 
