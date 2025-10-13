@@ -12,35 +12,35 @@
 - **Next Session:** [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Week of 20/10/2025|20/10/2025 07:00]]
 - **Tasks:** [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025|📝 Bronwyn_Tasks_2025]]
 - **Invoices:** [[Bronwyn_Fitzpatrick/💰 Invoices|💰 Invoices]]
-- **Profile:** [[Bronwyn_Fitzpatrick/👤 Profile|👤 Bronwyn_Profile]]
+- **Profile:** [[Bronwyn_Fitzpatrick/👤 Bronwyn_Profile|👤 Bronwyn_Profile]]
 
 ### **Tim Boyce**
 - **Last Session:** [[Tim_Boyce/📝 Tim_Tasks_2025#09/10/2025|09/10/2025 (1.75 hours)]]
 - **Next Session:** TBA
 - **Tasks:** [[Tim_Boyce/📝 Tim_Tasks_2025|📝 Tim_Tasks_2025]]
-- **Invoices:** [[Tim_Boyce/💰 Invoices|💰 Tim_Invoices]]
-- **Profile:** [[Tim_Boyce/👤 Profile|👤 Tim_Profile]]
+- **Invoices:** [[Tim_Boyce/💰 Invoices|💰 Invoices]]
+- **Profile:** [[Tim_Boyce/👤 Profile|👤 Profile]]
 
 ### **Elizabeth Calnan**
 - **Last Session:** TBA
 - **Next Session:** TBA
 - **Tasks:** [[Elizabeth_Calnan/📝 Elizabeth_Tasks_2025|📝 Elizabeth_Tasks_2025]]
-- **Invoices:** [[Elizabeth_Calnan/💰 Invoices|💰 Elizabeth_Invoices]]
-- **Profile:** [[Elizabeth_Calnan/👤 Profile|👤 Elizabeth_Profile]]
+- **Invoices:** [[Elizabeth_Calnan/💰 Invoices|💰 Invoices]]
+- **Profile:** [[Elizabeth_Calnan/👤 Profile|👤 Profile]]
 
 ### **Jennifer Hole**
 - **Last Session:** TBA
 - **Next Session:** TBA
 - **Tasks:** [[Jennifer_Hole/📝 Jennifer_Tasks_2025|📝 Jennifer_Tasks_2025]]
-- **Invoices:** [[Jennifer_Hole/💰 Invoices|💰 Jennifer_Invoices]]
-- **Profile:** [[Jennifer_Hole/👤 Profile|👤 Jennifer_Profile]]
+- **Invoices:** [[Jennifer_Hole/💰 Invoices|💰 Invoices]]
+- **Profile:** [[Jennifer_Hole/👤 Profile|👤 Profile]]
 
 ### **Alison Hickey**
 - **Last Session:** TBA
 - **Next Session:** TBA
 - **Tasks:** [[Alison_Hickey/📝 Alison_Tasks_2025|📝 Alison_Tasks_2025]]
-- **Invoices:** [[Alison_Hickey/💰 Invoices|💰 Alison_Invoices]]
-- **Profile:** [[Alison_Hickey/👤 Profile|👤 Alison_Profile]]
+- **Invoices:** [[Alison_Hickey/💰 Invoices|💰 Invoices]]
+- **Profile:** [[Alison_Hickey/👤 Profile|👤 Profile]]
 
 ---
 
