@@ -5,17 +5,22 @@
 - **Until 27 Oct:** 7:00 AM Slovakia / 3:00 PM Sydney
 - **From 27 Oct onwards:** 6:00 AM Slovakia / 4:00 PM Sydney (Sydney DST starts, Slovakia changes week later)
 
-- [ ] [[#Week of 20/10/2025|Session 20/10/2025 - 7:00 AM / 3:00 PM Sydney]] (@2025-10-20 07:00)
-- [ ] [[#Week of 27/10/2025|Session 27/10/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-10-27 06:00)
-- [ ] [[#Week of 03/11/2025|Session 03/11/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-11-03 06:00)
-- [ ] [[#Week of 10/11/2025|Session 10/11/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-11-10 06:00)
-- [ ] [[#Week of 17/11/2025|Session 17/11/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-11-17 06:00)
-- [ ] [[#Week of 24/11/2025|Session 24/11/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-11-24 06:00)
-- [ ] [[#Week of 01/12/2025|Session 01/12/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-12-01 06:00)
-- [ ] [[#Week of 08/12/2025|Session 08/12/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-12-08 06:00)
-- [ ] [[#Week of 15/12/2025|Session 15/12/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-12-15 06:00)
-- [ ] [[#Week of 22/12/2025|Session 22/12/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-12-22 06:00)
+### December
 - [ ] [[#Week of 29/12/2025|Session 29/12/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-12-29 06:00)
+- [ ] [[#Week of 22/12/2025|Session 22/12/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-12-22 06:00)
+- [ ] [[#Week of 15/12/2025|Session 15/12/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-12-15 06:00)
+- [ ] [[#Week of 08/12/2025|Session 08/12/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-12-08 06:00)
+- [ ] [[#Week of 01/12/2025|Session 01/12/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-12-01 06:00)
+
+### November
+- [ ] [[#Week of 24/11/2025|Session 24/11/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-11-24 06:00)
+- [ ] [[#Week of 17/11/2025|Session 17/11/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-11-17 06:00)
+- [ ] [[#Week of 10/11/2025|Session 10/11/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-11-10 06:00)
+- [ ] [[#Week of 03/11/2025|Session 03/11/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-11-03 06:00)
+
+### October
+- [ ] [[#Week of 27/10/2025|Session 27/10/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-10-27 06:00)
+- [ ] [[#Week of 20/10/2025|Session 20/10/2025 - 7:00 AM / 3:00 PM Sydney]] (@2025-10-20 07:00)
 
 ---
 ### Notes & Tasks for Len
