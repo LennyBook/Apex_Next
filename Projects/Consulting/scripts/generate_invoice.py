@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
-Generate invoice from work log entries
-Creates markdown invoice that can be converted to PDF
+Generate invoice from work log entries - Version 2
+Creates HTML invoice with improved formatting (sans-serif, proper spacing, colored links)
+Single source of truth: HTML file that can be printed to PDF
 """
 
 import re
@@ -13,55 +14,255 @@ class InvoiceGenerator:
     def __init__(self):
         self.rate = 110  # $110 AUD/hr
         
-    def parse_work_log_entry(self, entry_text):
-        """Parse a work log entry to extract billable information"""
-        # Pattern: "## 09 October 2025 1.75 hours call. Post Upgrade to Tahoe call."
-        # Pattern: "## 06-07/10/2025 = 5.75 hours"
+    def generate_invoice_html(self, client_info, line_items, invoice_number, invoice_date=None):
+        """Generate invoice in HTML format with improved styling"""
         
-        hours = None
-        date = None
-        description_lines = []
+        # Calculate totals
+        total_hours = sum(item['hours'] for item in line_items)
+        total_amount = sum(item['hours'] * self.rate for item in line_items)
         
-        lines = entry_text.strip().split('\n')
+        # Get invoice date
+        if not invoice_date:
+            invoice_date = datetime.now().strftime('%d/%m/%Y')
         
-        for line in lines:
-            # Extract hours
-            hours_match = re.search(r'(\d+\.?\d*)\s*hours?', line, re.IGNORECASE)
-            if hours_match and not hours:
-                hours = float(hours_match.group(1))
+        # Build address string with line breaks
+        address_lines = '<br>'.join(client_info['address'])
+        
+        # Build HTML with improved styling
+        html = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice {invoice_number}</title>
+    <style>
+        @page {{
+            margin: 2cm;
+        }}
+        
+        body {{
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.4;
+            color: #000;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }}
+        
+        h1 {{
+            font-size: 28px;
+            font-weight: 600;
+            margin: 0 0 20px 0;
+            padding: 0;
+        }}
+        
+        .header-boxes {{
+            display: table;
+            width: 100%;
+            margin: 0 0 30px 0;
+            border-collapse: collapse;
+        }}
+        
+        .header-box {{
+            display: table-cell;
+            width: 50%;
+            background-color: #E8F4A3;
+            padding: 15px;
+            vertical-align: top;
+        }}
+        
+        .header-box:first-child {{
+            padding-right: 20px;
+        }}
+        
+        .header-box:last-child {{
+            padding-left: 20px;
+        }}
+        
+        .header-box p {{
+            margin: 0 0 8px 0;
+            line-height: 1.5;
+        }}
+        
+        .header-box p:last-child {{
+            margin-bottom: 0;
+        }}
+        
+        .label {{
+            font-weight: 600;
+        }}
+        
+        .email-link {{
+            color: #0066CC;
+            text-decoration: none;
+        }}
+        
+        .email-link:hover {{
+            text-decoration: underline;
+        }}
+        
+        .spacer-small {{
+            margin-top: 12px;
+        }}
+        
+        table.invoice-table {{
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+        }}
+        
+        table.invoice-table th {{
+            background-color: #E8E8E8;
+            padding: 10px;
+            text-align: left;
+            font-weight: 600;
+            border-bottom: 2px solid #CCC;
+        }}
+        
+        table.invoice-table th:nth-child(1) {{
+            width: 8%;
+        }}
+        
+        table.invoice-table th:nth-child(2) {{
+            width: 62%;
+        }}
+        
+        table.invoice-table th:nth-child(3) {{
+            width: 10%;
+            text-align: right;
+        }}
+        
+        table.invoice-table th:nth-child(4) {{
+            width: 20%;
+            text-align: right;
+        }}
+        
+        table.invoice-table td {{
+            padding: 10px;
+            border-bottom: 1px solid #E8E8E8;
+        }}
+        
+        table.invoice-table td:nth-child(3),
+        table.invoice-table td:nth-child(4) {{
+            text-align: right;
+        }}
+        
+        .totals {{
+            text-align: right;
+            margin: 30px 0;
+            font-size: 14pt;
+        }}
+        
+        .totals p {{
+            margin: 8px 0;
+        }}
+        
+        .footer {{
+            text-align: center;
+            margin-top: 40px;
+            font-style: italic;
+            color: #666;
+        }}
+        
+        @media print {{
+            body {{
+                padding: 0;
+            }}
             
-            # Extract date from header
-            if line.startswith('##'):
-                # Try various date formats
-                date_match = re.search(r'(\d{1,2})[/-](\d{1,2})[/-](\d{4})', line)
-                if date_match:
-                    day, month, year = date_match.groups()
-                    date = f"{day}/{month}/{year}"
-                else:
-                    # Try "09 October 2025" format
-                    date_match = re.search(r'(\d{1,2})\s+([A-Z][a-z]+)\s+(\d{4})', line)
-                    if date_match:
-                        day, month_name, year = date_match.groups()
-                        month_num = datetime.strptime(month_name, '%B').month
-                        date = f"{day:02d}/{month_num:02d}/{year}"
+            .email-link {{
+                color: #0066CC;
+            }}
+        }}
+    </style>
+</head>
+<body>
+    <h1>Len Gillespie Consulting Services</h1>
+    
+    <div class="header-boxes">
+        <div class="header-box">
+            <p><span class="label">Date:</span> {invoice_date}</p>
+            <p><span class="label">Terms:</span> Net 30</p>
             
-            # Collect description (lines starting with [x] or [ ])
-            if line.strip().startswith('['):
-                # Clean up the line
-                desc = re.sub(r'^\[x?\]\s*', '', line.strip())
-                if desc and not desc.startswith('**TBA'):
-                    description_lines.append(desc)
+            <p style="margin-top: 16px;"><span class="label">Len Gillespie</span></p>
+            <p>Online Banking:<br>
+            Account Number 205460753<br>
+            BSB Code 774-001</p>
+            
+            <p class="spacer-small"><span class="label">Email:</span> <a href="mailto:len.gillespie@me.com" class="email-link">len.gillespie@me.com</a></p>
+        </div>
         
-        return {
-            'date': date,
-            'hours': hours,
-            'description': ' '.join(description_lines[:200])  # Limit length
-        }
+        <div class="header-box">
+            <p><span class="label">Invoice:</span> {invoice_number}</p>
+            
+            <p style="margin-top: 16px;"><span class="label">{client_info['name']}</span></p>
+            <p><span class="label">Address:</span><br>
+            {address_lines}</p>
+"""
+        
+        if client_info['phone']:
+            html += f'            <p><span class="label">Home:</span> {client_info["phone"]}</p>\n'
+        if client_info['mobile']:
+            html += f'            <p><span class="label">Mobile:</span> {client_info["mobile"]}</p>\n'
+        if client_info['email']:
+            html += f'            <p class="spacer-small"><span class="label">Email:</span> <a href="mailto:{client_info["email"]}" class="email-link">{client_info["email"]}</a></p>\n'
+        
+        html += """        </div>
+    </div>
+    
+    <table class="invoice-table">
+        <thead>
+            <tr>
+                <th>Hours</th>
+                <th>Details</th>
+                <th>Rate</th>
+                <th>Amount</th>
+            </tr>
+        </thead>
+        <tbody>
+"""
+        
+        for item in line_items:
+            amount = item['hours'] * self.rate
+            desc = item['description']
+            html += f"""            <tr>
+                <td>{item['hours']:.2f}</td>
+                <td>{item['date']} {desc}</td>
+                <td>${self.rate}</td>
+                <td>${amount:.2f}</td>
+            </tr>
+"""
+        
+        html += f"""        </tbody>
+    </table>
+    
+    <div class="totals">
+        <p><strong>Paid:</strong> $0.00</p>
+        <p><strong>Due:</strong> ${total_amount:.2f}</p>
+    </div>
+    
+    <div class="footer">
+        <p>Thank you for your Business!</p>
+    </div>
+</body>
+</html>
+"""
+        
+        return html
     
     def extract_client_info(self, work_log_file):
-        """Extract client contact information from work log"""
-        with open(work_log_file, 'r', encoding='utf-8') as f:
-            content = f.read()
+        """Extract client contact information from work log or history file"""
+        # Try work_log first, then client_history_complete
+        work_log_path = Path(work_log_file)
+        client_dir = work_log_path.parent
+        
+        # Check for client_history_complete.md
+        history_file = client_dir / 'client_history_complete.md'
+        if history_file.exists():
+            with open(history_file, 'r', encoding='utf-8') as f:
+                content = f.read()
+        else:
+            with open(work_log_file, 'r', encoding='utf-8') as f:
+                content = f.read()
         
         client_info = {
             'name': '',
@@ -82,15 +283,20 @@ class InvoiceGenerator:
             contact_text = contact_section.group(1)
             lines = [l.strip() for l in contact_text.split('\n') if l.strip()]
             
-            # First few lines are usually address
-            for line in lines[:3]:
-                if not line.startswith(('Home:', 'Mobile:', 'Email:', 'Phone:')):
-                    client_info['address'].append(line)
+            # First few lines are usually address (before Home/Mobile/Email)
+            for line in lines:
+                if not any(line.startswith(prefix) for prefix in ['Home:', 'Mobile:', 'Email:', 'Phone:']):
+                    # Clean up markdown links
+                    line = re.sub(r'\[([^\]]+)\]\([^\)]+\)', r'\1', line)
+                    if line and line not in client_info['address']:
+                        client_info['address'].append(line)
+                else:
+                    break
             
             # Extract phone/email
             for line in lines:
                 if line.startswith('Home:'):
-                    client_info['phone'] = re.sub(r'Home:\s*', '', line).strip()
+                    client_info['phone'] = re.sub(r'Home:\s*[‭+61 2]*', '', line).strip()
                 elif line.startswith('Mobile:'):
                     client_info['mobile'] = re.sub(r'Mobile:\s*', '', line).strip()
                 elif line.startswith('Email:'):
@@ -100,115 +306,6 @@ class InvoiceGenerator:
         
         return client_info
     
-    def generate_invoice_markdown(self, client_info, line_items, invoice_number, invoice_date=None):
-        """Generate invoice in markdown format matching the template"""
-        
-        # Calculate totals
-        total_hours = sum(item['hours'] for item in line_items)
-        total_amount = sum(item['hours'] * self.rate for item in line_items)
-        
-        # Get invoice date
-        if not invoice_date:
-            invoice_date = datetime.now().strftime('%d/%m/%Y')
-        
-        # Build address string
-        address_lines = '\n'.join(client_info['address'])
-        
-        # Build markdown with exact template format
-        md = f"""<style>
-.header-box {{
-    background-color: #E8F4A3;
-    padding: 15px;
-    margin: 10px 0;
-    border-radius: 5px;
-}}
-.invoice-table {{
-    width: 100%;
-    border-collapse: collapse;
-    margin: 20px 0;
-}}
-.invoice-table th {{
-    background-color: #E8E8E8;
-    padding: 10px;
-    text-align: left;
-}}
-.invoice-table td {{
-    padding: 10px;
-    border-bottom: 1px solid #E8E8E8;
-}}
-.total-section {{
-    text-align: right;
-    margin-top: 20px;
-}}
-</style>
-
-# Len Gillespie Consulting Services
-
-<table width="100%" style="margin: 20px 0;">
-<tr>
-<td width="50%" style="background-color: #E8F4A3; padding: 15px; vertical-align: top;">
-
-**Date:** {invoice_date}  
-**Terms:** Net 30
-
-**Len Gillespie**  
-Online Banking:  
-Account Number 205460753  
-BSB Code 774-001
-
-Email: len.gillespie@me.com
-
-</td>
-<td width="50%" style="background-color: #E8F4A3; padding: 15px; vertical-align: top;">
-
-**Invoice:** {invoice_number}
-
-**{client_info['name']}**  
-{address_lines}  
-"""
-        
-        if client_info['phone']:
-            md += f"Home: {client_info['phone']}  \n"
-        if client_info['mobile']:
-            md += f"Mobile: {client_info['mobile']}  \n"
-        if client_info['email']:
-            md += f"Email: {client_info['email']}  \n"
-        
-        md += """
-</td>
-</tr>
-</table>
-
----
-
-| Hours | Details | Rate | Amount |
-|:------|:--------|-----:|-------:|
-"""
-        
-        for item in line_items:
-            amount = item['hours'] * self.rate
-            desc = item['description']
-            md += f"| {item['hours']:.2f} | {item['date']} {desc} | ${self.rate} | ${amount:.2f} |\n"
-        
-        md += f"""
----
-
-<div style="text-align: right; margin-top: 30px; font-size: 14pt;">
-
-**Paid:** $0.00  
-**Due:** ${total_amount:.2f}
-
-</div>
-
----
-
-<div style="text-align: center; margin-top: 40px; font-style: italic;">
-Thank you for your Business!
-</div>
-"""
-        
-        return md
-    
     def generate_invoice_number(self, client_name, date):
         """Generate invoice number in format: DDMMYYYYLASTNAME"""
         # Parse date
@@ -216,7 +313,7 @@ Thank you for your Business!
         date_part = dt.strftime('%d%m%Y')
         
         # Get last name
-        last_name = client_name.split()[-1]
+        last_name = client_name.split()[-1] if client_name else 'Unknown'
         
         return f"{date_part}{last_name}"
 
@@ -224,9 +321,9 @@ def main():
     """Main function - example usage"""
     
     if len(sys.argv) < 2:
-        print("Usage: python3 generate_invoice.py <work_log_file> [--entries 'entry1' 'entry2' ...]")
+        print("Usage: python3 generate_invoice_v2.py <work_log_file>")
         print("\nExample:")
-        print("  python3 generate_invoice.py Tim_Boyce/work_log_2025.md --entries '## 09 October 2025...' '## 06-07/10/2025...'")
+        print("  python3 generate_invoice_v2.py ../Clients/Tim_Boyce/work_log_2025.md")
         sys.exit(1)
     
     work_log_file = sys.argv[1]
@@ -237,36 +334,9 @@ def main():
     # Extract client info
     client_info = generator.extract_client_info(work_log_file)
     
-    # Example line items (in real use, these would be extracted from work log)
-    line_items = [
-        {
-            'date': '06-07/10/2025',
-            'hours': 5.75,
-            'description': 'Remote Support. Data Backup. Application updates/configuration. Testing. OSX Tahoe upgrade. Systems configuration. Security configuration. Data Sync. Testing.'
-        },
-        {
-            'date': '09/10/2025',
-            'hours': 1.75,
-            'description': 'End-user Support. Remote Support. iOS upgrades. Systems Configuration. Training. Testing.'
-        }
-    ]
-    
-    # Generate invoice number
-    invoice_number = generator.generate_invoice_number(client_info['name'], '10/10/2025')
-    
-    # Generate markdown
-    invoice_md = generator.generate_invoice_markdown(client_info, line_items, invoice_number)
-    
-    # Save to file
-    output_file = f"invoice_{invoice_number}.md"
-    with open(output_file, 'w', encoding='utf-8') as f:
-        f.write(invoice_md)
-    
-    print(f"✓ Generated invoice: {output_file}")
-    print(f"✓ Client: {client_info['name']}")
-    print(f"✓ Total: ${sum(item['hours'] * 110 for item in line_items):.2f}")
-    print(f"\nNext: Convert to PDF with:")
-    print(f"  pandoc {output_file} -o invoice_{invoice_number}.pdf --pdf-engine=wkhtmltopdf")
+    print(f"Client: {client_info['name']}")
+    print(f"Address: {', '.join(client_info['address'])}")
+    print(f"Email: {client_info['email']}")
 
 if __name__ == '__main__':
     main()

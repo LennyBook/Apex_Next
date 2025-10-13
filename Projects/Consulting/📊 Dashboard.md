@@ -8,12 +8,12 @@
 ## 👥 **Active Clients - Quick Access**
 
 ### **Bronwyn Fitzpatrick**
-- **Last Session:** 13/10/2025 (6.25 hours)
-- **Next Session:** [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#📅 Upcoming Sessions (with reminders)|20/10/2025 07:00]]
+- **Last Session:** 13/10/2025 (6.75 hours)
+- **Next Session:** [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Week of 20/10/2025|20/10/2025 07:00]]
 - **Quick Links:**
-  - [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Present (Work on during today's session)|📝 Present Tasks]]
-  - [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Future (For next session)|📝 Future Tasks]]
+  - [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Ongoing Tasks|📝 Ongoing Tasks]]
   - [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#October|📝 October Work]]
+  - [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#December|📝 December (Future)]]
   - [[Bronwyn_Fitzpatrick/💰 Invoices|💰 Invoices]]
   - [[Bronwyn_Fitzpatrick/👤 Profile|👤 Profile]]
 
@@ -54,20 +54,17 @@
 ## 📅 **Upcoming Sessions with Direct Links**
 
 ### **This Week**
-- [ ] [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#📅 Upcoming Sessions (with reminders)|Bronwyn - Session 20/10/2025 07:00]] (@2025-10-20 07:00)
+- [ ] [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Week of 20/10/2025|Bronwyn - Session 20/10/2025 07:00 (7:00 AM / 3:00 PM Sydney)]] (@2025-10-20 07:00)
 
 ### **Next Week**
-- [ ] [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#📅 Upcoming Sessions (with reminders)|Bronwyn - Follow-up 27/10/2025 07:00]] (@2025-10-27 07:00)
-
-### **This Month**
-- [ ] [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#📅 Upcoming Sessions (with reminders)|Bronwyn - Monthly review 31/10/2025]] (@2025-10-31)
+- [ ] [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Week of 27/10/2025|Bronwyn - Session 27/10/2025 06:00 (6:00 AM / 4:00 PM Sydney)]] (@2025-10-27 06:00)
 
 ---
 
 ## 🔔 **Follow-ups Needed with Direct Links**
 
-- [ ] [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Present (Work on during today's session)|Bronwyn - Appetite for Change appointment]] (@2025-10-14)
-- [ ] [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Present (Work on during today's session)|Bronwyn - Mosman Medical Info for Health]] (@2025-10-15)
+- [ ] [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Ongoing Tasks|Bronwyn - Appetite for Change appointment]] (@2025-10-14)
+- [ ] [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Ongoing Tasks|Bronwyn - Mosman Medical Info for Health]] (@2025-10-15)
 
 ---
 

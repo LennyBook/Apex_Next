@@ -28,7 +28,7 @@
               "type": "markdown",
               "state": {
                 "file": "Consulting/📊 Dashboard.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -64,7 +64,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -137,7 +137,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025.md",
+                "file": "Consulting/📊 Dashboard.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -147,7 +147,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for 📝 Bronwyn_Tasks_2025"
+              "title": "Backlinks for 📊 Dashboard"
             }
           },
           {
@@ -156,12 +156,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025.md",
+                "file": "Consulting/📊 Dashboard.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from 📝 Bronwyn_Tasks_2025"
+              "title": "Outgoing links from 📊 Dashboard"
             }
           },
           {
@@ -185,13 +185,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025.md",
+                "file": "Consulting/📊 Dashboard.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of 📝 Bronwyn_Tasks_2025"
+              "title": "Outline of 📊 Dashboard"
             }
           },
           {
@@ -248,15 +248,16 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "28d9bc647aa07dad",
+  "active": "9ece01ef2f90de6c",
   "lastOpenFiles": [
+    "Consulting/scripts/generate_invoice_old.py",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025.md",
+    "Consulting/📊 Dashboard.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/Backups/📝 Bronwyn_Tasks_2025_Master.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/Backups/📝 Bronwyn_Tasks_2025-Master.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/Backups/📝 Bronwyn_Tasks_2025.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025_Temp.md",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/Backups/📝 Bronwyn_Tasks_2025_OLD.md",
-    "Consulting/📊 Dashboard.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/Backups/📝 Bronwyn_Tasks_2025 copy.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Health/Blood Pressure Readings/Blood Pressure.pages",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Health/Blood Pressure Readings/Unconfirmed 769033.crdownload",
@@ -285,7 +286,6 @@
     "Consulting/Clients/Tim_Boyce/📧 Communications/sms_recent_2024-2025.md",
     "Consulting/Clients/Tim_Boyce/💰 Invoices/invoice_10102025_old.md",
     "Consulting/Clients/Tim_Boyce/💰 Invoices/invoice_10102025.md",
-    "Consulting/Clients/Tim_Boyce/💰 Invoices/README.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Screenshots/Tasks List page 3-4.png",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Screenshots/Tasks List page 1-2.png",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Screenshots/Bronwyn SMS 2.png",
