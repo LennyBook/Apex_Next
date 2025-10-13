@@ -15,7 +15,7 @@
               "state": {
                 "file": "Consulting/Clients/Bronwyn_Fitzpatrick/work_log_2025.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
               "title": "work_log_2025"

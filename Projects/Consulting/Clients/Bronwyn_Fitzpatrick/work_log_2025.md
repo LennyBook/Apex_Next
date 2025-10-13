@@ -7,76 +7,25 @@
 - Use a new version of the Tasks 2025 file for each year. Calendar will refer to this file. Notes can be used for entries needed while mobile.
 # October
 
-## 🧪 TEST SECTION - Priority & Date Examples
+## 🧪 SIMPLE TEST - Bronwyn's Workflow
 **Delete this section after testing**
 
-### 📋 AUTO-SORTED VIEW - Today's Priorities
-**This view automatically shows tasks sorted by priority and date:**
+### Present (Work on during today's session)
+- [ ] Test task 1 - Click to mark complete
+- [ ] Test task 2 - Double-click line, then drag to move
+- [ ] Test task 3 - Can also use strikethrough: ~~Done task~~
 
-```tasks
-not done
-path includes Bronwyn_Fitzpatrick
-sort by priority
-sort by due
-limit 20
-```
+### Future (For next session)
+- [ ] Future task 1
+- [ ] Future task 2
+- [ ] Future task 3
 
-### 📅 AUTO-SORTED VIEW - Due This Week
-**Tasks due in the next 7 days:**
-
-```tasks
-not done
-path includes Bronwyn_Fitzpatrick
-due before 2025-10-20
-sort by due
-```
-
-### ⏫ AUTO-SORTED VIEW - High Priority Only
-**Only high priority tasks:**
-
-```tasks
-not done
-path includes Bronwyn_Fitzpatrick
-(priority is high) OR (priority is highest)
-sort by due
-```
-
----
-
-### Manual Task Lists Below (for comparison)
-
-### High Priority Tasks
-- [ ] URGENT: Test high priority task ⏫ 📅 2025-10-14
-- [ ] Critical medical appointment 🔺 📅 2025-10-15
-- [ ] Important follow-up call ⏫
-
-### Medium Priority Tasks
-- [ ] Review health diary 🔼 📅 2025-10-20
-- [ ] Update contact information 🔼
-- [ ] Check medication schedule 🔼 📅 2025-10-18
-
-### Low Priority Tasks
-- [ ] Research new iPad features 🔽
-- [ ] Organize old photos 🔽 📅 2025-10-30
-- [ ] Read technology article 🔽
-
-### Tasks with Various Dates
-- [ ] Due today 📅 2025-10-13
-- [ ] Due tomorrow 📅 2025-10-14
-- [ ] Due next week 📅 2025-10-20
-- [ ] Due end of month 📅 2025-10-31
-
-### Mixed Priority & Dates
-- [ ] High priority with date ⏫ 📅 2025-10-15
-- [ ] Medium priority with date 🔼 📅 2025-10-18
-- [ ] Low priority with date 🔽 📅 2025-10-25
-- [ ] No priority, just date 📅 2025-10-16
-- [ ] Priority only, no date ⏫
-
-### Completed Examples (for reference)
-- [x] Completed high priority task ⏫ ✅ 2025-10-12
-- [x] Completed with date 📅 2025-10-10 ✅ 2025-10-12
-- [x] Simple completed task ✅ 2025-10-12
+**Notes:**
+- Simple headings: "Present" and "Future"
+- No priorities, no dates (unless you want them)
+- Just drag tasks between sections
+- Click checkboxes OR use strikethrough
+- Clean and visual
 
 ---
 
@@ -90,9 +39,9 @@ sort by due
 - [ ] Call Appetite for Change and ask if they have the appointment registered in their system. I followed the email link and filled in all the required details including uploading my referral. This all seemed to work. I then created an account and logged in but no appointment is inside the system. Microsoft Teams is setup and ready using bronwyn.fitzpatrick@icloud.com
 - [ ] Mosman Medical Info for Health needs to be entered into main Health Information file
 - [x] Not happy with how contacts are working. I gave her a lesson on how to use it and all is fine. ✅ 2025-10-13
+- [ ] Turn off Collaboration when using Facetime - I disabled shareplay at my end - see what happens during our next call. The little collaboration box should not pop up. It still popped up on occasion but did not cause the chat window to cover the files we were working on.
 - [ ] 14/10/2025 Discussed adding items to Calendar/Diary. Calendar is for Scheduling not keeping a diary. A dedicated file for storing information is better, with each file storing one years worth of content.
 - [ ] Hearing Aids connect to PC for Facetime Calls- [ ] Apple Indexing - Slow? Email did not find Aveo email by searching for aveo but after opening it in email and then searching it found it. 
-- [ ] Turn off Collaboration when using Facetime - I disabled shareplay at my end - see what happens during our next call. The little collaboration box should not pop up. It still popped up on occasion but did not cause the chat window to cover the files we were working on.
 - [ ] Organise Health Diary and what is linked and referenced in the file
 - [x] Think about central technical information storage and how to best manage it. I mentioned that there are other ways to manage data depending on needs but for now we will keep it simple. ✅ 2025-10-13
 
