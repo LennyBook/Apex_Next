@@ -1,79 +1,235 @@
-# 2025
-## Notes
-- When doing next Tax Telstra Single holding HIN Number is different in a letter received in late March 2024 asking Bronwyn to update her info with Telstra so that she can receive the correspondence via email. Note: The last email received was from September 2023.
-- Find a way to control the iPad remotely
-- How to get control centre using iPhone Mirroring? You could try using airplay from control centre itself to show the screen on another display?
-- Note: New iMac’s from 2025 have a Deskview Camera as well as standard forward facing camera. Settings for sound and video can be controlled via the iMac settings - per application. Whatever Comms App is running will show up in the Purple Video/Audio Icon when there is an active video call of some kind.
-- Use a new version of the Tasks 2025 file for each year. Calendar will refer to this file. Notes can be used for entries needed while mobile.
+# Bronwyn Fitzpatrick - Tasks 2025
+## 📅 Upcoming Sessions (with Reminders)
+
+**Note:** Times shown as Slovakia / Sydney
+- **Until 27 Oct:** 7:00 AM Slovakia / 3:00 PM Sydney
+- **From 27 Oct onwards:** 6:00 AM Slovakia / 4:00 PM Sydney (Sydney DST starts, Slovakia changes week later)
+
+- [ ] [[#Week of 20/10/2025|Session 20/10/2025 - 7:00 AM / 3:00 PM Sydney]] (@2025-10-20 07:00)
+- [ ] [[#Week of 27/10/2025|Session 27/10/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-10-27 06:00)
+- [ ] [[#Week of 03/11/2025|Session 03/11/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-11-03 06:00)
+- [ ] [[#Week of 10/11/2025|Session 10/11/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-11-10 06:00)
+- [ ] [[#Week of 17/11/2025|Session 17/11/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-11-17 06:00)
+- [ ] [[#Week of 24/11/2025|Session 24/11/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-11-24 06:00)
+- [ ] [[#Week of 01/12/2025|Session 01/12/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-12-01 06:00)
+- [ ] [[#Week of 08/12/2025|Session 08/12/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-12-08 06:00)
+- [ ] [[#Week of 15/12/2025|Session 15/12/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-12-15 06:00)
+- [ ] [[#Week of 22/12/2025|Session 22/12/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-12-22 06:00)
+- [ ] [[#Week of 29/12/2025|Session 29/12/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-12-29 06:00)
+
+---
+### Notes & Tasks for Len
+- Use a new Tasks file for each new year
+- New iMac Deskview Camera settings (per application, purple video/audio icon)
+- [x] Turn off Collaboration when using Facetime (disabled shareplay at my end) ✅ 2025-10-13
+- [ ] Find way to control iPad remotely
+- [ ] iPhone Mirroring: Access control centre (try AirPlay from control centre?)
+- [ ] Bring in SMS/Email communications records into this file so that these communications are stored in the session that they relate to
+- [ ] Apple Indexing - Slow? Email did not find Aveo email by searching for aveo but after opening it in email and then searching it found it
+### Notes for Bronwyn
+- Use a new Task file each new year
+- Calendar is for Scheduling not keeping a diary
+- Apple Notes are best for mobile phone use
+## Work in Progress / Follow-up Items
+
+### Ongoing Tasks
+- [ ] Test Collaboration via Facetime to see if we can both update the Tasks File so I don't get the editing lag I have been experiencing
+- [ ] Organise Health Diary and linked references
+- [ ] Central technical information storage management
+- [ ] Hearing Aids connect to PC for Facetime Calls
+- [ ] Cremorne Medical Centre Health records needs to be entered into Health File. Also include details from recent referral to Appetite for Change
+- [ ] PASSKEYS (Telstra + possibly others
+- [ ] Phone Appetite for Change and ask if they have the appointment registered in their system. The them that I followed the email link they sent me and filled in all the required details including uploading my referral paperwork. This all seemed to work. I then created an account and logged in but no appointment for me can be seen inside the system. I have setup Microsoft Teams using [bronwyn.fitzpatrick@icloud.com](mailto:bronwyn.fitzpatrick@icloud.com). Double check appointment for the 20 October is at 8.30am.
+- [ ] Get Westpac eStatement
+- [ ] Macquarie Bank Statements save into new tax year where appropriate tax 2026
+- [ ] Telstra Dividend payment - scan and store Tax 2026
+- [ ] St George internet banking - ensure it all works
+- [ ] Consolidate health information into one file
+- [ ] Move blood pressure readings from pages to numbers
+- [ ] Subscriptions and payments: Visa card has arrived, it has been activated at the bank this morning,  Needs to be put into 1password and Apple Wallet. 
+- [ ] ApplePay: This card is used to pay for Subscriptions which include Data and 1Password. TO DO: As the new credit card starting in October has the same card number we cannot remove the existing card from Apple's system as active subscriptions are linked to it. We think that the CCV and expiry are not need for ApplePay transactions. We can't add a new card that uses the same number. We can't remove the old card while subscriptions are active. We'll need to see if the data payment for November works or not and they reassess.
+- [ ] The box in banking saying save has come back on Saturday, I closed it.
+- [ ] Logon to Plan Partners web site to check payments and funds I have rang Plan Partners and NDIS in progress
+- [ ] Apps on new iPhone
+- [ ] Next Bus App
+- [ ] U3A summit web - test new system.
+- [ ] TAX Colonial First State Annual statement
+- [ ] TAX iShares annual Tax Statement is now ready. 
+- [ ] TAX? Check Macquarie bank statement (For next Year?) - Check if quarterly or 6 monthly starting from the end of September - early October.
+- [ ] Telstra Single holding HIN Number different in letter (March 2024): Update info with Telstra for email correspondence - Last email received: September 2023
+
+---
 # October
 
-## 🧪 SIMPLE TEST - Bronwyn's Workflow
-**Delete this section after testing**
+### Week of 27/10/2025
+**Session:** 27/10/2025  
+**Time:** 6:00AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
 
-### Present (Work on during today's session)
-- [ ] Test task 1 - Click to mark complete
-- [ ] Test task 3 - Can also use strikethrough: ~~Done task~~
-- [ ] Test task 2 - Double-click line, then drag to move
+**Tasks:**
+- [ ] TBA
+- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
+---
 
-### Future (For next session)
-- [ ] Future task 1
-- [ ] Future task 2
-- [ ] Future task 3
-- [ ] 13-10-2025 - Task description
+### Week of 20/10/2025
+**Session:** 20/10/2025  
+**Time:** 7:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
 
-### 📅 Upcoming Sessions (with reminders)
-- [ ] Bronwyn - Session 20/10/2025 (@2025-10-20 07:00)
-- [ ] Bronwyn - Follow-up call 27/10/2025 (@2025-10-27 07:00)
-- [ ] Bronwyn - Monthly review 31/10/2025 (@2025-10-31)
-- [ ] New thing (@2025-10-31)
-
-**Notes:**
-- Use `(@YYYY-MM-DD)` or `(@YYYY-MM-DD HH:MM)` for reminders
-- These will appear in Reminder sidebar
-- Can add time for specific appointments
-- Simple headings: "Present" and "Future"
-- No priorities, no dates (unless you want them)
-- Just drag tasks between sections
-- Click checkboxes OR use strikethrough
-- Clean and visual
+**Tasks:**
+- [ ] TBA
+- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
 
 ---
 
-## Real Tasks Below
+### Week of 13/10/2025
+**Session:** 13/10/2025  
+**Time:** 7:00 AM - 1:15 PM = 5.75 hours + Remote 1 hours. Total = 6.75 hours
 
-- [ ] **TBA xxx**
-- [ ] Good evening Bronwyn. Just checking in to see how you are doing ahead of the weekend.
-## TBA 27/10/2025 xxx = xxx + Remote xxx. Total = xxx.
-## TBA 20/10/2025 xxx = xxx + Remote xxx. Total = xxx.
-## TBA 13/10/2025 5.75  + Remote .50. Total = 6.25.
-- [ ] Call Appetite for Change and ask if they have the appointment registered in their system. I followed the email link and filled in all the required details including uploading my referral. This all seemed to work. I then created an account and logged in but no appointment is inside the system. Microsoft Teams is setup and ready using bronwyn.fitzpatrick@icloud.com
-- [ ] Mosman Medical Info for Health needs to be entered into main Health Information file
+**Completed:**
 - [x] Not happy with how contacts are working. I gave her a lesson on how to use it and all is fine. ✅ 2025-10-13
-- [ ] Turn off Collaboration when using Facetime - I disabled shareplay at my end - see what happens during our next call. The little collaboration box should not pop up. It still popped up on occasion but did not cause the chat window to cover the files we were working on.
-- [ ] 14/10/2025 Discussed adding items to Calendar/Diary. Calendar is for Scheduling not keeping a diary. A dedicated file for storing information is better, with each file storing one years worth of content.
-- [ ] Hearing Aids connect to PC for Facetime Calls- [ ] Apple Indexing - Slow? Email did not find Aveo email by searching for aveo but after opening it in email and then searching it found it. 
-- [ ] Organise Health Diary and what is linked and referenced in the file
 - [x] Think about central technical information storage and how to best manage it. I mentioned that there are other ways to manage data depending on needs but for now we will keep it simple. ✅ 2025-10-13
+- [x] Learn how to edit contact entries ✅ 2025-10-13
+- [x] Setup Microsoft Teams for Dietician Appointments. ✅ 2025-10-13
+- [x] I have received an email from MyGov and need to logon and see what it is about. ✅ 2025-10-13
+- [x] I paid Andy Kean for Tax return and saved the receipt but can not find it in finder. ✅ 2025-10-13
+- [x] Check Blood Pressure document re font change ✅ 2025-10-13
+- [x] Setup contact for DR GABRIELLA HEREC ✅ 2025-10-13
+- [x] Check email from Movement 101 done ✅ 2025-10-13
+- [x] Discussed adding items to Calendar/Diary. Calendar is for Scheduling not keeping a diary. A dedicated file for storing information is better, with each file storing one years worth of content. ✅ 2025-10-13
 
-- [ ] PASSKEYS (Telstra + possibly others)
-- [ ]  Need to bring in SMS/Email communications records into this file. Perhaps Full text for SMS and the subject of emails for future reference.
-## 08/10/2025 Remote 1.25. Total = 1.25.
-- [x] SMS’s Bronwyn to see how she was going with the Task List. She had not done much. I needed to update her Tasks List and Blood Pressure files and then setup better remote access to them via iCloud.
-## 06/10/2025 7-12 = 5.00 + Remote .25. Total = 5.25.
+---
+
+### Week of 08/10/2025
+**Session:** 08/10/2025 (Remote only)  
+**Time:** Remote 1.25 hours. Total = 1.25 hours
+
+**Completed:**
+- [x] SMS's Bronwyn to see how she was going with the Task List. She had not done much. I needed to update her Tasks List and Blood Pressure files and then setup better remote access to them via iCloud.
+
+---
+
+### Week of 06/10/2025
+**Session:** 06/10/2025  
+**Time:** 7:00 AM - 12:00 PM = 5.00 hours + Remote 0.25 hours. Total = 5.25 hours
+
+**Completed:**
 - [x] Session focussed on re-organising and learning about Primary Tasks File and how to organise and manage data.
 - [x] Apple payment for data went through as normal - November payment will ensure the credit card update is working as expected.
 - [x] Mentioned Apple Watch ability to track BP, etc. which could prove useful - but that we need to keep things simple and not get into the habit of tracking everything for the sake of it as it can become overwhelming.
-## 03 October 2025 - 7:05 AM>8:45PM = 5.50 + Remote 1.25 = 6.75.
+
+---
+
+### Week of 03/10/2025
+**Session:** 03/10/2025  
+**Time:** 7:05 AM - 8:45 PM = 5.50 hours + Remote 1.25 hours. Total = 6.75 hours
+
+**Completed:**
 - [x] Bank Login/Payment issue - should be sorted.
 - [x] QR Code for Home Wifi - check 1Password iPad open/collapse sidebar is black. Reset WiFi to Fitzpatrick with combo 2.4 and 5G.
 - [x] Tasks file input issues - Fixed it via Remote + Prepped blood pressure reading for the weekend
+
+---
+
+# November
+
+### Week of 24/11/2025
+**Session:** 24/11/2025  
+**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
+
+**Tasks:**
+- [ ] TBA
+- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
+
+---
+
+### Week of 17/11/2025
+**Session:** 17/11/2025  
+**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
+
+**Tasks:**
+- [ ] TBA
+- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
+
+---
+
+### Week of 10/11/2025
+**Session:** 10/11/2025  
+**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
+
+**Tasks:**
+- [ ] TBA
+- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
+
+---
+
+### Week of 03/11/2025
+**Session:** 03/11/2025  
+**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
+
+**Tasks:**
+- [ ] TBA
+- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
+
+---
+
+# December
+
+### Week of 29/12/2025
+**Session:** 29/12/2025  
+**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
+
+**Tasks:**
+- [ ] TBA
+- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
+
+---
+
+### Week of 22/12/2025
+**Session:** 22/12/2025  
+**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
+
+**Tasks:**
+- [ ] TBA
+- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
+
+---
+
+### Week of 15/12/2025
+**Session:** 15/12/2025  
+**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
+
+**Tasks:**
+- [ ] TBA
+- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
+
+---
+
+### Week of 08/12/2025
+**Session:** 08/12/2025  
+**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
+
+**Tasks:**
+- [ ] TBA
+- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
+
+---
+
+### Week of 01/12/2025
+**Session:** 01/12/2025  
+**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
+
+**Tasks:**
+- [ ] TBA
+- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
+
+---
+
 # September
 ## Tasks
 - [x] 24 September 2025 8:09AM > 12:55PM = 4.75 Setup and show her control centre, Apps, HOVER TEXT!!!! Spotlight Search, Phone App, Photos - pin items.
 - [x] 22 September 2025 7:09AM > 1:00PM = 5.75 + Remote (Upgrade + All software + Updates = 4.50 = xxx.
 - [x] 15 September 2025 8:00AM - 12:30 PM = 4.5 hours + Remote 1 hour = 5.7 5. YOGA IMPORTANT TO RELAX!!!! + transfer blood pressure readings into Spreadsheet for Blood Pressure. Update iPad. Attend to Bronwyn’s items. Attend to points below.
-- [ ] Cremorne medical practice - paperwork + check meds, new credit card update 1Password + billing, Wallet, Apple Pay < Revisit all these in November when the first payment of the apple data uses the new credit card. If it goes through we should be AOK - if not then we need to speculate.
-- [ ] NDIS Info to show Melanie - Practice, Some NDIS details, Photocopy, blood pressure
+- [x] Cremorne medical practice - paperwork + check meds, new credit card update 1Password + billing, Wallet, Apple Pay < Revisit all these in November when the first payment of the apple data uses the new credit card. If it goes through we should be AOK - if not then we need to speculate.
+- [x] NDIS Info to show Melanie - Practice, Some NDIS details, Photocopy, blood pressure
 - [x] 08 September 2025 7:00 AM>12:15 PM = 5.25  + Ensure Bronwyn is OK with using the new Pages file for tracking tasks 
 - [x] 01 September 2025 7:10AM>12:50 PM = 5.50 Ensure Bronwyn is OK with using the new Pages file for tracking tasks + Spreadsheet for Blood Pressure. Attend to points below.
 - [x] 4th September pysio lady and practice sent in email.
@@ -224,5 +380,5 @@ Regards Bronwyn
 - [x] Call from home phone with Bluetooth off on the iPhone
 - [x] Turn off the phone via control centre + buttons
 - [x] Pair old mouse and keyboard to new computer as backup
-- [x] How to make phone show emails in other categories in its icon count? To show your total number of unread messages in all categories, **go to Settings > Notifications > Mail > Customize Notifications > then turn on All Unread Messages**.
+- [x] How to make phone show emails in other categories in its icon count? To show your total number of unread messages in all categories, go to Settings > Notifications > Mail > Customize Notifications > then turn on All Unread Messages.
 - [x] Electricity before the 1st
