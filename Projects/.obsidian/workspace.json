@@ -11,10 +11,14 @@
             "id": "356c9345fd2785eb",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Consulting/📊 Dashboard.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "📊 Dashboard"
             }
           }
         ]
@@ -36,7 +40,7 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "byModifiedTime",
+                "sortOrder": "alphabetical",
                 "autoReveal": false
               },
               "icon": "lucide-folder-closed",
@@ -90,6 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Consulting/📊 Dashboard.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -99,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for 📊 Dashboard"
             }
           },
           {
@@ -108,11 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Consulting/📊 Dashboard.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links"
+              "title": "Outgoing links from 📊 Dashboard"
             }
           },
           {
@@ -136,12 +142,13 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Consulting/📊 Dashboard.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "Outline of 📊 Dashboard"
             }
           },
           {
@@ -183,7 +190,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 469.5
+    "width": 505.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -200,6 +207,11 @@
   },
   "active": "356c9345fd2785eb",
   "lastOpenFiles": [
+    "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025.md",
+    "Consulting/📊 Dashboard.md",
+    "Consulting/Clients/Jennifer_Hole/📝 Jennifer_Tasks_2025.md",
+    "Consulting/REMINDERS_AND_DATES_GUIDE.md",
+    "Clients/_Clients_Hub.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/👤 Profile.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/💰 Invoices/2025",
     "Consulting/Clients/Bronwyn_Fitzpatrick/💰 Invoices/2024",
@@ -217,7 +229,6 @@
     "Consulting/Clients/Tim_Boyce/📝 Tim_Tasks_2025.md",
     "Consulting/Clients/Jennifer_Hole/📧 Communications/sms/Jennifer_Hole_neigenut@me.com.html",
     "Consulting/Clients/Jennifer_Hole/📧 Communications/sms_recent_2024-2025.md",
-    "Consulting/Clients/Jennifer_Hole/📝 Jennifer_Tasks_2025.md",
     "Consulting/Clients/Elizabeth_Calnan/📧 Communications/sms_recent_2024-2025.md",
     "Consulting/Clients/Elizabeth_Calnan/📝 Elizabeth_Tasks_2025.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Screenshots/Tasks List page 3-4.png",
@@ -228,18 +239,14 @@
     "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Screenshots/Blood Pressure Readings Page 1.png",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📧 Communications/sms_recent_2024-2025.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📧 Communications/sms_log.md",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025.md",
     "Consulting/Clients/Alison_Hickey/📧 Communications/sms_recent_2024-2025.md",
     "Consulting/Clients/Alison_Hickey/📝 Alison_Tasks_2025.md",
-    "Consulting/REMINDERS_AND_DATES_GUIDE.md",
     "Consulting/_Dashboard.md",
-    "Consulting/📊 Dashboard.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/Client Profile.md",
     "Consulting/Clients/Alison_Hickey/client_history_complete.md",
     "_Dashboard.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/1_Bronwyn_Tasks_2025.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/TASKS_AND_HEALTH_ANALYSIS.md",
-    "Clients/_Clients_Hub.md",
     "Consulting/Clients/Tim_Boyce/2_Invoices/invoice_10102025_old.md",
     "Consulting/Clients/Tim_Boyce/2_Invoices/invoice_10102025.md",
     "Consulting/Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Tasks List page 3-4.png",
