@@ -10,13 +10,10 @@
 ### **Bronwyn Fitzpatrick**
 - **Last Session:** 13/10/2025 (6.75 hours)
 - **Next Session:** [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Week of 20/10/2025|20/10/2025 07:00]]
-- **Quick Links:**
-  - [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Ongoing Tasks|📝 Ongoing Tasks]]
-  - [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#December|📝 December]]
-  - [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#November|📝 November]]
-  - [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#October|📝 October]]
-  - [[Bronwyn_Fitzpatrick/💰 Invoices|💰 Invoices]]
-  - [[Bronwyn_Fitzpatrick/👤 Profile|👤 Profile]]
+- **Tasks:** [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025|📝 Tasks 2025]]
+- **Invoices:** [[Bronwyn_Fitzpatrick/💰 Invoices|💰 Invoices]]
+- **Profile:** [[Bronwyn_Fitzpatrick/👤 Profile|👤 Profile]]
+- **Status:** Active
 
 ### **Tim Boyce**
 - **Last Session:** 09/10/2025 (1.75 hours)
@@ -71,19 +68,35 @@
 
 ## 📊 **This Month Summary (October)**
 
+### **Bronwyn Fitzpatrick**
 **Sessions Completed:**
-- 13/10: Bronwyn (6.25 hours)
-- 09/10: Tim (1.75 hours)
-- 08/10: Bronwyn (1.25 hours)
-- 06/10: Bronwyn (5.25 hours)
-- 03/10: Bronwyn (6.75 hours)
+- 13/10: 6.75 hours
+- 08/10: 1.25 hours (remote)
+- 06/10: 5.25 hours
+- 03/10: 6.75 hours
 
-**Total Hours:** ~21.25 hours
+**Total:** 20.00 hours
 
 **Sessions Scheduled:**
-- 20/10: Bronwyn
-- 27/10: Bronwyn
-- 31/10: Bronwyn (review)
+- 20/10: Session
+- 27/10: Session
+
+---
+
+### **Tim Boyce**
+**Sessions Completed:**
+- 09/10: 1.75 hours
+
+**Total:** 1.75 hours
+
+**Sessions Scheduled:**
+- TBA
+
+---
+
+### **Month Total**
+**Total Hours:** 21.75 hours  
+**Total Clients:** 2 active
 
 ---
 
