@@ -5,7 +5,6 @@
 **Rate:** $110 AUD per hour (billed in 15-minute increments)
 
 ---
-
 ## Contact Information
 
 **Address:**
@@ -27,7 +26,6 @@ Australia
 Unit 7, 247 Raglan Street, Mosman NSW 2088
 
 ---
-
 ## Equipment
 
 ### Current (December 2024)
@@ -46,7 +44,6 @@ Unit 7, 247 Raglan Street, Mosman NSW 2088
 - **Google Account:** [stored in 1Password]
 
 ---
-
 ## Network & Services
 
 ### WiFi
@@ -71,7 +68,6 @@ Unit 7, 247 Raglan Street, Mosman NSW 2088
 - All credentials managed via 1Password
 
 ---
-
 ## Health Information
 
 ### Medical Conditions
@@ -95,7 +91,6 @@ Unit 7, 247 Raglan Street, Mosman NSW 2088
 - New bed, wedge, pillows setup (August 2025)
 
 ---
-
 ## Yoga Practice Notes
 
 ### Session Structure
@@ -143,28 +138,11 @@ Unit 7, 247 Raglan Street, Mosman NSW 2088
 - Use relaxation response and exhale/holding out for comfort in postures
 
 ---
-
 ## Work in Progress / Follow-up Items
 
-### 2025 Ongoing
-- [ ] Find way to control iPad remotely
-- [ ] iPhone Mirroring: Access control centre (try AirPlay from control centre?)
-- [ ] New iMac Deskview Camera settings (per application, purple video/audio icon)
-- [ ] Use new Tasks 2025 file each year (Calendar refers to this, Notes for mobile entries)
-- [ ] Turn off Collaboration when using Facetime (disabled shareplay at my end)
-- [ ] Organise Health Diary and linked references
-- [ ] Central technical information storage management
-- [ ] Hearing Aids connect to PC for Facetime Calls
-- [ ] Cremorne Medical Centre Health records
-- [ ] PASSKEYS (Telstra + possibly others)
-
-### Tax & Financial
-- [ ] Telstra Single holding HIN Number different in letter (March 2024)
-  - Update info with Telstra for email correspondence
-  - Last email received: September 2023
+**Note:** All active tasks and follow-up items are now tracked in [[📝 Bronwyn_Tasks_2025|Tasks 2025 file]].
 
 ---
-
 ## Technical Notes
 
 ### Remote Support
@@ -183,7 +161,6 @@ Unit 7, 247 Raglan Street, Mosman NSW 2088
 - **2021:** Address change (August)
 
 ---
-
 ## Payment Information
 
 **Bank Details:** [Stored in 1Password]  
@@ -192,7 +169,6 @@ Unit 7, 247 Raglan Street, Mosman NSW 2088
 **Invoicing:** After each session
 
 ---
-
 ## Notes
 
 - Longest-standing client (template for all client structures)
