@@ -35,36 +35,41 @@
 ### **Bronwyn Fitzpatrick**
 - **Last Session:** 13/10/2025 (6.25 hours)
 - **Next Session:** 20/10/2025 07:00
-- **File:** [[Bronwyn_Fitzpatrick/1_Bronwyn_Tasks_2025|Bronwyn Tasks 2025]]
-- **Invoices:** [[Bronwyn_Fitzpatrick/2_Invoices|Invoices]]
+- **Tasks:** [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025|📝 Tasks 2025]]
+- **Invoices:** [[Bronwyn_Fitzpatrick/💰 Invoices|💰 Invoices]]
+- **Profile:** [[Bronwyn_Fitzpatrick/👤 Profile|👤 Profile]]
 - **Status:** Active
 
 ### **Tim Boyce**
 - **Last Session:** 09/10/2025 (1.75 hours)
 - **Next Session:** TBA
-- **File:** [[Tim_Boyce/1_Tim_Tasks_2025|Tim Tasks 2025]]
-- **Invoices:** [[Tim_Boyce/2_Invoices|Invoices]]
+- **Tasks:** [[Tim_Boyce/📝 Tim_Tasks_2025|📝 Tasks 2025]]
+- **Invoices:** [[Tim_Boyce/💰 Invoices|💰 Invoices]]
+- **Profile:** [[Tim_Boyce/👤 Profile|👤 Profile]]
 - **Status:** Active
 
 ### **Elizabeth Calnan**
 - **Last Session:** TBA
 - **Next Session:** TBA
-- **File:** [[Elizabeth_Calnan/1_Elizabeth_Tasks_2025|Elizabeth Tasks 2025]]
-- **Invoices:** [[Elizabeth_Calnan/2_Invoices|Invoices]]
+- **Tasks:** [[Elizabeth_Calnan/📝 Elizabeth_Tasks_2025|📝 Tasks 2025]]
+- **Invoices:** [[Elizabeth_Calnan/💰 Invoices|💰 Invoices]]
+- **Profile:** [[Elizabeth_Calnan/👤 Profile|👤 Profile]]
 - **Status:** Active
 
 ### **Jennifer Hole**
 - **Last Session:** TBA
 - **Next Session:** TBA
-- **File:** [[Jennifer_Hole/1_Jennifer_Tasks_2025|Jennifer Tasks 2025]]
-- **Invoices:** [[Jennifer_Hole/2_Invoices|Invoices]]
+- **Tasks:** [[Jennifer_Hole/📝 Jennifer_Tasks_2025|📝 Tasks 2025]]
+- **Invoices:** [[Jennifer_Hole/💰 Invoices|💰 Invoices]]
+- **Profile:** [[Jennifer_Hole/👤 Profile|👤 Profile]]
 - **Status:** Active
 
 ### **Alison Hickey**
 - **Last Session:** TBA
 - **Next Session:** TBA
-- **File:** [[Alison_Hickey/1_Alison_Tasks_2025|Alison Tasks 2025]]
-- **Invoices:** [[Alison_Hickey/2_Invoices|Invoices]]
+- **Tasks:** [[Alison_Hickey/📝 Alison_Tasks_2025|📝 Tasks 2025]]
+- **Invoices:** [[Alison_Hickey/💰 Invoices|💰 Invoices]]
+- **Profile:** [[Alison_Hickey/👤 Profile|👤 Profile]]
 - **Status:** Active
 
 ---
@@ -115,11 +120,11 @@
 
 ## 🔗 **Quick Links**
 
-- [[Bronwyn_Fitzpatrick/1_Bronwyn_Tasks_2025|Bronwyn Tasks 2025]]
-- [[Tim_Boyce/1_Tim_Tasks_2025|Tim Tasks 2025]]
-- [[Elizabeth_Calnan/1_Elizabeth_Tasks_2025|Elizabeth Tasks 2025]]
-- [[Jennifer_Hole/1_Jennifer_Tasks_2025|Jennifer Tasks 2025]]
-- [[Alison_Hickey/1_Alison_Tasks_2025|Alison Tasks 2025]]
+- [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025|📝 Bronwyn Tasks 2025]]
+- [[Tim_Boyce/📝 Tim_Tasks_2025|📝 Tim Tasks 2025]]
+- [[Elizabeth_Calnan/📝 Elizabeth_Tasks_2025|📝 Elizabeth Tasks 2025]]
+- [[Jennifer_Hole/📝 Jennifer_Tasks_2025|📝 Jennifer Tasks 2025]]
+- [[Alison_Hickey/📝 Alison_Tasks_2025|📝 Alison Tasks 2025]]
 
 ---
 

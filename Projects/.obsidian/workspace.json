@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "df962b2405544a1d",
+        "id": "7758da804c90bac7",
         "type": "tabs",
         "children": [
           {
-            "id": "863233c43591c269",
+            "id": "356c9345fd2785eb",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Clients/_Clients_Hub.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "_Clients_Hub"
+              "title": "New tab"
             }
           }
         ]
@@ -40,7 +36,7 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabeticalReverse",
+                "sortOrder": "byModifiedTime",
                 "autoReveal": false
               },
               "icon": "lucide-folder-closed",
@@ -78,7 +74,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 305.5
+    "width": 424.5
   },
   "right": {
     "id": "3ee1dc62fb144e1e",
@@ -94,7 +90,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Clients/_Clients_Hub.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +99,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for _Clients_Hub"
+              "title": "Backlinks"
             }
           },
           {
@@ -113,12 +108,11 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Clients/_Clients_Hub.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from _Clients_Hub"
+              "title": "Outgoing links"
             }
           },
           {
@@ -142,13 +136,12 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Clients/_Clients_Hub.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of _Clients_Hub"
+              "title": "Outline"
             }
           },
           {
@@ -205,53 +198,53 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "082610f806d4c0d5",
+  "active": "356c9345fd2785eb",
   "lastOpenFiles": [
-    "Consulting/Clients/Bronwyn_Fitzpatrick/2_Invoices/2025",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/2_Invoices/2024",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/2_Invoices/2023",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/2_Invoices",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/👤 Profile.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/💰 Invoices/2025",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/💰 Invoices/2024",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/💰 Invoices/2023",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/💰 Invoices",
+    "Consulting/Clients/Tim_Boyce/📧 Communications/sms/Tim_Boyce_tim.boyce@icloud.com.html",
+    "Consulting/Clients/Tim_Boyce/📧 Communications/sms_recent_2024-2025.md",
+    "Consulting/Clients/Tim_Boyce/📧 Communications/sms",
+    "Consulting/Clients/Tim_Boyce/📧 Communications",
+    "Consulting/Clients/Tim_Boyce/💰 Invoices/invoice_10102025_old.md",
+    "Consulting/Clients/Tim_Boyce/💰 Invoices/invoice_10102025.md",
+    "Consulting/Clients/Tim_Boyce/💰 Invoices/README.md",
+    "Consulting/Clients/Tim_Boyce/💰 Invoices/invoice_10102025.html",
+    "Consulting/Clients/Tim_Boyce/💰 Invoices",
+    "Consulting/Clients/Tim_Boyce/📝 Tim_Tasks_2025.md",
+    "Consulting/Clients/Jennifer_Hole/📧 Communications/sms/Jennifer_Hole_neigenut@me.com.html",
+    "Consulting/Clients/Jennifer_Hole/📧 Communications/sms_recent_2024-2025.md",
+    "Consulting/Clients/Jennifer_Hole/📝 Jennifer_Tasks_2025.md",
+    "Consulting/Clients/Elizabeth_Calnan/📧 Communications/sms_recent_2024-2025.md",
+    "Consulting/Clients/Elizabeth_Calnan/📝 Elizabeth_Tasks_2025.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Screenshots/Tasks List page 3-4.png",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Screenshots/Tasks List page 1-2.png",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Screenshots/Bronwyn SMS 2.png",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Screenshots/Bronwyn SMS 1.png",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Screenshots/Blood Pressure Readings Page 2.png",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Screenshots/Blood Pressure Readings Page 1.png",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/📧 Communications/sms_recent_2024-2025.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/📧 Communications/sms_log.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025.md",
+    "Consulting/Clients/Alison_Hickey/📧 Communications/sms_recent_2024-2025.md",
+    "Consulting/Clients/Alison_Hickey/📝 Alison_Tasks_2025.md",
+    "Consulting/REMINDERS_AND_DATES_GUIDE.md",
+    "Consulting/_Dashboard.md",
+    "Consulting/📊 Dashboard.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/Client Profile.md",
+    "Consulting/Clients/Alison_Hickey/client_history_complete.md",
+    "_Dashboard.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/1_Bronwyn_Tasks_2025.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/TASKS_AND_HEALTH_ANALYSIS.md",
+    "Clients/_Clients_Hub.md",
     "Consulting/Clients/Tim_Boyce/2_Invoices/invoice_10102025_old.md",
     "Consulting/Clients/Tim_Boyce/2_Invoices/invoice_10102025.md",
-    "Consulting/Clients/Tim_Boyce/2_Invoices/invoice_10102025.html",
-    "Consulting/Clients/Tim_Boyce/2_Invoices/README.md",
-    "Consulting/Clients/Tim_Boyce/2_Invoices",
-    "Consulting/Clients/Tim_Boyce/1_Tim_Tasks_2025.md",
-    "Consulting/Clients/Jennifer_Hole/1_Jennifer_Tasks_2025.md",
-    "Consulting/Clients/Elizabeth_Calnan/1_Elizabeth_Tasks_2025.md",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/1_Bronwyn_Tasks_2025.md",
-    "Consulting/Clients/Alison_Hickey/1_Alison_Tasks_2025.md",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Tasks_2025.md",
-    "Consulting/_Dashboard.md",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/work_log_2025.md",
-    "Consulting/Clients/Tim_Boyce/Tim_Tasks_2025.md",
-    "Consulting/Clients/Jennifer_Hole/Jennifer_Tasks_2025.md",
-    "Consulting/Clients/Elizabeth_Calnan/Elizabeth_Tasks_2025.md",
-    "Consulting/Clients/Alison_Hickey/Alison_Tasks_2025.md",
-    "Consulting/REMINDERS_AND_DATES_GUIDE.md",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/communications/sms_recent_2024-2025.md",
-    "Consulting/Invoices/BASES_SETUP_GUIDE.md",
-    "Consulting/Invoices/invoice_tracker.md",
-    "Consulting/Clients/Tim_Boyce/work_log_2025.md",
-    "Consulting/Clients/Elizabeth_Calnan/work_log_2025.md",
-    "Consulting/Invoices/README.md",
-    "Consulting/Clients/Elizabeth_Calnan/work_log_2025.md.new",
-    "Consulting/Clients/Tim_Boyce/work_log_2025.md.new",
-    "Consulting/Clients/Alison_Hickey/work_log_2025.md.new",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/work_log_2025.md.new",
-    "Consulting/Clients/Jennifer_Hole/work_log_2025.md.new",
-    "Consulting/Clients/Tim_Boyce/invoices/README.md",
-    "Consulting/Clients/Tim_Boyce/invoices/invoice_10102025_old.md",
-    "Consulting/Clients/Tim_Boyce/invoices/invoice_10102025.md",
     "Consulting/Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Tasks List page 3-4.png",
     "Consulting/Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Tasks List page 1-2.png",
     "Consulting/Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Bronwyn SMS 2.png",
-    "Consulting/Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Bronwyn SMS 1.png",
-    "Consulting/Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Blood Pressure Readings Page 2.png",
-    "Consulting/Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Blood Pressure Readings Page 1.png",
-    "Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Blood Pressure Readings Page 2.png",
-    "Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Blood Pressure Readings Page 1.png",
-    "Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Bronwyn SMS 1.png",
-    "Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Bronwyn SMS 2.png"
+    "Consulting/Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Bronwyn SMS 1.png"
   ]
 }
