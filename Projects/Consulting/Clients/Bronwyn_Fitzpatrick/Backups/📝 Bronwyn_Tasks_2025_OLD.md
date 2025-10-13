@@ -73,10 +73,7 @@
 - [x] 22 September 2025 7:09AM > 1:00PM = 5.75 + Remote (Upgrade + All software + Updates = 4.50 = xxx.
 - [x] 15 September 2025 8:00AM - 12:30 PM = 4.5 hours + Remote 1 hour = 5.7 5. YOGA IMPORTANT TO RELAX!!!! + transfer blood pressure readings into Spreadsheet for Blood Pressure. Update iPad. Attend to Bronwyn’s items. Attend to points below.
 - [ ] Cremorne medical practice - paperwork + check meds, new credit card update 1Password + billing, Wallet, Apple Pay < Revisit all these in November when the first payment of the apple data uses the new credit card. If it goes through we should be AOK - if not then we need to speculate.
-- [ ] NDIS Info to show Melanie - Practice.
-- [ ] Some NDIS details
-- [ ] Photocopy
-- [ ] blood pressure
+- [ ] NDIS Info to show Melanie - Practice, Some NDIS details, Photocopy, blood pressure
 - [x] 08 September 2025 7:00 AM>12:15 PM = 5.25  + Ensure Bronwyn is OK with using the new Pages file for tracking tasks 
 - [x] 01 September 2025 7:10AM>12:50 PM = 5.50 Ensure Bronwyn is OK with using the new Pages file for tracking tasks + Spreadsheet for Blood Pressure. Attend to points below.
 - [x] 4th September pysio lady and practice sent in email.
