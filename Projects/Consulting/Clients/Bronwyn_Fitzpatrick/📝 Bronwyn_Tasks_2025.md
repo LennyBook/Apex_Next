@@ -59,6 +59,100 @@
 - [ ] Telstra Single holding HIN Number different in letter (March 2024): Update info with Telstra for email correspondence - Last email received: September 2023
 
 ---
+# December
+
+### Week of 29/12/2025
+**Session:** 29/12/2025  
+**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
+
+**Tasks:**
+- [ ] TBA
+- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
+
+---
+
+### Week of 22/12/2025
+**Session:** 22/12/2025  
+**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
+
+**Tasks:**
+- [ ] TBA
+- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
+
+---
+
+### Week of 15/12/2025
+**Session:** 15/12/2025  
+**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
+
+**Tasks:**
+- [ ] TBA
+- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
+
+---
+
+### Week of 08/12/2025
+**Session:** 08/12/2025  
+**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
+
+**Tasks:**
+- [ ] TBA
+- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
+
+---
+
+### Week of 01/12/2025
+**Session:** 01/12/2025  
+**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
+
+**Tasks:**
+- [ ] TBA
+- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
+
+---
+
+# November
+
+### Week of 24/11/2025
+**Session:** 24/11/2025  
+**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
+
+**Tasks:**
+- [ ] TBA
+- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
+
+---
+
+### Week of 17/11/2025
+**Session:** 17/11/2025  
+**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
+
+**Tasks:**
+- [ ] TBA
+- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
+
+---
+
+### Week of 10/11/2025
+**Session:** 10/11/2025  
+**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
+
+**Tasks:**
+- [ ] TBA
+- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
+
+---
+
+### Week of 03/11/2025
+**Session:** 03/11/2025  
+**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
+
+**Tasks:**
+- [ ] TBA
+- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
+
+---
+
 # October
 
 ### Week of 27/10/2025
@@ -126,100 +220,6 @@
 - [x] Bank Login/Payment issue - should be sorted.
 - [x] QR Code for Home Wifi - check 1Password iPad open/collapse sidebar is black. Reset WiFi to Fitzpatrick with combo 2.4 and 5G.
 - [x] Tasks file input issues - Fixed it via Remote + Prepped blood pressure reading for the weekend
-
----
-
-# November
-
-### Week of 24/11/2025
-**Session:** 24/11/2025  
-**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
-
-**Tasks:**
-- [ ] TBA
-- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
-
----
-
-### Week of 17/11/2025
-**Session:** 17/11/2025  
-**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
-
-**Tasks:**
-- [ ] TBA
-- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
-
----
-
-### Week of 10/11/2025
-**Session:** 10/11/2025  
-**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
-
-**Tasks:**
-- [ ] TBA
-- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
-
----
-
-### Week of 03/11/2025
-**Session:** 03/11/2025  
-**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
-
-**Tasks:**
-- [ ] TBA
-- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
-
----
-
-# December
-
-### Week of 29/12/2025
-**Session:** 29/12/2025  
-**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
-
-**Tasks:**
-- [ ] TBA
-- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
-
----
-
-### Week of 22/12/2025
-**Session:** 22/12/2025  
-**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
-
-**Tasks:**
-- [ ] TBA
-- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
-
----
-
-### Week of 15/12/2025
-**Session:** 15/12/2025  
-**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
-
-**Tasks:**
-- [ ] TBA
-- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
-
----
-
-### Week of 08/12/2025
-**Session:** 08/12/2025  
-**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
-
-**Tasks:**
-- [ ] TBA
-- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
-
----
-
-### Week of 01/12/2025
-**Session:** 01/12/2025  
-**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours
-
-**Tasks:**
-- [ ] TBA
-- [ ] See [[#Ongoing Tasks|Ongoing Tasks]]
 
 ---
 
