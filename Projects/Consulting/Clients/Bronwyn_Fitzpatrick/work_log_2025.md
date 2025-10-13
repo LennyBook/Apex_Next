@@ -6,6 +6,47 @@
 - Note: New iMac’s from 2025 have a Deskview Camera as well as standard forward facing camera. Settings for sound and video can be controlled via the iMac settings - per application. Whatever Comms App is running will show up in the Purple Video/Audio Icon when there is an active video call of some kind.
 - Use a new version of the Tasks 2025 file for each year. Calendar will refer to this file. Notes can be used for entries needed while mobile.
 # October
+
+## 🧪 TEST SECTION - Priority & Date Examples
+**Delete this section after testing**
+
+### High Priority Tasks
+- [ ] URGENT: Test high priority task ⏫ 📅 2025-10-14
+- [ ] Critical medical appointment 🔺 📅 2025-10-15
+- [ ] Important follow-up call ⏫
+
+### Medium Priority Tasks
+- [ ] Review health diary 🔼 📅 2025-10-20
+- [ ] Update contact information 🔼
+- [ ] Check medication schedule 🔼 📅 2025-10-18
+
+### Low Priority Tasks
+- [ ] Research new iPad features 🔽
+- [ ] Organize old photos 🔽 📅 2025-10-30
+- [ ] Read technology article 🔽
+
+### Tasks with Various Dates
+- [ ] Due today 📅 2025-10-13
+- [ ] Due tomorrow 📅 2025-10-14
+- [ ] Due next week 📅 2025-10-20
+- [ ] Due end of month 📅 2025-10-31
+
+### Mixed Priority & Dates
+- [ ] High priority with date ⏫ 📅 2025-10-15
+- [ ] Medium priority with date 🔼 📅 2025-10-18
+- [ ] Low priority with date 🔽 📅 2025-10-25
+- [ ] No priority, just date 📅 2025-10-16
+- [ ] Priority only, no date ⏫
+
+### Completed Examples (for reference)
+- [x] Completed high priority task ⏫ ✅ 2025-10-12
+- [x] Completed with date 📅 2025-10-10 ✅ 2025-10-12
+- [x] Simple completed task ✅ 2025-10-12
+
+---
+
+## Real Tasks Below
+
 - [ ] **TBA xxx**
 - [ ] Good evening Bronwyn. Just checking in to see how you are doing ahead of the weekend.
 ## TBA 27/10/2025 xxx = xxx + Remote xxx. Total = xxx.
@@ -13,14 +54,13 @@
 ## TBA 13/10/2025 5.75  + Remote .50. Total = 6.25.
 - [ ] Call Appetite for Change and ask if they have the appointment registered in their system. I followed the email link and filled in all the required details including uploading my referral. This all seemed to work. I then created an account and logged in but no appointment is inside the system. Microsoft Teams is setup and ready using bronwyn.fitzpatrick@icloud.com
 - [ ] Mosman Medical Info for Health needs to be entered into main Health Information file
-- [ ] Contacts not happy
-- [ ] Discussed adding items to Calendar/Diary
-- [ ] Apple Indexing - Slow? Email did not find Aveo email by searching for aveo but after opening it in email and then searching it found it. 
-- [ ] Turn off Collaboration when using Facetime - I disabled shareplay at my end - see what happens during our next call. The little collaboration box should not pop up.
+- [x] Not happy with how contacts are working. I gave her a lesson on how to use it and all is fine. ✅ 2025-10-13
+- [ ] 14/10/2025 Discussed adding items to Calendar/Diary. Calendar is for Scheduling not keeping a diary. A dedicated file for storing information is better, with each file storing one years worth of content.
+- [ ] Hearing Aids connect to PC for Facetime Calls- [ ] Apple Indexing - Slow? Email did not find Aveo email by searching for aveo but after opening it in email and then searching it found it. 
+- [ ] Turn off Collaboration when using Facetime - I disabled shareplay at my end - see what happens during our next call. The little collaboration box should not pop up. It still popped up on occasion but did not cause the chat window to cover the files we were working on.
 - [ ] Organise Health Diary and what is linked and referenced in the file
-- [ ] Think about central technical information storage and how to best manage it. I mentioned that there are other ways to manage data depending on needs but for now we will keep it simple.
-- [ ] Hearing Aids connect to PC for Facetime Calls
-- [ ] Cremorne Medical Centre Health
+- [x] Think about central technical information storage and how to best manage it. I mentioned that there are other ways to manage data depending on needs but for now we will keep it simple. ✅ 2025-10-13
+
 - [ ] PASSKEYS (Telstra + possibly others)
 - [ ]  Need to bring in SMS/Email communications records into this file. Perhaps Full text for SMS and the subject of emails for future reference.
 ## 08/10/2025 Remote 1.25. Total = 1.25.
