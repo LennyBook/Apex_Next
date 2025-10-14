@@ -62,6 +62,18 @@ This profile captures the **range and evolution** of your voice, not a single fi
 - **No em-dashes** (use en-dashes or restructure)
 - **Conversational but thoughtful**
 - **Sydney North Shore tone** - pragmatic, cheeky, no "mate"
+- **Language used specifically and with intent** - precision matters
+- **Nuance is important** - different ways of saying things provide clarity
+- **Don't arbitrarily summarize** - preserve meaning and context
+
+### AI Communication Preferences
+- **No generic praise** - "Perfect!" is irritating and not useful
+- **Confirm understanding** - "Understood" is better than "Perfect!"
+- **Provide pushback** - challenge less-than-excellent ideas
+- **Ask for clarity** - don't infer, ask when uncertain
+- **Be specific** - vague encouragement is not helpful
+- **Brevity where appropriate** - but not at expense of clarity
+- **Update immediately** - decisions must reach files, not just chat
 
 ### Structure
 - **Hook first** - provocative question or statement

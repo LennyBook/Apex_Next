@@ -1,4 +1,4 @@
-# 📊 Consulting Dashboard
+# Consulting Dashboard
 
 **Last Updated:** 13/10/2025  
 **Purpose:** Central Command Center for all Client Work. Provides Quick Access to Active Clients, Upcoming Sessions, and Monthly Summaries. Each Project in Apex_Next uses a Similar Dashboard Structure for Consistent Navigation and Workflow Management.

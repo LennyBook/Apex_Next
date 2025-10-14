@@ -79,7 +79,7 @@
 - [ ] Elizabeth - 29/10/2025 10:00 (@2025-10-29 10:00)
 
 ## 🔔 Follow-ups Needed
-- [ ] Bronwyn - Appetite for Change (@2025-10-14)
+- [ ] Bronwyn - Appetite for Change (@2025-10-15)
 - [ ] Tim - OS upgrade (@2025-10-15)
 
 ## 📋 Active Clients

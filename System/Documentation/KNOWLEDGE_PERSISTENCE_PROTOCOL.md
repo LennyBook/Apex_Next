@@ -68,8 +68,8 @@
 | How AI should work | `System/Context/AI_Instructions.md` | "AI should commit frequently" |
 | Session protocol change | `System/Context/Session_Protocol.md` | "New 3-level loading system" |
 | Architecture decision | `DECISIONS.md` | "Why we chose Markdown over JSON" |
-| File structure rule | `System/Documentation/FILE_ORGANIZATION_RULES.md` | "User files must include username" |
-| Naming convention | `System/Documentation/NAMING_CONVENTIONS.md` | "Use snake_case for scripts" |
+| File structure rule | `System/Documentation/File_Organization_Rules.md` | "User files must include username" |
+| Naming convention | `System/Documentation/Naming_Conventions.md` | "Use snake_case for scripts" |
 
 ### **Project-Related Knowledge**
 

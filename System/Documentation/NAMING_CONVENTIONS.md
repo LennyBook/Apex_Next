@@ -1,8 +1,33 @@
-# Apex Next - Naming Conventions
+# Naming Conventions
 
 **Created:** 04-Oct-2025 13:36 CEST  
+**Updated:** 14-Oct-2025 10:36 CEST  
 **Purpose:** Establish consistent naming standards for folders, files, and aliases  
-**Status:** Proposal - Needs approval before implementation
+**Status:** Active - Standard for all files
+
+---
+
+## 🎯 Primary Standard
+
+**All files and folders:** `Word_Word_Word.extension`
+
+**Why:**
+- Easy to read
+- Consistent across all file types
+- No ambiguity
+- Works well in all systems (Obsidian, file browsers, scripts)
+
+**Examples:**
+- ✅ `Consulting_Dashboard.md`
+- ✅ `Session_Protocol.md`
+- ✅ `Apex_Overview.md`
+- ✅ `Bronwyn_Tasks_2025.md`
+- ✅ `Deep_Sea_NN_Wars/`
+
+**Exceptions:**
+- Scripts: `snake_case.py` (Python convention)
+- Shell scripts: `snake_case.sh` (Unix convention)
+- Root files: `DECISIONS.md`, `PROJECT_STATUS.md` (all caps = important system files)
 
 ---
 
