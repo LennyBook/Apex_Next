@@ -4,7 +4,6 @@
 **Note:** Times shown as Slovakia / Sydney
 - **Until 27 Oct:** 7:00 AM Slovakia / 3:00 PM Sydney
 - **From 27 Oct onwards:** 6:00 AM Slovakia / 4:00 PM Sydney (Sydney DST starts, Slovakia changes week later)
-
 ### December
 - [ ] [[#Week of 29/12/2025|Session 29/12/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-12-29 06:00)
 - [ ] [[#Week of 22/12/2025|Session 22/12/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-12-22 06:00)
@@ -35,7 +34,7 @@
 - Use a new Task file each new year
 - Calendar is for Scheduling not keeping a diary
 - Apple Notes are best for mobile phone use
-## Work in Progress / Follow-up Items
+## Current Work in Progress / Follow-up Items
 
 ### Ongoing Tasks
 - [ ] Test Collaboration via Facetime to see if we can both update the Tasks File so I don't get the editing lag I have been experiencing
@@ -181,7 +180,12 @@
 
 ### Week of 13/10/2025
 **Session:** 13/10/2025  
-**Time:** 7:00 AM - 1:15 PM = 5.75 hours + Remote 1 hours. Total = 6.75 hours
+**Time:** 7:00 AM - 1:15 PM = 5.75 hours + Remote 1 hours. Total = 6.75 hours  
+**Invoice Date Override:** (leave blank to use session date, or specify: DD/MM/YYYY)  
+**Invoice Status:** Not Created  
+**Invoice Sent:** (date when emailed to client)  
+**Invoice Paid:** (date when payment received)  
+**Payment Due:** (auto-calculated: invoice sent date + 30 days)
 
 **Completed:**
 - [x] Not happy with how contacts are working. I gave her a lesson on how to use it and all is fine. ✅ 2025-10-13
@@ -199,7 +203,12 @@
 
 ### Week of 08/10/2025
 **Session:** 08/10/2025 (Remote only)  
-**Time:** Remote 1.25 hours. Total = 1.25 hours
+**Time:** Remote 1.25 hours. Total = 1.25 hours  
+**Invoice Date Override:** 08/10/2025  
+**Invoice Status:** Paid  
+**Invoice Sent:** 14/10/2025  
+**Invoice Paid:** 14/10/2025  
+**Payment Due:** 13/11/2025
 
 **Completed:**
 - [x] SMS's Bronwyn to see how she was going with the Task List. She had not done much. I needed to update her Tasks List and Blood Pressure files and then setup better remote access to them via iCloud.
@@ -208,7 +217,12 @@
 
 ### Week of 06/10/2025
 **Session:** 06/10/2025  
-**Time:** 7:00 AM - 12:00 PM = 5.00 hours + Remote 0.25 hours. Total = 5.25 hours
+**Time:** 7:00 AM - 12:00 PM = 5.00 hours + Remote 0.25 hours. Total = 5.25 hours  
+**Invoice Date Override:** 08/10/2025  
+**Invoice Status:** Paid  
+**Invoice Sent:** 14/10/2025  
+**Invoice Paid:** 14/10/2025  
+**Payment Due:** 13/11/2025
 
 **Completed:**
 - [x] Session focussed on re-organising and learning about Primary Tasks File and how to organise and manage data.
@@ -219,7 +233,12 @@
 
 ### Week of 03/10/2025
 **Session:** 03/10/2025  
-**Time:** 7:05 AM - 8:45 PM = 5.50 hours + Remote 1.25 hours. Total = 6.75 hours
+**Time:** 7:05 AM - 8:45 PM = 5.50 hours + Remote 1.25 hours. Total = 6.75 hours  
+**Invoice Date Override:**  
+**Invoice Status:** Sent  
+**Invoice Sent:** (date when emailed - to be filled in)  
+**Invoice Paid:**  
+**Payment Due:** (auto-calculated when sent date added)
 
 **Completed:**
 - [x] Bank Login/Payment issue - should be sorted.

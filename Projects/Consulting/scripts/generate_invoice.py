@@ -8,22 +8,27 @@ Single source of truth: HTML file that can be printed to PDF
 import re
 import sys
 from datetime import datetime
-from pathlib import Path
 
 class InvoiceGenerator:
     def __init__(self):
         self.rate = 110  # $110 AUD/hr
         
-    def generate_invoice_html(self, client_info, line_items, invoice_number, invoice_date=None):
-        """Generate invoice in HTML format with improved styling"""
+    def create_invoice(self, client_info, line_items, invoice_date=None, output_file=None):
+        """Generate HTML invoice"""
         
-        # Calculate totals
-        total_hours = sum(item['hours'] for item in line_items)
-        total_amount = sum(item['hours'] * self.rate for item in line_items)
-        
-        # Get invoice date
+        # Default invoice date to last work date if not specified
         if not invoice_date:
-            invoice_date = datetime.now().strftime('%d/%m/%Y')
+            if line_items:
+                # Get last date from line items
+                last_date = line_items[-1]['date']
+                invoice_date = last_date
+            else:
+                # Fallback to today
+                invoice_date = datetime.now().strftime('%d/%m/%Y')
+        
+        # Generate invoice number
+        invoice_prefix = client_info.get('invoice_prefix', None)
+        invoice_number = self.generate_invoice_number(client_info['name'], invoice_date, invoice_prefix)
         
         # Build address string with line breaks
         address_lines = '<br>'.join(client_info['address'])
@@ -37,51 +42,59 @@ class InvoiceGenerator:
     <title>Invoice {invoice_number}</title>
     <style>
         @page {{
-            margin: 2cm;
+            size: A4;
+            margin: 0;
         }}
         
         body {{
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
             line-height: 1.4;
             color: #000;
-            max-width: 800px;
+            width: 21cm;
+            height: 29.7cm;
             margin: 0 auto;
-            padding: 20px;
+            padding: 15mm 10mm 10mm 10mm;
+            box-sizing: border-box;
+            position: relative;
         }}
         
         h1 {{
-            font-size: 28px;
-            font-weight: 600;
-            margin: 0 0 20px 0;
+            font-size: 42px;
+            font-weight: 700;
+            margin: 0 0 15px 0;
             padding: 0;
+            color: #666;
         }}
         
         .header-boxes {{
             display: table;
             width: 100%;
-            margin: 0 0 30px 0;
+            margin: 0 0 15px 0;
             border-collapse: collapse;
         }}
         
         .header-box {{
             display: table-cell;
-            width: 50%;
-            background-color: #E8F4A3;
-            padding: 15px;
+            background-color: #F4F9D4;
+            padding: 12px;
             vertical-align: top;
+            border: 1px solid #999;
+            min-height: 180px;
         }}
         
         .header-box:first-child {{
-            padding-right: 20px;
+            width: 45%;
+            padding-right: 15px;
         }}
         
         .header-box:last-child {{
-            padding-left: 20px;
+            width: 55%;
+            padding-left: 15px;
         }}
         
         .header-box p {{
-            margin: 0 0 8px 0;
-            line-height: 1.5;
+            margin: 0 0 6px 0;
+            line-height: 1.3;
         }}
         
         .header-box p:last-child {{
@@ -90,6 +103,20 @@ class InvoiceGenerator:
         
         .label {{
             font-weight: 600;
+        }}
+        
+        .invoice-number {{
+            font-size: 18px !important;
+            font-weight: 700;
+        }}
+        
+        .invoice-number * {{
+            font-size: 18px !important;
+        }}
+        
+        .client-name {{
+            font-size: 18px !important;
+            font-weight: 700;
         }}
         
         .email-link {{
@@ -105,18 +132,26 @@ class InvoiceGenerator:
             margin-top: 12px;
         }}
         
+        .content-wrapper {{
+            max-height: calc(29.7cm - 30mm - 210px);
+            overflow: hidden;
+            margin-bottom: 20px;
+        }}
+        
         table.invoice-table {{
             width: 100%;
             border-collapse: collapse;
-            margin: 30px 0;
+            margin: 10px 0 30px 0;
+            border: 1px solid #999;
+            box-sizing: border-box;
         }}
         
         table.invoice-table th {{
-            background-color: #E8E8E8;
-            padding: 10px;
+            background-color: #D6EAF8;
+            padding: 8px;
             text-align: left;
             font-weight: 600;
-            border-bottom: 2px solid #CCC;
+            border: 1px solid #999;
         }}
         
         table.invoice-table th:nth-child(1) {{
@@ -138,8 +173,10 @@ class InvoiceGenerator:
         }}
         
         table.invoice-table td {{
-            padding: 10px;
-            border-bottom: 1px solid #E8E8E8;
+            padding: 6px 8px;
+            border: 1px solid #999;
+            vertical-align: top;
+            height: 32px;
         }}
         
         table.invoice-table td:nth-child(3),
@@ -147,30 +184,68 @@ class InvoiceGenerator:
             text-align: right;
         }}
         
+        table.invoice-table tbody {{
+            background-color: #EBF5FB;
+        }}
+        
+        .footer-block {{
+            position: absolute;
+            bottom: 10mm;
+            left: 10mm;
+            right: 10mm;
+            width: calc(100% - 20mm);
+        }}
+        
         .totals {{
             text-align: right;
-            margin: 30px 0;
+            margin: 0 0 20px 0;
+            padding-top: 25px;
             font-size: 14pt;
         }}
         
         .totals p {{
-            margin: 8px 0;
+            margin: 6px 0;
+        }}
+        
+        .totals p:last-child {{
+            border-top: 1px solid #999;
+            padding-top: 8px;
+            margin-top: 8px;
         }}
         
         .footer {{
             text-align: center;
-            margin-top: 40px;
             font-style: italic;
             color: #666;
         }}
         
         @media print {{
+            @page {{
+                margin: 0;
+            }}
+            
             body {{
-                padding: 0;
+                padding: 15mm 10mm 10mm 10mm;
+                width: 21cm;
             }}
             
             .email-link {{
                 color: #0066CC;
+            }}
+            
+            h1, .header-boxes, table.invoice-table, .footer-block {{
+                page-break-inside: avoid;
+            }}
+            
+            .footer-block {{
+                page-break-before: avoid;
+            }}
+            
+            /* Chrome-specific fix for border rendering */
+            table.invoice-table td {{
+                border-width: 1px;
+                border-style: solid;
+                border-color: #999;
             }}
         }}
     </style>
@@ -180,23 +255,19 @@ class InvoiceGenerator:
     
     <div class="header-boxes">
         <div class="header-box">
-            <p><span class="label">Date:</span> {invoice_date}</p>
-            <p><span class="label">Terms:</span> Net 30</p>
+            <p style="font-size: 22px; font-weight: 700; margin: 0 0 6px 0;">INV: {invoice_number}</p>
+            <p style="white-space: nowrap;"><span class="label">Date:</span> {invoice_date} &nbsp;&nbsp;&nbsp; <span class="label">Terms:</span> Net 30</p>
             
-            <p style="margin-top: 16px;"><span class="label">Len Gillespie</span></p>
-            <p>Online Banking:<br>
-            Account Number 205460753<br>
-            BSB Code 774-001</p>
+            <p style="margin-top: 12px;"><span class="label">Online Banking:</span> Len Gillespie</p>
+            <p><span class="label">Account:</span> 205460753<br>
+            <span class="label">BSB:</span> 774-001</p>
             
             <p class="spacer-small"><span class="label">Email:</span> <a href="mailto:len.gillespie@me.com" class="email-link">len.gillespie@me.com</a></p>
         </div>
         
         <div class="header-box">
-            <p><span class="label">Invoice:</span> {invoice_number}</p>
-            
-            <p style="margin-top: 16px;"><span class="label">{client_info['name']}</span></p>
-            <p><span class="label">Address:</span><br>
-            {address_lines}</p>
+            <p style="font-size: 22px; font-weight: 700; margin: 0 0 6px 0;">{client_info['name']}</p>
+            <p>{address_lines}</p>
 """
         
         if client_info['phone']:
@@ -209,17 +280,21 @@ class InvoiceGenerator:
         html += """        </div>
     </div>
     
-    <table class="invoice-table">
-        <thead>
-            <tr>
-                <th>Hours</th>
-                <th>Details</th>
-                <th>Rate</th>
-                <th>Amount</th>
-            </tr>
-        </thead>
-        <tbody>
+    <div class="content-wrapper">
+        <table class="invoice-table">
+            <thead>
+                <tr>
+                    <th>Hours</th>
+                    <th>Details</th>
+                    <th>Rate</th>
+                    <th>Amount</th>
+                </tr>
+            </thead>
+            <tbody>
 """
+        
+        # Calculate total amount
+        total_amount = sum(item['hours'] for item in line_items) * self.rate
         
         for item in line_items:
             amount = item['hours'] * self.rate
@@ -228,20 +303,43 @@ class InvoiceGenerator:
                 <td>{item['hours']:.2f}</td>
                 <td>{item['date']} {desc}</td>
                 <td>${self.rate}</td>
-                <td>${amount:.2f}</td>
+                <td>${amount:,.2f}</td>
+            </tr>
+"""
+        
+        # Calculate empty rows dynamically
+        # With absolute footer and max-height wrapper, we can be generous for short invoices
+        # But NO empty rows for long invoices (4+ items) to avoid overflow
+        if len(line_items) <= 2:
+            num_empty_rows = 7
+        elif len(line_items) == 3:
+            num_empty_rows = 5
+        else:
+            # 4+ items: no empty rows, content is already substantial
+            num_empty_rows = 0
+        
+        for _ in range(num_empty_rows):
+            html += """            <tr>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
             </tr>
 """
         
         html += f"""        </tbody>
-    </table>
-    
-    <div class="totals">
-        <p><strong>Paid:</strong> $0.00</p>
-        <p><strong>Due:</strong> ${total_amount:.2f}</p>
+        </table>
     </div>
     
-    <div class="footer">
-        <p>Thank you for your Business!</p>
+    <div class="footer-block">
+        <div class="totals">
+            <p><strong>Paid:</strong> $0.00</p>
+            <p><strong>Total Due:</strong> ${total_amount:,.2f}</p>
+        </div>
+        
+        <div class="footer">
+            <p>Thank you for your Business!</p>
+        </div>
     </div>
 </body>
 </html>
@@ -306,16 +404,22 @@ class InvoiceGenerator:
         
         return client_info
     
-    def generate_invoice_number(self, client_name, date):
-        """Generate invoice number in format: DDMMYYYYLASTNAME"""
+    def generate_invoice_number(self, client_name, date, invoice_prefix=None):
+        """Generate invoice number in format: ClientInitials + DDMMYYYY (e.g., BF08102025)"""
         # Parse date
         dt = datetime.strptime(date, '%d/%m/%Y')
         date_part = dt.strftime('%d%m%Y')
         
-        # Get last name
-        last_name = client_name.split()[-1] if client_name else 'Unknown'
+        # Get client initials
+        if invoice_prefix:
+            # Use override from client file
+            initials = invoice_prefix
+        else:
+            # Auto-extract from client name
+            parts = client_name.split()
+            initials = ''.join([p[0].upper() for p in parts if p])
         
-        return f"{date_part}{last_name}"
+        return f"{initials}{date_part}"
 
 def main():
     """Main function - example usage"""
