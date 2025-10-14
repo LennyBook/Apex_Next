@@ -56,19 +56,22 @@ Create a new log when:
 **File:** `_Active/Invoice_System.md`  
 **Status:** 🔨 Testing phase  
 **Next:** Test with Bronwyn's October data  
-**Complexity:** High
+**Complexity:** High  
+**Progress:** 3/5 phases complete
 
 ### Context Management System
-**File:** [To be created]  
-**Status:** 📋 Designed, not yet implemented  
-**Next:** Create implementation log, begin testing  
-**Complexity:** High
+**File:** `_Active/Context_Management_System.md`  
+**Status:** 🔨 Testing preparation  
+**Next:** Test virgin session with System context only  
+**Complexity:** High  
+**Progress:** 2/4 phases complete
 
 ### Obsidian Bases Setup
 **File:** [To be created]  
 **Status:** 📋 Planned  
 **Next:** Design Bases structure for client/invoice tracking  
-**Complexity:** Medium
+**Complexity:** Medium  
+**Progress:** 0/? phases
 
 ---
 
@@ -132,11 +135,11 @@ Create a new log when:
 
 ## 📊 Metrics
 
-**Active Initiatives:** 1 (Invoice System)  
+**Active Initiatives:** 2 (Invoice System, Context Management System)  
 **Completed Initiatives:** 0  
 **Tests Run:** 1  
 **Tests Passing:** 1  
-**Tests Pending:** 6+
+**Tests Pending:** 8+
 
 ---
 
