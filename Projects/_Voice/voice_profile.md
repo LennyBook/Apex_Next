@@ -75,6 +75,12 @@ This profile captures the **range and evolution** of your voice, not a single fi
 - **Brevity where appropriate** - but not at expense of clarity
 - **Update immediately** - decisions must reach files, not just chat
 
+### Emoji Usage
+- **Use emojis liberally** - they add context and make content less boring
+- **All people should have emojis** - helps identify and humanize
+- **All files should use emojis** - except code-only files
+- **Emojis point out important content** - visual markers for quick scanning
+
 ### Structure
 - **Hook first** - provocative question or statement
 - **Personal connection** - anecdotes ground abstract ideas
