@@ -34,6 +34,12 @@ type command
 action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/email_followup_annual.sh
 color green
 ```
+```button
+name ✅ Move Completed Tasks
+type command
+action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/move_completed_tasks_bronwyn.sh
+color purple
+```
 
 ---
 
