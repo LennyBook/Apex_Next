@@ -4,9 +4,14 @@
 
 ## 🎯 Quick Actions
 
-[💰](command:shell-commands:generate_invoice_bronwyn) [📧](command:shell-commands:email_invoice_bronwyn) [📨](command:shell-commands:email_followup_general) [📨](command:shell-commands:email_followup_quarterly) [📨](command:shell-commands:email_followup_annual) [✅](command:shell-commands:move_completed_tasks_bronwyn)
-
-<small>💰 Invoice · 📧 Email · 📨 General · 📨 Quarterly · 📨 Annual · ✅ Move Tasks</small>
+<span style="font-size: 1.5em; line-height: 2em;">
+<a href="command:shell-commands:generate_invoice_bronwyn" title="Generate Invoice - Create invoice from unbilled sessions">💰</a>
+<a href="command:shell-commands:email_invoice_bronwyn" title="Email Invoice - Send invoice to client">📧</a>
+<a href="command:shell-commands:email_followup_general" title="Follow-up Email - General check-in">📨</a>
+<a href="command:shell-commands:email_followup_quarterly" title="Follow-up Email - Quarterly update">📅</a>
+<a href="command:shell-commands:email_followup_annual" title="Follow-up Email - Annual review">📆</a>
+<a href="command:shell-commands:move_completed_tasks_bronwyn" title="Move Completed Tasks - Transfer checked tasks from Ongoing to current session">✅</a>
+</span>
 
 ---
 
