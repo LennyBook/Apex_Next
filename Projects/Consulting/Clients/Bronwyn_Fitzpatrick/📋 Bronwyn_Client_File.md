@@ -4,37 +4,9 @@
 
 ## 🎯 Quick Actions
 
-```button
-name 💰 Generate Invoice
-type command
-action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/generate_invoice_bronwyn.sh
-color default
-```  ```button
-name 📧 Email Invoice
-type command
-action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/email_invoice_bronwyn.sh
-color blue
-```  ```button
-name 📨 Follow-up: General
-type command
-action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/email_followup_general.sh
-color green
-```  ```button
-name 📨 Follow-up: Quarterly
-type command
-action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/email_followup_quarterly.sh
-color green
-```  ```button
-name 📨 Follow-up: Annual
-type command
-action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/email_followup_annual.sh
-color green
-```  ```button
-name ✅ Move Completed Tasks
-type command
-action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/move_completed_tasks_bronwyn.sh
-color purple
-```
+[💰](command:shell-commands:generate_invoice_bronwyn) [📧](command:shell-commands:email_invoice_bronwyn) [📨](command:shell-commands:email_followup_general) [📨](command:shell-commands:email_followup_quarterly) [📨](command:shell-commands:email_followup_annual) [✅](command:shell-commands:move_completed_tasks_bronwyn)
+
+<small>💰 Invoice · 📧 Email · 📨 General · 📨 Quarterly · 📨 Annual · ✅ Move Tasks</small>
 
 ---
 
