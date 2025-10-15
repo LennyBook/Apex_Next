@@ -1,59 +1,53 @@
 # Next Action
 
-**Last Updated:** 15/10/2025 10:30  
-**Current Focus:** Button-based workflow implementation
+**Last Updated:** 15/10/2025 11:40  
+**Current Focus:** Expand button workflow to other areas
 
 ---
 
 ## What We Just Did
-- Refined context management approach (minimal loading, not 9 files)
-- Created COMMIT_CONTEXT.md (nuance layer for commits)
-- Created NEXT_ACTION.md (this file - single handoff)
-- Created ACTION_LOG.md (compact action tracking)
-- Designed button-based workflow for Obsidian
+- Built complete button-based workflow system
+- Created 5 working scripts (all copy to clipboard)
+- Installed and configured Shell Commands + Buttons plugins
+- Added workflow buttons to Bronwyn's task file
+- Tested and debugged (encoding, syntax, paths)
+- Documented in COMMIT_CONTEXT.md
 
 ## What To Do Next
 
-### 1. Create Test Script (5 min)
-**File:** `/Users/len/Apex_Next/Scripts/prompts/test_shell_commands.sh`
-**Purpose:** Verify Shell Commands plugin works
-**Content:** Simple script that outputs "Test successful!" with timestamp
+### 1. Add Buttons to Consulting Dashboard (10 min)
+**File:** `/Projects/Consulting/📊_Consulting_Dashboard.md`
+**Add:** Same workflow buttons (Start Session, Milestone, Add Nuance, End Session)
+**Purpose:** Central location for consulting workflow
 
-### 2. User: Install Shell Commands Plugin (2 min)
+### 2. Add Buttons to Other Client Files (15 min)
+**Files:**
+- Tim's task file
+- Elizabeth's task file
+- Other active clients
+**Copy:** Same button block from Bronwyn's file
+
+### 3. Test Full Session Workflow (20 min)
 **Steps:**
-1. Obsidian → Settings → Community plugins
-2. Browse → Search "Shell commands" (by Jarkko Linnanvirta)
-3. Install and enable
-4. Test with test script
+1. Click Start Session → Paste prompt → AI loads context
+2. Work on actual task (e.g., update client file)
+3. Click Milestone → Paste prompt → AI documents work
+4. Click Add Nuance → Add details → AI updates COMMIT_CONTEXT
+5. Click End Session → Paste prompt → AI wraps up
 
-### 3. Create Button Scripts (15 min)
-**If plugin works, create:**
-- `start_consulting_session.sh` - Loads 4 files + commits
-- `milestone_commit.sh` - AI documents completed work
-- `add_nuance.sh` - User adds context to COMMIT_CONTEXT.md
-- `end_session.sh` - Wrap up and commit
+### 4. Test Bases Integration (Next session priority)
+**Goal:** Auto-display client data in dashboards
+**Steps:**
+- Add YAML properties to client task files
+- Create Bases view in Consulting Dashboard
+- Test if it auto-updates
 
-### 4. Configure Shell Commands (10 min)
-**In Obsidian Settings → Shell Commands:**
-- Add each script as a command
-- Set output behavior (clipboard + terminal)
-- Test each command
-
-### 5. Add Buttons to Consulting Dashboard (10 min)
-**Edit:** `/Projects/Consulting/📊_Consulting_Dashboard.md`
-**Add:** Button blocks for each script with descriptions
-
-### 6. Test Workflow (10 min)
-- Click button
-- Verify prompt appears in terminal
-- Verify clipboard has prompt
-- Paste to Windsurf
-- Confirm it works as expected
-
-### 7. Update Documentation (5 min)
-- Update Context_Management_System.md with today's decisions
-- Commit with detailed message
-- Update this file with next action
+### 5. Consider Additional Buttons
+**Potential additions:**
+- Generate Invoice (for specific client)
+- Email Template (load email templates)
+- Session Notes (create session note file)
+- Load Project Context (trigger-based context loading)
 
 ---
 

@@ -69,4 +69,57 @@
 
 ---
 
+## 2025-10-15 11:40 - Button-Based Workflow System Complete
+
+### What We Built
+- Button-based workflow system for Obsidian
+- 5 working scripts (test, start_session, milestone, add_nuance, end_session)
+- All scripts copy prompts to clipboard for pasting to AI
+- Shell Commands plugin integration with Buttons plugin
+- Workflow buttons in Bronwyn's task file
+
+### Why This Approach
+**Problem:** Terminal commands (100+ in .zshrc) are hard to remember and error-prone
+**Solution:** Visual buttons in Obsidian with clear labels and descriptions
+**Benefit:** Right prompts for right project, visible and easy to use
+
+### Key Decisions
+- Standalone scripts (no .zshrc dependency) for portability
+- All scripts follow same pattern (generate prompt → copy → display)
+- Buttons + Command Palette (both work, user chooses)
+- Minimal session loading (4 files + commits, not 9 files)
+
+### What Worked
+- Command Palette execution (reliable, fast)
+- Clipboard copy with pbcopy
+- Button rendering with Buttons plugin
+- Iterative debugging (test, fix, test again)
+
+### What Didn't Work
+- Button syntax (needed full "Execute:" prefix)
+- Output channel conflicts (Shell Commands vs script's pbcopy)
+- Special characters in heredoc (arrows, apostrophes broke syntax)
+- Scripts in wrong location initially (/Scripts vs /System/Scripts)
+
+### Nuance
+**Technical details:**
+- Scripts location: `/System/Scripts/prompts/`
+- Button syntax: `action Shell commands: Execute: /full/path/to/script.sh`
+- Encoding fix: Changed `→` to `->` (prevented UTF-8 issues)
+- Syntax fix: Changed `Don't` to `Do not` (apostrophe broke heredoc)
+- Shell Commands output: Set to "Ignore" (script handles clipboard)
+
+**Workflow preference:**
+- Buttons work but Command Palette (`Cmd+P`) is faster for power users
+- User prefers Obsidian for workflow, terminal for dev work (vim, python testing)
+- This button system will be template for other clients (Tim, Elizabeth, etc.)
+
+### Next Session Needs
+- Add buttons to Consulting Dashboard (not just Bronwyn's file)
+- Create buttons for other client files (Tim, Elizabeth)
+- Test full session workflow (start → work → milestone → end)
+- Consider: Bases integration for auto-displaying context
+
+---
+
 **Add new entries above this line as we commit significant work.**
