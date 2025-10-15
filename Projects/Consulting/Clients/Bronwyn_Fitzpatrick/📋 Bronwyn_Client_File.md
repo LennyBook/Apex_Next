@@ -4,30 +4,15 @@
 
 📁 **Files:** [[👤 Bronwyn_Profile|👤 Profile]] · [[Bronwyn_Workflow_Guide|📖 Workflow]] · [[client_history_complete|📜 Archive]] · [[💰 Invoices/2025|💰 Invoices]]
 
-🧭 **Sections:** [[#📅 Upcoming Sessions|📅 Upcoming]] · [[#📋 Ongoing Tasks|📋 Tasks]] · [[#📊 Recent Sessions|📊 Recent]] · [[#📜 Older Sessions|📜 Older]] · [[#📝 Notes for Len|📝 Len Notes]] · [[#💬 Notes for Bronwyn|💬 Bronwyn Notes]] · [[#📧 Communications Log|📧 Comms]]
+🧭 **Sections:** [[#📋 Ongoing Tasks|📋 Tasks]] · [[#📅 Future Sessions|📅 Future]] · [[#📊 October 2025|📊 October]] · [[#📜 Older Sessions|📜 Older]] · [[#📝 Notes for Len|📝 Len Notes]] · [[#💬 Notes for Bronwyn|💬 Bronwyn Notes]] · [[#📧 Communications Log|📧 Comms]]
 
 🎯 **Actions:** <a href="command:shell-commands:generate_invoice_bronwyn" title="Generate invoice from unbilled sessions">💰 Invoice</a> · <a href="command:shell-commands:email_invoice_bronwyn" title="Send invoice to client">📧 Email</a> · <a href="command:shell-commands:email_followup_general" title="Send general check-in email">📨 General</a> · <a href="command:shell-commands:email_followup_quarterly" title="Send quarterly update email">📅 Quarterly</a> · <a href="command:shell-commands:email_followup_annual" title="Send annual review email">📆 Annual</a> · <a href="command:shell-commands:move_completed_tasks_bronwyn" title="Move completed tasks to current session">✅ Move Tasks</a>
 
 ---
 
-## 📅 Upcoming Sessions
-
-**Next 5 Sessions:**
-- [ ] [[#Session Monday 20/10/2025|Session: Monday 20/10/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-10-20 06:00)
-- [ ] [[#Session Monday 27/10/2025|Session: Monday 27/10/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-10-27 06:00)
-- [ ] [[#Session Monday 03/11/2025|Session: Monday 03/11/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-11-03 06:00)
-- [ ] [[#Session Monday 10/11/2025|Session: Monday 10/11/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-11-10 06:00)
-- [ ] [[#Session Monday 17/11/2025|Session: Monday 17/11/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-11-17 06:00)
-
-**Note:** Times shown as Slovakia / Sydney. From 27 Oct: 6:00 AM / 4:00 PM (DST)
-
-[↑ Back to top](#)
-
----
-
 ## 📋 Ongoing Tasks
 
-**Note:** When you complete a task, it will automatically move to the session where it was completed.
+**Note:** When you complete a task, check it off. Use the ✅ Move Tasks action to transfer completed tasks to the current session.
 
 - [x] Test the Move Completed Tasks button ✅ 2025-10-15
 - [x] Verify image displays correctly at small size ✅ 2025-10-15
@@ -61,9 +46,40 @@
 
 ---
 
-## 📊 Recent Sessions
+## 📅 Future Sessions
 
-**Last 4 Sessions for Context:**
+**Upcoming (Reverse Chronological):**
+- [ ] [[#Session Monday 17/11/2025|Session: Monday 17/11/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-11-17 06:00)
+- [ ] [[#Session Monday 10/11/2025|Session: Monday 10/11/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-11-10 06:00)
+- [ ] [[#Session Monday 03/11/2025|Session: Monday 03/11/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-11-03 06:00)
+- [ ] [[#Session Monday 27/10/2025|Session: Monday 27/10/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-10-27 06:00)
+- [ ] [[#Session Monday 20/10/2025|Session: Monday 20/10/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-10-20 06:00)
+
+**Note:** Times shown as Slovakia / Sydney. From 27 Oct: 6:00 AM / 4:00 PM (DST)
+
+[↑ Back to top](#)
+
+---
+
+## 📊 October 2025
+
+### Session Monday 27/10/2025
+**Time:** TBA  
+**Invoice:** Not Created
+
+**Completed:**
+- 
+
+---
+
+### Session Monday 20/10/2025
+**Time:** TBA  
+**Invoice:** Not Created
+
+**Completed:**
+- 
+
+---
 
 ### Session: Monday 13/10/2025
 **Time:** 7:00 AM - 1:15 PM = 5.75 hours + Remote 1 hours. Total = 6.75 hours  
@@ -116,25 +132,9 @@
 
 ---
 
-### Session Monday 20/10/2025
-**Time:** TBA  
-**Invoice:** Not Created
+## 📊 November 2025
 
-**Completed:**
-- 
-
----
-
-### Session Monday 27/10/2025
-**Time:** TBA  
-**Invoice:** Not Created
-
-**Completed:**
-- 
-
----
-
-### Session Monday 03/11/2025
+### Session Monday 17/11/2025
 **Time:** TBA  
 **Invoice:** Not Created
 
@@ -152,7 +152,7 @@
 
 ---
 
-### Session Monday 17/11/2025
+### Session Monday 03/11/2025
 **Time:** TBA  
 **Invoice:** Not Created
 
