@@ -20,7 +20,7 @@
 
 **Note:** Times shown as Slovakia / Sydney. From 27 Oct: 6:00 AM / 4:00 PM (DST)
 
-[[#🧭 Quick Links|↑ Back to top]]
+[↑ Back to top](#)
 
 ---
 
@@ -56,7 +56,7 @@
 - [ ] TAX: Check Macquarie bank statement timing (quarterly or 6-monthly from Sept/Oct)
 - [ ] Telstra: Update email correspondence info (HIN number discrepancy from March 2024)
 
-[[#🧭 Quick Links|↑ Back to top]]
+[↑ Back to top](#)
 
 ---
 
@@ -111,7 +111,7 @@
 - [x] QR Code for Home Wifi - check 1Password iPad open/collapse sidebar is black. Reset WiFi to Fitzpatrick with combo 2.4 and 5G.
 - [x] Tasks file input issues - Fixed it via Remote + Prepped blood pressure reading for the weekend
 
-[[#🧭 Quick Links|↑ Back to top]]
+[↑ Back to top](#)
 
 ---
 
@@ -149,7 +149,7 @@
 **Completed:**
 - 
 
-[[#🧭 Quick Links|↑ Back to top]]
+[↑ Back to top](#)
 
 ---
 
@@ -351,7 +351,7 @@
 **Time:** 4 hours via Facetime/Skype  
 **Completed:** Setup Apple Intelligence as part of the Siri setup. Camera via button. Pictures via button. How long phone rings before message bank? Facetime going forward? Timer via Siri. TV Streamer not disconnecting from hearing aids. Test and practice with silent mode via button. iMac Look at Display settings. iPhone - ABC App. Call from home phone with Bluetooth off. Turn off the phone via control centre + buttons. Pair old mouse and keyboard to new computer as backup. How to make phone show emails in other categories in its icon count? Electricity before the 1st.
 
-[[#🧭 Quick Links|↑ Back to top]]
+[↑ Back to top](#)
 
 ---
 
@@ -368,7 +368,7 @@
 - [ ] Bring SMS/Email communications into session entries
 - [ ] Apple Indexing - Slow search (Aveo email example)
 
-[[#🧭 Quick Links|↑ Back to top]]
+[↑ Back to top](#)
 
 ---
 
@@ -380,7 +380,7 @@
 - Apple Notes are best for mobile phone use
 - Keep tasks simple and actionable
 
-[[#🧭 Quick Links|↑ Back to top]]
+[↑ Back to top](#)
 
 ---
 
@@ -393,7 +393,7 @@
 
 **Email Templates:** See [[Bronwyn_Workflow_Guide#Email Templates|Workflow Guide - Email Templates]]
 
-[[#🧭 Quick Links|↑ Back to top]]
+[↑ Back to top](#)
 
 ---
 
@@ -408,7 +408,7 @@
 - 📆 [Follow-up: Annual](command:shell-commands:email_followup_annual) - Send annual review email
 - ✅ [Move Completed Tasks](command:shell-commands:move_completed_tasks_bronwyn) - Transfer checked tasks from Ongoing to current session
 
-[[#🧭 Quick Links|↑ Back to top]]
+[↑ Back to top](#)
 
 ---
 
