@@ -1,3 +1,6 @@
 {
-  "baseFontSizeAction": true
+  "baseFontSizeAction": true,
+  "enabledCssSnippets": [
+    "wider-content"
+  ]
 }
