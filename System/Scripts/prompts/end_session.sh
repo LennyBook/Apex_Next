@@ -5,23 +5,37 @@
 
 cd /Users/len/Apex_Next
 
+PROMPT=$(cat << 'EOF'
+/end
+
+Session end protocol:
+
+1. Update ACTION_LOG.md with today's significant actions
+2. Final commit (if uncommitted changes exist)
+3. Update NEXT_ACTION.md with:
+   - What we completed today
+   - What to do next session
+   - Any context needed to resume
+4. Confirm completion
+
+Current status:
+EOF
+)
+
+PROMPT="$PROMPT
+$(git status --short)
+
+Proceeding with end protocol...
+"
+
+# Copy to clipboard
+echo "$PROMPT" | pbcopy
+
+# Display for verification
 echo ""
-echo "=== ✅ END SESSION ==="
+echo "=== ✅ END SESSION PROMPT COPIED TO CLIPBOARD ==="
 echo ""
-echo "/end"
+echo "$PROMPT"
 echo ""
-echo "Session end protocol:"
-echo ""
-echo "1. Update ACTION_LOG.md with today's significant actions"
-echo "2. Final commit (if uncommitted changes exist)"
-echo "3. Update NEXT_ACTION.md with:"
-echo "   - What we completed today"
-echo "   - What to do next session"
-echo "   - Any context needed to resume"
-echo "4. Confirm completion"
-echo ""
-echo "Current status:"
-git status --short
-echo ""
-echo "Proceeding with end protocol..."
+echo "=== Paste into Windsurf chat ==="
 echo ""
