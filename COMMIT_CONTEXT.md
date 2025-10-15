@@ -192,4 +192,145 @@
 
 ---
 
+## 2025-10-15 20:37 - Invoice System & Task Management Complete
+
+### What We Built
+- **Invoice generator with correct client info** (reads from profile files, not task files)
+- **Move completed tasks script** (finds most recent PAST session, handles emoji headers)
+- **Invoice layout improvements** (35/65 column split, HR separator, proper alignment)
+- **Task file reorganization** (Tasks, Notes, Communications sections separated)
+- **File renamed:** `Bronwyn_Client_File.md` → `Bronwyn_Fitzpatrick_Task_Dashboard.md`
+- **Fixed Shell Commands integration** (obsidian:// URI format with command IDs)
+- **CSS snippet renamed:** `wider-content.css` → `client-files.css` (better naming)
+
+### Why This Approach
+**Problem 1:** Invoice generator was pulling wrong client info (empty names, wrong addresses)
+**Solution:** Read from profile files (`👤 Bronwyn_Profile.md`) with hardcoded fallbacks
+
+**Problem 2:** Move Tasks script couldn't find sessions (regex didn't handle emoji)
+**Solution:** Updated regex to handle `### 📆 Session:` format, filter for PAST sessions only
+
+**Problem 3:** Invoice layout didn't match user's existing format
+**Solution:** Iterative refinement based on user's PDF examples (35/65 split, HR placement)
+
+### Key Decisions
+- **Client info source:** Profile files are source of truth (not task files)
+- **Invoice number format:** `BF08102025` (initials + date, not date + initials)
+- **Column split:** 35/65 (gives more space for long client emails like Bronwyn's)
+- **Session filtering:** Only invoice PAST sessions, skip future placeholders (xxx)
+- **Icon changes:** 📑 Tasks, 🏃 Actions, 📝 Notes, 📧 Communications
+- **Back to top links:** Point to header (not Future Sessions section)
+
+### What Worked
+- **Profile-based client info:** Reliable, consistent, easy to maintain
+- **Regex with emoji support:** `###\s+(?:📆\s+)?Session:?` handles both formats
+- **Date filtering:** `datetime.strptime()` + comparison prevents future session invoicing
+- **Iterative layout testing:** Generated test invoices with different address lengths
+- **Git commits preserved work:** Session survived despite multiple iterations
+
+### What Didn't Work
+- **`command:shell-commands:` protocol:** Broken in Obsidian, needed `obsidian://` URI
+- **Buttons plugin for inline layout:** Stacked vertically, couldn't achieve single-line
+- **Sticky header CSS:** Too complex for Obsidian's markdown structure (disabled)
+- **HTML div alignment:** Obsidian doesn't respect flex/inline styles for images
+- **Initial column split (45/55):** Not enough space for long emails
+
+### Nuance for Next Session
+**Invoice system limitations:**
+- Currently hardcoded for Bronwyn (needs generalization for other clients)
+- Only finds ONE session per invoice (should find multiple for combined invoices)
+- Session 08/10 not found (needs debugging - why only 06/10 was detected?)
+- Invoice description is generic (should pull from session completed tasks)
+
+**Shell Commands integration:**
+- Use `obsidian://shell-commands?vault=Projects&execute=COMMAND_ID`
+- Command IDs found in `.obsidian/plugins/obsidian-shellcommands/data.json`
+- NOT aliases (aliases don't work with URI scheme)
+- `command:` protocol is broken (macOS says "no application to open")
+
+**Move Tasks script:**
+- Works perfectly for single task moves
+- Finds most recent PAST session (not future)
+- Handles emoji in session headers (`📆`)
+- Filters out placeholder times (`xxx`)
+- Test session (15/10/2025) successfully moved task to correct date
+
+**Invoice layout decisions:**
+- **35/65 split:** Tested 45/55, 42/58, 35/65 - final choice gives max space for client emails
+- **HR placement:** After "Net 30" to separate invoice info from banking details
+- **Font sizes:** Kept at 22px/14px (user rejected 20px/13px as "way too small")
+- **Date/Terms spacing:** Reduced from 3 spaces to 1 space (tighter layout)
+- **Bronwyn's email is longest:** If `bronwyn.fitzpatrick@icloud.com` fits, all others will
+
+**File organization:**
+- Tasks section: Future, Ongoing, October, November, Older
+- Notes section: Len Notes, Bronwyn Notes (separated for clarity)
+- Communications section: Log (will store email/SMS results)
+- Icons: 📑 (bookmark tabs), 🏃 (running person), 📝 (notes), 📧 (communications)
+
+### Technical Details
+**Invoice generator flow:**
+1. Read profile file for client info (fallback to hardcoded if missing)
+2. Find unbilled sessions (regex: `###\s+(?:📆\s+)?Session:?`)
+3. Filter: Skip if `xxx` in time OR session date > today
+4. Extract hours from `Total = X hours` pattern
+5. Generate invoice number: `{initials}{DDMMYYYY}` (e.g., `BF06102025`)
+6. Create HTML with 35/65 column split
+7. Update task file: Change `Not Created` to `Created`
+
+**Move Tasks script flow:**
+1. Find all sessions with `###\s+📆\s+Session:?` pattern
+2. Parse dates, filter for PAST sessions only (session_date <= today)
+3. Take first match (most recent past session)
+4. Find Ongoing Tasks section (ends at `##` or `---`)
+5. Extract completed tasks: `- [x] ... ✅ YYYY-MM-DD`
+6. Remove from Ongoing Tasks
+7. Insert into session's **Completed:** section
+
+**Shell Commands data.json structure:**
+```json
+{
+  "id": "1kzecj3u4d",
+  "platform_specific_commands": {
+    "default": "/path/to/script.sh"
+  },
+  "alias": ""
+}
+```
+Use ID in URI: `obsidian://shell-commands?vault=Projects&execute=1kzecj3u4d`
+
+**CSS snippet organization:**
+- `client-files.css` handles: wider content, inline buttons, (disabled: sticky headers)
+- Width: 1400px (from default ~700px)
+- Applies to both reading and editing views
+- Buttons forced inline with `display: inline-block !important`
+
+### What Still Needs Work
+**Invoice system:**
+- [ ] Find ALL unbilled sessions (currently only finds 1)
+- [ ] Debug why 08/10 session not found (only 06/10 detected)
+- [ ] Generalize for other clients (not just Bronwyn)
+- [ ] Pull description from session completed tasks (not generic text)
+- [ ] Handle combined invoices (multiple sessions, date = last session)
+- [ ] Update invoice number in task file after generation
+
+**Task management:**
+- [ ] Test with multiple completed tasks across different dates
+- [ ] Verify emoji handling across all session formats
+- [ ] Add error handling for missing sections
+
+**File structure:**
+- [ ] Apply same structure to other client files (Tim, Elizabeth)
+- [ ] Test workflow with real sessions (not just test data)
+- [ ] Document Communications section usage (email/SMS results)
+
+### Next Session Needs
+1. **Debug invoice generation:** Why only 1 session found? (Should find 06/10 AND 08/10)
+2. **Test combined invoice:** Generate invoice for 06/10 + 08/10 together
+3. **Generalize client info:** Make it work for any client (not hardcoded Bronwyn)
+4. **Test full workflow:** Start session → work → move tasks → generate invoice → end session
+5. **Apply to other clients:** Replicate Bronwyn's structure for Tim and Elizabeth
+
+---
+
 **Add new entries above this line as we commit significant work.**

@@ -83,12 +83,12 @@ class InvoiceGenerator:
         }}
         
         .header-box:first-child {{
-            width: 45%;
+            width: 35%;
             padding-right: 15px;
         }}
         
         .header-box:last-child {{
-            width: 55%;
+            width: 65%;
             padding-left: 15px;
         }}
         
@@ -256,7 +256,9 @@ class InvoiceGenerator:
     <div class="header-boxes">
         <div class="header-box">
             <p style="font-size: 22px; font-weight: 700; margin: 0 0 6px 0;">INV: {invoice_number}</p>
-            <p style="white-space: nowrap;"><span class="label">Date:</span> {invoice_date} &nbsp;&nbsp;&nbsp; <span class="label">Terms:</span> Net 30</p>
+            <p style="white-space: nowrap;"><span class="label">Date:</span> {invoice_date} &nbsp; <span class="label">Terms:</span> Net 30</p>
+            
+            <hr style="border: none; border-top: 1px solid #ccc; margin: 12px 0;">
             
             <p style="margin-top: 12px;"><span class="label">Online Banking:</span> Len Gillespie</p>
             <p><span class="label">Account:</span> 205460753<br>

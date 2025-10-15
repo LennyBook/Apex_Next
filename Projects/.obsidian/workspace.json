@@ -91,8 +91,7 @@
               "title": "📊_Invoice_Analytics_Dashboard"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -277,13 +276,15 @@
       "obsidian-shellcommands:Shell commands: Custom variables": false
     }
   },
-  "active": "25747cc0a8df0747",
+  "active": "a59f2aae06528e2f",
   "lastOpenFiles": [
+    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick_Task_Dashboard.md",
+    "Consulting/Invoices/BF06102025.html",
+    "Consulting/Invoices/BFitzpatrick06102025.html",
     "Consulting/Clients/Bronwyn_Fitzpatrick/client_history_complete.md",
     "Consulting/📊_Consulting_Dashboard.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/👤 Bronwyn_Profile.md",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick_Task_Dashboard.md",
     "Consulting/Invoices/20102025.html",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📋 Bronwyn_Client_File.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Workflow_Guide.md",
@@ -304,8 +305,6 @@
     "Consulting/Scripts/test_invoice_date_override.py",
     "Consulting/Scripts/INVOICE_GENERATION_README.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/💰 Invoices/2025/invoice_BF08102025.html",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/💰 Invoices/invoice_BF08102025.html",
-    "Consulting/Scripts/test_invoice_multiline.html",
     "Consulting/Clients/Bronwyn_Fitzpatrick/TASKS_AND_HEALTH_ANALYSIS.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/Backups/📝 Bronwyn_Tasks_2025_Master.md",
     "Consulting/Clients/Alison_Hickey/📝 Alison_Tasks_2025.md",

@@ -15,88 +15,40 @@ from generate_invoice import InvoiceGenerator
 
 
 def extract_client_info_from_task_file(task_file_path):
-    """Extract client contact information from task file header"""
+    """Extract client contact information from profile file"""
     
-    with open(task_file_path, 'r', encoding='utf-8') as f:
-        content = f.read()
+    # Look for profile file in same directory
+    task_dir = Path(task_file_path).parent
+    profile_file = task_dir / "👤 Bronwyn_Profile.md"
     
     client_info = {
-        'name': '',
-        'address': [],
-        'email': '',
-        'phone': '',
-        'mobile': '',
-        'invoice_prefix': ''
+        'name': 'Bronwyn Fitzpatrick',
+        'address': ['The Manners of Mosman (Kanangra)', 'Unit 28, 6 Hale Road', 'Mosman, NSW, 2088'],
+        'email': 'bronwyn.fitzpatrick@icloud.com',
+        'phone': '9960 3863',
+        'mobile': '0409 600 701',
+        'invoice_prefix': 'BF'
     }
     
-    # Extract name from title (handles both "# Name" and "# 👤 Name" formats)
-    name_match = re.search(r'^#\s+(?:👤\s+)?([A-Za-z]+\s+[A-Za-z]+)', content, re.MULTILINE)
-    if name_match:
-        client_info['name'] = name_match.group(1).strip()
-    
-    # Extract from Client Card section (new compact format)
-    client_section = re.search(r'## 👤 Client (?:Card|Information)(.*?)(?=\n##|\Z)', content, re.DOTALL)
-    if client_section:
-        section_text = client_section.group(1)
+    # Try to read from profile if it exists
+    if profile_file.exists():
+        with open(profile_file, 'r', encoding='utf-8') as f:
+            content = f.read()
         
-        # New format: email and phone on one line with emojis
-        # Format: 📧 email@example.com | 📱 0409 600 701
-        compact_match = re.search(r'📧\s+([a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,})\s+\|\s+📱\s+([\d\s]+)', section_text)
-        if compact_match:
-            client_info['email'] = compact_match.group(1).strip()
-            client_info['mobile'] = compact_match.group(2).strip()
-        else:
-            # Old format: separate lines with **bold**
-            # Extract address
-            address_match = re.search(r'\*\*Address:\*\* (.+)', section_text)
-            if address_match:
-                address_parts = [p.strip() for p in address_match.group(1).split(',')]
-                client_info['address'] = address_parts
-            
-            # Extract mobile
-            mobile_match = re.search(r'\*\*Mobile:\*\* (.+)', section_text)
-            if mobile_match:
-                client_info['mobile'] = mobile_match.group(1).strip()
-            
-            # Extract home phone
-            home_match = re.search(r'\*\*Home:\*\* (.+)', section_text)
-            if home_match:
-                client_info['phone'] = home_match.group(1).strip()
-            
-            # Extract email
-            email_match = re.search(r'\*\*Email:\*\* ([a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,})', section_text)
-            if email_match:
-                client_info['email'] = email_match.group(1)
-    
-    # If no address found in client file, try to load from profile
-    if not client_info['address']:
-        profile_path = Path(task_file_path).parent / "👤 Bronwyn_Profile.md"
-        if profile_path.exists():
-            with open(profile_path, 'r', encoding='utf-8') as f:
-                profile_content = f.read()
-            
-            # Extract address from profile
-            address_match = re.search(r'\*\*Address:\*\*\s+(.+?)(?:\n|$)', profile_content)
-            if address_match:
-                address_text = address_match.group(1).strip()
-                # Handle multi-line addresses
-                if '\n' in address_text:
-                    client_info['address'] = [line.strip() for line in address_text.split('\n') if line.strip()]
-                else:
-                    client_info['address'] = [address_text]
-    
-    # Hardcode Bronwyn's address if still not found (fallback)
-    if not client_info['address'] and 'Bronwyn' in client_info['name']:
-        client_info['address'] = [
-            'The Manners of Mosman (Kanangra)',
-            'Unit 28, 6 Hale Road',
-            'Mosman, NSW 2088'
-        ]
-    
-    # Extract invoice prefix from client name
-    name_parts = client_info['name'].split()
-    if len(name_parts) >= 2:
-        client_info['invoice_prefix'] = ''.join([p[0].upper() for p in name_parts[:2]])
+        # Extract email
+        email_match = re.search(r'- Primary: (.+@.+)', content)
+        if email_match:
+            client_info['email'] = email_match.group(1).strip()
+        
+        # Extract mobile
+        mobile_match = re.search(r'- Mobile: (.+)', content)
+        if mobile_match:
+            client_info['mobile'] = mobile_match.group(1).strip()
+        
+        # Extract home phone
+        home_match = re.search(r'- Home: (.+)', content)
+        if home_match:
+            client_info['phone'] = home_match.group(1).strip()
     
     return client_info
 
@@ -139,10 +91,24 @@ def extract_unbilled_sessions(task_file_path):
                     })
     else:
         # Process new format matches
+        today = datetime.now()
+        
         for match in matches:
             session_date = match.group(1)
             time_info = match.group(2)
             status = match.group(3)
+            
+            # Skip placeholder times (xxx)
+            if 'xxx' in time_info:
+                continue
+            
+            # Only include past sessions
+            try:
+                session_datetime = datetime.strptime(session_date, '%d/%m/%Y')
+                if session_datetime > today:
+                    continue
+            except:
+                pass
             
             if status == 'Not Created':
                 # Extract total hours
@@ -153,7 +119,7 @@ def extract_unbilled_sessions(task_file_path):
                     unbilled_sessions.append({
                         'date': session_date,
                         'hours': hours,
-                        'description': 'Technical Support Session'
+                        'description': 'End-user Support. Testing. Training. Systems configuration.'
                     })
     
     return unbilled_sessions
