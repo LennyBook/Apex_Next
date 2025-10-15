@@ -1,3 +1,10 @@
+<style>
+.markdown-preview-view, .markdown-source-view.mod-cm6 .cm-content {
+  max-width: 1400px !important;
+  width: 95% !important;
+}
+</style>
+
 # ![[bronwyn_contact.jpg|75]] Bronwyn Fitzpatrick
 
 ---
