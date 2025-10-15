@@ -64,7 +64,7 @@
 ## 📅 November 2025
 
 ### 📆 Session Monday 17/11/2025
-**Time:** _:__ AM/PM - _:__ AM/PM = _.__ hours + Remote _.__ hours. Total = _.__ hours  
+**Time:** xxx AM/PM - xxx AM/PM = xxx hours + Remote xxx hours. Total = xxx hours  
 **Invoice:** Not Created
 
 **Completed:**
@@ -73,7 +73,7 @@
 ---
 
 ### 📆 Session Monday 10/11/2025
-**Time:** _:__ AM/PM - _:__ AM/PM = _.__ hours + Remote _.__ hours. Total = _.__ hours  
+**Time:** xxx AM/PM - xxx AM/PM = xxx hours + Remote xxx hours. Total = xxx hours  
 **Invoice:** Not Created
 
 **Completed:**
@@ -82,7 +82,7 @@
 ---
 
 ### 📆 Session Monday 03/11/2025
-**Time:** _:__ AM/PM - _:__ AM/PM = _.__ hours + Remote _.__ hours. Total = _.__ hours  
+**Time:** xxx AM/PM - xxx AM/PM = xxx hours + Remote xxx hours. Total = xxx hours  
 **Invoice:** Not Created
 
 **Completed:**
@@ -95,7 +95,7 @@
 ## 📅 October 2025
 
 ### 📆 Session Monday 27/10/2025
-**Time:** _:__ AM/PM - _:__ AM/PM = _.__ hours + Remote _.__ hours. Total = _.__ hours  
+**Time:** xxx AM/PM - xxx AM/PM = xxx hours + Remote xxx hours. Total = xxx hours  
 **Invoice:** Not Created
 
 **Completed:**
@@ -104,7 +104,7 @@
 ---
 
 ### 📆 Session Monday 20/10/2025
-**Time:** _:__ AM/PM - _:__ AM/PM = _.__ hours + Remote _.__ hours. Total = _.__ hours  
+**Time:** xxx AM/PM - xxx AM/PM = xxx hours + Remote xxx hours. Total = xxx hours  
 **Invoice:** Not Created
 
 **Completed:**
