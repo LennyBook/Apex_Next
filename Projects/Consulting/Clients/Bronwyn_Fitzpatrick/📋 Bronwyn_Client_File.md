@@ -68,7 +68,7 @@
 **Invoice:** Not Created
 
 **Completed:**
-- 
+- [ ] xxx
 
 ---
 
@@ -77,7 +77,7 @@
 **Invoice:** Not Created
 
 **Completed:**
-- 
+- [ ] xxx
 
 ---
 
@@ -86,7 +86,7 @@
 **Invoice:** Not Created
 
 **Completed:**
-- 
+- [ ] xxx 
 
 [[#📅 Future Sessions|↑ Back to top]]
 
@@ -99,7 +99,7 @@
 **Invoice:** Not Created
 
 **Completed:**
-- 
+- [ ] xxx
 
 ---
 
@@ -108,7 +108,7 @@
 **Invoice:** Not Created
 
 **Completed:**
--
+- [ ] xxx
 
 ---
 
