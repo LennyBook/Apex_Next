@@ -8,9 +8,7 @@
 
 **Sections:** [[#📅 Upcoming Sessions|📅 Upcoming]] · [[#📋 Ongoing Tasks|📋 Tasks]] · [[#📊 Recent Sessions|📊 Recent]] · [[#📚 Session History|📚 History]] · [[#📝 Notes for Len|📝 Len Notes]] · [[#💬 Notes for Bronwyn|💬 Bronwyn Notes]] · [[#📧 Communications Log|📧 Comms]]
 
-**Actions:** [[#🎯 Quick Actions|🎯 Actions]]
-
-[[#🧭 Quick Links|↑ Back to top]]
+**Actions:** 💰 [Invoice](command:shell-commands:generate_invoice_bronwyn) · 📧 [Email](command:shell-commands:email_invoice_bronwyn) · 📨 [General](command:shell-commands:email_followup_general) · 📅 [Quarterly](command:shell-commands:email_followup_quarterly) · 📆 [Annual](command:shell-commands:email_followup_annual) · ✅ [Move Tasks](command:shell-commands:move_completed_tasks_bronwyn)
 
 ---
 
