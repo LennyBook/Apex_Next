@@ -1,14 +1,12 @@
 # ![[bronwyn_contact.jpg|75]] <span style="vertical-align: middle;">Bronwyn Fitzpatrick</span>
 
-**External Files:** [[👤 Bronwyn_Profile|👤 Bronwyn_Profile]] · [[Bronwyn_Workflow_Guide|📖 Bronwyn_Workflow_Guide]] · [[client_history_complete|📚 client_history_complete]] · [[💰 Invoices/2025|💰 Invoices]]
-
----
-
 ## 🧭 Quick Links
+
+**Files:** [[👤 Bronwyn_Profile|👤 Bronwyn_Profile]] · [[Bronwyn_Workflow_Guide|📖 Bronwyn_Workflow_Guide]] · [[client_history_complete|📚 client_history_complete]] · [[💰 Invoices/2025|💰 Invoices]]
 
 **Sections:** [[#📅 Upcoming Sessions|📅 Upcoming]] · [[#📋 Ongoing Tasks|📋 Tasks]] · [[#📊 Recent Sessions|📊 Recent]] · [[#📚 Session History|📚 History]] · [[#📝 Notes for Len|📝 Len Notes]] · [[#💬 Notes for Bronwyn|💬 Bronwyn Notes]] · [[#📧 Communications Log|📧 Comms]]
 
-**Actions:** 💰 [Invoice](command:shell-commands:generate_invoice_bronwyn) · 📧 [Email](command:shell-commands:email_invoice_bronwyn) · 📨 [General](command:shell-commands:email_followup_general) · 📅 [Quarterly](command:shell-commands:email_followup_quarterly) · 📆 [Annual](command:shell-commands:email_followup_annual) · ✅ [Move Tasks](command:shell-commands:move_completed_tasks_bronwyn)
+**Actions:** <a href="command:shell-commands:generate_invoice_bronwyn" title="Generate invoice from unbilled sessions">💰 Invoice</a> · <a href="command:shell-commands:email_invoice_bronwyn" title="Send invoice to client">📧 Email</a> · <a href="command:shell-commands:email_followup_general" title="Send general check-in email">📨 General</a> · <a href="command:shell-commands:email_followup_quarterly" title="Send quarterly update email">📅 Quarterly</a> · <a href="command:shell-commands:email_followup_annual" title="Send annual review email">📆 Annual</a> · <a href="command:shell-commands:move_completed_tasks_bronwyn" title="Move completed tasks to current session">✅ Move Tasks</a>
 
 ---
 
