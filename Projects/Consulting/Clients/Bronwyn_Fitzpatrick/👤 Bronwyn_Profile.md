@@ -138,47 +138,27 @@ Unit 7, 247 Raglan Street, Mosman NSW 2088
 - Use relaxation response and exhale/holding out for comfort in postures
 
 ---
-## Work in Progress / Follow-up Items
-
-**Note:** All active tasks and follow-up items are now tracked in [[📝 Bronwyn_Tasks_2025|Tasks 2025 file]].
-
----
-## Technical Notes
-
-### Remote Support
-- **Primary Method:** Google Remote Desktop
-- **Backup Method:** Facetime screen sharing (with mouse control toggle)
-- **Note:** Gmail account in sync with browser plugins, history, etc.
-
-### System Updates
-- **Quarterly:** General maintenance and updates
-- **Annual:** Major OS upgrade
-- **Ad-hoc:** Troubleshooting as needed
-
-### Recent Major Changes
-- **December 2024:** New iMac M4, iPhone 16, Canon printer
-- **2024:** Sequoia OS upgrade
-- **2021:** Address change (August)
-
 ---
 ## Payment Information
 
 **Bank Details:** [Stored in 1Password]  
 **Payment Method:** Bank transfer to Wise account  
 **Terms:** Net 30  
-**Invoicing:** After each session
+**Invoicing:** Weekly after each session
 
 ---
 ## Notes
 
-- Longest-standing client (template for all client structures)
-- Weekly sessions (Mondays typical)
-- Combination of computer support and yoga instruction
-- Very organized, follows instructions well
-- Health considerations important for yoga sessions
-- Family stress can affect health metrics
+**Client Since:** 2015 (Longest-standing client)  
+**Session Type:** Combination of computer support and yoga instruction  
+**Characteristics:** Very organized, follows instructions well, health-conscious  
+**Important:** Health considerations affect yoga sessions, family stress impacts health metrics
+
+**For Workflow Details:** See [[Bronwyn_Workflow_Guide|Workflow Guide]]  
+**For Current Tasks:** See [[📝 Bronwyn_Tasks_2025|Tasks 2025]]  
+**For History:** See [[client_history_complete|History Archive]]
 
 ---
 
-**Last Updated:** 07/10/2025  
+**Last Updated:** 15/10/2025  
 **Profile Created:** 07/10/2025

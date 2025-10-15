@@ -29,7 +29,7 @@
               "state": {
                 "file": "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025.md",
                 "mode": "preview",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
               "title": "📝 Bronwyn_Tasks_2025"
@@ -47,6 +47,20 @@
               },
               "icon": "lucide-file",
               "title": "👤 Bronwyn_Profile"
+            }
+          },
+          {
+            "id": "361086fa32988b00",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Consulting/Clients/Bronwyn_Fitzpatrick/client_history_complete.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "client_history_complete"
             }
           },
           {
@@ -251,12 +265,14 @@
   },
   "active": "018417f43fc39903",
   "lastOpenFiles": [
+    "Consulting/Clients/Bronwyn_Fitzpatrick/👤 Bronwyn_Profile.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/client_history_complete.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025.md",
+    "Consulting/Scripts/generate_invoice_auto.py",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Workflow_Guide.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/bronwyn_contact.jpg",
     "Consulting/📊_Consulting_Dashboard.md",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025.md",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/👤 Bronwyn_Profile.md",
     "Consulting/Invoices/BF13102025.html",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/client_history_complete.md",
     "Consulting/📊_Invoice_Analytics_Dashboard.md",
     "Consulting/Clients/OUTSTANDING_INVOICES.md",
     "Consulting/INVOICE_QUICK_REFERENCE.md",
@@ -271,7 +287,6 @@
     "Consulting/Clients/Bronwyn_Fitzpatrick/💰 Invoices/invoice_08102025BFitzpatrick.html",
     "Consulting/Clients/Bronwyn_Fitzpatrick/💰 Invoices/invoice_11102025BFitzpatrick.html",
     "Consulting/Scripts/generate_bronwyn_06_08_oct_v2.py",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/💰 Invoices/invoice_06102025BFitzpatrick.html",
     "Consulting/Clients/Bronwyn_Fitzpatrick/TASKS_AND_HEALTH_ANALYSIS.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/Backups/📝 Bronwyn_Tasks_2025_Master.md",
     "Consulting/Clients/Alison_Hickey/📝 Alison_Tasks_2025.md",
@@ -286,7 +301,6 @@
     "Consulting/Automation_Strategy.md",
     "Consulting/Consulting_Dashboard.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/Backups/📝 Bronwyn_Tasks_2025_OLD.md",
-    "Consulting/📊 Dashboard.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Screenshots/Tasks List page 3-4.png",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Screenshots/Tasks List page 1-2.png",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Screenshots/Bronwyn SMS 2.png",
@@ -295,7 +309,6 @@
     "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Screenshots/Blood Pressure Readings Page 1.png",
     "Consulting/Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Tasks List page 3-4.png",
     "Consulting/Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Tasks List page 1-2.png",
-    "Consulting/Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Bronwyn SMS 2.png",
-    "Consulting/Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Bronwyn SMS 1.png"
+    "Consulting/Clients/Active/Bronwyn_Fitzpatrick/reference/Screenshots/Bronwyn SMS 2.png"
   ]
 }

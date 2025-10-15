@@ -2,33 +2,21 @@
 
 ---
 
-## 👤 Client Information
+## 👤 Client Card
 
-![[bronwyn_contact.jpg|150]]
+![Bronwyn Fitzpatrick](bronwyn_contact.jpg)
 
-**Name:** Bronwyn Fitzpatrick  
-**Status:** Active Client (Weekly Sessions)  
-**Client Since:** 2015
-
-**Contact Details:**
-- **Address:** Unit 28, 6 Hale Road, Mosman, NSW 2088, Australia
-- **Mobile:** 0409 600 701
-- **Home:** 9960 3863
-- **Email:** bronwyn.fitzpatrick@icloud.com
-- **Alt Email:** bronwyntfitz@bigpond.com
-
-**Session Information:**
-- **Pattern:** Weekly (Mondays)
-- **Time:** 7:00 AM Slovakia / 3:00 PM Sydney (until 27 Oct)
-- **Time:** 6:00 AM Slovakia / 4:00 PM Sydney (from 27 Oct - DST)
-- **Rate:** $110 AUD/hour (billed in 15-min increments)
-- **Billing:** Weekly invoice (dated Monday, sent Friday)
+**Bronwyn Fitzpatrick** | Active Client (Weekly Sessions) | Since 2015  
+📧 bronwyn.fitzpatrick@icloud.com | 📱 0409 600 701
 
 **Quick Links:**
-- [[👤 Bronwyn_Profile|Client Profile]] - Equipment, health info, yoga notes
-- [[Bronwyn_Workflow_Guide|Workflow Guide]] - Bronwyn-specific processes
-- [[💰 Invoices|Invoice History]] - Past invoices and payments
-- [[📧 Communications|Communications]] - SMS and email logs
+- [[👤 Bronwyn_Profile|📋 Full Profile]] - Contact, equipment, health, yoga
+- [[Bronwyn_Workflow_Guide|📖 Workflow Guide]] - How to work with Bronwyn
+- [[client_history_complete|📚 History Archive]] - Sessions 2013-2024
+- [[💰 Invoices/2025|💰 2025 Invoices]] - Current year invoices
+
+**Session Pattern:** Weekly Mondays | 7:00 AM Slovakia / 3:00 PM Sydney  
+**Billing:** $110 AUD/hour | Weekly invoice (dated Monday, sent Friday)
 
 ---
 
@@ -300,12 +288,12 @@ color yellow
 
 ### Week of 08/10/2025
 **Session:** 08/10/2025 (Remote only)  
-**Time:** Remote 1.25 hours. Total = 1.25 hours  
+**Time:** Remote 1.50 hours. Total = 1.50 hours  
 **Invoice Date Override:** 08/10/2025  
-**Invoice Status:** Paid  
-**Invoice Sent:** 14/10/2025  
-**Invoice Paid:** 14/10/2025  
-**Payment Due:** 13/11/2025
+**Invoice Status:** Not Created  
+**Invoice Sent:**  
+**Invoice Paid:**  
+**Payment Due:**
 
 **Completed:**
 - [x] SMS's Bronwyn to see how she was going with the Task List. She had not done much. I needed to update her Tasks List and Blood Pressure files and then setup better remote access to them via iCloud.
@@ -315,10 +303,10 @@ color yellow
 **Session:** 06/10/2025  
 **Time:** 7:00 AM - 12:00 PM = 5.00 hours + Remote 0.25 hours. Total = 5.25 hours  
 **Invoice Date Override:** 08/10/2025  
-**Invoice Status:** Paid  
-**Invoice Sent:** 14/10/2025  
-**Invoice Paid:** 14/10/2025  
-**Payment Due:** 13/11/2025
+**Invoice Status:** Not Created  
+**Invoice Sent:**  
+**Invoice Paid:**  
+**Payment Due:**
 
 **Completed:**
 - [x] Session focussed on re-organising and learning about Primary Tasks File and how to organise and manage data.

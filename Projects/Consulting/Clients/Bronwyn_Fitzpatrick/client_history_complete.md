@@ -1,26 +1,18 @@
-# Bronwyn Fitzpatrick
+# Bronwyn Fitzpatrick - History Archive (2013-2024)
 
-----------
-## Bronwyn Fitzpatrick
+**Purpose:** Historical reference - sessions and work older than current year  
+**Status:** Archive (Read-Only)  
+**Last Updated:** 15/10/2025
 
-Unit 28, 6 Hale Road,
-Mosman, NSW, 2088
-Home: 9960 3863
-Mobile: 0409 600 701
-Email: [bronwyn.fitzpatrick@icloud.com](mailto:bronwyn.fitzpatrick@icloud.com)
-Old Address: Unit 7, 247 Raglan Street
-[bronwyntfitz@bigpond.com](mailto:bronwyntfitz@bigpond.com)
+**For Current Work:** See [[📝 Bronwyn_Tasks_2025|Tasks 2025]]  
+**For Contact Details:** See [[👤 Bronwyn_Profile|Client Profile]]  
+**For Workflow:** See [[Bronwyn_Workflow_Guide|Workflow Guide]]
 
-brown57hen imap.telstra.com smtp.telstra.com 11/01/18 **Note**: Bronwy**T**fitz (Not working at 20/01/20 - original brown57hen works to login to webmail)
-**14/10/13** [**bronwyn.fitzpatrick@icloud.com**](mailto:bronwyn.fitzpatrick@icloud.com) **Brown57hen, Birthdate: 23/08/1957, Credit Card: Mastercard 5163 1900 0545 0623, Expiry 12/15, 148**
-**15/10/13 Telstra Technicolor Modem running ADSL 2+ (runs about 15MB). WiFi Bigpond13C92A Password: 03789559CB**
-**iPad passcode: 2361**
-01/11/2021 Setup password for Telstra Gateway - username is admin password is: dxh-GZY2dbd8xde!yry (Note: Stored in 1Password)
-**29/05/17 NBN With Box + Modem. Home phone connected to modem. 23mb speed test.**
-**Originally discussed 1Password in 2014, Installed in June 2019 -  Version 7. Password: i like blue sky** 
+---
 
-[ ] https://www.bigpondmailsupport.com/bigpond-webmail-settings-on-IOS-device.html
-# Previous Work
+## 📚 Historical Sessions (2013-2024)
+
+**Note:** This file contains all work history from 2013 when we first met through end of 2024. Current year (2025) sessions are tracked in the Tasks file.
 [ ] 19/01/2021 Speculating on different options for providing remote support. Google Remote desktop - runs in Chrome and works fine - slower than TeamViewer though - Needs user to generate a code and share it with me and then accept the incoming connection. I have setup port forwarding on Bronwyn’s Router and managed to connect fine using Apple Remote Desktop 3.9 - so long as the IP address is stable I should be able to connect fine.
 [ ] Booking Monday 18/01/2021 -  Computer 2.0. Yoga 1.5.  Started Seated and then hands and knees and then onto back. Bicycle - Core, Breathing, ROM, Surya Namaskar - hands and knees, etc. Note: Include twists and Shoulder Rom variations.
 [ ] Mention I am starting to make some video’s and ask her if there is anything she would like to see me make that would be useful for her
