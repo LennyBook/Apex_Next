@@ -21,7 +21,7 @@ Read these files (FULL CONTENT):
 4. /Users/len/Apex_Next/NEXT_ACTION.md
 
 Then read last 5 git commits for context:
-(In /Users/len/Apex_Next, run: git log -5 --oneline --decorate)
+(Run in /Users/len/Apex_Next: git log -5 --oneline)
 
 Then read COMMIT_CONTEXT.md (last 3 entries only):
 /Users/len/Apex_Next/COMMIT_CONTEXT.md
