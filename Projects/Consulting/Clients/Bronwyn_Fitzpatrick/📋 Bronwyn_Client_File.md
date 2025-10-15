@@ -1,9 +1,4 @@
-# 👤 Bronwyn Fitzpatrick
-
-![Bronwyn](bronwyn_contact.jpg) **Bronwyn Fitzpatrick** | Active Since 2015 | 📧 bronwyn.fitzpatrick@icloud.com | 📱 0409 600 701
-
-**Quick Links:** [[👤 Bronwyn_Profile|Profile]] · [[Bronwyn_Workflow_Guide|Workflow]] · [[client_history_complete|History]] · [[💰 Invoices/2025|Invoices]]  
-**Session:** Mondays 7:00 AM Slovakia / 3:00 PM Sydney | **Billing:** $110 AUD/hour | Weekly invoice
+# ![](bronwyn_contact.jpg) Bronwyn Fitzpatrick
 
 ---
 
@@ -44,7 +39,11 @@ color green
 
 ## 🧭 Navigation
 
-**Jump to:** [[#📅 Upcoming Sessions|Upcoming]] · [[#📋 Ongoing Tasks|Tasks]] · [[#📊 Recent Sessions|Recent]] · [[#📚 Session History|History]] · [[#📝 Notes for Len|Len Notes]] · [[#💬 Notes for Bronwyn|Bronwyn Notes]] · [[#📧 Communications Log|Comms]]
+### External Files
+[[👤 Bronwyn_Profile|Profile]] · [[Bronwyn_Workflow_Guide|Workflow]] · [[client_history_complete|History Archive]] · [[💰 Invoices/2025|Invoices]]
+
+### Internal Sections
+[[#📅 Upcoming Sessions|Upcoming]] · [[#📋 Ongoing Tasks|Tasks]] · [[#📊 Recent Sessions|Recent]] · [[#📚 Session History|History]] · [[#📝 Notes for Len|Len Notes]] · [[#💬 Notes for Bronwyn|Bronwyn Notes]] · [[#📧 Communications Log|Comms]]
 
 ---
 
@@ -58,11 +57,13 @@ color green
 
 **Note:** Times shown as Slovakia / Sydney. From 27 Oct: 6:00 AM / 4:00 PM (DST)
 
+[[#🧭 Navigation|↑ Back to top]]
+
 ---
 
 ## 📋 Ongoing Tasks
 
-**Note:** Worked on incrementally across sessions. See [[👤 Bronwyn_Profile|Profile]] for equipment/health details.
+**Note:** When you complete a task, it will automatically move to the session where it was completed.
 
 - [ ] Test Collaboration via Facetime to see if we can both update the Tasks File
 - [ ] Organise Health Diary and linked references
@@ -76,7 +77,7 @@ color green
 - [ ] Telstra Dividend payment - scan and store Tax 2026
 - [ ] St George internet banking - ensure it all works
 - [ ] Consolidate health information into one file
-- [ ] Move blood pressure readings from Pages to Numbers
+- [ ] Move blood pressure readings from Pages to Numbers as a spreadsheet should make managing this ongoing tasks easier
 - [ ] Subscriptions and payments: New Visa card - add to 1Password and Apple Wallet
 - [ ] ApplePay: Monitor November data payment (card number same, CCV/expiry different)
 - [ ] Banking: Close "save" box if it reappears
@@ -89,11 +90,13 @@ color green
 - [ ] TAX: Check Macquarie bank statement timing (quarterly or 6-monthly from Sept/Oct)
 - [ ] Telstra: Update email correspondence info (HIN number discrepancy from March 2024)
 
+[[#🧭 Navigation|↑ Back to top]]
+
 ---
 
 ## 📊 Recent Sessions
 
-**Last 3 Sessions for Context:**
+**Last 4 Sessions for Context:**
 
 ### Session: Monday 13/10/2025
 **Time:** 7:00 AM - 1:15 PM = 5.75 hours + Remote 1 hours. Total = 6.75 hours  
@@ -133,10 +136,6 @@ color green
 
 ---
 
-## 📚 Session History
-
-**Archive:** All completed sessions moved here after invoicing. For sessions before 2025, see [[client_history_complete|History Archive]].
-
 ### Session: Friday 03/10/2025
 **Time:** 7:05 AM - 8:45 PM = 5.50 hours + Remote 1.25 hours. Total = 6.75 hours  
 **Invoice:** BF13102025 | Created | Sent: TBA | Paid: TBA
@@ -146,7 +145,13 @@ color green
 - [x] QR Code for Home Wifi - check 1Password iPad open/collapse sidebar is black. Reset WiFi to Fitzpatrick with combo 2.4 and 5G.
 - [x] Tasks file input issues - Fixed it via Remote + Prepped blood pressure reading for the weekend
 
+[[#🧭 Navigation|↑ Back to top]]
+
 ---
+
+## 📚 Session History
+
+**Archive:** All completed sessions moved here after invoicing. For sessions before 2025, see [[client_history_complete|History Archive]].
 
 ### September 2025
 
@@ -342,6 +347,8 @@ color green
 **Time:** 4 hours via Facetime/Skype  
 **Completed:** Setup Apple Intelligence as part of the Siri setup. Camera via button. Pictures via button. How long phone rings before message bank? Facetime going forward? Timer via Siri. TV Streamer not disconnecting from hearing aids. Test and practice with silent mode via button. iMac Look at Display settings. iPhone - ABC App. Call from home phone with Bluetooth off. Turn off the phone via control centre + buttons. Pair old mouse and keyboard to new computer as backup. How to make phone show emails in other categories in its icon count? Electricity before the 1st.
 
+[[#🧭 Navigation|↑ Back to top]]
+
 ---
 
 ## 📝 Notes for Len
@@ -357,6 +364,8 @@ color green
 - [ ] Bring SMS/Email communications into session entries
 - [ ] Apple Indexing - Slow search (Aveo email example)
 
+[[#🧭 Navigation|↑ Back to top]]
+
 ---
 
 ## 💬 Notes for Bronwyn
@@ -366,6 +375,8 @@ color green
 - Calendar is for Scheduling, not keeping a diary
 - Apple Notes are best for mobile phone use
 - Keep tasks simple and actionable
+
+[[#🧭 Navigation|↑ Back to top]]
 
 ---
 
@@ -377,6 +388,8 @@ color green
 - 2025-10-06: Session confirmed for Monday
 
 **Email Templates:** See [[Bronwyn_Workflow_Guide#Email Templates|Workflow Guide - Email Templates]]
+
+[[#🧭 Navigation|↑ Back to top]]
 
 ---
 
