@@ -1,7 +1,43 @@
 # 📊 Consulting Dashboard
 
-**Last Updated:** 13/10/2025  
+**Last Updated:** 15/10/2025  
 **Purpose:** Central Command Center for all Client Work. Provides Quick Access to Active Clients, Upcoming Sessions, and Monthly Summaries. Each Project in Apex_Next uses a Similar Dashboard Structure for Consistent Navigation and Workflow Management.
+
+---
+
+## 🎯 Workflow Buttons
+
+```button
+name 🚀 Start Session
+type command
+action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/start_consulting_session.sh
+color blue
+```
+**Load context and begin work**
+
+```button
+name 📍 Milestone
+type command
+action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/milestone_commit.sh
+color green
+```
+**Document completed work**
+
+```button
+name 🔄 Add Nuance
+type command
+action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/add_nuance.sh
+color yellow
+```
+**Add missing context details**
+
+```button
+name ✅ End Session
+type command
+action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/end_session.sh
+color red
+```
+**Wrap up and commit**
 
 ---
 

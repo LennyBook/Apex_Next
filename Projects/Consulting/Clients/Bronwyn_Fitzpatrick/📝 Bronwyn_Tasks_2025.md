@@ -1,50 +1,67 @@
 # Bronwyn Fitzpatrick - Tasks 2025
 
-## 🎯 Workflow Buttons
+---
 
-```button
-name 🧪 Test
-type command
-action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/test_shell_commands.sh
-color default
-```
-**Test if Shell Commands is working**
+## 👤 Client Information
 
-```button
-name 🚀 Start Session
-type command
-action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/start_consulting_session.sh
-color blue
-```
-**Load context and begin work**
+![[bronwyn_contact.jpg|150]]
 
-```button
-name 📍 Milestone
-type command
-action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/milestone_commit.sh
-color green
-```
-**Document completed work**
+**Name:** Bronwyn Fitzpatrick  
+**Status:** Active Client (Weekly Sessions)  
+**Client Since:** 2015
 
-```button
-name 🔄 Add Nuance
-type command
-action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/add_nuance.sh
-color yellow
-```
-**Add missing context details**
+**Contact Details:**
+- **Address:** Unit 28, 6 Hale Road, Mosman, NSW 2088, Australia
+- **Mobile:** 0409 600 701
+- **Home:** 9960 3863
+- **Email:** bronwyn.fitzpatrick@icloud.com
+- **Alt Email:** bronwyntfitz@bigpond.com
 
-```button
-name ✅ End Session
-type command
-action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/end_session.sh
-color red
-```
-**Wrap up and commit**
+**Session Information:**
+- **Pattern:** Weekly (Mondays)
+- **Time:** 7:00 AM Slovakia / 3:00 PM Sydney (until 27 Oct)
+- **Time:** 6:00 AM Slovakia / 4:00 PM Sydney (from 27 Oct - DST)
+- **Rate:** $110 AUD/hour (billed in 15-min increments)
+- **Billing:** Weekly invoice (dated Monday, sent Friday)
+
+**Quick Links:**
+- [[👤 Bronwyn_Profile|Client Profile]] - Equipment, health info, yoga notes
+- [[Bronwyn_Workflow_Guide|Workflow Guide]] - Bronwyn-specific processes
+- [[💰 Invoices|Invoice History]] - Past invoices and payments
+- [[📧 Communications|Communications]] - SMS and email logs
 
 ---
 
-## 📅 Upcoming Sessions (with Reminders)
+## 🎯 Quick Actions
+
+```button
+name 💰 Generate Invoice
+type command
+action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/generate_invoice_bronwyn.sh
+color default
+```
+```button
+name 📧 Email Invoice
+type command
+action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/send_invoice_email_bronwyn.sh
+color blue
+```
+```button
+name 📅 Schedule Session
+type command
+action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/schedule_session_bronwyn.sh
+color green
+```
+```button
+name 📞 Send Follow-up
+type command
+action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/send_followup_bronwyn.sh
+color yellow
+```
+
+---
+
+## 📅 Upcoming Sessions
 
 **Note:** Times shown as Slovakia / Sydney
 - **Until 27 Oct:** 7:00 AM Slovakia / 3:00 PM Sydney
@@ -67,48 +84,82 @@ color red
 - [ ] [[#Week of 20/10/2025|Session 20/10/2025 - 7:00 AM / 3:00 PM Sydney]] (@2025-10-20 07:00)
 
 ---
-### Notes & Tasks for Len
-- Use a new Tasks file for each new year
-- New iMac Deskview Camera settings (per application, purple video/audio icon)
-- [x] Turn off Collaboration when using Facetime (disabled shareplay at my end) ✅ 2025-10-13
-- [ ] Find way to control iPad remotely where we can both view it at the same time
-- [ ] iPhone Mirroring: Access control centre (try AirPlay from control centre?)
-- [ ] Bring in SMS/Email communications records into this file so that these communications are stored in the session that they relate to
-- [ ] Apple Indexing - Slow? Email did not find Aveo email by searching for aveo but after opening it in email and then searching it found it
-### Notes for Bronwyn
-- Use a new Task file each new year
-- Calendar is for Scheduling not keeping a diary
-- Apple Notes are best for mobile phone use
-## Current Work in Progress / Follow-up Items
 
-### Ongoing Tasks
-- [ ] Test Collaboration via Facetime to see if we can both update the Tasks File so I don't get the editing lag I have been experiencing
+## 📋 Ongoing Tasks
+
+**Note:** These tasks are worked on incrementally across sessions. New items added as Bronwyn identifies needs.
+- [ ] Test Collaboration via Facetime to see if we can both update the Tasks File
 - [ ] Organise Health Diary and linked references
 - [ ] Central technical information storage management
 - [ ] Hearing Aids connect to PC for Facetime Calls
-- [ ] Cremorne Medical Centre Health records needs to be entered into Health File. Also include details from recent referral to Appetite for Change
-- [ ] PASSKEYS (Telstra + possibly others
-- [ ] Phone Appetite for Change and ask if they have the appointment registered in their system. The them that I followed the email link they sent me and filled in all the required details including uploading my referral paperwork. This all seemed to work. I then created an account and logged in but no appointment for me can be seen inside the system. I have setup Microsoft Teams using [bronwyn.fitzpatrick@icloud.com](mailto:bronwyn.fitzpatrick@icloud.com). Double check appointment for the 20 October is at 8.30am.
+- [ ] Cremorne Medical Centre Health records - enter into Health File
+- [ ] PASSKEYS (Telstra + possibly others)
+- [ ] Phone Appetite for Change - verify appointment in system (20 Oct 8:30am)
 - [ ] Get Westpac eStatement
-- [ ] Macquarie Bank Statements save into new tax year where appropriate tax 2026
+- [ ] Macquarie Bank Statements - save into tax 2026
 - [ ] Telstra Dividend payment - scan and store Tax 2026
 - [ ] St George internet banking - ensure it all works
 - [ ] Consolidate health information into one file
-- [ ] Move blood pressure readings from pages to numbers
-- [ ] Subscriptions and payments: Visa card has arrived, it has been activated at the bank this morning,  Needs to be put into 1password and Apple Wallet. 
-- [ ] ApplePay: This card is used to pay for Subscriptions which include Data and 1Password. TO DO: As the new credit card starting in October has the same card number we cannot remove the existing card from Apple's system as active subscriptions are linked to it. We think that the CCV and expiry are not need for ApplePay transactions. We can't add a new card that uses the same number. We can't remove the old card while subscriptions are active. We'll need to see if the data payment for November works or not and they reassess.
-- [ ] The box in banking saying save has come back on Saturday, I closed it.
-- [ ] Logon to Plan Partners web site to check payments and funds I have rang Plan Partners and NDIS in progress
-- [ ] Apps on new iPhone
-- [ ] Next Bus App
-- [ ] U3A summit web - test new system.
-- [ ] TAX Colonial First State Annual statement
-- [ ] TAX iShares annual Tax Statement is now ready. 
-- [ ] TAX? Check Macquarie bank statement (For next Year?) - Check if quarterly or 6 monthly starting from the end of September - early October.
-- [ ] Telstra Single holding HIN Number different in letter (March 2024): Update info with Telstra for email correspondence - Last email received: September 2023
+- [ ] Move blood pressure readings from Pages to Numbers
+- [ ] Subscriptions and payments: New Visa card - add to 1Password and Apple Wallet
+- [ ] ApplePay: Monitor November data payment (card number same, CCV/expiry different)
+- [ ] Banking: Close "save" box if it reappears
+- [ ] Plan Partners: Check payments and funds (NDIS in progress)
+- [ ] Apps on new iPhone - install and configure
+- [ ] Next Bus App - install
+- [ ] U3A summit web - test new system
+- [ ] TAX: Colonial First State Annual statement
+- [ ] TAX: iShares annual Tax Statement (ready)
+- [ ] TAX: Check Macquarie bank statement timing (quarterly or 6-monthly from Sept/Oct)
+- [ ] Telstra: Update email correspondence info (HIN number discrepancy from March 2024)
 
 ---
-# December
+
+## 📝 Notes for Len
+
+**Technical:**
+- Use new Tasks file each year
+- New iMac Deskview Camera settings (per application, purple video/audio icon)
+- [x] Turn off Collaboration when using Facetime ✅ 2025-10-13
+
+**To Investigate:**
+- [ ] Find way to control iPad remotely where we can both view it
+- [ ] iPhone Mirroring: Access control centre (try AirPlay?)
+- [ ] Bring SMS/Email communications into session entries
+- [ ] Apple Indexing - Slow search (Aveo email example)
+
+---
+
+## 💬 Notes for Bronwyn
+
+**Key Principles:**
+- Use new Task file each year
+- Calendar is for Scheduling, not keeping a diary
+- Apple Notes are best for mobile phone use
+- Keep tasks simple and actionable
+
+---
+
+## 📧 Communications Log
+
+**Recent:**
+- 2025-10-14: Invoice sent (BF13102025) for sessions 03/10 + 13/10
+- 2025-10-08: Remote session scheduled
+- 2025-10-06: Session confirmed for Monday
+
+**Templates:** See [[#Email Templates]] section below
+
+---
+
+## 📊 Session History
+
+**Sessions are listed chronologically below, most recent first.**
+
+---
+
+# 2025 Sessions
+
+## December
 
 ### Week of 29/12/2025
 **Session:** 29/12/2025  
@@ -227,7 +278,8 @@ color red
 **Session:** 13/10/2025  
 **Time:** 7:00 AM - 1:15 PM = 5.75 hours + Remote 1 hours. Total = 6.75 hours  
 **Invoice Date Override:** (leave blank to use session date, or specify: DD/MM/YYYY)  
-**Invoice Status:** Not Created  
+**Invoice Status:** Created  
+**Invoice Number:** BF13102025
 **Invoice Sent:** (date when emailed to client)  
 **Invoice Paid:** (date when payment received)  
 **Payment Due:** (auto-calculated: invoice sent date + 30 days)
@@ -277,7 +329,8 @@ color red
 **Session:** 03/10/2025  
 **Time:** 7:05 AM - 8:45 PM = 5.50 hours + Remote 1.25 hours. Total = 6.75 hours  
 **Invoice Date Override:**  
-**Invoice Status:** Sent  
+**Invoice Status:** Created  
+**Invoice Number:** BF13102025
 **Invoice Sent:** (date when emailed - to be filled in)  
 **Invoice Paid:**  
 **Payment Due:** (auto-calculated when sent date added)
