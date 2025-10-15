@@ -7,7 +7,30 @@
 
 ## 🎯 Workflow Actions
 
-<a href="command:shell-commands:start_consulting_session" title="Load context and begin work">🚀 Start Session</a> · <a href="command:shell-commands:milestone_commit" title="Document completed work">📍 Milestone</a> · <a href="command:shell-commands:add_nuance" title="Add missing context details">🔄 Add Nuance</a> · <a href="command:shell-commands:end_session" title="Wrap up and commit">✅ End Session</a>
+<div class="workflow-buttons">
+
+```button
+name 🚀 Start Session
+type command
+action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/start_consulting_session.sh
+```
+```button
+name 📍 Milestone
+type command
+action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/milestone_commit.sh
+```
+```button
+name 🔄 Add Nuance
+type command
+action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/add_nuance.sh
+```
+```button
+name ✅ End Session
+type command
+action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/end_session.sh
+```
+
+</div>
 
 ---
 

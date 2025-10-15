@@ -14,35 +14,46 @@ from pathlib import Path
 from datetime import datetime
 
 def find_most_recent_session(content):
-    """Find the most recent session in the Recent Sessions section"""
+    """Find the most recent session in month sections (October 2025, November 2025, etc.)"""
     
-    # Look for sessions in Recent Sessions section
-    recent_section = re.search(r'## 📊 Recent Sessions.*?(?=##|\Z)', content, re.DOTALL)
-    if not recent_section:
-        return None
-    
-    section_text = recent_section.group(0)
-    
+    # Look for month sections (## 📅 October 2025, ## 📅 November 2025, etc.)
     # Find all session headers with dates
-    # Format: ### Session: Monday 13/10/2025
-    session_pattern = r'###\s+Session:\s+(?:[A-Za-z]+\s+)?(\d{2}/\d{2}/\d{4})'
-    matches = list(re.finditer(session_pattern, section_text))
+    # Format: ### 📆 Session: Monday 13/10/2025 or ### 📆 Session Monday 13/10/2025
+    session_pattern = r'###\s+📆\s+Session:?\s+(?:[A-Za-z]+\s+)?(\d{2}/\d{2}/\d{4})'
+    matches = list(re.finditer(session_pattern, content))
+    
+    print(f"DEBUG: Found {len(matches)} session(s)")
     
     if not matches:
+        print("DEBUG: No sessions found with pattern")
         return None
     
-    # First match is the most recent (they're in reverse chronological order)
-    return matches[0].group(1)
+    # Find the most recent PAST session (not future)
+    from datetime import datetime
+    today = datetime.now()
+    
+    for match in matches:
+        date_str = match.group(1)
+        session_date = datetime.strptime(date_str, '%d/%m/%Y')
+        print(f"  Checking session: {date_str} (past: {session_date <= today})")
+        if session_date <= today:
+            print(f"  → Using session: {date_str}")
+            return date_str
+    
+    print("DEBUG: No past sessions found")
+    return None
 
 def extract_completed_tasks(content):
     """Extract completed tasks from Ongoing Tasks section"""
     
-    # Find Ongoing Tasks section
-    tasks_section = re.search(r'## 📋 Ongoing Tasks(.*?)(?=\[\[#🧭 Navigation\|↑ Back to top\]\])', content, re.DOTALL)
+    # Find Ongoing Tasks section - ends at next ## or ---
+    tasks_section = re.search(r'## 📋 Ongoing Tasks(.*?)(?=##|---)', content, re.DOTALL)
     if not tasks_section:
+        print("DEBUG: Could not find Ongoing Tasks section")
         return []
     
     section_text = tasks_section.group(1)
+    print(f"DEBUG: Found Ongoing Tasks section ({len(section_text)} chars)")
     
     # Find all completed tasks (checked boxes with ✅)
     completed_pattern = r'- \[x\] (.+?) ✅ (\d{4}-\d{2}-\d{2})'
@@ -96,10 +107,18 @@ def move_tasks_to_session(file_path, dry_run=False):
         modified_content = modified_content.replace(task['full_line'] + '\n', '')
     
     # Find the session and add tasks to its Completed section
-    # Format: ### Session: Monday 13/10/2025
-    session_pattern = rf'(###\s+Session:\s+(?:[A-Za-z]+\s+)?{re.escape(recent_session_date)}.*?\*\*Completed:\*\*\n)'
+    # Format: ### 📆 Session: Monday 13/10/2025
+    session_pattern = rf'(###\s+📆\s+Session:?\s+(?:[A-Za-z]+\s+)?{re.escape(recent_session_date)}.*?\*\*Completed:\*\*\n)'
     
+    print(f"DEBUG: Looking for session pattern with date: {recent_session_date}")
     match = re.search(session_pattern, modified_content, re.DOTALL)
+    
+    if not match:
+        # Try simpler pattern
+        print("DEBUG: Trying simpler pattern...")
+        session_pattern = rf'###\s+📆\s+Session:.*?{re.escape(recent_session_date)}.*?\*\*Completed:\*\*'
+        match = re.search(session_pattern, modified_content, re.DOTALL)
+    
     if match:
         insert_pos = match.end()
         

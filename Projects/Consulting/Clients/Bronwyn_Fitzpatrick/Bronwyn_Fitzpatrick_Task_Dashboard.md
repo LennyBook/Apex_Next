@@ -1,12 +1,16 @@
-# ![[bronwyn_contact.jpg|75]] Bronwyn Fitzpatrick Dashboard
+# ![[bronwyn_contact.jpg|50]] Bronwyn Fitzpatrick Task Dashboard
 
 ---
 
 📁 **Files:** [[👤 Bronwyn_Profile|👤 Profile]] · [[Bronwyn_Workflow_Guide|📖 Workflow]] · [[client_history_complete|📜 Archive]] · [[💰 Invoices/2025|💰 Invoices]]
 
-🧭 **Sections:** [[#📅 Future Sessions|📅 Future]] · [[#📋 Ongoing Tasks|📋 Tasks]] · [[#📅 October 2025|📅 October]] · [[#📅 November 2025|📅 November]] · [[#📜 Older Sessions|📜 Older]] · [[#📝 Notes for Len|📝 Len Notes]] · [[#💬 Notes for Bronwyn|💬 Bronwyn Notes]] · [[#📧 Communications Log|📧 Comms]]
+📑 **Tasks:** [[#📅 Future Sessions|📅 Future]] · [[#📋 Ongoing Tasks|📋 Tasks]] · [[#📅 October 2025|📅 October]] · [[#📅 November 2025|📅 November]] · [[#📜 Older Sessions|📜 Older]]
 
-🎯 **Actions:** <a href="command:shell-commands:generate_invoice_bronwyn" title="Generate invoice from unbilled sessions">💰 Invoice</a> · <a href="command:shell-commands:email_invoice_bronwyn" title="Send invoice to client">📧 Email</a> · <a href="command:shell-commands:email_followup_general" title="Send general check-in email">📨 General</a> · <a href="command:shell-commands:email_followup_quarterly" title="Send quarterly update email">📅 Quarterly</a> · <a href="command:shell-commands:email_followup_annual" title="Send annual review email">📆 Annual</a> · <a href="command:shell-commands:move_completed_tasks_bronwyn" title="Move completed tasks to current session">✅ Move Tasks</a>
+📝 **Notes:** [[#📝 Notes for Len|📝 Len]] · [[#💬 Notes for Bronwyn|💬 Bronwyn]]
+
+📧 **Communications:** [[#📧 Communications Log|📧 Log]]
+
+🏃 **Actions:** <a href="obsidian://shell-commands?vault=Projects&execute=fmrd5w5068" title="Generate invoice from unbilled sessions">💰 Invoice</a> · <a href="#" title="Send invoice to client (script needs to be created)">📧 Email</a> · <a href="#" title="Send general check-in email (script needs to be created)">📨 General</a> · <a href="#" title="Send quarterly update email (script needs to be created)">📅 Quarterly</a> · <a href="#" title="Send annual review email (script needs to be created)">📆 Annual</a> · <a href="obsidian://shell-commands?vault=Projects&execute=1kzecj3u4d" title="Move completed tasks to current session">✅ Move Tasks</a>
 
 ---
 
@@ -21,7 +25,7 @@
 
 **Note:** Times shown as Slovakia / Sydney. From 27 Oct: 6:00 AM / 4:00 PM (DST)
 
-[[#📅 Future Sessions|↑ Back to top]]
+[[#Bronwyn Fitzpatrick Task Dashboard|↑ Back to top]]
 
 ---
 
@@ -29,9 +33,6 @@
 
 **Note:** When you complete a task, check it off. Use the ✅ Move Tasks action to transfer completed tasks to the current session.
 
-- [x] Test the Move Completed Tasks button ✅ 2025-10-15
-- [x] Verify image displays correctly at small size ✅ 2025-10-15
-- [x] Check that buttons appear on one line ✅ 2025-10-15
 - [ ] Test Collaboration via Facetime to see if we can both update the Tasks File
 - [ ] Organise Health Diary and linked references
 - [ ] Central technical information storage management
@@ -57,7 +58,7 @@
 - [ ] TAX: Check Macquarie bank statement timing (quarterly or 6-monthly from Sept/Oct)
 - [ ] Telstra: Update email correspondence info (HIN number discrepancy from March 2024)
 
-[[#📅 Future Sessions|↑ Back to top]]
+[[#Bronwyn Fitzpatrick Task Dashboard|↑ Back to top]]
 
 ---
 
@@ -88,7 +89,7 @@
 **Completed:**
 - [ ] xxx 
 
-[[#📅 Future Sessions|↑ Back to top]]
+[[#Bronwyn Fitzpatrick Task Dashboard|↑ Back to top]]
 
 ---
 
@@ -117,6 +118,9 @@
 **Invoice:** BF13102025 | Created | Sent: TBA | Paid: TBA
 
 **Completed:**
+- [x] Test the Move Completed Tasks button ✅ 2025-10-15
+- [x] Verify image displays correctly at small size ✅ 2025-10-15
+- [x] Check that buttons appear on one line ✅ 2025-10-15
 - [x] Not happy with how contacts are working. I gave her a lesson on how to use it and all is fine. ✅ 2025-10-13
 - [x] Think about central technical information storage and how to best manage it. I mentioned that there are other ways to manage data depending on needs but for now we will keep it simple. ✅ 2025-10-13
 - [x] Learn how to edit contact entries ✅ 2025-10-13
@@ -141,7 +145,7 @@
 
 ### 📆 Session: Monday 06/10/2025
 **Time:** 7:00 AM - 12:00 PM = 5.00 hours + Remote 0.25 hours. Total = 5.25 hours  
-**Invoice:** Combined with 03/10
+**Invoice:** Not Created
 
 **Completed:**
 - [x] Session focussed on re-organising and learning about Primary Tasks File and how to organise and manage data.
@@ -159,7 +163,7 @@
 - [x] QR Code for Home Wifi - check 1Password iPad open/collapse sidebar is black. Reset WiFi to Fitzpatrick with combo 2.4 and 5G.
 - [x] Tasks file input issues - Fixed it via Remote + Prepped blood pressure reading for the weekend
 
-[[#📅 Future Sessions|↑ Back to top]]
+[[#Bronwyn Fitzpatrick Task Dashboard|↑ Back to top]]
 
 ---
 
@@ -361,7 +365,7 @@
 **Time:** 4 hours via Facetime/Skype  
 **Completed:** Setup Apple Intelligence as part of the Siri setup. Camera via button. Pictures via button. How long phone rings before message bank? Facetime going forward? Timer via Siri. TV Streamer not disconnecting from hearing aids. Test and practice with silent mode via button. iMac Look at Display settings. iPhone - ABC App. Call from home phone with Bluetooth off. Turn off the phone via control centre + buttons. Pair old mouse and keyboard to new computer as backup. How to make phone show emails in other categories in its icon count? Electricity before the 1st.
 
-[[#📅 Future Sessions|↑ Back to top]]
+[[#Bronwyn Fitzpatrick Task Dashboard|↑ Back to top]]
 
 ---
 
@@ -378,7 +382,7 @@
 - [ ] Bring SMS/Email communications into session entries
 - [ ] Apple Indexing - Slow search (Aveo email example)
 
-[[#📅 Future Sessions|↑ Back to top]]
+[[#Bronwyn Fitzpatrick Task Dashboard|↑ Back to top]]
 
 ---
 
@@ -390,7 +394,7 @@
 - Apple Notes are best for mobile phone use
 - Keep tasks simple and actionable
 
-[[#📅 Future Sessions|↑ Back to top]]
+[[#Bronwyn Fitzpatrick Task Dashboard|↑ Back to top]]
 
 ---
 
@@ -403,7 +407,7 @@
 
 **Email Templates:** See [[Bronwyn_Workflow_Guide#Email Templates|Workflow Guide - Email Templates]]
 
-[[#📅 Future Sessions|↑ Back to top]]
+[[#Bronwyn Fitzpatrick Task Dashboard|↑ Back to top]]
 
 ---
 

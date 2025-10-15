@@ -3,8 +3,7 @@
 # Add nuance to COMMIT_CONTEXT.md
 # Standalone script - no .zshrc dependency
 
-PROMPT=$(cat << 'EOF'
-/add-nuance
+PROMPT="/add-nuance
 
 User will provide nuance to add to COMMIT_CONTEXT.md
 
@@ -17,9 +16,7 @@ Example nuances:
 I will add this to the most recent entry in COMMIT_CONTEXT.md
 under the appropriate section (Technical Details, Nuance, etc.)
 
-User: What nuance should I add?
-EOF
-)
+User: What nuance should I add?"
 
 # Copy to clipboard
 echo "$PROMPT" | pbcopy

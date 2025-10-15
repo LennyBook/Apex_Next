@@ -209,7 +209,7 @@
         "default": "/Users/len/Apex_Next/System/Scripts/prompts/move_completed_tasks_bronwyn.sh"
       },
       "shells": {},
-      "alias": "",
+      "alias": "move_completed_tasks_bronwyn",
       "icon": null,
       "confirm_execution": false,
       "ignore_error_codes": [],

@@ -112,8 +112,8 @@ def extract_unbilled_sessions(task_file_path):
     # New format: ### Session: Monday 13/10/2025
     # Old format: ### Week of 13/10/2025 followed by **Session:** 13/10/2025
     
-    # Try new format first
-    new_pattern = r'###\s+Session:\s+(?:[A-Za-z]+\s+)?(\d{2}/\d{2}/\d{4})\s*\n\*\*Time:\*\*\s*(.+?)\n.*?\*\*Invoice:\*\*\s*(Not Created|Created|Sent|Paid)'
+    # Try new format first (handles both "### Session:" and "### 📆 Session:")
+    new_pattern = r'###\s+(?:📆\s+)?Session:?\s+(?:[A-Za-z]+\s+)?(\d{2}/\d{2}/\d{4})\s*.*?\n\*\*Time:\*\*\s*(.+?)\n.*?\*\*Invoice:\*\*\s*(Not Created|Created|Sent|Paid)'
     matches = list(re.finditer(new_pattern, content, re.DOTALL | re.MULTILINE))
     
     if not matches:
