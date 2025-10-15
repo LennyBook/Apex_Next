@@ -1,22 +1,18 @@
-# Bronwyn Fitzpatrick - Tasks 2025
+# ⚠️ FILE MOVED
+
+**This file has been replaced by:** [[📋 Bronwyn_Client_File|📋 Bronwyn_Client_File.md]]
+
+The new file structure is:
+- **Compact client card** - Less screen real estate
+- **Internal navigation** - Jump to sections easily
+- **Streamlined sections** - Upcoming sessions, recent sessions, history
+- **Better organization** - Notes and communications at bottom
+
+**Please use the new file going forward.**
 
 ---
 
-## 👤 Client Card
-
-![Bronwyn Fitzpatrick](bronwyn_contact.jpg)
-
-**Bronwyn Fitzpatrick** | Active Client (Weekly Sessions) | Since 2015  
-📧 bronwyn.fitzpatrick@icloud.com | 📱 0409 600 701
-
-**Quick Links:**
-- [[👤 Bronwyn_Profile|📋 Full Profile]] - Contact, equipment, health, yoga
-- [[Bronwyn_Workflow_Guide|📖 Workflow Guide]] - How to work with Bronwyn
-- [[client_history_complete|📚 History Archive]] - Sessions 2013-2024
-- [[💰 Invoices/2025|💰 2025 Invoices]] - Current year invoices
-
-**Session Pattern:** Weekly Mondays | 7:00 AM Slovakia / 3:00 PM Sydney  
-**Billing:** $110 AUD/hour | Weekly invoice (dated Monday, sent Friday)
+# OLD CONTENT BELOW (For Reference Only)
 
 ---
 
