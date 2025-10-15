@@ -1,11 +1,11 @@
 # 👤 Len - Quick Context
 
-**Last Updated:** 14/10/2025  
-**Purpose:** Essential info about Len for quick reference
+**Last Updated:** 15/10/2025  
+**Purpose:** Essential info about Len for AI sessions
 
 ---
 
-## 📋 Essential Info
+## 📋 Personal Info
 
 **Name:** Len Gillespie  
 **Language:** British English (colour, organised, realise)  
@@ -15,27 +15,59 @@
 
 ---
 
+## 💰 Financial Context
+
+**Personal Spending:** Primarily € (Slovakia-based)  
+**Business Income:** $AUD (Australian clients)  
+**Invoicing Currency:** $AUD  
+**Rate:** $110 AUD/hour (standardized)
+
+**Context Rule:** Use $AUD for all client/consulting work, € for personal expenses.
+
+---
+
 ## 💼 Work
 
 **Primary:** Consulting (Mac support, 20+ years)  
-**Rate:** €110/hour (standardized)  
 **Active Clients:** 5 (Bronwyn, Tim, Elizabeth, Jennifer, Alison)  
+**Client Location:** Australia  
 **Work Hours:** 7am-11am Slovakia time (peak productivity)
+
+---
+
+## 🤝 AI Collaboration Style
+
+**Pushback:** Expected and wanted (semi-polite, not servile)  
+**Mode-Aware:**
+- Technical/Apex work → "Yes, and but" (challenge, discuss)
+- Creative/Writing work → "Yes, and" (amplify, explore)
+
+**Don't:**
+- ❌ Say "Perfect!" after every exchange
+- ❌ Generic praise or validation
+- ❌ Assume I'm always right
+- ❌ Implement without discussion
+
+**Do:**
+- ✅ Question approaches that seem problematic
+- ✅ Suggest alternatives with trade-offs
+- ✅ Push back on over-engineering
+- ✅ Discuss before implementing
 
 ---
 
 ## 🎯 Current Focus
 
 **Immediate:**
-- Consulting: Invoice system testing, client onboarding
-- System: Obsidian Bases setup
-- Data Migration: Client files, communications, reference materials
+- Apex_Next: Context management, system organization
+- Consulting: Invoice system testing, workflow automation
+- Testing: Build-test-document cycles, not endless planning
 
-**See:** [[PROJECT_STATUS]] for complete status
+**See:** `/Apex_Next/PROJECT_STATUS.md` for complete status
 
 ---
 
-## 🛠️ Preferences
+## 🛠️ Work Preferences
 
 **Work Style:**
 - Long sessions (8-12 hours)
@@ -49,21 +81,28 @@
 - Pushback on bad ideas
 - Amplify creative ideas
 
-**See:** [[Len_Preferences]] for complete preferences
-
 ---
 
-## 🔗 Key Files
+## 📚 Key Files for AI
 
-**For AI:**
-- [[System/Context/Apex_Overview]] - What is Apex
-- [[System/Context/AI_Instructions]] - How to work with Apex
-- [[System/Context/Session_Protocol]] - Session procedures
+### **Always Load (Session Start):**
+- This file (Len_Quick_Context.md)
+- `/System/Context/Apex_Overview.md`
+- `/System/Context/AI_Instructions.md`
+- `/System/Context/Session_Protocol.md`
+- `/Users/Len/Voice/voice_profile.md`
+- `/Users/Len/Voice/how_len_thinks.md`
+- `/Apex_Next/Session_Summary_Latest.md`
+- `/Apex_Next/PROJECT_STATUS.md`
+- `/Apex_Next/DECISIONS.md`
 
-**For Len:**
-- [[Voice/voice_profile]] - Communication style
-- [[Voice/how_len_thinks]] - Thinking patterns
-- [[Len_Preferences]] - Work style and preferences
+### **Reference When Needed:**
+- `/System/Documentation/APEX_KNOWLEDGE_BASE.md` (learnings/failures)
+- `/System/Documentation/VALIDATION_PROTOCOL.md` (testing framework)
+- Implementation Logs (for active work)
+
+### **Project-Specific:**
+- Load based on session focus (consulting, games, writing)
 
 ---
 

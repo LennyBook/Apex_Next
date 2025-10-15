@@ -26,7 +26,7 @@
 - Use a new Tasks file for each new year
 - New iMac Deskview Camera settings (per application, purple video/audio icon)
 - [x] Turn off Collaboration when using Facetime (disabled shareplay at my end) ✅ 2025-10-13
-- [ ] Find way to control iPad remotely
+- [ ] Find way to control iPad remotely where we can both view it at the same time
 - [ ] iPhone Mirroring: Access control centre (try AirPlay from control centre?)
 - [ ] Bring in SMS/Email communications records into this file so that these communications are stored in the session that they relate to
 - [ ] Apple Indexing - Slow? Email did not find Aveo email by searching for aveo but after opening it in email and then searching it found it
@@ -214,8 +214,7 @@
 - [x] SMS's Bronwyn to see how she was going with the Task List. She had not done much. I needed to update her Tasks List and Blood Pressure files and then setup better remote access to them via iCloud.
 
 ---
-
-### Week of 06/10/2025
+### Monday 06/10/2025
 **Session:** 06/10/2025  
 **Time:** 7:00 AM - 12:00 PM = 5.00 hours + Remote 0.25 hours. Total = 5.25 hours  
 **Invoice Date Override:** 08/10/2025  
@@ -228,10 +227,8 @@
 - [x] Session focussed on re-organising and learning about Primary Tasks File and how to organise and manage data.
 - [x] Apple payment for data went through as normal - November payment will ensure the credit card update is working as expected.
 - [x] Mentioned Apple Watch ability to track BP, etc. which could prove useful - but that we need to keep things simple and not get into the habit of tracking everything for the sake of it as it can become overwhelming.
-
 ---
-
-### Week of 03/10/2025
+### Friday 03/10/2025
 **Session:** 03/10/2025  
 **Time:** 7:05 AM - 8:45 PM = 5.50 hours + Remote 1.25 hours. Total = 6.75 hours  
 **Invoice Date Override:**  
@@ -244,7 +241,6 @@
 - [x] Bank Login/Payment issue - should be sorted.
 - [x] QR Code for Home Wifi - check 1Password iPad open/collapse sidebar is black. Reset WiFi to Fitzpatrick with combo 2.4 and 5G.
 - [x] Tasks file input issues - Fixed it via Remote + Prepped blood pressure reading for the weekend
-
 ---
 
 # September
