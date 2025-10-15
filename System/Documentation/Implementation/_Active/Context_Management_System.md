@@ -2,9 +2,9 @@
 
 **Status:** 🔨 In Progress  
 **Started:** 14/10/2025  
-**Last Updated:** 14/10/2025 13:00  
+**Last Updated:** 15/10/2025 10:30  
 **Complexity:** High  
-**Next Session Focus:** Test virgin session with System context only
+**Next Session Focus:** Test button-based workflow with Shell Commands plugin
 
 ---
 
@@ -317,36 +317,48 @@ This prevents context overload while ensuring AI has necessary information.
 **🎯 START HERE for next session**
 
 **Current State:**
-- System-level context files created (Apex_Overview, AI_Instructions, Session_Protocol)
-- Architecture documented in CONTEXT_MANAGEMENT_SYSTEM.md
-- Virgin_Test_Suite.md exists but needs updating for new structure
-- Ready to test virgin session with System context only
+- Minimal loading approach implemented (4 files + commits, not 9)
+- Created COMMIT_CONTEXT.md (nuance layer for git commits)
+- Created NEXT_ACTION.md (single handoff file)
+- Created ACTION_LOG.md (compact action tracking)
+- Created button scripts in `/Scripts/prompts/`
+- Ready to test Shell Commands plugin in Obsidian
 
 **Next Action:**
-1. Update Virgin_Test_Suite.md with specific test cases
-2. Run virgin session test (fresh AI, System context only)
-3. Document results in Test_Results_Log.md
-4. If successful, proceed to Project context test (Consulting)
-5. If issues, refine context files and re-test
+1. Install Shell Commands plugin in Obsidian
+2. Test with `test_shell_commands.sh` script
+3. If works: Configure all scripts in Shell Commands settings
+4. Add buttons to Consulting Dashboard
+5. Test workflow: Click button → See prompt → Paste to Windsurf
+6. Document results in COMMIT_CONTEXT.md
 
 **Context to Review:**
-- Read: This file, "Testing & Validation" section
-- Read: `/System/Context/Apex_Overview.md` (what AI will see)
-- Read: `/System/Context/AI_Instructions.md` (what AI will see)
-- Read: `/System/Context/Session_Protocol.md` (what AI will see)
-- Check: `/System/Documentation/Implementation/_Testing/Virgin_Test_Suite.md`
+- Read: `/Apex_Next/NEXT_ACTION.md` (detailed next steps)
+- Read: `/Apex_Next/COMMIT_CONTEXT.md` (today's decisions and nuance)
+- Read: `/Apex_Next/ACTION_LOG.md` (what happened this session)
+- Check: `/Scripts/prompts/` (button scripts created)
+
+**Key Decisions Made:**
+- **Minimal loading:** 4 files at start (Len_Quick_Context, voice_profile, how_len_thinks, NEXT_ACTION)
+- **Git commits as context:** Detailed messages + COMMIT_CONTEXT.md provide continuity
+- **Trigger-based loading:** User says "/check-knowledge" when additional context needed
+- **Button workflow:** Obsidian buttons run scripts, copy to clipboard, display in terminal
+- **No .zshrc dependency:** Scripts are standalone, work from anywhere
 
 **Open Questions:**
-- [ ] Should we create a `ss` (session start) script that loads context automatically?
-- [ ] How to handle context for multi-project sessions (e.g., Consulting + Writing)?
-- [ ] Should Module context be separate files or sections in Project context?
+- [ ] Does Shell Commands plugin work with current Obsidian version?
+- [ ] Should buttons show prompt text inline (for reference)?
+- [ ] Do we need project-specific scripts or parameterized scripts?
 
-**Files Modified This Session:**
-- Created: `/System/Documentation/Implementation/_Active/Context_Management_System.md` (this file)
-- Reference: `/System/Documentation/CONTEXT_MANAGEMENT_SYSTEM.md` (architecture)
-- Reference: `/System/Context/Apex_Overview.md` (System context)
-- Reference: `/System/Context/AI_Instructions.md` (System context)
-- Reference: `/System/Context/Session_Protocol.md` (System context)
+**Files Created This Session:**
+- `/Apex_Next/COMMIT_CONTEXT.md` (nuance layer)
+- `/Apex_Next/NEXT_ACTION.md` (handoff file)
+- `/Apex_Next/ACTION_LOG.md` (action tracking)
+- `/Scripts/prompts/test_shell_commands.sh` (test script)
+- `/Scripts/prompts/start_consulting_session.sh` (session start)
+- `/Scripts/prompts/milestone_commit.sh` (milestone documentation)
+- `/Scripts/prompts/add_nuance.sh` (add context)
+- `/Scripts/prompts/end_session.sh` (session end)
 
 ---
 
