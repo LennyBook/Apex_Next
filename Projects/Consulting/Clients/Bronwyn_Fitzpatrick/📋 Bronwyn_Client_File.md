@@ -61,6 +61,37 @@
 
 ---
 
+## 📅 November 2025
+
+### 📆 Session Monday 17/11/2025
+**Time:** _:__ AM/PM - _:__ AM/PM = _.__ hours + Remote _.__ hours. Total = _.__ hours  
+**Invoice:** Not Created
+
+**Completed:**
+- 
+
+---
+
+### 📆 Session Monday 10/11/2025
+**Time:** _:__ AM/PM - _:__ AM/PM = _.__ hours + Remote _.__ hours. Total = _.__ hours  
+**Invoice:** Not Created
+
+**Completed:**
+- 
+
+---
+
+### 📆 Session Monday 03/11/2025
+**Time:** _:__ AM/PM - _:__ AM/PM = _.__ hours + Remote _.__ hours. Total = _.__ hours  
+**Invoice:** Not Created
+
+**Completed:**
+- 
+
+[[#📅 Future Sessions|↑ Back to top]]
+
+---
+
 ## 📅 October 2025
 
 ### 📆 Session Monday 27/10/2025
@@ -127,37 +158,6 @@
 - [x] Bank Login/Payment issue - should be sorted.
 - [x] QR Code for Home Wifi - check 1Password iPad open/collapse sidebar is black. Reset WiFi to Fitzpatrick with combo 2.4 and 5G.
 - [x] Tasks file input issues - Fixed it via Remote + Prepped blood pressure reading for the weekend
-
-[[#📅 Future Sessions|↑ Back to top]]
-
----
-
-## 📅 November 2025
-
-### 📆 Session Monday 17/11/2025
-**Time:** _:__ AM/PM - _:__ AM/PM = _.__ hours + Remote _.__ hours. Total = _.__ hours  
-**Invoice:** Not Created
-
-**Completed:**
-- 
-
----
-
-### 📆 Session Monday 10/11/2025
-**Time:** _:__ AM/PM - _:__ AM/PM = _.__ hours + Remote _.__ hours. Total = _.__ hours  
-**Invoice:** Not Created
-
-**Completed:**
-- 
-
----
-
-### 📆 Session Monday 03/11/2025
-**Time:** _:__ AM/PM - _:__ AM/PM = _.__ hours + Remote _.__ hours. Total = _.__ hours  
-**Invoice:** Not Created
-
-**Completed:**
-- 
 
 [[#📅 Future Sessions|↑ Back to top]]
 
