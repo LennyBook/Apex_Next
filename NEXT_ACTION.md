@@ -1,26 +1,25 @@
 # Next Action
 
-**Last Updated:** 15/10/2025 11:40  
-**Current Focus:** Expand button workflow to other areas
+**Last Updated:** 15/10/2025 17:50  
+**Current Focus:** Test and expand HTML link workflow system
 
 ---
 
 ## What We Just Did
-- Built complete button-based workflow system
-- Created 5 working scripts (all copy to clipboard)
-- Installed and configured Shell Commands + Buttons plugins
-- Added workflow buttons to Bronwyn's task file
-- Tested and debugged (encoding, syntax, paths)
-- Documented in COMMIT_CONTEXT.md
+- Recovered from UTF-8 chat error (documented in COMMIT_CONTEXT.md)
+- Replaced Buttons plugin code blocks with HTML links in Consulting Dashboard
+- Documented previous session work retroactively (5 commits on Bronwyn file)
+- Confirmed HTML link approach matches existing action buttons
+- Updated COMMIT_CONTEXT.md with recovery process and nuance
 
 ## What To Do Next
 
-### 1. Add Buttons to Consulting Dashboard (10 min)
-**File:** `/Projects/Consulting/📊_Consulting_Dashboard.md`
-**Add:** Same workflow buttons (Start Session, Milestone, Add Nuance, End Session)
-**Purpose:** Central location for consulting workflow
+### 1. Test Workflow Actions in Both Files (5 min)
+**Files:** Consulting Dashboard + Bronwyn Client File
+**Test:** Click each workflow action link, verify Shell Commands integration
+**Verify:** Prompts copy to clipboard correctly
 
-### 2. Add Buttons to Other Client Files (15 min)
+### 2. Add Workflow Actions to Other Client Files (15 min)
 **Files:**
 - Tim's task file
 - Elizabeth's task file

@@ -28,7 +28,7 @@
               "type": "markdown",
               "state": {
                 "file": "Consulting/Clients/Bronwyn_Fitzpatrick/📋 Bronwyn_Client_File.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -91,8 +91,7 @@
               "title": "📊_Invoice_Analytics_Dashboard"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -277,18 +276,18 @@
       "obsidian-shellcommands:Shell commands: Custom variables": false
     }
   },
-  "active": "eabb45b39286b4aa",
+  "active": "a59f2aae06528e2f",
   "lastOpenFiles": [
-    "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📋 Bronwyn_Client_File.md",
     "Consulting/📊_Consulting_Dashboard.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/client_history_complete.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/👤 Bronwyn_Profile.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Workflow_Guide.md",
     "Consulting/Templates/Client_File_Template.md",
     "Consulting/Templates",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/👤 Bronwyn_Profile.md",
     "Consulting/Scripts/move_completed_tasks.py",
     "Consulting/Clients/Bronwyn_Fitzpatrick/bronwyn_contact_fixed.jpg",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/client_history_complete.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/bronwyn_contact.jpg",
     "Consulting/Clients/Bronwyn_Fitzpatrick/README.md",
     "Consulting/Scripts/generate_upcoming_sessions.py",

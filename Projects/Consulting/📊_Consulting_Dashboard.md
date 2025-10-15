@@ -5,39 +5,9 @@
 
 ---
 
-## 🎯 Workflow Buttons
+## 🎯 Workflow Actions
 
-```button
-name 🚀 Start Session
-type command
-action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/start_consulting_session.sh
-color blue
-```
-**Load context and begin work**
-
-```button
-name 📍 Milestone
-type command
-action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/milestone_commit.sh
-color green
-```
-**Document completed work**
-
-```button
-name 🔄 Add Nuance
-type command
-action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/add_nuance.sh
-color yellow
-```
-**Add missing context details**
-
-```button
-name ✅ End Session
-type command
-action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/end_session.sh
-color red
-```
-**Wrap up and commit**
+<a href="command:shell-commands:start_consulting_session" title="Load context and begin work">🚀 Start Session</a> · <a href="command:shell-commands:milestone_commit" title="Document completed work">📍 Milestone</a> · <a href="command:shell-commands:add_nuance" title="Add missing context details">🔄 Add Nuance</a> · <a href="command:shell-commands:end_session" title="Wrap up and commit">✅ End Session</a>
 
 ---
 

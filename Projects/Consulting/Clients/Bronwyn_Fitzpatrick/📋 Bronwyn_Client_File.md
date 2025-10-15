@@ -1,4 +1,4 @@
-# ![[bronwyn_contact.jpg|75]] Bronwyn Fitzpatrick
+# ![[bronwyn_contact.jpg|75]] Bronwyn Fitzpatrick Dashboard
 
 ---
 

@@ -122,4 +122,74 @@
 
 ---
 
+## 2025-10-15 17:45 - Client File Improvements & Button System Refinement
+
+### What We Built
+- Bronwyn client file structure improvements (5 commits)
+- HTML link-based buttons (replaced Buttons plugin code blocks)
+- Consulting Dashboard workflow actions updated to match
+- Session recovery process after UTF-8 error
+
+### Why This Approach
+**Problem:** Buttons plugin code blocks don't line up well, create visual clutter
+**Solution:** Use HTML links with `command:shell-commands:` protocol (same as existing action buttons)
+**Benefit:** Single-line layout, consistent with existing patterns, cleaner appearance
+
+### Key Decisions
+- **HTML links over Buttons plugin:** Better layout, matches existing action buttons
+- **Reverse chronological order:** November above October (easier to find recent sessions)
+- **Placeholder standardization:** Use "xxx" for time/duration (easy to find and replace)
+- **Checkbox placeholders:** Add `- [ ] xxx` to Completed sections for easy task entry
+
+### What Worked
+- HTML link format: `<a href="command:shell-commands:name" title="description">emoji Label</a>`
+- Inline layout with middot separators (·) keeps everything on one line
+- Git commits preserved work despite chat session loss
+- Retroactive milestone documentation recovered context
+
+### What Didn't Work
+- **Previous chat session:** Lost to "Internal: marshal message: string field contains invalid UTF-8" error
+- **Buttons plugin approach:** Created multi-line layout, didn't align well with existing buttons
+- **Session end protocol:** Didn't complete milestone/end session before error occurred
+
+### Nuance
+**Button implementation evolution:**
+- Started with Buttons plugin (visual buttons, multi-line)
+- Discovered layout issues when mixing with existing HTML link buttons
+- Pivoted to HTML links for consistency
+- All workflow actions now use same format across all files
+
+**Recovery from chat errors:**
+- Git commits are source of truth (work is preserved)
+- Can run milestone script retroactively to document work
+- COMMIT_CONTEXT.md can be updated manually if needed
+- Next session loads from git log + this file (chat history not required)
+
+**File structure improvements:**
+- Reverse chronological = most recent first (reduces scrolling)
+- "xxx" placeholders = easy search/replace workflow
+- Checkbox placeholders = faster task entry during sessions
+- Back-to-top links = better navigation in long files
+
+### Technical Details
+**HTML link syntax:**
+```html
+<a href="command:shell-commands:command_name" title="Tooltip text">Display Text</a>
+```
+
+**Bronwyn file commits (previous session):**
+- d9b76e5: Add checkbox placeholders to Completed sections
+- 6a7a996: Change time placeholders to xxx for easy replacement
+- 882df5f: Reverse chronological order - November above October
+- f957cbb: Fix back to top links and add time input placeholders
+- 4f56940: Fix icons, back to top links, and reminder anchors
+
+### Next Session Needs
+- Test the HTML link buttons in both files (verify Shell Commands integration)
+- Add same workflow actions to other client files (Tim, Elizabeth, etc.)
+- Document any additional nuance from testing
+- Consider: Should all client files have same action buttons?
+
+---
+
 **Add new entries above this line as we commit significant work.**
