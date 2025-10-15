@@ -12,7 +12,8 @@
 
 ## 📅 Upcoming Sessions
 
-**Next 4 Sessions:**
+**Next 5 Sessions:**
+- [ ] [[#Session Monday 20/10/2025|Session: Monday 20/10/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-10-20 06:00)
 - [ ] [[#Session Monday 27/10/2025|Session: Monday 27/10/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-10-27 06:00)
 - [ ] [[#Session Monday 03/11/2025|Session: Monday 03/11/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-11-03 06:00)
 - [ ] [[#Session Monday 10/11/2025|Session: Monday 10/11/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-11-10 06:00)
@@ -112,6 +113,15 @@
 - [x] Tasks file input issues - Fixed it via Remote + Prepped blood pressure reading for the weekend
 
 [↑ Back to top](#)
+
+---
+
+### Session Monday 20/10/2025
+**Time:** TBA  
+**Invoice:** Not Created
+
+**Completed:**
+- 
 
 ---
 
@@ -392,21 +402,6 @@
 - 2025-10-06: Session confirmed for Monday
 
 **Email Templates:** See [[Bronwyn_Workflow_Guide#Email Templates|Workflow Guide - Email Templates]]
-
-[↑ Back to top](#)
-
----
-
-## 🎯 Quick Actions
-
-**Click any action below to execute:**
-
-- 💰 [Generate Invoice](command:shell-commands:generate_invoice_bronwyn) - Create invoice from unbilled sessions
-- 📧 [Email Invoice](command:shell-commands:email_invoice_bronwyn) - Send invoice to client
-- 📨 [Follow-up: General](command:shell-commands:email_followup_general) - Send general check-in email
-- 📅 [Follow-up: Quarterly](command:shell-commands:email_followup_quarterly) - Send quarterly update email
-- 📆 [Follow-up: Annual](command:shell-commands:email_followup_annual) - Send annual review email
-- ✅ [Move Completed Tasks](command:shell-commands:move_completed_tasks_bronwyn) - Transfer checked tasks from Ongoing to current session
 
 [↑ Back to top](#)
 
