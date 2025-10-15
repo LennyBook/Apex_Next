@@ -4,22 +4,13 @@
 
 ---
 
-## 🎯 Quick Actions
-
-<span style="font-size: 3em; line-height: 2em;">
-<a href="command:shell-commands:generate_invoice_bronwyn" title="Generate Invoice - Create invoice from unbilled sessions">💰</a>
-<a href="command:shell-commands:email_invoice_bronwyn" title="Email Invoice - Send invoice to client">📧</a>
-<a href="command:shell-commands:email_followup_general" title="Follow-up Email - General check-in">📨</a>
-<a href="command:shell-commands:email_followup_quarterly" title="Follow-up Email - Quarterly update">📅</a>
-<a href="command:shell-commands:email_followup_annual" title="Follow-up Email - Annual review">📆</a>
-<a href="command:shell-commands:move_completed_tasks_bronwyn" title="Move Completed Tasks - Transfer checked tasks from Ongoing to current session">✅</a>
-</span>
-
----
-
 ## 🧭 Quick Links
 
-[[#📅 Upcoming Sessions|📅 Upcoming Sessions]] · [[#📋 Ongoing Tasks|📋 Ongoing Tasks]] · [[#📊 Recent Sessions|📊 Recent Sessions]] · [[#📚 Session History|📚 Session History]] · [[#📝 Notes for Len|📝 Notes for Len]] · [[#💬 Notes for Bronwyn|💬 Notes for Bronwyn]] · [[#📧 Communications Log|📧 Communications Log]]
+**Sections:** [[#📅 Upcoming Sessions|📅 Upcoming]] · [[#📋 Ongoing Tasks|📋 Tasks]] · [[#📊 Recent Sessions|📊 Recent]] · [[#📚 Session History|📚 History]] · [[#📝 Notes for Len|📝 Len Notes]] · [[#💬 Notes for Bronwyn|💬 Bronwyn Notes]] · [[#📧 Communications Log|📧 Comms]]
+
+**Actions:** [[#🎯 Quick Actions|🎯 Actions]]
+
+[[#🧭 Quick Links|↑ Back to top]]
 
 ---
 
@@ -367,6 +358,21 @@
 - 2025-10-06: Session confirmed for Monday
 
 **Email Templates:** See [[Bronwyn_Workflow_Guide#Email Templates|Workflow Guide - Email Templates]]
+
+[[#🧭 Quick Links|↑ Back to top]]
+
+---
+
+## 🎯 Quick Actions
+
+**Click any action below to execute:**
+
+- 💰 [Generate Invoice](command:shell-commands:generate_invoice_bronwyn) - Create invoice from unbilled sessions
+- 📧 [Email Invoice](command:shell-commands:email_invoice_bronwyn) - Send invoice to client
+- 📨 [Follow-up: General](command:shell-commands:email_followup_general) - Send general check-in email
+- 📅 [Follow-up: Quarterly](command:shell-commands:email_followup_quarterly) - Send quarterly update email
+- 📆 [Follow-up: Annual](command:shell-commands:email_followup_annual) - Send annual review email
+- ✅ [Move Completed Tasks](command:shell-commands:move_completed_tasks_bronwyn) - Transfer checked tasks from Ongoing to current session
 
 [[#🧭 Quick Links|↑ Back to top]]
 
