@@ -1,0 +1,15 @@
+/* Wider Content Area for Client Files
+   Increases readable line width from default ~700px to 1400px
+   Better for 1920x1080 screens and content with many short lines
+*/
+
+.markdown-preview-view,
+.markdown-source-view.mod-cm6 .cm-content {
+  max-width: 1400px !important;
+  width: 95% !important;
+}
+
+/* Optional: Also widen the editor container */
+.markdown-source-view.mod-cm6 .cm-scroller {
+  max-width: 1400px !important;
+}
