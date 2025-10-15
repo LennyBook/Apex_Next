@@ -149,7 +149,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 326.5
+    "width": 339.51103591918945
   },
   "right": {
     "id": "3ee1dc62fb144e1e",
@@ -261,7 +261,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 303.5
+    "width": 356.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -280,7 +280,9 @@
   "active": "eabb45b39286b4aa",
   "lastOpenFiles": [
     "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025.md",
+    "Consulting/📊_Consulting_Dashboard.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📋 Bronwyn_Client_File.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Workflow_Guide.md",
     "Consulting/Templates/Client_File_Template.md",
     "Consulting/Templates",
     "Consulting/Clients/Bronwyn_Fitzpatrick/👤 Bronwyn_Profile.md",
@@ -291,8 +293,6 @@
     "Consulting/Clients/Bronwyn_Fitzpatrick/README.md",
     "Consulting/Scripts/generate_upcoming_sessions.py",
     "Consulting/Scripts/generate_invoice_auto.py",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Workflow_Guide.md",
-    "Consulting/📊_Consulting_Dashboard.md",
     "Consulting/Invoices/BF13102025.html",
     "Consulting/📊_Invoice_Analytics_Dashboard.md",
     "Consulting/Clients/OUTSTANDING_INVOICES.md",

@@ -2,9 +2,9 @@
 
 ---
 
-📁 **Files:** [[👤 Bronwyn_Profile|👤 Bronwyn_Profile]] · [[Bronwyn_Workflow_Guide|📖 Bronwyn_Workflow_Guide]] · [[client_history_complete|📚 client_history_complete]] · [[💰 Invoices/2025|💰 Invoices]]
+📁 **Files:** [[👤 Bronwyn_Profile|👤 Profile]] · [[Bronwyn_Workflow_Guide|📖 Workflow]] · [[client_history_complete|📜 Archive]] · [[💰 Invoices/2025|💰 Invoices]]
 
-🧭 **Sections:** [[#📅 Upcoming Sessions|📅 Upcoming]] · [[#📋 Ongoing Tasks|📋 Tasks]] · [[#📊 Recent Sessions|📊 Recent]] · [[#📚 Session History|📚 History]] · [[#📝 Notes for Len|📝 Len Notes]] · [[#💬 Notes for Bronwyn|💬 Bronwyn Notes]] · [[#📧 Communications Log|📧 Comms]]
+🧭 **Sections:** [[#📅 Upcoming Sessions|📅 Upcoming]] · [[#📋 Ongoing Tasks|📋 Tasks]] · [[#📊 Recent Sessions|📊 Recent]] · [[#📜 Older Sessions|📜 Older]] · [[#📝 Notes for Len|📝 Len Notes]] · [[#💬 Notes for Bronwyn|💬 Bronwyn Notes]] · [[#📧 Communications Log|📧 Comms]]
 
 🎯 **Actions:** <a href="command:shell-commands:generate_invoice_bronwyn" title="Generate invoice from unbilled sessions">💰 Invoice</a> · <a href="command:shell-commands:email_invoice_bronwyn" title="Send invoice to client">📧 Email</a> · <a href="command:shell-commands:email_followup_general" title="Send general check-in email">📨 General</a> · <a href="command:shell-commands:email_followup_quarterly" title="Send quarterly update email">📅 Quarterly</a> · <a href="command:shell-commands:email_followup_annual" title="Send annual review email">📆 Annual</a> · <a href="command:shell-commands:move_completed_tasks_bronwyn" title="Move completed tasks to current session">✅ Move Tasks</a>
 
@@ -13,10 +13,10 @@
 ## 📅 Upcoming Sessions
 
 **Next 4 Sessions:**
-- [ ] Session: Monday 27/10/2025 - 6:00 AM / 4:00 PM Sydney (@2025-10-27 06:00)
-- [ ] Session: Monday 03/11/2025 - 6:00 AM / 4:00 PM Sydney (@2025-11-03 06:00)
-- [ ] Session: Monday 10/11/2025 - 6:00 AM / 4:00 PM Sydney (@2025-11-10 06:00)
-- [ ] Session: Monday 17/11/2025 - 6:00 AM / 4:00 PM Sydney (@2025-11-17 06:00)
+- [ ] [[#Session Monday 27/10/2025|Session: Monday 27/10/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-10-27 06:00)
+- [ ] [[#Session Monday 03/11/2025|Session: Monday 03/11/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-11-03 06:00)
+- [ ] [[#Session Monday 10/11/2025|Session: Monday 10/11/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-11-10 06:00)
+- [ ] [[#Session Monday 17/11/2025|Session: Monday 17/11/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-11-17 06:00)
 
 **Note:** Times shown as Slovakia / Sydney. From 27 Oct: 6:00 AM / 4:00 PM (DST)
 
@@ -115,9 +115,47 @@
 
 ---
 
-## 📚 Session History
+### Session Monday 27/10/2025
+**Time:** TBA  
+**Invoice:** Not Created
 
-**Archive:** All completed sessions moved here after invoicing. For sessions before 2025, see [[client_history_complete|History Archive]].
+**Completed:**
+- 
+
+---
+
+### Session Monday 03/11/2025
+**Time:** TBA  
+**Invoice:** Not Created
+
+**Completed:**
+- 
+
+---
+
+### Session Monday 10/11/2025
+**Time:** TBA  
+**Invoice:** Not Created
+
+**Completed:**
+- 
+
+---
+
+### Session Monday 17/11/2025
+**Time:** TBA  
+**Invoice:** Not Created
+
+**Completed:**
+- 
+
+[[#🧭 Quick Links|↑ Back to top]]
+
+---
+
+## 📜 Older Sessions
+
+**Archive:** All completed sessions moved here after invoicing. For sessions before 2025, see [[client_history_complete|Archive]].
 
 ### September 2025
 
