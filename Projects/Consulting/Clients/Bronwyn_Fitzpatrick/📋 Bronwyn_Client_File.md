@@ -4,24 +4,25 @@
 
 📁 **Files:** [[👤 Bronwyn_Profile|👤 Profile]] · [[Bronwyn_Workflow_Guide|📖 Workflow]] · [[client_history_complete|📜 Archive]] · [[💰 Invoices/2025|💰 Invoices]]
 
-🧭 **Sections:** [[#📅 Future Sessions|📅 Future]] · [[#📋 Ongoing Tasks|📋 Tasks]] · [[#📊 October 2025|📊 October]] · [[#📜 Older Sessions|📜 Older]] · [[#📝 Notes for Len|📝 Len Notes]] · [[#💬 Notes for Bronwyn|💬 Bronwyn Notes]] · [[#📧 Communications Log|📧 Comms]]
+🧭 **Sections:** [[#📅 Future Sessions|📅 Future]] · [[#📋 Ongoing Tasks|📋 Tasks]] · [[#📅 October 2025|📅 October]] · [[#📅 November 2025|📅 November]] · [[#📜 Older Sessions|📜 Older]] · [[#📝 Notes for Len|📝 Len Notes]] · [[#💬 Notes for Bronwyn|💬 Bronwyn Notes]] · [[#📧 Communications Log|📧 Comms]]
 
 🎯 **Actions:** <a href="command:shell-commands:generate_invoice_bronwyn" title="Generate invoice from unbilled sessions">💰 Invoice</a> · <a href="command:shell-commands:email_invoice_bronwyn" title="Send invoice to client">📧 Email</a> · <a href="command:shell-commands:email_followup_general" title="Send general check-in email">📨 General</a> · <a href="command:shell-commands:email_followup_quarterly" title="Send quarterly update email">📅 Quarterly</a> · <a href="command:shell-commands:email_followup_annual" title="Send annual review email">📆 Annual</a> · <a href="command:shell-commands:move_completed_tasks_bronwyn" title="Move completed tasks to current session">✅ Move Tasks</a>
 
 ---
 
 ## 📅 Future Sessions
+<a id="top"></a>
 
 **Upcoming (Reverse Chronological):**
-- [ ] [[#Session Monday 17/11/2025|Session: Monday 17/11/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-11-17 06:00)
-- [ ] [[#Session Monday 10/11/2025|Session: Monday 10/11/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-11-10 06:00)
-- [ ] [[#Session Monday 03/11/2025|Session: Monday 03/11/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-11-03 06:00)
-- [ ] [[#Session Monday 27/10/2025|Session: Monday 27/10/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-10-27 06:00)
-- [ ] [[#Session Monday 20/10/2025|Session: Monday 20/10/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-10-20 06:00)
+- [ ] [[#📆 Session Monday 17/11/2025|Session: Monday 17/11/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-11-17 06:00)
+- [ ] [[#📆 Session Monday 10/11/2025|Session: Monday 10/11/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-11-10 06:00)
+- [ ] [[#📆 Session Monday 03/11/2025|Session: Monday 03/11/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-11-03 06:00)
+- [ ] [[#📆 Session Monday 27/10/2025|Session: Monday 27/10/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-10-27 06:00)
+- [ ] [[#📆 Session Monday 20/10/2025|Session: Monday 20/10/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-10-20 06:00)
 
 **Note:** Times shown as Slovakia / Sydney. From 27 Oct: 6:00 AM / 4:00 PM (DST)
 
-[↑ Back to top](#)
+[↑ Back to top](#top)
 
 ---
 
@@ -57,13 +58,13 @@
 - [ ] TAX: Check Macquarie bank statement timing (quarterly or 6-monthly from Sept/Oct)
 - [ ] Telstra: Update email correspondence info (HIN number discrepancy from March 2024)
 
-[↑ Back to top](#)
+[↑ Back to top](#top)
 
 ---
 
-## 📊 October 2025
+## 📅 October 2025
 
-### Session Monday 27/10/2025
+### 📆 Session Monday 27/10/2025
 **Time:** TBA  
 **Invoice:** Not Created
 
@@ -72,7 +73,7 @@
 
 ---
 
-### Session Monday 20/10/2025
+### 📆 Session Monday 20/10/2025
 **Time:** TBA  
 **Invoice:** Not Created
 
@@ -81,7 +82,7 @@
 
 ---
 
-### Session: Monday 13/10/2025
+### 📆 Session: Monday 13/10/2025
 **Time:** 7:00 AM - 1:15 PM = 5.75 hours + Remote 1 hours. Total = 6.75 hours  
 **Invoice:** BF13102025 | Created | Sent: TBA | Paid: TBA
 
@@ -99,7 +100,7 @@
 
 ---
 
-### Session: Tuesday 08/10/2025 (Remote)
+### 📆 Session: Tuesday 08/10/2025 (Remote)
 **Time:** Remote 1.50 hours. Total = 1.50 hours  
 **Invoice:** Not Created
 
@@ -108,7 +109,7 @@
 
 ---
 
-### Session: Monday 06/10/2025
+### 📆 Session: Monday 06/10/2025
 **Time:** 7:00 AM - 12:00 PM = 5.00 hours + Remote 0.25 hours. Total = 5.25 hours  
 **Invoice:** Combined with 03/10
 
@@ -119,7 +120,7 @@
 
 ---
 
-### Session: Friday 03/10/2025
+### 📆 Session: Friday 03/10/2025
 **Time:** 7:05 AM - 8:45 PM = 5.50 hours + Remote 1.25 hours. Total = 6.75 hours  
 **Invoice:** BF13102025 | Created | Sent: TBA | Paid: TBA
 
@@ -128,13 +129,13 @@
 - [x] QR Code for Home Wifi - check 1Password iPad open/collapse sidebar is black. Reset WiFi to Fitzpatrick with combo 2.4 and 5G.
 - [x] Tasks file input issues - Fixed it via Remote + Prepped blood pressure reading for the weekend
 
-[↑ Back to top](#)
+[↑ Back to top](#top)
 
 ---
 
-## 📊 November 2025
+## 📅 November 2025
 
-### Session Monday 17/11/2025
+### 📆 Session Monday 17/11/2025
 **Time:** TBA  
 **Invoice:** Not Created
 
@@ -143,7 +144,7 @@
 
 ---
 
-### Session Monday 10/11/2025
+### 📆 Session Monday 10/11/2025
 **Time:** TBA  
 **Invoice:** Not Created
 
@@ -152,14 +153,14 @@
 
 ---
 
-### Session Monday 03/11/2025
+### 📆 Session Monday 03/11/2025
 **Time:** TBA  
 **Invoice:** Not Created
 
 **Completed:**
 - 
 
-[↑ Back to top](#)
+[↑ Back to top](#top)
 
 ---
 
@@ -361,7 +362,7 @@
 **Time:** 4 hours via Facetime/Skype  
 **Completed:** Setup Apple Intelligence as part of the Siri setup. Camera via button. Pictures via button. How long phone rings before message bank? Facetime going forward? Timer via Siri. TV Streamer not disconnecting from hearing aids. Test and practice with silent mode via button. iMac Look at Display settings. iPhone - ABC App. Call from home phone with Bluetooth off. Turn off the phone via control centre + buttons. Pair old mouse and keyboard to new computer as backup. How to make phone show emails in other categories in its icon count? Electricity before the 1st.
 
-[↑ Back to top](#)
+[↑ Back to top](#top)
 
 ---
 
@@ -378,7 +379,7 @@
 - [ ] Bring SMS/Email communications into session entries
 - [ ] Apple Indexing - Slow search (Aveo email example)
 
-[↑ Back to top](#)
+[↑ Back to top](#top)
 
 ---
 
@@ -390,7 +391,7 @@
 - Apple Notes are best for mobile phone use
 - Keep tasks simple and actionable
 
-[↑ Back to top](#)
+[↑ Back to top](#top)
 
 ---
 
@@ -403,7 +404,7 @@
 
 **Email Templates:** See [[Bronwyn_Workflow_Guide#Email Templates|Workflow Guide - Email Templates]]
 
-[↑ Back to top](#)
+[↑ Back to top](#top)
 
 ---
 
