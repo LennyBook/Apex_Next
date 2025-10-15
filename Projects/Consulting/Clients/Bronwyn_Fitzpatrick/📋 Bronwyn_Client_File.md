@@ -1,4 +1,4 @@
-# ![](bronwyn_contact.jpg) Bronwyn Fitzpatrick
+# ![[bronwyn_contact.jpg|50]] Bronwyn Fitzpatrick
 
 ---
 
@@ -9,32 +9,27 @@ name 💰 Generate Invoice
 type command
 action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/generate_invoice_bronwyn.sh
 color default
-```
-```button
+```  ```button
 name 📧 Email Invoice
 type command
 action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/email_invoice_bronwyn.sh
 color blue
-```
-```button
+```  ```button
 name 📨 Follow-up: General
 type command
 action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/email_followup_general.sh
 color green
-```
-```button
+```  ```button
 name 📨 Follow-up: Quarterly
 type command
 action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/email_followup_quarterly.sh
 color green
-```
-```button
+```  ```button
 name 📨 Follow-up: Annual
 type command
 action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/email_followup_annual.sh
 color green
-```
-```button
+```  ```button
 name ✅ Move Completed Tasks
 type command
 action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/move_completed_tasks_bronwyn.sh
@@ -71,6 +66,9 @@ color purple
 
 **Note:** When you complete a task, it will automatically move to the session where it was completed.
 
+- [x] Test the Move Completed Tasks button ✅ 2025-10-15
+- [x] Verify image displays correctly at small size ✅ 2025-10-15
+- [x] Check that buttons appear on one line ✅ 2025-10-15
 - [ ] Test Collaboration via Facetime to see if we can both update the Tasks File
 - [ ] Organise Health Diary and linked references
 - [ ] Central technical information storage management
