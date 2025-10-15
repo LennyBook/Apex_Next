@@ -11,7 +11,6 @@
 ---
 
 ## 📅 Future Sessions
-<a id="top"></a>
 
 **Upcoming (Reverse Chronological):**
 - [ ] [[#📆 Session Monday 17/11/2025|Session: Monday 17/11/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-11-17 06:00)
@@ -22,7 +21,7 @@
 
 **Note:** Times shown as Slovakia / Sydney. From 27 Oct: 6:00 AM / 4:00 PM (DST)
 
-[↑ Back to top](#top)
+[[#📅 Future Sessions|↑ Back to top]]
 
 ---
 
@@ -58,14 +57,14 @@
 - [ ] TAX: Check Macquarie bank statement timing (quarterly or 6-monthly from Sept/Oct)
 - [ ] Telstra: Update email correspondence info (HIN number discrepancy from March 2024)
 
-[↑ Back to top](#top)
+[[#📅 Future Sessions|↑ Back to top]]
 
 ---
 
 ## 📅 October 2025
 
 ### 📆 Session Monday 27/10/2025
-**Time:** TBA  
+**Time:** _:__ AM/PM - _:__ AM/PM = _.__ hours + Remote _.__ hours. Total = _.__ hours  
 **Invoice:** Not Created
 
 **Completed:**
@@ -74,11 +73,11 @@
 ---
 
 ### 📆 Session Monday 20/10/2025
-**Time:** TBA  
+**Time:** _:__ AM/PM - _:__ AM/PM = _.__ hours + Remote _.__ hours. Total = _.__ hours  
 **Invoice:** Not Created
 
 **Completed:**
-- 
+-
 
 ---
 
@@ -129,14 +128,14 @@
 - [x] QR Code for Home Wifi - check 1Password iPad open/collapse sidebar is black. Reset WiFi to Fitzpatrick with combo 2.4 and 5G.
 - [x] Tasks file input issues - Fixed it via Remote + Prepped blood pressure reading for the weekend
 
-[↑ Back to top](#top)
+[[#📅 Future Sessions|↑ Back to top]]
 
 ---
 
 ## 📅 November 2025
 
 ### 📆 Session Monday 17/11/2025
-**Time:** TBA  
+**Time:** _:__ AM/PM - _:__ AM/PM = _.__ hours + Remote _.__ hours. Total = _.__ hours  
 **Invoice:** Not Created
 
 **Completed:**
@@ -145,7 +144,7 @@
 ---
 
 ### 📆 Session Monday 10/11/2025
-**Time:** TBA  
+**Time:** _:__ AM/PM - _:__ AM/PM = _.__ hours + Remote _.__ hours. Total = _.__ hours  
 **Invoice:** Not Created
 
 **Completed:**
@@ -154,13 +153,13 @@
 ---
 
 ### 📆 Session Monday 03/11/2025
-**Time:** TBA  
+**Time:** _:__ AM/PM - _:__ AM/PM = _.__ hours + Remote _.__ hours. Total = _.__ hours  
 **Invoice:** Not Created
 
 **Completed:**
 - 
 
-[↑ Back to top](#top)
+[[#📅 Future Sessions|↑ Back to top]]
 
 ---
 
@@ -362,7 +361,7 @@
 **Time:** 4 hours via Facetime/Skype  
 **Completed:** Setup Apple Intelligence as part of the Siri setup. Camera via button. Pictures via button. How long phone rings before message bank? Facetime going forward? Timer via Siri. TV Streamer not disconnecting from hearing aids. Test and practice with silent mode via button. iMac Look at Display settings. iPhone - ABC App. Call from home phone with Bluetooth off. Turn off the phone via control centre + buttons. Pair old mouse and keyboard to new computer as backup. How to make phone show emails in other categories in its icon count? Electricity before the 1st.
 
-[↑ Back to top](#top)
+[[#📅 Future Sessions|↑ Back to top]]
 
 ---
 
@@ -379,7 +378,7 @@
 - [ ] Bring SMS/Email communications into session entries
 - [ ] Apple Indexing - Slow search (Aveo email example)
 
-[↑ Back to top](#top)
+[[#📅 Future Sessions|↑ Back to top]]
 
 ---
 
@@ -391,7 +390,7 @@
 - Apple Notes are best for mobile phone use
 - Keep tasks simple and actionable
 
-[↑ Back to top](#top)
+[[#📅 Future Sessions|↑ Back to top]]
 
 ---
 
@@ -404,7 +403,7 @@
 
 **Email Templates:** See [[Bronwyn_Workflow_Guide#Email Templates|Workflow Guide - Email Templates]]
 
-[↑ Back to top](#top)
+[[#📅 Future Sessions|↑ Back to top]]
 
 ---
 
