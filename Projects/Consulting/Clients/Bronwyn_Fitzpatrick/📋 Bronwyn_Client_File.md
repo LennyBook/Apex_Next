@@ -1,10 +1,12 @@
-# ![[bronwyn_contact.jpg|50]] Bronwyn Fitzpatrick
+# ![[bronwyn_contact.jpg|75]] <span style="vertical-align: middle;">Bronwyn Fitzpatrick</span>
+
+**External Files:** [[👤 Bronwyn_Profile|👤 Bronwyn_Profile]] · [[Bronwyn_Workflow_Guide|📖 Bronwyn_Workflow_Guide]] · [[client_history_complete|📚 client_history_complete]] · [[💰 Invoices/2025|💰 Invoices]]
 
 ---
 
 ## 🎯 Quick Actions
 
-<span style="font-size: 1.5em; line-height: 2em;">
+<span style="font-size: 3em; line-height: 2em;">
 <a href="command:shell-commands:generate_invoice_bronwyn" title="Generate Invoice - Create invoice from unbilled sessions">💰</a>
 <a href="command:shell-commands:email_invoice_bronwyn" title="Email Invoice - Send invoice to client">📧</a>
 <a href="command:shell-commands:email_followup_general" title="Follow-up Email - General check-in">📨</a>
@@ -15,13 +17,9 @@
 
 ---
 
-## 🧭 Navigation
+## 🧭 Quick Links
 
-### External Files
-[[👤 Bronwyn_Profile|Profile]] · [[Bronwyn_Workflow_Guide|Workflow]] · [[client_history_complete|History Archive]] · [[💰 Invoices/2025|Invoices]]
-
-### Internal Sections
-[[#📅 Upcoming Sessions|Upcoming]] · [[#📋 Ongoing Tasks|Tasks]] · [[#📊 Recent Sessions|Recent]] · [[#📚 Session History|History]] · [[#📝 Notes for Len|Len Notes]] · [[#💬 Notes for Bronwyn|Bronwyn Notes]] · [[#📧 Communications Log|Comms]]
+[[#📅 Upcoming Sessions|📅 Upcoming Sessions]] · [[#📋 Ongoing Tasks|📋 Ongoing Tasks]] · [[#📊 Recent Sessions|📊 Recent Sessions]] · [[#📚 Session History|📚 Session History]] · [[#📝 Notes for Len|📝 Notes for Len]] · [[#💬 Notes for Bronwyn|💬 Notes for Bronwyn]] · [[#📧 Communications Log|📧 Communications Log]]
 
 ---
 
@@ -35,7 +33,7 @@
 
 **Note:** Times shown as Slovakia / Sydney. From 27 Oct: 6:00 AM / 4:00 PM (DST)
 
-[[#🧭 Navigation|↑ Back to top]]
+[[#🧭 Quick Links|↑ Back to top]]
 
 ---
 
@@ -71,7 +69,7 @@
 - [ ] TAX: Check Macquarie bank statement timing (quarterly or 6-monthly from Sept/Oct)
 - [ ] Telstra: Update email correspondence info (HIN number discrepancy from March 2024)
 
-[[#🧭 Navigation|↑ Back to top]]
+[[#🧭 Quick Links|↑ Back to top]]
 
 ---
 
@@ -126,7 +124,7 @@
 - [x] QR Code for Home Wifi - check 1Password iPad open/collapse sidebar is black. Reset WiFi to Fitzpatrick with combo 2.4 and 5G.
 - [x] Tasks file input issues - Fixed it via Remote + Prepped blood pressure reading for the weekend
 
-[[#🧭 Navigation|↑ Back to top]]
+[[#🧭 Quick Links|↑ Back to top]]
 
 ---
 
@@ -328,7 +326,7 @@
 **Time:** 4 hours via Facetime/Skype  
 **Completed:** Setup Apple Intelligence as part of the Siri setup. Camera via button. Pictures via button. How long phone rings before message bank? Facetime going forward? Timer via Siri. TV Streamer not disconnecting from hearing aids. Test and practice with silent mode via button. iMac Look at Display settings. iPhone - ABC App. Call from home phone with Bluetooth off. Turn off the phone via control centre + buttons. Pair old mouse and keyboard to new computer as backup. How to make phone show emails in other categories in its icon count? Electricity before the 1st.
 
-[[#🧭 Navigation|↑ Back to top]]
+[[#🧭 Quick Links|↑ Back to top]]
 
 ---
 
@@ -345,7 +343,7 @@
 - [ ] Bring SMS/Email communications into session entries
 - [ ] Apple Indexing - Slow search (Aveo email example)
 
-[[#🧭 Navigation|↑ Back to top]]
+[[#🧭 Quick Links|↑ Back to top]]
 
 ---
 
@@ -357,7 +355,7 @@
 - Apple Notes are best for mobile phone use
 - Keep tasks simple and actionable
 
-[[#🧭 Navigation|↑ Back to top]]
+[[#🧭 Quick Links|↑ Back to top]]
 
 ---
 
@@ -370,7 +368,7 @@
 
 **Email Templates:** See [[Bronwyn_Workflow_Guide#Email Templates|Workflow Guide - Email Templates]]
 
-[[#🧭 Navigation|↑ Back to top]]
+[[#🧭 Quick Links|↑ Back to top]]
 
 ---
 
