@@ -1,4 +1,49 @@
 # Bronwyn Fitzpatrick - Tasks 2025
+
+## 🎯 Workflow Buttons
+
+```button
+name 🧪 Test
+type command
+action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/test_shell_commands.sh
+color default
+```
+**Test if Shell Commands is working**
+
+```button
+name 🚀 Start Session
+type command
+action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/start_consulting_session.sh
+color blue
+```
+**Load context and begin work**
+
+```button
+name 📍 Milestone
+type command
+action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/milestone_commit.sh
+color green
+```
+**Document completed work**
+
+```button
+name 🔄 Add Nuance
+type command
+action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/add_nuance.sh
+color yellow
+```
+**Add missing context details**
+
+```button
+name ✅ End Session
+type command
+action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/end_session.sh
+color red
+```
+**Wrap up and commit**
+
+---
+
 ## 📅 Upcoming Sessions (with Reminders)
 
 **Note:** Times shown as Slovakia / Sydney

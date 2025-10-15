@@ -56,7 +56,7 @@
               "type": "markdown",
               "state": {
                 "file": "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -245,13 +245,15 @@
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "templater-obsidian:Templater": false
+      "templater-obsidian:Templater": false,
+      "obsidian-shellcommands:Shell commands: Custom variables": false
     }
   },
   "active": "018417f43fc39903",
   "lastOpenFiles": [
-    "Consulting/📊_Consulting_Dashboard.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/client_history_complete.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025.md",
+    "Consulting/📊_Consulting_Dashboard.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/👤 Bronwyn_Profile.md",
     "Consulting/📊_Invoice_Analytics_Dashboard.md",
     "Consulting/Clients/OUTSTANDING_INVOICES.md",
@@ -270,7 +272,6 @@
     "Consulting/Clients/Bronwyn_Fitzpatrick/💰 Invoices/invoice_06102025BFitzpatrick.html",
     "Consulting/Scripts/generate_bronwyn_06_08_oct.py",
     "Consulting/Clients/Bronwyn_Fitzpatrick/TASKS_AND_HEALTH_ANALYSIS.md",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/client_history_complete.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/Backups/📝 Bronwyn_Tasks_2025_Master.md",
     "Consulting/Clients/Alison_Hickey/📝 Alison_Tasks_2025.md",
     "Consulting/Workflow_Strategy.md",

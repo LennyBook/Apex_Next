@@ -29,11 +29,11 @@ Then read COMMIT_CONTEXT.md (last 3 entries only):
 Confirm understanding and ready to work.
 
 If you need additional context during session, I will trigger:
-- /check-instructions → Load AI_Instructions.md
-- /check-knowledge → Load APEX_KNOWLEDGE_BASE.md
-- /check-decisions → Load DECISIONS.md
+- /check-instructions -> Load AI_Instructions.md
+- /check-knowledge -> Load APEX_KNOWLEDGE_BASE.md
+- /check-decisions -> Load DECISIONS.md
 
-Don't load these unless explicitly requested.
+Do not load these unless explicitly requested.
 EOF
 )
 
