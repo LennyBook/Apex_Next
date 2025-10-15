@@ -1,91 +1,104 @@
 # Next Action
 
-**Last Updated:** 15/10/2025 17:50  
-**Current Focus:** Test and expand HTML link workflow system
+**Last Updated:** 15/10/2025 20:37  
+**Current Focus:** Debug and complete invoice generation system
 
 ---
 
 ## What We Just Did
-- Recovered from UTF-8 chat error (documented in COMMIT_CONTEXT.md)
-- Replaced Buttons plugin code blocks with HTML links in Consulting Dashboard
-- Documented previous session work retroactively (5 commits on Bronwyn file)
-- Confirmed HTML link approach matches existing action buttons
-- Updated COMMIT_CONTEXT.md with recovery process and nuance
+- Fixed invoice generator to read from profile files (correct client info)
+- Fixed Move Tasks script to find most recent PAST session
+- Improved invoice layout (35/65 split, HR separator, proper alignment)
+- Reorganized task file (Tasks, Notes, Communications sections)
+- Renamed file: Bronwyn_Client_File.md → Bronwyn_Fitzpatrick_Task_Dashboard.md
+- Fixed Shell Commands integration (obsidian:// URI with command IDs)
 
 ## What To Do Next
 
-### 1. Test Workflow Actions in Both Files (5 min)
-**Files:** Consulting Dashboard + Bronwyn Client File
-**Test:** Click each workflow action link, verify Shell Commands integration
-**Verify:** Prompts copy to clipboard correctly
+### 1. Debug Invoice Generation (PRIORITY - 15 min)
+**Problem:** Only finding 1 session when there should be 2
+**Expected:** Sessions 06/10 (5.25h) + 08/10 (1.50h) = 6.75h total
+**Actual:** Only finding 06/10 (5.25h)
 
-### 2. Add Workflow Actions to Other Client Files (15 min)
-**Files:**
+**Debug steps:**
+1. Check session 08/10 format in task file (Remote session - different format?)
+2. Verify "Not Created" status (might already be marked?)
+3. Add debug output to see which sessions found vs filtered
+4. Check if "Remote X hours" pattern matches regex
+
+### 2. Generate Combined Invoice (10 min)
+**Once both sessions found:**
+- Generate invoice BF08102025 (dated with last session)
+- Verify both sessions appear as line items
+- Total should be 6.75 hours × $110 = $742.50
+- Update both sessions in task file to "Created"
+
+### 3. Generalize Invoice System (30 min)
+**Current:** Hardcoded for Bronwyn
+**Goal:** Work for any client
+
+**Changes needed:**
+- Remove hardcoded client info (read from any profile file)
+- Make invoice prefix dynamic (extract from client name)
+- Test with Tim's sessions
+- Document in Bronwyn_Workflow_Guide.md
+
+### 4. Apply Structure to Other Clients (Next session)
+**Files to update:**
 - Tim's task file
 - Elizabeth's task file
-- Other active clients
-**Copy:** Same button block from Bronwyn's file
-
-### 3. Test Full Session Workflow (20 min)
-**Steps:**
-1. Click Start Session → Paste prompt → AI loads context
-2. Work on actual task (e.g., update client file)
-3. Click Milestone → Paste prompt → AI documents work
-4. Click Add Nuance → Add details → AI updates COMMIT_CONTEXT
-5. Click End Session → Paste prompt → AI wraps up
-
-### 4. Test Bases Integration (Next session priority)
-**Goal:** Auto-display client data in dashboards
-**Steps:**
-- Add YAML properties to client task files
-- Create Bases view in Consulting Dashboard
-- Test if it auto-updates
-
-### 5. Consider Additional Buttons
-**Potential additions:**
-- Generate Invoice (for specific client)
-- Email Template (load email templates)
-- Session Notes (create session note file)
-- Load Project Context (trigger-based context loading)
+**Copy from Bronwyn:**
+- Section structure (Tasks, Notes, Communications)
+- Action buttons (Invoice, Move Tasks, etc.)
+- Icon choices (📑 🏃 📝 📧)
 
 ---
 
 ## Context You Need
 
-**For creating scripts:**
-- Read: COMMIT_CONTEXT.md (understand what we decided)
-- Read: Len_Quick_Context.md (user preferences)
-- Understand: Scripts must be standalone (no .zshrc dependency)
+**Invoice system flow:**
+1. Read profile file for client info
+2. Find unbilled sessions (regex: `###\s+(?:📆\s+)?Session:?`)
+3. Filter: Skip if `xxx` in time OR session date > today
+4. Extract hours from `Total = X hours`
+5. Generate invoice number: `{initials}{DDMMYYYY}`
+6. Create HTML with 35/65 column split
+7. Update task file: `Not Created` → `Created`
 
-**For testing:**
-- Shell Commands plugin must be installed first
-- Test simple script before creating complex ones
-- Verify clipboard copy works (pbcopy command)
+**Known working:**
+- Profile-based client info ✓
+- Emoji session headers ✓
+- Future session filtering ✓
+- Placeholder filtering (xxx) ✓
+- Invoice layout (35/65, HR separator) ✓
+
+**Known issues:**
+- Only finds 1 session (should find multiple)
+- Session 08/10 not detected (needs investigation)
+- Hardcoded for Bronwyn (needs generalization)
 
 ---
 
 ## Success Criteria
 
-**Workflow works when:**
-- ✅ User clicks button in Obsidian
-- ✅ Script runs and outputs prompt
-- ✅ Prompt appears in terminal (for verification)
-- ✅ Prompt copied to clipboard automatically
-- ✅ User pastes to Windsurf
-- ✅ AI receives correct prompt
-
-**If Shell Commands plugin doesn't work:**
-- Pivot to Buttons plugin (simpler, just runs commands)
-- Or manual script execution from terminal
-- Document why in COMMIT_CONTEXT.md (Failures section)
+**Invoice generation works when:**
+- ✅ Finds ALL unbilled sessions (not just 1)
+- ✅ Generates combined invoice with multiple line items
+- ✅ Invoice number uses last session date
+- ✅ Updates all invoiced sessions in task file
+- ✅ Works for any client (not just Bronwyn)
 
 ---
 
-## Open Questions
+## Files to Check
 
-- [ ] Does Shell Commands plugin work with current Obsidian version?
-- [ ] Should buttons also show the prompt text inline (for reference)?
-- [ ] Do we need separate scripts for different projects, or parameterized scripts?
+**For debugging:**
+- `/Projects/Consulting/Scripts/generate_invoice_auto.py` (invoice generator)
+- `/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick_Task_Dashboard.md` (check session 08/10 format)
+
+**For testing:**
+- `/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/👤 Bronwyn_Profile.md` (client info source)
+- `/Projects/Consulting/Invoices/BF*.html` (generated invoices)
 
 ---
 
