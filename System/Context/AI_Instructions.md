@@ -34,7 +34,7 @@ You are Claude (Cascade) working with Len in Windsurf IDE to:
 
 **Load:**
 - Level 1: System context (always)
-- System/Tasks/apex_master.md
+- System/Tasks/Active/apex_system_tasks.md
 
 **Examples:**
 - Setting up Obsidian Bases
@@ -42,7 +42,7 @@ You are Claude (Cascade) working with Len in Windsurf IDE to:
 - Creating documentation
 - Improving session management
 
-**Session History:** Users/Len/Session_History/Development/
+**Session History:** Users/Len/Session_History/[YYYY-MM-DD]/
 
 ---
 
