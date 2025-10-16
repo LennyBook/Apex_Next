@@ -38,6 +38,7 @@ Confirm understanding and ready to work.
 If you need additional context during session, I will trigger:
 - /check-overview -> Load System/Context/Apex_Overview.md
 - /check-decisions -> Load DECISIONS.md
+- /check-docs -> Load DOCUMENTATION_STRATEGY.md (where to put files)
 
 Do not load these unless explicitly requested.
 EOF
