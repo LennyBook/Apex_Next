@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: ['structure', 'guide', 'organization']
+audience: developer
+status: complete
+---
+
 # Apex Next - Directory Structure
 
 **Last Updated:** 2025-10-04 17:50

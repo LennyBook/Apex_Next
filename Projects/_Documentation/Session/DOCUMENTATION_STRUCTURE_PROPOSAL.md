@@ -1,3 +1,10 @@
+---
+doc_type: session
+topics: ['documentation', 'organization', 'proposal']
+audience: both
+status: archived
+---
+
 # Documentation Structure Proposal
 
 **Created:** 16/10/2025  

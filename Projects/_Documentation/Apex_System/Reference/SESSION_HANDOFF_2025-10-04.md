@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: [reference, archived]
+audience: developer
+status: archived
+---
+
 # Session Handoff - 2025-10-04
 
 **Created:** 2025-10-04 09:09  

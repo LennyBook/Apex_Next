@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: ['implementation', 'readme', 'guide']
+audience: developer
+status: complete
+---
+
 # Implementation Tracking
 
 **Purpose:** Track active implementation work with context preservation across sessions  

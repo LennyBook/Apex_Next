@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: [reference, archived]
+audience: developer
+status: archived
+---
+
 # Token Usage Mystery - Need to Investigate
 
 **Created:** 04-Oct-2025 16:52 CEST  

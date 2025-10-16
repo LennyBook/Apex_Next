@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: ['knowledge', 'persistence', 'documentation']
+audience: developer
+status: complete
+---
+
 # Knowledge Persistence Protocol
 
 **Date:** 14/10/2025 10:06 CEST  

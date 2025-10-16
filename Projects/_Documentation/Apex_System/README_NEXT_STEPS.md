@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: ['next-steps', 'planning', 'roadmap']
+audience: developer
+status: active
+---
+
 # Apex Next - Next Steps
 
 **Current Status:** Structure finalized, ready to implement

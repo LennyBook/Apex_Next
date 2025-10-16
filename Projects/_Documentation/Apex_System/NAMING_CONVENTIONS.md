@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: ['naming', 'conventions', 'standards']
+audience: developer
+status: complete
+---
+
 # Naming Conventions
 
 **Created:** 04-Oct-2025 13:36 CEST  

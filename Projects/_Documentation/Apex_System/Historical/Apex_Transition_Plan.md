@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: [historical, archived]
+audience: developer
+status: archived
+---
+
 # Apex to Obsidian Transition Plan
 **Created:** 2025-09-30
 **Status:** Planning Phase

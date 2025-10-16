@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: ['tasks', 'management', 'analysis']
+audience: developer
+status: complete
+---
+
 # Task Management System Analysis - 14/10/2025
 
 **Date:** 14/10/2025 07:12 CEST  

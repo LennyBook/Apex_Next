@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: [reference, archived]
+audience: developer
+status: archived
+---
+
 # Old Workflow Analysis - Dropbox Paper Structure
 
 **Source:** Workflow screenshots from old Apex system  

@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: [reference, archived]
+audience: developer
+status: archived
+---
+
 # Apex Next - Structure Explained (For Len)
 
 **Created:** 2025-10-04 09:09  

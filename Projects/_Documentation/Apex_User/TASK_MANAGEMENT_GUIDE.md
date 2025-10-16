@@ -1,3 +1,10 @@
+---
+doc_type: apex_user
+topics: ['tasks', 'management', 'guide']
+audience: user
+status: complete
+---
+
 # Task Management Guide - Apex Next
 
 **Last Updated:** 2025-10-02 07:47  

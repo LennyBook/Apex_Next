@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: [reference, archived]
+audience: developer
+status: archived
+---
+
 # Task Dependency System - Formal Procedure
 
 **Created:** 2025-10-01

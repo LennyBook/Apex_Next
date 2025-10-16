@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: [historical, archived]
+audience: developer
+status: archived
+---
+
 # How to Start and End Sessions
 
 **Purpose:** Simple instructions for managing AI sessions across any project  

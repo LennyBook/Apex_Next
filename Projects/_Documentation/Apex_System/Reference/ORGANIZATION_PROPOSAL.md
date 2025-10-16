@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: [reference, archived]
+audience: developer
+status: archived
+---
+
 # Apex Next - File Organization Proposal
 
 **Created:** 2025-10-02 12:51  

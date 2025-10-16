@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: ['clarification', 'decisions', 'architecture']
+audience: developer
+status: complete
+---
+
 # System Clarification - 2025-10-12
 
 **Date:** 12/10/2025 07:20 CEST  

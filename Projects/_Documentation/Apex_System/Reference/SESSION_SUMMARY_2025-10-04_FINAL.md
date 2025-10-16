@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: [reference, archived]
+audience: developer
+status: archived
+---
+
 # Session Summary - 2025-10-04 FINAL
 
 **Session Duration:** 2025-10-02 07:00 → 2025-10-04 11:18 (~52 hours across 3 days)  

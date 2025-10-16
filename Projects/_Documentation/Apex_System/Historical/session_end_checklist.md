@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: [historical, archived]
+audience: developer
+status: archived
+---
+
 # Session End Checklist - AI Protocol
 
 **Purpose:** Ensure all work is documented and context preserved  

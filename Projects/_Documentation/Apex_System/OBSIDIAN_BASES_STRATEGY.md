@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: ['obsidian', 'bases', 'strategy']
+audience: developer
+status: complete
+---
+
 # Obsidian Bases Strategy for Apex Next
 
 **Created:** 2025-10-02 08:42  

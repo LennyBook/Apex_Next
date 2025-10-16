@@ -1,3 +1,10 @@
+---
+doc_type: tool
+topics: ['obsidian', 'setup', 'planning']
+audience: both
+status: complete
+---
+
 # Obsidian Setup & Testing Plan - 2025-10-12
 
 **Date:** 12/10/2025 07:35 CEST  

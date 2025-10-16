@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: ['testing', 'suite', 'virgin']
+audience: developer
+status: complete
+---
+
 # Virgin Session Test Suite
 
 **Purpose:** Test AI models with fresh context to compare capabilities  

@@ -1,3 +1,10 @@
+---
+doc_type: session
+topics: ['documentation', 'organization', 'proposal', 'network-access']
+audience: both
+status: archived
+---
+
 # Documentation Structure Proposal V2
 
 **Created:** 16/10/2025  

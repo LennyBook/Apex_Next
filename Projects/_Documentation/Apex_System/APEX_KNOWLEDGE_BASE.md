@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: ['knowledge', 'reference', 'guide']
+audience: developer
+status: archived
+---
+
 # Apex Knowledge Base
 
 **Last Updated:** 15/10/2025  

@@ -1,3 +1,10 @@
+---
+doc_type: session
+topics: [recovery, crashes, continuity, windsurf]
+audience: both
+status: complete
+---
+
 # Windsurf Recovery & Continuity Guide
 
 **Created:** 16/10/2025  

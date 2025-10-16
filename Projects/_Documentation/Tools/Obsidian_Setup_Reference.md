@@ -1,3 +1,10 @@
+---
+doc_type: tool
+topics: ['obsidian', 'setup', 'reference']
+audience: both
+status: complete
+---
+
 # Obsidian Setup Reference
 
 **Purpose:** Document current Obsidian configuration for Apex Next workflow  

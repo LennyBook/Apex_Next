@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: ['invoicing', 'implementation', 'system']
+audience: developer
+status: active
+---
+
 # Invoice System - Implementation Log
 
 **Status:** 🔨 In Progress  

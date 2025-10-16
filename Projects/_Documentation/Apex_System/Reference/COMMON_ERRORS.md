@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: [reference, archived]
+audience: developer
+status: archived
+---
+
 # Common Errors & Solutions
 
 **Purpose:** Track errors that cause crashes/problems and how to prevent them  

@@ -1,3 +1,10 @@
+---
+doc_type: session
+topics: [context, commits, nuance, handoff]
+audience: ai
+status: active
+---
+
 # Commit Context Log
 
 **Purpose:** Add nuance to git commits that can't fit in commit messages  

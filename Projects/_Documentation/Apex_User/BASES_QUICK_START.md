@@ -1,3 +1,10 @@
+---
+doc_type: apex_user
+topics: ['bases', 'quick-start', 'guide']
+audience: user
+status: complete
+---
+
 # Obsidian Bases - Quick Start Guide
 
 **Time Required:** 30 minutes  

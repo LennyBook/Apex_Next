@@ -1,3 +1,10 @@
+---
+doc_type: session
+topics: [handoff, next-steps, priorities]
+audience: ai
+status: active
+---
+
 # Next Action
 
 **Last Updated:** 15/10/2025 20:37  

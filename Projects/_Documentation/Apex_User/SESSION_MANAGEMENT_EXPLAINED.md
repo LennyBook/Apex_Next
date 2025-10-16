@@ -1,3 +1,10 @@
+---
+doc_type: apex_user
+topics: ['sessions', 'management', 'guide']
+audience: user
+status: complete
+---
+
 # Session Management - How It Works
 
 **Created:** 2025-10-02 11:57  

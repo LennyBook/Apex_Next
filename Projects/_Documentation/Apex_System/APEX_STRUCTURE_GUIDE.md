@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: ['structure', 'architecture', 'organization']
+audience: developer
+status: complete
+---
+
 # Apex_Next Structure Guide
 
 **Date:** 14/10/2025 07:49 CEST  

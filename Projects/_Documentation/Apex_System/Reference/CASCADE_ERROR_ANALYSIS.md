@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: [reference, archived]
+audience: developer
+status: archived
+---
+
 # Cascade Error Analysis & Mitigation
 
 **Purpose:** Understand Cascade internal errors and how to prevent them  

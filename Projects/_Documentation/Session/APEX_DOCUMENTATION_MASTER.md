@@ -1,3 +1,10 @@
+---
+doc_type: session
+topics: ['documentation', 'migration', 'tracking']
+audience: both
+status: active
+---
+
 # Apex Documentation Master Plan
 
 **Created:** 16/10/2025  

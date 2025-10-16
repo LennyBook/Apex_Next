@@ -1,3 +1,10 @@
+---
+doc_type: apex_user
+topics: ['commands', 'quick-reference', 'guide']
+audience: user
+status: complete
+---
+
 # Apex Next - Quick Command Reference
 
 **Last Updated:** 01/10/2025 16:31

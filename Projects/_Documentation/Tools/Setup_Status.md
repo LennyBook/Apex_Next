@@ -1,3 +1,10 @@
+---
+doc_type: tool
+topics: ['setup', 'status', 'tracking']
+audience: both
+status: active
+---
+
 # Apex Next - Setup Status
 
 **Last Updated:** 04-Oct-2025 12:18 CEST  

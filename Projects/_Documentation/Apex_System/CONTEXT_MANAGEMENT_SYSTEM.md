@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: ['context', 'ai', 'session-management']
+audience: developer
+status: complete
+---
+
 # Context Management System - Apex_Next
 
 **Date:** 14/10/2025 09:18 CEST  

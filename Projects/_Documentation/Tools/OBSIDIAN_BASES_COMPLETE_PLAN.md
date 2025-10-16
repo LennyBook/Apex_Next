@@ -1,3 +1,10 @@
+---
+doc_type: tool
+topics: ['obsidian', 'bases', 'planning']
+audience: both
+status: complete
+---
+
 # Obsidian Bases - Complete Implementation Plan
 
 **Date:** 12/10/2025 22:05 CEST  

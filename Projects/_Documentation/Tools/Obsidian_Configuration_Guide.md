@@ -1,3 +1,10 @@
+---
+doc_type: tool
+topics: ['obsidian', 'configuration', 'guide']
+audience: both
+status: complete
+---
+
 # Obsidian Configuration Guide
 
 **Purpose:** Configure Obsidian for optimal use with Apex Next system

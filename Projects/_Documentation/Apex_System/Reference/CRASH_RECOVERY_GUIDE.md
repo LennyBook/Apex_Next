@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: [reference, archived]
+audience: developer
+status: archived
+---
+
 # Crash Recovery Guide - For AI Assistants
 
 **Purpose:** Guide for AI to recover session context after unexpected crashes  

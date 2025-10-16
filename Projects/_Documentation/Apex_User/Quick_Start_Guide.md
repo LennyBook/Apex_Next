@@ -1,3 +1,10 @@
+---
+doc_type: apex_user
+topics: ['quick-start', 'getting-started', 'guide']
+audience: user
+status: complete
+---
+
 # Apex Next - Quick Start Guide
 
 **Created:** 2025-10-01

@@ -1,3 +1,10 @@
+---
+doc_type: apex_system
+topics: [reference, archived]
+audience: developer
+status: archived
+---
+
 # Windsurf Rules - Len's Work Style
 
 ## Understanding Len's Work Style

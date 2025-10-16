@@ -1,3 +1,10 @@
+---
+doc_type: tool
+topics: ['obsidian', 'relationships', 'workflows']
+audience: both
+status: complete
+---
+
 # Obsidian Relationships, Voice Input & Website Workflow
 
 **Date:** 2025-10-11 09:55 CEST  
