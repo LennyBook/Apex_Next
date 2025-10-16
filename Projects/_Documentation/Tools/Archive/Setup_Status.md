@@ -2,7 +2,9 @@
 doc_type: tool
 topics: ['setup', 'status', 'tracking']
 audience: both
-status: active
+status: archived
+archived_date: 2025-10-16
+superseded_by: ../Session/CURRENT_STATUS_2025-10-16.md
 ---
 
 # Apex Next - Setup Status

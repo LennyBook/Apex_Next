@@ -28,7 +28,7 @@
               "type": "markdown",
               "state": {
                 "file": "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick_Task_Dashboard.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
@@ -91,7 +91,8 @@
               "title": "📊_Invoice_Analytics_Dashboard"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -276,12 +277,20 @@
       "obsidian-shellcommands:Shell commands: Custom variables": false
     }
   },
-  "active": "a59f2aae06528e2f",
+  "active": "25747cc0a8df0747",
   "lastOpenFiles": [
+    "_Documentation/Tools/Archive/Setup_Status.md",
+    "_Documentation/Session/Archive/DOCUMENTATION_STRUCTURE_PROPOSAL_V2.md",
+    "_Documentation/Session/Archive/DOCUMENTATION_STRUCTURE_PROPOSAL.md",
+    "_Documentation/Tools/Archive",
+    "_Documentation/Session/Archive",
+    "_Documentation/Session/DOCUMENT_LIFECYCLE_STANDARD.md",
+    "_Documentation/Session/CURRENT_STATUS_2025-10-16.md",
+    "Consulting/📊_Consulting_Dashboard.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick_Task_Dashboard.md",
     "_Documentation/Session/sample_doc.md",
     "_Documentation/Session/test_no_metadata.md",
     "_Documentation/Apex_System/Reference/Task_Dependency_System.md.tmp",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick_Task_Dashboard.md",
     "_Documentation/Session/SESSION_WORKFLOW_COMPLETE.md",
     "_Documentation/Session/DOCUMENTATION_STRATEGY.md",
     "_Documentation/Apex_System/APEX_KNOWLEDGE_BASE.md",
@@ -301,19 +310,11 @@
     "_Documentation/Apex_System/Reference/Task_Dependency_System.md",
     "_Documentation/Apex_System/Reference/TOKEN_USAGE_MYSTERY.md",
     "_Documentation/Apex_System/Reference/SESSION_SUMMARY_2025-10-04_FINAL.md",
-    "_Documentation/Apex_System/Reference/SESSION_HANDOFF_2025-10-04.md",
-    "_Documentation/Apex_System/Reference/SESSION_COMPLETE_2025-10-04.md",
-    "_Documentation/Apex_System/Reference/Publishing_Strategy.md",
-    "_Documentation/Apex_System/Reference/Online_Strategy_Framework.md",
-    "_Documentation/Apex_System/Reference/Old_Workflow_Analysis.md",
-    "_Documentation/Apex_System/Reference/ORGANIZATION_PROPOSAL.md",
     "_Documentation/Apex_System/Reference",
     "_Documentation/Apex_System/Historical",
     "_Documentation/Apex_User",
     "_Documentation/Apex_System",
     "_Documentation/Tools",
-    "_Documentation/Session",
-    "_Documentation/Migration",
     "Consulting/Clients/Bronwyn_Fitzpatrick/bronwyn_contact_fixed.jpg",
     "Consulting/Clients/Bronwyn_Fitzpatrick/bronwyn_contact.jpg",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Screenshots/Tasks List page 3-4.png",

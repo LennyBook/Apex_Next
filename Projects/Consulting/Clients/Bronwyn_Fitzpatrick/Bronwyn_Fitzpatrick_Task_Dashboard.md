@@ -33,6 +33,7 @@
 
 **Note:** When you complete a task, check it off. Use the ✅ Move Tasks action to transfer completed tasks to the current session.
 
+- [ ] From 16/10/2025 Bronwyn is waiting on an email for her MS teams meeting with the Dietician - it should arrive this week
 - [ ] Test Collaboration via Facetime to see if we can both update the Tasks File
 - [ ] Organise Health Diary and linked references
 - [ ] Central technical information storage management

@@ -3,6 +3,8 @@ doc_type: session
 topics: ['documentation', 'organization', 'proposal', 'network-access']
 audience: both
 status: archived
+archived_date: 2025-10-16
+finalized_as: DOCUMENTATION_STRATEGY.md
 ---
 
 # Documentation Structure Proposal V2
