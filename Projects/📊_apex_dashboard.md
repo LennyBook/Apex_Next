@@ -7,7 +7,7 @@
 
 📝 **Documentation:** [[_Documentation/Session/NEXT_ACTION|🎯 Next Action]] · [[_Documentation/Session/COMMIT_CONTEXT|💬 Commit Context]] · [[_Documentation/Apex_System|📚 System Guides]] · [[_Documentation/Session/CURRENT_STATUS_2025-10-16|📊 Status]]
 
-🏃 **Session Actions:** <a href="obsidian://shell-commands?vault=Projects&execute=mf45s1037u" title="Start Apex development session">🚀 Start Session</a> · <a href="obsidian://shell-commands?vault=Projects&execute=add-nuance" title="Add nuance to recent commit">💡 Add Nuance</a> · <a href="obsidian://shell-commands?vault=Projects&execute=refresh-context" title="Refresh AI context">🔄 Refresh</a> · <a href="obsidian://shell-commands?vault=Projects&execute=milestone" title="Create milestone commit">🎯 Milestone</a> · <a href="obsidian://shell-commands?vault=Projects&execute=end-session" title="End session and update NEXT_ACTION">✅ End Session</a>
+🏃 **Session Actions:** <a href="obsidian://shell-commands?vault=Projects&execute=mf45s1037u" title="Start Apex development session">🚀 Start Session</a> · <a href="obsidian://shell-commands?vault=Projects&execute=1auw9x92h1" title="Add nuance to recent commit">💡 Add Nuance</a> · <a href="obsidian://shell-commands?vault=Projects&execute=3ww4eokvji" title="Create milestone commit">🎯 Milestone</a> · <a href="obsidian://shell-commands?vault=Projects&execute=6gkhcwt50m" title="End session and update NEXT_ACTION">✅ End Session</a>
 
 ---
 
