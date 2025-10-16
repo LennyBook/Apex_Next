@@ -165,6 +165,148 @@ fi
 echo ""
 
 # ============================================
+# CHECK 6: Duplicate Filenames
+# ============================================
+echo "🔍 Checking for duplicate filenames..."
+
+for file in $(git diff --cached --name-only --diff-filter=A); do
+  if [ -f "$file" ]; then
+    filename=$(basename "$file")
+    # Search for other files with same name in different locations
+    duplicates=$(find . -name "$filename" -not -path "./.git/*" -not -path "$file" | wc -l)
+    if [ $duplicates -gt 0 ]; then
+      echo ""
+      echo "⚠️  WARNING: $file"
+      echo "   Similar filename exists elsewhere:"
+      find . -name "$filename" -not -path "./.git/*" -not -path "$file"
+      echo "   Consider: Different name or consolidate files"
+      echo ""
+    fi
+  fi
+done
+
+echo ""
+
+# ============================================
+# CHECK 7: Empty Files
+# ============================================
+echo "📄 Checking for empty files..."
+
+for file in $(git diff --cached --name-only --diff-filter=ACM | grep "\.md$"); do
+  if [ -f "$file" ]; then
+    # Check if file is empty or only whitespace
+    if [ ! -s "$file" ] || [ $(grep -c '[^[:space:]]' "$file") -eq 0 ]; then
+      echo ""
+      echo "⚠️  WARNING: $file"
+      echo "   File is empty or contains only whitespace"
+      echo "   Consider: Add content or remove file"
+      echo ""
+    fi
+  fi
+done
+
+echo ""
+
+# ============================================
+# CHECK 8: Script Permissions
+# ============================================
+echo "🔧 Checking script permissions..."
+
+for file in $(git diff --cached --name-only --diff-filter=ACM | grep "\.sh$"); do
+  if [ -f "$file" ]; then
+    if [ ! -x "$file" ]; then
+      echo ""
+      echo "❌ ERROR: $file"
+      echo "   Shell script is not executable"
+      echo "   Fix with: chmod +x $file"
+      echo ""
+      ERRORS=1
+    else
+      echo "   ✅ $file"
+    fi
+  fi
+done
+
+echo ""
+
+# ============================================
+# CHECK 9: Broken Internal Links
+# ============================================
+echo "🔗 Checking internal links..."
+
+for file in $(git diff --cached --name-only --diff-filter=ACM | grep "\.md$"); do
+  if [ -f "$file" ]; then
+    # Extract [[wiki-style]] links
+    links=$(grep -o '\[\[[^]]*\]\]' "$file" 2>/dev/null | sed 's/\[\[\([^]]*\)\]\]/\1/g')
+    
+    for link in $links; do
+      # Remove any section anchors (#)
+      link_file=$(echo "$link" | cut -d'#' -f1)
+      
+      if [ -n "$link_file" ]; then
+        # Check if linked file exists (try with .md extension)
+        if [ ! -f "$link_file" ] && [ ! -f "$link_file.md" ] && [ ! -f "Projects/$link_file" ] && [ ! -f "Projects/$link_file.md" ]; then
+          echo ""
+          echo "⚠️  WARNING: $file"
+          echo "   Broken link: [[$link]]"
+          echo "   Target file not found"
+          echo ""
+        fi
+      fi
+    done
+  fi
+done
+
+echo ""
+
+# ============================================
+# CHECK 10: Large Files
+# ============================================
+echo "📦 Checking file sizes..."
+
+for file in $(git diff --cached --name-only --diff-filter=ACM); do
+  if [ -f "$file" ]; then
+    size=$(wc -c < "$file")
+    # Warn if file is larger than 1MB
+    if [ $size -gt 1048576 ]; then
+      size_mb=$(echo "scale=2; $size / 1048576" | bc)
+      echo ""
+      echo "⚠️  WARNING: $file"
+      echo "   Large file: ${size_mb}MB"
+      echo "   Consider: Is this necessary? Should it be in .gitignore?"
+      echo ""
+    fi
+  fi
+done
+
+echo ""
+
+# ============================================
+# CHECK 11: Commit Statistics
+# ============================================
+echo "📊 Commit statistics..."
+
+total_files=$(git diff --cached --name-only | wc -l)
+new_files=$(git diff --cached --name-only --diff-filter=A | wc -l)
+modified_files=$(git diff --cached --name-only --diff-filter=M | wc -l)
+deleted_files=$(git diff --cached --name-only --diff-filter=D | wc -l)
+
+echo "   📁 Total files: $total_files"
+echo "   ➕ New: $new_files"
+echo "   ✏️  Modified: $modified_files"
+echo "   ➖ Deleted: $deleted_files"
+
+# Warn if creating too many files at once
+if [ $new_files -gt 10 ]; then
+  echo ""
+  echo "⚠️  WARNING: Creating $new_files new files in one commit"
+  echo "   Consider: Break into smaller commits for better tracking"
+  echo ""
+fi
+
+echo ""
+
+# ============================================
 # FINAL RESULT
 # ============================================
 
