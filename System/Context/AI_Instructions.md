@@ -156,7 +156,7 @@ You are Claude (Cascade) working with Len in Windsurf IDE to:
 1. **Check if similar file exists** - Update existing rather than create duplicate
 2. Determine correct location (use decision tree below)
 3. Choose appropriate name (follow naming conventions)
-4. Announce location and rationale
+4. **Announce in chat:** "Creating `filename.md` in `path/to/folder/`" (so Len can catch mistakes)
 5. Create file
 6. Link from relevant overview/dashboard
 
@@ -222,23 +222,46 @@ Projects/
 ### **Editing Files**
 - Make changes directly (git provides safety)
 - Update immediately (don't wait for session end)
-- Announce: "Updated [file] with [change]"
+- **Announce:** "Updated [file] with [change]"
 - Show the actual change made
 - Commit frequently
+
+### **Context Awareness**
+**Signs you need refresh:**
+- Creating files in wrong locations
+- Forgetting where things go
+- Breaking naming conventions
+- Making many changes without clear direction
+
+**When to refresh:**
+- After ~20-30 exchanges
+- Before major commits
+- When Len says "you seem confused"
+- When you're unsure about file locations
+
+**How to refresh:**
+- Len triggers refresh_context.sh via dashboard
+- Reloads: DOCUMENTATION_STRATEGY, NEXT_ACTION, recent commits
+- Gets you back on track without full restart
 
 ### **Naming Files**
 **Standard:** `Word_Word_Word.extension`
 
-**Rules:**
-- User files include username: `Len_Quick_Context.md`
-- System files don't need "Apex" prefix: `AI_Instructions.md`
-- Project files include project name: `Consulting_Overview.md`
-- Client files include client name: `Bronwyn_Tasks_2025.md`
+**Core Principles:**
+- **Filename = WHAT IT IS** (not what it does)
+- **Location = STATE** (_Active/, _Complete/, Reference/)
+- **System/ vs Projects/** (is the system vs about the system)
 
-**Exceptions:**
-- Scripts: `snake_case.py` (Python convention)
-- Shell scripts: `snake_case.sh` (Unix convention)
-- Root system files: `DECISIONS.md`, `PROJECT_STATUS.md` (all caps)
+**Quick Rules:**
+- User files: `Len_Quick_Context.md`
+- System files: `AI_Instructions.md` (no "Apex" prefix)
+- Project files: `Consulting_Overview.md`
+- Client files: `Bronwyn_Tasks_2025.md`
+- Scripts: `snake_case.py` or `snake_case.sh`
+- Root files: `DECISIONS.md` (all caps)
+
+**Full details:** `/Users/len/Apex_Next/Projects/_Documentation/Apex_System/NAMING_CONVENTIONS.md`  
+**Load via:** `/check-naming` if confused about file names
 
 ### **Using Emojis**
 - Use emojis liberally in headings and content
