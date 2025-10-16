@@ -14,6 +14,44 @@ created: 2025-10-16
 
 ---
 
+## 🏗️ System vs Projects
+
+### Where Files Live
+
+**System/** - Active system components
+- Scripts that run the system
+- Configuration files
+- Shell commands
+- Automation that's USED by the system
+- **NOT documentation about the system**
+
+**Projects/** - Your work + documentation
+- Project work (Consulting, Games, Writing, etc.)
+- Documentation about the system
+- Guides, references, plans
+- Active work, completed work
+- **Everything that's not a running system component**
+
+### Examples
+
+**Lives in System/:**
+- ✅ `Scripts/generate_invoice.py` - Script that generates invoices
+- ✅ `Scripts/update_zshrc.sh` - Script that updates shell config
+- ✅ `Config/shell/zshrc_master.sh` - Active shell configuration
+- ✅ `Scripts/prompts/start_session.sh` - Session start script
+
+**Lives in Projects/:**
+- ✅ `Consulting/_Active/invoice_system_implementation.md` - Building the system
+- ✅ `Consulting/Reference/invoice_workflow_guide.md` - How to use the system
+- ✅ `_Documentation/Apex_System/invoice_system_documentation.md` - System docs
+- ✅ `Consulting/_Complete/invoice_system_implementation_2025-10-16.md` - Completed work
+
+**Key distinction:**
+- **System/** = Files that ARE the system (executable, config)
+- **Projects/** = Files ABOUT the system (documentation, work, guides)
+
+---
+
 ## 🎯 Core Principle
 
 **Files are organized by TWO dimensions:**
@@ -495,31 +533,60 @@ Move guides/docs to `Reference/`:
 
 ---
 
-## 📝 File Naming
+## 📝 File Naming Principles
+
+### Core Rule: Filename = WHAT IT IS, Location = STATE
+
+**Filename tells you:**
+- What type of document (plan, implementation, guide, reference, tracker)
+- What topic it covers
+
+**Location tells you:**
+- Is it active work? (_Active/)
+- Is it finished? (_Complete/)
+- Is it reference material? (Reference/)
+
+### Examples
+
+**BAD (ambiguous):**
+- `invoice_generation.md` - Is this a guide? A plan? A script?
+- `bases_setup.md` - Is this instructions or work in progress?
+- `client_onboarding.md` - Is this a guide or tasks?
+
+**GOOD (clear):**
+- `invoice_system_implementation.md` - Implementation work (in _Active/ if ongoing)
+- `bases_setup_plan.md` - Planning document (in _Active/ if planning)
+- `client_onboarding_guide.md` - How-to guide (in Reference/)
+- `client_onboarding_tasks.md` - Task list (in _Active/ if ongoing)
+
+### Naming Patterns
 
 ### _Active/
 ```
-topic_name.md
-invoice_generation.md
-bases_setup.md
-client_onboarding.md
+WHAT IT IS (plan, implementation, investigation, etc.)
+invoice_system_implementation.md
+bases_setup_plan.md
+client_onboarding_tasks.md
+bug_investigation.md
 ```
 
 ### _Complete/
 ```
-topic_complete_YYYY-MM-DD.md
-invoice_generation_complete_2025-10-16.md
-bases_setup_complete_2025-10-20.md
-client_onboarding_complete_2025-10-09.md
+WHAT IT WAS + DATE
+invoice_system_implementation_2025-10-16.md
+bases_setup_plan_2025-10-20.md
+client_onboarding_tasks_2025-10-09.md
+bug_investigation_2025-10-15.md
 ```
 
 ### Reference/
 ```
-topic_guide.md (how-to)
-topic_reference.md (quick lookup)
-topic_standard.md (conventions)
-topic_tracker.md (data)
-topic_documentation.md (system docs)
+WHAT IT IS (guide, reference, standard, tracker, etc.)
+invoice_workflow_guide.md (how-to)
+invoice_quick_reference.md (quick lookup)
+naming_conventions_standard.md (conventions)
+earnings_tracker.md (data)
+invoice_system_documentation.md (system docs)
 ```
 
 ---

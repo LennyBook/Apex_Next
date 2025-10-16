@@ -24,7 +24,7 @@
 
 ### **_Active/** - Work In Progress
 Files with tasks you're currently working on:
-- `invoice_generation.md` - Building invoice system (60% complete)
+- `invoice_system_implementation.md` - Building invoice system (60% complete)
 
 **What goes here:**
 - Features being built
