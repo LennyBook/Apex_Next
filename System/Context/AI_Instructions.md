@@ -153,19 +153,70 @@ You are Claude (Cascade) working with Len in Windsurf IDE to:
 
 ### **Creating Files**
 **Before creating:**
-1. Check if similar file exists
-2. Determine correct location (use decision tree from Knowledge_Persistence_Protocol)
-3. Choose appropriate name (follow Naming_Conventions)
+1. **Check if similar file exists** - Update existing rather than create duplicate
+2. Determine correct location (use decision tree below)
+3. Choose appropriate name (follow naming conventions)
 4. Announce location and rationale
 5. Create file
 6. Link from relevant overview/dashboard
+
+**File Types:**
+- **Reference** (manuals, guides) → `_Documentation/` or project docs
+- **Tasks** (active work) → `System/Tasks/Active/` or project task files
+- **Plans** (future work) → `System/Tasks/Planned/` or project planning
+- **Decisions** (what we chose) → `DECISIONS.md` (root)
+- **Session handoff** (context continuity) → `_Documentation/Session/`
+- **Work notes** (current discussions) → Update existing task files, don't create new docs
+
+**When to CREATE new file:**
+- No similar file exists
+- Distinct purpose from existing files
+- Will be referenced multiple times
+- Needs to persist beyond current session
+
+**When to UPDATE existing file:**
+- Similar file already exists
+- Adding to ongoing work
+- Refining existing content
+- Part of current task/plan
 
 **Decision Tree:**
 ```
 User-specific? → Users/Len/
 System-level? → System/[Type]/
-Project-specific? → Projects/[Project]/[Type]/
+Project-specific? → Projects/[Project]/
 Client-specific? → Projects/Consulting/Clients/[Client]/
+Session handoff? → Projects/_Documentation/Session/
+```
+
+**Apex Folder Structure:**
+```
+System/
+├── Context/           # AI instructions, session protocol, overview
+├── Config/            # Shell config, system settings
+├── Scripts/           # Automation scripts
+│   └── prompts/       # Session start/end scripts
+├── Tasks/
+│   ├── Active/        # Current work (what we're doing now)
+│   └── Planned/       # Future work (not started yet)
+└── Templates/         # Reusable templates
+
+Users/
+├── Len/
+│   ├── Voice/         # Communication style, thinking patterns
+│   ├── Session_History/  # Past session summaries
+│   └── Len_Quick_Context.md
+└── Jana/              # Future user (not active)
+
+Projects/
+├── _Documentation/    # Cross-project docs
+│   ├── Session/       # NEXT_ACTION, COMMIT_CONTEXT (handoff files)
+│   └── Apex_System/   # System guides and references
+├── _Dashboard.md      # Main projects dashboard
+├── 📊_apex_dashboard.md  # Apex development dashboard
+├── Consulting/        # Client work project
+├── Games/             # Game projects
+└── Writing/           # Writing projects
 ```
 
 ### **Editing Files**
