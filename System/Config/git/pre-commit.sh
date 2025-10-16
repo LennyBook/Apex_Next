@@ -307,6 +307,21 @@ fi
 echo ""
 
 # ============================================
+# CHECK 12: Python Comprehensive Validator
+# ============================================
+echo "🐍 Running comprehensive Python validator..."
+echo ""
+
+python3 System/Config/git/validate_apex.py
+VALIDATOR_EXIT=$?
+
+if [ $VALIDATOR_EXIT -ne 0 ]; then
+  ERRORS=1
+fi
+
+echo ""
+
+# ============================================
 # FINAL RESULT
 # ============================================
 
