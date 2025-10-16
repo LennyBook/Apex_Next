@@ -69,15 +69,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Consulting/📊_Invoice_Analytics_Dashboard.md",
+                "file": "Consulting/📊_consulting_dashboard.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "📊_Invoice_Analytics_Dashboard"
+              "title": "📊_consulting_dashboard"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -262,8 +263,27 @@
       "obsidian-shellcommands:Shell commands: Custom variables": false
     }
   },
-  "active": "25747cc0a8df0747",
+  "active": "7204660922da52a8",
   "lastOpenFiles": [
+    "_For_Consideration/Prompts/consulting_workflow_context.md",
+    "_For_Consideration/Prompts/session_start_checklist.md",
+    "_For_Consideration/Prompts/health_check.md",
+    "_For_Consideration/Prompts/context_refresh.md",
+    "_For_Consideration/Prompts/session_end.md",
+    "_For_Consideration/Prompts/session_start.md",
+    "_For_Consideration/Planned_Systems/Voice_Profile_System.md",
+    "_For_Consideration/Planned_Systems/Content_Export_System.md",
+    "_For_Consideration/Prompts/modes_reference.md",
+    "_For_Consideration/Prompts/technical_mode.txt",
+    "_For_Consideration/Prompts/game_design_mode.txt",
+    "_For_Consideration/Prompts/reflection_mode.txt",
+    "_For_Consideration/Prompts/social_media_mode.txt",
+    "_For_Consideration/Prompts/writing_mode.txt",
+    "_For_Consideration/Prompts/creative_mode.txt",
+    "_For_Consideration/Prompts",
+    "_For_Consideration/Planned_Systems",
+    "_For_Consideration",
+    "_Templates/hub.md",
     "_Documentation/Session/SESSION_WORKFLOW_COMPLETE.md",
     "_Documentation/Session/_Complete/documentation_cleanup_2025-10-16.md",
     "_Documentation/Session/_Complete",
@@ -271,7 +291,6 @@
     "Consulting/_Active/invoice_system_implementation.md",
     "Consulting/Reference/workflow_strategy.md",
     "Consulting/Reference/automation_strategy.md",
-    "Consulting/Reference/Archive",
     "Consulting/Reference/task_file_guide.md",
     "Consulting/Reference/reminders_guide.md",
     "Consulting/Reference/quick_start_guide.md",
@@ -282,24 +301,6 @@
     "Consulting/_Complete/invoice_system_complete_2025-10-09.md",
     "Consulting/_Complete/client_onboarding_complete_2025-10-09.md",
     "Consulting/_Active/invoice_generation.md",
-    "Consulting/_Complete",
-    "Consulting/_Active",
-    "_Documentation/Session/FILE_ORGANIZATION_SYSTEM.md",
-    "Consulting/README.md",
-    "Consulting/Guides/invoice_quick_reference.md",
-    "Consulting/Guides/task_file_guide.md",
-    "Consulting/Guides/reminders_guide.md",
-    "Consulting/Guides/quick_start_guide.md",
-    "Consulting/Guides/invoice_workflow_guide.md",
-    "Consulting/Guides",
-    "Consulting/_Strategy/workflow_strategy.md",
-    "Consulting/_Strategy/automation_strategy.md",
-    "_Documentation/Apex_System/Archive/TOKEN_USAGE_MYSTERY.md",
-    "Consulting/_Strategy/Archive",
-    "Consulting/_Strategy",
-    "Consulting/_Work_Logs/Archive",
-    "Consulting/_Work_Logs",
-    "Consulting/Archive",
     "Consulting/Clients/Bronwyn_Fitzpatrick/bronwyn_contact_fixed.jpg",
     "Consulting/Clients/Bronwyn_Fitzpatrick/bronwyn_contact.jpg",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Screenshots/Tasks List page 3-4.png",
