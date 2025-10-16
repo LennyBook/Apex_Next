@@ -10,13 +10,15 @@ PROMPT=$(cat << 'EOF'
 
 Session end protocol:
 
-1. Update ACTION_LOG.md with today's significant actions
-2. Final commit (if uncommitted changes exist)
-3. Update NEXT_ACTION.md with:
+1. Final commit (if uncommitted changes exist)
+2. Update NEXT_ACTION.md with:
    - What we completed today
    - What to do next session
    - Any context needed to resume
-4. Confirm completion
+3. Confirm completion
+
+File location:
+- NEXT_ACTION.md: /Users/len/Apex_Next/Projects/_Documentation/Session/NEXT_ACTION.md
 
 Current status:
 EOF

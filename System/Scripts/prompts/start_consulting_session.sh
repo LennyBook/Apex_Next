@@ -18,13 +18,13 @@ Read these files (FULL CONTENT):
 1. /Users/len/Apex_Next/Users/Len/Len_Quick_Context.md
 2. /Users/len/Apex_Next/Users/Len/Voice/voice_profile.md
 3. /Users/len/Apex_Next/Users/Len/Voice/how_len_thinks.md
-4. /Users/len/Apex_Next/NEXT_ACTION.md
+4. /Users/len/Apex_Next/Projects/_Documentation/Session/NEXT_ACTION.md
 
 Then read last 5 git commits for context:
 (Run in /Users/len/Apex_Next: git log -5 --oneline)
 
 Then read COMMIT_CONTEXT.md (last 3 entries only):
-/Users/len/Apex_Next/COMMIT_CONTEXT.md
+/Users/len/Apex_Next/Projects/_Documentation/Session/COMMIT_CONTEXT.md
 
 Confirm understanding and ready to work.
 

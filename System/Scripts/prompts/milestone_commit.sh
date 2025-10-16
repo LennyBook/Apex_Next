@@ -28,7 +28,10 @@ I will now:
    - Nuance for next session
 3. Commit with detailed message (what, why, impact)
 4. Update NEXT_ACTION.md with next step
-5. Update ACTION_LOG.md with this action
+
+File locations:
+- COMMIT_CONTEXT.md: /Users/len/Apex_Next/Projects/_Documentation/Session/COMMIT_CONTEXT.md
+- NEXT_ACTION.md: /Users/len/Apex_Next/Projects/_Documentation/Session/NEXT_ACTION.md
 
 User: Review my documentation and add any nuance I'm missing.
 "

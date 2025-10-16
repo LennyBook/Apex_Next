@@ -346,18 +346,19 @@ brew services start syncthing
 - ✅ Identified all docs to migrate
 - ✅ Planned network access approach
 - ✅ Created this master document
+- ✅ Created folder structure (Apex_System, Apex_User, Tools, Session, Migration)
+- ✅ Moved session documents (COMMIT_CONTEXT, NEXT_ACTION, recovery guides)
+- ✅ Moved system documents (7 files from /System/Documentation/)
+- ✅ Moved tool documents (6 files from /System/Documentation/)
+- ✅ Git commit with preserved file history
 
 ### In Progress
-- 🔄 Creating folder structure
-- 🔄 Moving session documents
-- 🔄 Moving system documents
-- 🔄 Moving tool documents
+- 🔄 Updating references in scripts (next step)
 
 ### To Do
-- ⏳ Update references in scripts
-- ⏳ Create user documentation
-- ⏳ Create network setup docs
-- ⏳ Create migration tracking
+- ⏳ Create user documentation (Getting_Started, Working_With_AI)
+- ⏳ Create network setup docs (Syncthing, Windows setup)
+- ⏳ Create migration tracking (Migration_Status.md)
 - ⏳ Test Syncthing on Windows 11 PC
 - ⏳ Setup Jana's Windows access
 - ⏳ Setup Bases for documentation

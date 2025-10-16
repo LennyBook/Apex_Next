@@ -7,9 +7,11 @@ PROMPT="/add-nuance
 
 User will provide nuance to add to COMMIT_CONTEXT.md
 
+File location: /Users/len/Apex_Next/Projects/_Documentation/Session/COMMIT_CONTEXT.md
+
 Example nuances:
 - Technical details I might have missed
-- Why a decision was made (context I don't have)
+- User preferences that influenced decisions
 - Corrections to my understanding
 - Important details for next session
 
