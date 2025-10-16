@@ -8,33 +8,36 @@ status: complete
 # Naming Conventions
 
 **Created:** 04-Oct-2025 13:36 CEST  
-**Updated:** 14-Oct-2025 10:36 CEST  
+**Updated:** 16-Oct-2025 16:10 CEST  
 **Purpose:** Establish consistent naming standards for folders, files, and aliases  
 **Status:** Active - Standard for all files
 
 ---
 
-## 🎯 Primary Standard
+## 🎯 Core Principles
 
-**All files and folders:** `Word_Word_Word.extension`
-
-**Why:**
-- Easy to read
-- Consistent across all file types
-- No ambiguity
-- Works well in all systems (Obsidian, file browsers, scripts)
+### 1. Filename = WHAT IT IS
+**The filename must describe what the file IS, not what it does**
 
 **Examples:**
-- ✅ `Consulting_Dashboard.md`
-- ✅ `Session_Protocol.md`
-- ✅ `Apex_Overview.md`
-- ✅ `Bronwyn_Tasks_2025.md`
-- ✅ `Deep_Sea_NN_Wars/`
+- ✅ `invoice_system_implementation.md` - Implementation work
+- ✅ `bases_setup_plan.md` - Planning document  
+- ✅ `client_onboarding_guide.md` - How-to guide
+- ✅ `earnings_tracker.md` - Data tracking
+- ❌ `invoice_generation.md` - Ambiguous (guide? plan? script?)
 
-**Exceptions:**
-- Scripts: `snake_case.py` (Python convention)
-- Shell scripts: `snake_case.sh` (Unix convention)
-- Root files: `DECISIONS.md`, `PROJECT_STATUS.md` (all caps = important system files)
+### 2. Location = STATE
+**The folder location describes the state of the work**
+
+- `_Active/` - Work in progress (has tasks)
+- `_Complete/` - Finished work (dated, archived)
+- `Reference/` - Timeless information (no tasks)
+
+### 3. System/ vs Projects/
+**Location also indicates if it's part of the system or about the system**
+
+- `System/` - Files that ARE the system (scripts, config, executable)
+- `Projects/` - Files ABOUT the system (documentation, work, guides)
 
 ---
 
