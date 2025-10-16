@@ -8,20 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "a59f2aae06528e2f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Consulting/📊_Consulting_Dashboard.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "📊_Consulting_Dashboard"
-            }
-          },
-          {
             "id": "25747cc0a8df0747",
             "type": "leaf",
             "state": {
@@ -91,8 +77,7 @@
               "title": "📊_Invoice_Analytics_Dashboard"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -277,8 +262,28 @@
       "obsidian-shellcommands:Shell commands: Custom variables": false
     }
   },
-  "active": "082610f806d4c0d5",
+  "active": "25747cc0a8df0747",
   "lastOpenFiles": [
+    "Consulting/Archive/invoice_workflow_old.md",
+    "Consulting/Invoices/bases_setup_guide.md",
+    "Consulting/Templates/client_template.md",
+    "Consulting/workflow_strategy.md",
+    "Consulting/automation_strategy.md",
+    "Consulting/reminders_guide.md",
+    "Consulting/task_file_guide.md",
+    "Consulting/quick_start_guide.md",
+    "Consulting/Scripts/invoice_generation_readme.md",
+    "Consulting/invoice_quick_reference.md",
+    "Consulting/invoice_workflow_guide.md",
+    "Consulting/📊_invoice_analytics_dashboard.md",
+    "Consulting/📊_consulting_dashboard.md",
+    "Consulting/Client_Onboarding_Complete.md",
+    "Consulting/Archive/sms_reorganization_complete_2025-10-09.md",
+    "Consulting/Archive/invoice_system_complete_2025-10-09.md",
+    "Consulting/Archive/client_onboarding_complete_2025-10-09.md",
+    "Consulting/Archive",
+    "_Documentation/Session/SESSION_WORKFLOW_COMPLETE.md",
+    "_Documentation/Session/DOCUMENTATION_CLEANUP_COMPLETE.md",
     "_Documentation/Apex_System/Archive/Structure_Guide_old.md",
     "_Documentation/Apex_System/Archive/Publishing_Strategy.md",
     "_Documentation/Apex_System/Archive/Online_Strategy_Framework.md",
@@ -286,25 +291,6 @@
     "_Documentation/Apex_System/APEX_NEXT_STRUCTURE_EXPLAINED.md",
     "_Documentation/Apex_System/Archive/CRASH_RECOVERY_GUIDE.md",
     "_Documentation/Apex_System/TOKEN_USAGE_MYSTERY.md",
-    "_Documentation/Apex_System/COMMON_ERRORS.md",
-    "_Documentation/Apex_System/AI_COLLABORATION_GUIDE.md",
-    "_Documentation/Apex_System/Archive/CASCADE_ERROR_ANALYSIS.md",
-    "_Documentation/Apex_System/Archive/ORGANIZATION_PROPOSAL.md",
-    "_Documentation/Apex_System/Archive/Task_Dependency_System_duplicate.md",
-    "_Documentation/Apex_System/Archive/Apex_Transition_Plan_duplicate.md",
-    "_Documentation/Apex_System/Archive/SESSION_SUMMARY_2025-10-04_FINAL.md",
-    "_Documentation/Apex_System/Archive/SESSION_HANDOFF_2025-10-04.md",
-    "_Documentation/Apex_System/Archive/SESSION_COMPLETE_2025-10-04.md",
-    "_Documentation/Apex_System/Archive/ANSWERS_2025-10-02.md",
-    "_Documentation/Apex_System/Archive/Virgin_Test_Suite.md",
-    "_Documentation/Apex_System/Archive/APEX_KNOWLEDGE_BASE.md",
-    "_Documentation/Apex_System/Archive/TASK_MANAGEMENT_ANALYSIS_2025-10-14.md",
-    "_Documentation/Apex_System/Archive/SYSTEM_CLARIFICATION_2025-10-12.md",
-    "_Documentation/Apex_System/Archive/windsurf_rules_for_len.md",
-    "_Documentation/Apex_System/Archive/session_end_checklist.md",
-    "_Documentation/Apex_System/Archive/Task_Dependency_System.md",
-    "_Documentation/Apex_System/Archive/HOW_TO_START_AND_END_SESSIONS.md",
-    "_Documentation/Apex_System/Archive/Apex_Transition_Plan.md",
     "_Documentation/Apex_System/Archive",
     "_Documentation/Tools/Archive",
     "_Documentation/Session/Archive",
@@ -314,7 +300,6 @@
     "_Documentation/Apex_System/Reference",
     "_Documentation/Apex_System/Historical",
     "_Documentation/Apex_User",
-    "_Documentation/Apex_System",
     "Consulting/Clients/Bronwyn_Fitzpatrick/bronwyn_contact_fixed.jpg",
     "Consulting/Clients/Bronwyn_Fitzpatrick/bronwyn_contact.jpg",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Screenshots/Tasks List page 3-4.png",
