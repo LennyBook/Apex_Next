@@ -25,6 +25,11 @@ type command
 action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/add_nuance.sh
 ```
 ```button
+name 🔁 Refresh Context
+type command
+action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/refresh_context.sh
+```
+```button
 name ✅ End Session
 type command
 action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/end_session.sh
