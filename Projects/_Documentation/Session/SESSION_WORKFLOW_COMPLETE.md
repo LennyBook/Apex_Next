@@ -61,7 +61,16 @@ This document defines the **complete workflow** for AI sessions, including:
 
 ### Trigger
 
-User runs: `bash /Users/len/Apex_Next/System/Scripts/prompts/start_consulting_session.sh`
+**User clicks button in Obsidian:** 🚀 Start Session  
+(Located in: `Projects/Consulting/📊_Consulting_Dashboard.md`)
+
+**Or runs manually:** `bash /Users/len/Apex_Next/System/Scripts/prompts/start_consulting_session.sh`
+
+**Workflow:**
+1. Click button in Obsidian
+2. Script runs and copies prompt to clipboard
+3. User pastes prompt into Windsurf chat
+4. AI loads context and confirms understanding
 
 ### What AI Loads (In Order)
 
@@ -120,9 +129,14 @@ AI states:
 
 ### Trigger
 
-User runs: `bash /Users/len/Apex_Next/System/Scripts/prompts/refresh_context.sh`
+**User clicks button in Obsidian:** 🔁 Refresh Context  
+(Located in: `Projects/Consulting/📊_Consulting_Dashboard.md`)
 
-Or user types: `/refresh`
+**Workflow:**
+1. Click button in Obsidian
+2. Script copies prompt to clipboard
+3. User pastes into Windsurf chat
+4. AI reloads context and confirms understanding
 
 ### What AI Reloads
 
@@ -181,9 +195,14 @@ AI states:
 
 ### Trigger
 
-User runs: `bash /Users/len/Apex_Next/System/Scripts/prompts/milestone_commit.sh`
+**User clicks button in Obsidian:** 📍 Milestone  
+(Located in: `Projects/Consulting/📊_Consulting_Dashboard.md`)
 
-Or user types: `/milestone`
+**Workflow:**
+1. Click button in Obsidian
+2. Script copies prompt to clipboard (includes git status and recent commits)
+3. User pastes into Windsurf chat
+4. AI analyzes work and documents it
 
 ### What AI Does
 
@@ -261,9 +280,15 @@ AI adds nuance to appropriate section in COMMIT_CONTEXT.md
 
 ### Trigger
 
-User runs: `bash /Users/len/Apex_Next/System/Scripts/prompts/add_nuance.sh`
+**User clicks button in Obsidian:** 🔄 Add Nuance  
+(Located in: `Projects/Consulting/📊_Consulting_Dashboard.md`)
 
-Or user types: `/add-nuance`
+**Workflow:**
+1. Click button in Obsidian
+2. Script copies prompt to clipboard
+3. User pastes into Windsurf chat
+4. User provides nuance details
+5. AI adds to most recent COMMIT_CONTEXT entry
 
 ### What This Does
 
@@ -304,9 +329,14 @@ AI adds to most recent entry in COMMIT_CONTEXT.md under appropriate section:
 
 ### Trigger
 
-User runs: `bash /Users/len/Apex_Next/System/Scripts/prompts/end_session.sh`
+**User clicks button in Obsidian:** ✅ End Session  
+(Located in: `Projects/Consulting/📊_Consulting_Dashboard.md`)
 
-Or user types: `/end`
+**Workflow:**
+1. Click button in Obsidian
+2. Script copies prompt to clipboard (includes git status)
+3. User pastes into Windsurf chat
+4. AI wraps up session
 
 ### What AI Does
 
