@@ -22,24 +22,48 @@
 
 ## 📁 Folder Structure
 
-### **Guides/** - How to Use the System
-User documentation for working with clients:
-- `quick_start_guide.md` - Getting started
+### **_Active/** - Work In Progress
+Files with tasks you're currently working on:
+- `invoice_generation.md` - Building invoice system (60% complete)
+
+**What goes here:**
+- Features being built
+- Systems being implemented
+- Problems being investigated
+- Tasks with incomplete checkboxes
+
+**When complete:** Move to `_Complete/` with date
+
+### **_Complete/** - Finished Work
+Historical record of completed work:
+- `client_onboarding_complete_2025-10-09.md`
+- `invoice_system_complete_2025-10-09.md`
+- `sms_reorganization_complete_2025-10-09.md`
+
+**What goes here:**
+- Completed implementations
+- Finished tasks
+- Resolved investigations
+
+**Never updated:** Archive only
+
+### **Reference/** - Timeless Information
+Guides, documentation, data - NO tasks:
+- `invoice_workflow_guide.md` - How to create invoices
 - `task_file_guide.md` - How task files work
-- `reminders_guide.md` - Handling reminders
-- `invoice_workflow_guide.md` - Complete invoice process
-- `invoice_quick_reference.md` - Quick invoice commands
-
-### **_Work_Logs/** - Active Implementation
-Tracking ongoing development work:
-- `invoice_system_work_log.md` - Invoice system implementation
-- `Archive/` - Completed work logs
-
-### **_Strategy/** - Planning & Design
-Future improvements and system design:
+- `quick_start_guide.md` - Getting started
+- `invoice_quick_reference.md` - Quick commands
 - `automation_strategy.md` - Automation planning
-- `workflow_strategy.md` - Workflow improvements
-- `Archive/` - Implemented strategies
+- `earnings_history.md` - Historical data
+
+**What goes here:**
+- How-to guides
+- Quick references
+- Standards & conventions
+- Data tracking
+- System documentation
+
+**Updated continuously:** Living documents
 
 ### **Clients/** - Individual Client Folders
 Each client has their own folder with:
@@ -76,16 +100,16 @@ Each client has their own folder with:
 
 ---
 
-## 🎯 File Types Explained
+## 🎯 Organization by State
 
-**GUIDES** - How to use the system (for you)  
-**WORK LOGS** - Active implementation tracking (for AI + you)  
-**STRATEGY** - Planning future work (for AI + you)  
-**DASHBOARDS** - Central hubs (for you)  
-**DATA FILES** - Tracking & records (for both)  
-**REFERENCES** - Quick lookups (for both)
+**_Active/** - Work in progress (has tasks, incomplete)  
+**_Complete/** - Finished work (historical, dated)  
+**Reference/** - Timeless information (guides, data, NO tasks)  
+**Dashboards** - Central hubs (navigation)
 
-See [`NAMING_CONVENTION.md`](NAMING_CONVENTION.md) for complete details.
+**Key principle:** Files organized by STATE (active/complete/reference), not by descriptive type.
+
+See [`FILE_ORGANIZATION_SYSTEM.md`](../_Documentation/Session/FILE_ORGANIZATION_SYSTEM.md) for complete details.
 
 ---
 
