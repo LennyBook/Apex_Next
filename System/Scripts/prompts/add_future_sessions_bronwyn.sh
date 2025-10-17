@@ -109,25 +109,55 @@ echo "✅ Added reminders to Future Sessions"
 echo ""
 echo "📝 Updating month sections..."
 
-# Find the last session template with placeholders in month sections
-LAST_TEMPLATE_LINE=$(grep -n "^\#### 📆 Session.*$LAST_DATE" "$CLIENT_DASHBOARD" | tail -1 | cut -d: -f1)
+# Now add each session template to the appropriate month section
+# Sessions need to be added in REVERSE chronological order (newest at top of each month)
+CURRENT_DATE="$LAST_DATE_ISO"
 
-if [ -z "$LAST_TEMPLATE_LINE" ]; then
-    echo "❌ Error: Could not find last template session"
-    exit 1
-fi
+for i in $(seq 1 $NUM_SESSIONS); do
+    # Calculate next Monday
+    NEXT_DATE_ISO=$(date -j -v+7d -f "%Y-%m-%d" "$CURRENT_DATE" "+%Y-%m-%d" 2>/dev/null)
+    NEXT_DATE=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%d/%m/%Y" 2>/dev/null)
+    NEXT_DATE_DISPLAY=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%A %d/%m/%Y" 2>/dev/null)
+    NEXT_MONTH=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%B %Y" 2>/dev/null)
+    
+    echo "Adding template for: $NEXT_DATE_DISPLAY in $NEXT_MONTH section"
+    
+    # Build session template for this specific session
+    SESSION_TEMPLATE="#### 📆 Session $NEXT_DATE_DISPLAY
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
 
-# Find the next "[[#Bronwyn Dashboard|↑ Top]]" after that
-TOP_LINK_LINE=$(tail -n +$((LAST_TEMPLATE_LINE + 1)) "$CLIENT_DASHBOARD" | grep -n "\[\[#Bronwyn Dashboard|↑ Top\]\]" | head -1 | cut -d: -f1)
-INSERT_TEMPLATE_LINE=$((LAST_TEMPLATE_LINE + TOP_LINK_LINE))
+**Completed:**
+- [ ] TBA
 
-# Insert new templates before Top link
-{
-    head -n $((INSERT_TEMPLATE_LINE - 1)) "$CLIENT_DASHBOARD"
-    echo "$MONTH_TEMPLATES"
-    tail -n +$INSERT_TEMPLATE_LINE "$CLIENT_DASHBOARD"
-} > "${CLIENT_DASHBOARD}.tmp" && mv "${CLIENT_DASHBOARD}.tmp" "$CLIENT_DASHBOARD"
+---"
+    
+    # Find the month section heading
+    MONTH_SECTION_LINE=$(grep -n "^## 📅 $NEXT_MONTH" "$CLIENT_DASHBOARD" | cut -d: -f1)
+    
+    if [ -z "$MONTH_SECTION_LINE" ]; then
+        echo "  ⚠️  Month section '$NEXT_MONTH' not found - would need to create it"
+        echo "  Skipping this session for now..."
+    else
+        # Find the first session in this month section (line after the month heading and blank line)
+        # Insert our new session RIGHT AFTER the month heading
+        INSERT_LINE=$((MONTH_SECTION_LINE + 2))
+        
+        # Insert the template
+        {
+            head -n $((INSERT_LINE - 1)) "$CLIENT_DASHBOARD"
+            echo "$SESSION_TEMPLATE"
+            tail -n +$INSERT_LINE "$CLIENT_DASHBOARD"
+        } > "${CLIENT_DASHBOARD}.tmp" && mv "${CLIENT_DASHBOARD}.tmp" "$CLIENT_DASHBOARD"
+        
+        echo "  ✅ Added to $NEXT_MONTH section"
+    fi
+    
+    CURRENT_DATE="$NEXT_DATE_ISO"
+done
 
+echo ""
 echo "✅ Added templates to month sections"
 echo ""
 echo "🎉 Successfully added $NUM_SESSIONS future sessions!"
