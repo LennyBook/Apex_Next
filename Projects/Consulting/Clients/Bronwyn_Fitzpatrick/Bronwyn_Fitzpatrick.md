@@ -1,42 +1,24 @@
-![[bronwyn_contact.jpg|100]]
-
 # Bronwyn Dashboard
 
-[[../../Consulting_Dashboard|← Consulting Dashboard]] **/** Bronwyn Fitzpatrick
+[[../../Consulting_Dashboard|← Consulting Dashboard]] **/** Bronwyn Fitzpatrick **·** Last Updated: 17/10/2025
 
 ---
-
-**Purpose:** Complete Session Management for Bronwyn - Tasks, Scheduling, Session History, Invoicing, and Technical Notes  
-**Last Updated:** 17/10/2025
-
----
-
 ## 🏃 Actions
-
-<a href="#" title="Prepare next session template"><big>📝 Prepare Session</big></a> **·** <a href="obsidian://shell-commands?vault=Projects&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Invoice</big></a> **·** <a href="#" title="Send invoice to client (script needs to be created)"><big>📧 Email</big></a> **·** <a href="#" title="Send general check-in email (script needs to be created)"><big>📨 General</big></a> **·** <a href="#" title="Send quarterly update email (script needs to be created)"><big>📅 Quarterly</big></a> **·** <a href="#" title="Send annual review email (script needs to be created)"><big>📆 Annual</big></a> **·** <a href="obsidian://shell-commands?vault=Projects&execute=1kzecj3u4d" title="Move completed tasks to current session"><big>✅ Move Tasks</big></a>
+<a href="obsidian://shell-commands?vault=Projects&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Invoice</big></a> <a href="#" title="Send invoice to client (script needs to be created)"><big>📧 Email</big></a> <a href="#" title="Send general check-in email (script needs to be created)"><big>📨 General</big></a> <a href="#" title="Send quarterly update email (script needs to be created)"><big>📅 Quarterly</big></a> <a href="#" title="Send annual review email (script needs to be created)"><big>📆 Annual</big></a> <a href="obsidian://shell-commands?vault=Projects&execute=1kzecj3u4d" title="Move completed tasks to current session"><big>✅ Move Tasks</big></a>
 
 ---
-
-📁 **Files:** [[👤 Bronwyn_Profile|👤 Profile]] **·** [[💰 Invoices/2025|💰 Invoices]] **·** [[client_history_complete|📜 Archive]]
-
-📚 **Guides:** [[Bronwyn_Fitzpatrick|Bronwyn Dashboard]] **·** [[TASKS_AND_HEALTH_ANALYSIS|Health Analysis]]
-
-📁 **Tasks:** [[#📅 Future Sessions|📅 Future]] **·** [[#📋 Ongoing Tasks|📋 Tasks]] **·** [[#📅 October 2025|📅 October]] **·** [[#📅 November 2025|📅 November]] **·** [[#📜 Older Sessions|📜 Older]]
-
-📝 **Notes:** [[#📝 Notes for Len|📝 Len]] **·** [[#💬 Notes for Bronwyn|💬 Bronwyn]]
-
+📁 **Files:** [[👤 Bronwyn_Profile|👤 Profile]] **·** [[💰 Invoices/2025|💰 Invoices]] **·** [[client_history_complete|📜 Archive]]  
+📚 **Guides:** [[Bronwyn_Fitzpatrick|Bronwyn Dashboard]] **·** [[TASKS_AND_HEALTH_ANALYSIS|Health Analysis]]  
+📁 **Tasks:** [[#📅 Future Sessions|📅 Future]] **·** [[#📋 Ongoing Tasks|📋 Tasks]] **·** [[#📅 October 2025|📅 October]] **·** [[#📅 November 2025|📅 November]] **·** [[#📜 Older Sessions|📜 Older]]  
+📝 **Notes:** [[#📝 Notes for Len|📝 Len]] **·** [[#💬 Notes for Bronwyn|💬 Bronwyn]]  
 📧 **Communications:** [[#📧 Communications Log|📧 Log]]
 
 ---
-
 ## 📅 Future Sessions
-
-**Upcoming (Reverse Chronological):**
-- [ ] [[#📆 Session Monday 17/11/2025|Session: Monday 17/11/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney (@2025-11-17 06:00)
-- [ ] [[#📆 Session Monday 10/11/2025|Session: Monday 10/11/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney (@2025-11-10 06:00)
-- [ ] [[#📆 Session Monday 03/11/2025|Session: Monday 03/11/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney (@2025-11-03 06:00)
-- [ ] [[#📆 Session Monday 27/10/2025|Session: Monday 27/10/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney (@2025-10-27 06:00)
+**Upcoming (Next 3):**
 - [ ] [[#📆 Session Monday 20/10/2025|Session: Monday 20/10/2025]] - 6:00 AM Slovakia / 3:00 PM Sydney (@2025-10-20 06:00)
+- [ ] [[#📆 Session Monday 27/10/2025|Session: Monday 27/10/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney (@2025-10-27 06:00)
+- [ ] [[#📆 Session Monday 03/11/2025|Session: Monday 03/11/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney (@2025-11-03 06:00)
 
 **⏰ DST Reminder:**
 - [ ] ⏰ Time Change Tomorrow: Slovakia falls back Oct 26 - Bronwyn's time shifts to 4:00 PM Sydney (you stay 6:00 AM) (@2025-10-25 18:00)
@@ -49,10 +31,9 @@
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
-
 ## 📋 Ongoing Tasks
 
-**Note:** When you complete a task, check it off. Use the ✅ Move Tasks action to transfer completed tasks to the current session.
+**Note:** Use the ✅ Move Tasks action to relocated completed tasks to the associated session.
 
 - [ ] From 16/10/2025 Bronwyn is waiting on an email for her MS teams meeting with the Dietician - it should arrive this week. She SMS's me about it as I think she is worried about whether it will work or not.
 - [ ] Test Collaboration via Facetime to see if we can both update the Tasks File
@@ -83,7 +64,6 @@
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
-
 ## 📅 November 2025
 
 ### 📆 Session Monday 17/11/2025
@@ -117,7 +97,6 @@
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
-
 ## 📅 October 2025
 
 ### 📆 Session Monday 27/10/2025
@@ -197,7 +176,6 @@
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
-
 ## 📜 Older Sessions
 
 **Archive:** All completed sessions moved here after invoicing. For sessions before 2025, see [[client_history_complete|Archive]].
@@ -399,7 +377,6 @@
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
-
 ## 📝 Notes for Len
 
 **Technical:**
@@ -416,7 +393,6 @@
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
-
 ## 💬 Notes for Bronwyn
 
 **Key Principles:**
@@ -428,7 +404,6 @@
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
-
 ## 📧 Communications Log
 
 **Recent:**
@@ -439,7 +414,3 @@
 **Email Templates:** See [[Bronwyn_Workflow_Guide#Email Templates|Workflow Guide - Email Templates]]
 
 [[#Bronwyn Dashboard|↑ Top]]
-
----
-
-**Last Updated:** 15/10/2025
