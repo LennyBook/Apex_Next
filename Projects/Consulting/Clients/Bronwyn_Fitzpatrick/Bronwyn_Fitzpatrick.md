@@ -16,6 +16,8 @@
 ---
 ## 📅 Future Sessions
 **Upcoming (Reverse Chronological):**
+- [ ] [[#📆 Session Monday 17/11/2025|Session: Monday 17/11/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney (@2025-11-17 06:00)
+- [ ] [[#📆 Session Monday 10/11/2025|Session: Monday 10/11/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney (@2025-11-10 06:00)
 - [ ] [[#📆 Session Monday 03/11/2025|Session: Monday 03/11/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney (@2025-11-03 06:00)
 - [ ] [[#📆 Session Monday 27/10/2025|Session: Monday 27/10/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney (@2025-10-27 06:00)
 - [ ] [[#📆 Session Monday 20/10/2025|Session: Monday 20/10/2025]] - 6:00 AM Slovakia / 3:00 PM Sydney (@2025-10-20 06:00)
