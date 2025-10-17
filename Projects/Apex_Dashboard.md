@@ -21,14 +21,14 @@
 
 ## 📝 Resources
 
-[[_Documentation/Session/NEXT_ACTION|🎯 Next Action]] | [[_Documentation/Documentation_Dashboard|📚 Documentation]] | [[_Documentation/Session/COMMIT_CONTEXT|💬 Commit Context]]
+[[../System/Tasks/Active/NEXT_ACTION|🎯 Next Action]] | [[_Documentation/Documentation_Dashboard|📚 Documentation]] | [[_Documentation/Session/COMMIT_CONTEXT|💬 Commit Context]]
 
 ---
 
 ## 🎯 Current Focus
 
 **From NEXT_ACTION.md:**
-![[_Documentation/Session/NEXT_ACTION#What To Do Next]]
+![[../System/Tasks/Active/NEXT_ACTION#What To Do Next]]
 
 ---
 
