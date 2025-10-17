@@ -1,4 +1,6 @@
-# ![[bronwyn_contact.jpg|50]] Bronwyn Dashboard {#top}
+![[bronwyn_contact.jpg|100]]
+
+# Bronwyn Dashboard
 
 [[../../Consulting_Dashboard|← Consulting Dashboard]] **/** Bronwyn Fitzpatrick
 
@@ -44,7 +46,7 @@
 **After Oct 26:** 6:00 AM Slovakia = 4:00 PM Sydney (10-hour difference)  
 **Bonus:** When 8-hour difference returns (Apr-Oct 2026), you start at 7:00 AM = 3:00 PM Sydney!
 
-[[#top|↑ Top]]
+[[#Bronwyn Dashboard|↑ Top]]
 
 ---
 
@@ -78,7 +80,7 @@
 - [ ] TAX: Check Macquarie bank statement timing (quarterly or 6-monthly from Sept/Oct)
 - [ ] Telstra: Update email correspondence info (HIN number discrepancy from March 2024)
 
-[[#top|↑ Top]]
+[[#Bronwyn Dashboard|↑ Top]]
 
 ---
 
@@ -112,7 +114,7 @@
 **Completed:**
 - [ ] TBA
 
-[[#top|↑ Top]]
+[[#Bronwyn Dashboard|↑ Top]]
 
 ---
 
@@ -192,7 +194,7 @@
 - [x] QR Code for Home Wifi - check 1Password iPad open/collapse sidebar is black. Reset WiFi to Fitzpatrick with combo 2.4 and 5G.
 - [x] Tasks file input issues - Fixed it via Remote + Prepped blood pressure reading for the weekend
 
-[[#top|↑ Top]]
+[[#Bronwyn Dashboard|↑ Top]]
 
 ---
 
@@ -394,7 +396,7 @@
 **Time:** 4 hours via Facetime/Skype  
 **Completed:** Setup Apple Intelligence as part of the Siri setup. Camera via button. Pictures via button. How long phone rings before message bank? Facetime going forward? Timer via Siri. TV Streamer not disconnecting from hearing aids. Test and practice with silent mode via button. iMac Look at Display settings. iPhone - ABC App. Call from home phone with Bluetooth off. Turn off the phone via control centre + buttons. Pair old mouse and keyboard to new computer as backup. How to make phone show emails in other categories in its icon count? Electricity before the 1st.
 
-[[#top|↑ Top]]
+[[#Bronwyn Dashboard|↑ Top]]
 
 ---
 
@@ -411,7 +413,7 @@
 - [ ] Bring SMS/Email communications into session entries
 - [ ] Apple Indexing - Slow search (Aveo email example)
 
-[[#top|↑ Top]]
+[[#Bronwyn Dashboard|↑ Top]]
 
 ---
 
@@ -423,7 +425,7 @@
 - Apple Notes are best for mobile phone use
 - Keep tasks simple and actionable
 
-[[#top|↑ Top]]
+[[#Bronwyn Dashboard|↑ Top]]
 
 ---
 
@@ -436,7 +438,7 @@
 
 **Email Templates:** See [[Bronwyn_Workflow_Guide#Email Templates|Workflow Guide - Email Templates]]
 
-[[#top|↑ Top]]
+[[#Bronwyn Dashboard|↑ Top]]
 
 ---
 
