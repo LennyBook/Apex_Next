@@ -4,7 +4,7 @@
 
 ---
 ## 🏃 Actions
-<a href="obsidian://shell-commands?vault=Projects&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Invoice</big></a> <a href="#" title="Send invoice to client (script needs to be created)"><big>📧 Email</big></a> <a href="#" title="Send general check-in email (script needs to be created)"><big>📨 General</big></a> <a href="#" title="Send quarterly update email (script needs to be created)"><big>📅 Quarterly</big></a> <a href="#" title="Send annual review email (script needs to be created)"><big>📆 Annual</big></a> <a href="obsidian://shell-commands?vault=Projects&execute=1kzecj3u4d" title="Move completed tasks to current session"><big>✅ Move Tasks</big></a>
+<a href="obsidian://shell-commands?vault=Projects&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Invoice</big></a> **·** <a href="#" title="Send invoice to client (script needs to be created)"><big>📧 Email</big></a> **·** <a href="#" title="Send general check-in email (script needs to be created)"><big>📨 General</big></a> **·** <a href="#" title="Send quarterly update email (script needs to be created)"><big>📅 Quarterly</big></a> **·** <a href="#" title="Send annual review email (script needs to be created)"><big>📆 Annual</big></a> **·** <a href="obsidian://shell-commands?vault=Projects&execute=1kzecj3u4d" title="Move completed tasks to current session"><big>✅ Move Tasks</big></a>
 
 ---
 📁 **Files:** [[👤 Bronwyn_Profile|👤 Profile]] **·** [[💰 Invoices/2025|💰 Invoices]] **·** [[client_history_complete|📜 Archive]]  
@@ -67,15 +67,14 @@
 ## 📅 November 2025
 
 ### 📆 Session Monday 17/11/2025
-**Time:** 07:00 to 13:00  
-**Remote:** 1.0  
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
 **Invoice:** Not Created
 
 **Completed:**
 - [ ] TBA
 
 ---
-
 ### 📆 Session Monday 10/11/2025
 **Time:** [START] to [END]  
 **Remote:** [HOURS]  
@@ -85,7 +84,6 @@
 - [ ] TBA
 
 ---
-
 ### 📆 Session Monday 03/11/2025
 **Time:** [START] to [END]  
 **Remote:** [HOURS]  
@@ -108,7 +106,6 @@
 - [ ] TBA
 
 ---
-
 ### 📆 Session Monday 20/10/2025
 **Time:** [START] to [END]  
 **Remote:** [HOURS]  
@@ -118,7 +115,6 @@
 - [ ] TBA
 
 ---
-
 ### 📆 Session: Monday 13/10/2025
 **Time:** 07:00 to 13:15  
 **Remote:** 1.0  
