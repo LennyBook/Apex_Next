@@ -7,12 +7,14 @@ status: active
 
 # Next Action
 
-**Last Updated:** 16/10/2025 19:40  
-**Current Focus:** System organization and session management setup
+**Last Updated:** 17/10/2025 07:26  
+**Current Focus:** Intelligence System architecture and self-validation
 
 ---
 
-## What We Just Did (This Session)
+## What We Just Did (This Session - 16-17 Oct 2025)
+
+### Session 1 (16 Oct):
 - ✅ Consolidated session history into Users/Len/Session_History/
 - ✅ Created Users/Jana/ folder for future multi-user support
 - ✅ Organized System/Tasks/ into Active/ and Planned/
@@ -22,6 +24,20 @@ status: active
 - ✅ Updated AI_Instructions.md with working philosophy and file management rules
 - ✅ Fixed session start scripts to reference correct file paths
 - ✅ Added behavioral reminders (announce file locations, context refresh triggers)
+
+### Session 2 (16-17 Oct) - MAJOR BREAKTHROUGH:
+- ✅ Expanded pre-commit hook to 11 comprehensive checks
+- ✅ Created validate_apex.py (Python validator)
+- ✅ Designed Intelligence System architecture
+- ✅ Realized: Scripts enforce rules better than AI memory
+- ✅ Designed tiered validation (Fast/Standard/Deep)
+- ✅ Designed data collection and metrics system
+- ✅ Designed Obsidian dashboard integration
+- ✅ Discussed consulting metrics (lifetime earnings, etc.)
+- ✅ Discussed self-documenting system (meta-layer)
+- ✅ Discussed human-AI collaboration capture
+- ✅ Discussed chat archive extraction (Grok, Windsurf)
+- ✅ 33 commits in one session (flow state!)
 
 ## What To Do Next
 
@@ -77,7 +93,74 @@ status: active
 - ✅ Invoice generation working (needs debugging)
 - ⏳ Generalize for other clients
 
-### 4. Onboard Files from Outside Apex_Next (FUTURE)
+### 4. Build Intelligence System (MAJOR - Incremental)
+**Goal:** Self-validating, self-improving system with metrics and insights
+
+**Status:** Designed, not implemented
+**Approach:** Build incrementally, test as we go
+
+**Phase 1 - Foundation (NEXT):**
+- [ ] Create System/Intelligence/ folder structure
+- [ ] Implement Tier 1 validator (already have validate_apex.py skeleton)
+- [ ] Create consulting_collector.py (client metrics)
+- [ ] Test with real data
+- [ ] Create first Obsidian dashboard (consulting metrics)
+
+**Phase 2 - Tracking:**
+- [ ] Create script_tracker.py (execution tracking)
+- [ ] Add decorator to existing scripts
+- [ ] Create error_analyzer.py
+- [ ] Script health dashboard
+
+**Phase 3 - Self-Documentation:**
+- [ ] Implementation tracker (system documents itself)
+- [ ] Bootstrap dashboard
+- [ ] Integration with session management
+
+**Key Insight:** Scripts enforce rules > AI memory
+**Why It Matters:** Prevention > cure, automated > manual
+
+**See:** Detailed design in this session's discussion
+
+### 5. Chat Archive System (SEPARATE PROJECT)
+**Goal:** Extract and analyze valuable thinking from old chats
+
+**Status:** Designed, not started
+**Priority:** After Intelligence System Phase 1
+
+**What We Have:**
+- Grok chats (copy-paste accessible)
+- Windsurf chats (need to find data location)
+- 2000+ PDF invoices (future)
+
+**What We Need:**
+- Chat parser (extract insights, decisions, ideas, frustrations)
+- Import utilities (Grok, Windsurf)
+- Analysis tools (AI-powered mining)
+- Obsidian integration (searchable archive)
+
+**Use Cases:**
+- DSNNW game ideas extraction
+- Apex evolution timeline
+- Consulting insights
+- Writing project material
+- Meta-observations about AI collaboration
+
+**Technical Challenges:**
+- Windsurf data location (need to find)
+- PDF processing (don't have native PDF tools)
+- AI analysis (need structured approach)
+
+**Approach:**
+1. Find Windsurf chat storage location
+2. Create import utilities
+3. Build parser (extract structured data)
+4. Create analysis prompts for AI
+5. Integrate with Obsidian
+
+**See:** Detailed design in this session's discussion
+
+### 6. Onboard Files from Outside Apex_Next (FUTURE)
 **Goal:** Migrate valuable content from old locations into Apex_Next
 
 **Sources:**
