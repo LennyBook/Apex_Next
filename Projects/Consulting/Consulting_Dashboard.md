@@ -9,7 +9,7 @@
 
 ## 🏃 Actions
 
-<a href="obsidian://shell-commands?vault=Projects&execute=fmrd5w5068" title="Generate invoice from unbilled sessions">💰 Generate Invoice</a> | <a href="#" title="Start consulting session">🚀 Start Session</a> | <a href="#" title="Update client metrics">📊 Update Metrics</a> | <a href="#" title="End session and save context">✅ End Session</a>
+<a href="obsidian://shell-commands?vault=Projects&execute=fmrd5w5068" title="Generate invoice from unbilled sessions">💰 Generate Invoice</a> **·** <a href="#" title="Start consulting session">🚀 Start Session</a> **·** <a href="#" title="Update client metrics">📊 Update Metrics</a> **·** <a href="#" title="End session and save context">✅ End Session</a>
 
 ---
 

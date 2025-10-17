@@ -1,0 +1,28 @@
+/* Dashboard Styling - Larger Emojis and Better Visibility */
+
+/* Make all emojis larger in dashboards */
+a[href*="obsidian://"] {
+    font-size: 1.3em;
+}
+
+/* Make emojis in links larger */
+.markdown-preview-view a {
+    font-size: 1.2em;
+}
+
+/* Make emojis in headings larger */
+.markdown-preview-view h2 {
+    font-size: 1.5em;
+}
+
+/* Bold dots are already handled by **·** in markdown */
+
+/* Make section emojis (📁, 📑, etc.) larger */
+.markdown-preview-view strong:has(+ a) {
+    font-size: 1.2em;
+}
+
+/* Increase line height for better spacing */
+.markdown-preview-view p {
+    line-height: 1.8;
+}
