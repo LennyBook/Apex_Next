@@ -1,162 +1,47 @@
 # Consulting Dashboard
 
-**Last Updated:** 17/10/2025  
-**Purpose:** Central Command Center for all Client Work. Provides Quick Access to Active Clients, Upcoming Sessions, and Monthly Summaries.
+**Purpose:** Central command center for all client work - sessions, invoicing, and analytics  
+**Last Updated:** 17/10/2025
 
 **Navigation:** [[../Apex_Dashboard|← Back to Apex Dashboard]]
 
 ---
 
-## 🎯 Workflow Actions
+## 🏃 Actions
 
-<div class="workflow-buttons">
-
-```button
-name 🚀 Start Session
-type command
-action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/start_consulting_session.sh
-```
-```button
-name 📍 Milestone
-type command
-action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/milestone_commit.sh
-```
-```button
-name 🔄 Add Nuance
-type command
-action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/add_nuance.sh
-```
-```button
-name 🔁 Refresh Context
-type command
-action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/refresh_context.sh
-```
-```button
-name ✅ End Session
-type command
-action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/end_session.sh
-```
-
-</div>
+<a href="obsidian://shell-commands?vault=Projects&execute=fmrd5w5068" title="Generate invoice from unbilled sessions">💰 Generate Invoice</a> | <a href="#" title="Start consulting session">🚀 Start Session</a> | <a href="#" title="Update client metrics">📊 Update Metrics</a> | <a href="#" title="End session and save context">✅ End Session</a>
 
 ---
 
-## 👥 **Client Quick Access**
+## 👥 Clients
 
-### **Bronwyn Fitzpatrick**
-- **Last Session:** [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Week of 13/10/2025|13/10/2025 (6.75 hours)]]
-- **Next Session:** [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Week of 20/10/2025|20/10/2025 07:00]]
-- **Tasks:** [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025|📝 Bronwyn_Tasks_2025]]
-- **Invoices:** [[Bronwyn_Fitzpatrick/💰 Invoices|💰 Invoices]]
-- **Profile:** [[Bronwyn_Fitzpatrick/👤 Bronwyn_Profile|👤 Bronwyn_Profile]]
-
-### **Tim Boyce**
-- **Last Session:** [[Tim_Boyce/📝 Tim_Tasks_2025#09/10/2025|09/10/2025 (1.75 hours)]]
-- **Next Session:** TBA
-- **Tasks:** [[Tim_Boyce/📝 Tim_Tasks_2025|📝 Tim_Tasks_2025]]
-- **Invoices:** [[Tim_Boyce/💰 Invoices|💰 Invoices]]
-- **Profile:** [[Tim_Boyce/👤 Profile|👤 Profile]]
-
-### **Elizabeth Calnan**
-- **Last Session:** TBA
-- **Next Session:** TBA
-- **Tasks:** [[Elizabeth_Calnan/📝 Elizabeth_Tasks_2025|📝 Elizabeth_Tasks_2025]]
-- **Invoices:** [[Elizabeth_Calnan/💰 Invoices|💰 Invoices]]
-- **Profile:** [[Elizabeth_Calnan/👤 Profile|👤 Profile]]
-
-### **Jennifer Hole**
-- **Last Session:** TBA
-- **Next Session:** TBA
-- **Tasks:** [[Jennifer_Hole/📝 Jennifer_Tasks_2025|📝 Jennifer_Tasks_2025]]
-- **Invoices:** [[Jennifer_Hole/💰 Invoices|💰 Invoices]]
-- **Profile:** [[Jennifer_Hole/👤 Profile|👤 Profile]]
-
-### **Alison Hickey**
-- **Last Session:** TBA
-- **Next Session:** TBA
-- **Tasks:** [[Alison_Hickey/📝 Alison_Tasks_2025|📝 Alison_Tasks_2025]]
-- **Invoices:** [[Alison_Hickey/💰 Invoices|💰 Invoices]]
-- **Profile:** [[Alison_Hickey/👤 Profile|👤 Profile]]
+- **[[Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick_Task_Dashboard|Bronwyn Fitzpatrick]]** - Last: 13/10 (6.75h) | Next: 20/10 07:00 | Unbilled: 6.75h
+- **[[Clients/Tim_Boyce/📝 Tim_Tasks_2025|Tim Boyce]]** - Last: 09/10 (1.75h) | Next: TBA | Unbilled: 1.75h
+- **[[Clients/Elizabeth_Calnan/📝 Elizabeth_Tasks_2025|Elizabeth Calnan]]** - Last: TBA | Next: TBA
+- **[[Clients/Jennifer_Hole/📝 Jennifer_Tasks_2025|Jennifer Hole]]** - Last: TBA | Next: TBA
+- **[[Clients/Alison_Hickey/📝 Alison_Tasks_2025|Alison Hickey]]** - Last: TBA | Next: TBA
 
 ---
 
-## 📅 **Upcoming Sessions**
+## 📊 This Month (October 2025)
 
-### **Bronwyn Fitzpatrick**
-- [ ] [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Week of 20/10/2025|Session 20/10/2025 - 7:00 AM / 3:00 PM Sydney]] (@2025-10-20 07:00)
-- [ ] [[Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025#Week of 27/10/2025|Session 27/10/2025 - 6:00 AM / 4:00 PM Sydney]] (@2025-10-27 06:00)
-
-### **Tim Boyce**
-- [ ] TBA
-
-### **Elizabeth Calnan**
-- [ ] TBA
-
-### **Jennifer Hole**
-- [ ] TBA
-
-### **Alison Hickey**
-- [ ] TBA
-
----
-
-## 📊 **This Month Summary (October)**
-
-### **Bronwyn Fitzpatrick**
-**Sessions Completed:**
-- 13/10: 6.75 hours
-- 08/10: 1.25 hours (remote)
-- 06/10: 5.25 hours
-- 03/10: 6.75 hours
-
-**Total:** 20.00 hours
-
-**Sessions Scheduled:**
-- 20/10: Session
-- 27/10: Session
-
----
-
-### **Tim Boyce**
-**Sessions Completed:**
-- 09/10: 1.75 hours
-
-**Total:** 1.75 hours
-
-**Sessions Scheduled:**
-- TBA
-
----
-
-### **Month Total**
 **Total Hours:** 21.75 hours  
-**Total Clients:** 2 active
+**Active Clients:** 2  
+**Unbilled:** 8.50 hours ($935 AUD)
+
+**Breakdown:**
+- Bronwyn: 20.00 hours (4 sessions)
+- Tim: 1.75 hours (1 session)
 
 ---
 
-## 💡 **How to Use This Dashboard**
+## 📝 Quick Notes
 
-### **Adding Reminders:**
-```markdown
-- [ ] ClientName - Description Date (@YYYY-MM-DD HH:MM)
-```
-
-**Example:**
-```markdown
-- [ ] Bronwyn - Session 20/10/2025 07:00 (@2025-10-20 07:00)
-```
-
-### **Reminder Sidebar:**
-- Click **right sidebar** (top right)
-- Click **Reminder** tab
-- Shows all reminders with links
-- **Now shows unique filenames!** (Bronwyn_Tasks_2025, Tim_Tasks_2025, etc.)
-
-### **After Each Session:**
-1. Check off the reminder
-2. Update "This Month Summary"
-3. Add next session reminder
-4. Update client's task file
+**After Each Session:**
+1. Update client dashboard with completed tasks
+2. Add next session to their Future Sessions
+3. Update This Month summary above
+4. Generate invoice when ready (use 💰 action)
 
 ---
 
