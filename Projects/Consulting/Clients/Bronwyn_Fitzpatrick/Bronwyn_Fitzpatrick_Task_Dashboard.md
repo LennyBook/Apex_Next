@@ -73,9 +73,8 @@
 ## 📅 November 2025
 
 ### 📆 Session Monday 17/11/2025
-**Time:** xxx - xxx  
-**Hours:** xxx in-person **·** xxx remote **·** xxx total  
-**Invoice:** Not Created
+**Time:** [START] to [END]  
+**Remote:** [HOURS] **·** **Invoice:** Not Created
 
 **Completed:**
 - [ ] TBA
@@ -83,9 +82,8 @@
 ---
 
 ### 📆 Session Monday 10/11/2025
-**Time:** xxx - xxx  
-**Hours:** xxx in-person **·** xxx remote **·** xxx total  
-**Invoice:** Not Created
+**Time:** [START] to [END]  
+**Remote:** [HOURS] **·** **Invoice:** Not Created
 
 **Completed:**
 - [ ] TBA
@@ -93,12 +91,11 @@
 ---
 
 ### 📆 Session Monday 03/11/2025
-**Time:** xxx - xxx  
-**Hours:** xxx in-person **·** xxx remote **·** xxx total  
-**Invoice:** Not Created
+**Time:** [START] to [END]  
+**Remote:** [HOURS] **·** **Invoice:** Not Created
 
 **Completed:**
-- [ ] TBA 
+- [ ] TBA
 
 [[#Bronwyn Fitzpatrick Task Dashboard|↑ Back to top]]
 
@@ -107,9 +104,8 @@
 ## 📅 October 2025
 
 ### 📆 Session Monday 27/10/2025
-**Time:** xxx - xxx  
-**Hours:** xxx in-person **·** xxx remote **·** xxx total  
-**Invoice:** Not Created
+**Time:** [START] to [END]  
+**Remote:** [HOURS] **·** **Invoice:** Not Created
 
 **Completed:**
 - [ ] TBA
@@ -117,9 +113,8 @@
 ---
 
 ### 📆 Session Monday 20/10/2025
-**Time:** xxx - xxx  
-**Hours:** xxx in-person **·** xxx remote **·** xxx total  
-**Invoice:** Not Created
+**Time:** [START] to [END]  
+**Remote:** [HOURS] **·** **Invoice:** Not Created
 
 **Completed:**
 - [ ] TBA
@@ -127,9 +122,8 @@
 ---
 
 ### 📆 Session: Monday 13/10/2025
-**Time:** 7:00 AM - 1:15 PM  
-**Hours:** 5.75 in-person **·** 1.0 remote **·** 6.75 total  
-**Invoice:** BF13102025 **·** **Created:** 13/10/2025 **·** **Sent:** TBA **·** **Paid:** TBA
+**Time:** 07:00 to 13:15  
+**Remote:** 1.0 **·** **Invoice:** BF13102025 **·** **Created:** 13/10/2025 **·** **Sent:** TBA **·** **Paid:** TBA
 
 **Completed:**
 - [x] Test the Move Completed Tasks button ✅ 2025-10-15
@@ -150,8 +144,7 @@
 
 ### 📆 Session: Tuesday 08/10/2025 (Remote)
 **Time:** Remote only  
-**Hours:** 0 in-person **·** 1.50 remote **·** 1.50 total  
-**Invoice:** Not Created
+**Remote:** 1.50 **·** **Invoice:** Not Created
 
 **Completed:**
 - [x] SMS'd Bronwyn to see how she was going with the Task List. She had not done much. I needed to update her Tasks List and Blood Pressure files and then setup better remote access to them via iCloud.
@@ -159,9 +152,8 @@
 ---
 
 ### 📆 Session: Monday 06/10/2025
-**Time:** 7:00 AM - 12:00 PM  
-**Hours:** 5.00 in-person **·** 0.25 remote **·** 5.25 total  
-**Invoice:** Not Created
+**Time:** 07:00 to 12:00  
+**Remote:** 0.25 **·** **Invoice:** Not Created
 
 **Completed:**
 - [x] Session focussed on re-organising and learning about Primary Tasks File and how to organise and manage data.
@@ -171,9 +163,8 @@
 ---
 
 ### 📆 Session: Friday 03/10/2025
-**Time:** 7:05 AM - 8:45 PM  
-**Hours:** 5.50 in-person **·** 1.25 remote **·** 6.75 total  
-**Invoice:** BF13102025 **·** **Created:** 13/10/2025 **·** **Sent:** TBA **·** **Paid:** TBA
+**Time:** 07:05 to 20:45  
+**Remote:** 1.25 **·** **Invoice:** BF13102025 **·** **Created:** 13/10/2025 **·** **Sent:** TBA **·** **Paid:** TBA
 
 **Completed:**
 - [x] Bank Login/Payment issue - should be sorted.

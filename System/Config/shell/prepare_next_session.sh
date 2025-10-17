@@ -26,7 +26,7 @@ echo "📋 Preparing next session for $CLIENT_NAME"
 echo ""
 
 # Find next session with template placeholders
-NEXT_SESSION=$(grep -n "^### 📆 Session" "$CLIENT_DASHBOARD" | grep -A 5 "TBA\|xxx" | head -1)
+NEXT_SESSION=$(grep -n "^### 📆 Session" "$CLIENT_DASHBOARD" | grep -A 5 "\[START\]\|\[END\]\|\[HOURS\]" | head -1)
 
 if [ -z "$NEXT_SESSION" ]; then
     echo "✅ No template sessions found - all sessions filled in!"
@@ -42,23 +42,17 @@ echo "Found session: $SESSION_DATE"
 echo ""
 
 # Prompt for session details
-echo "Enter session details:"
+echo "Enter session details (24-hour format):"
 echo ""
 
-read -p "Start time (e.g., 7:00 AM): " START_TIME
-read -p "End time (e.g., 1:00 PM): " END_TIME
-read -p "In-person hours (e.g., 5.75): " HOURS
+read -p "Start time (e.g., 07:00): " START_TIME
+read -p "End time (e.g., 13:00): " END_TIME
 read -p "Remote hours (e.g., 1.0 or 0): " REMOTE_HOURS
-
-# Calculate total
-TOTAL_HOURS=$(echo "$HOURS + $REMOTE_HOURS" | bc)
 
 echo ""
 echo "📝 Session details:"
-echo "   Time: $START_TIME - $END_TIME"
-echo "   In-person: $HOURS hours"
+echo "   Time: $START_TIME to $END_TIME"
 echo "   Remote: $REMOTE_HOURS hours"
-echo "   Total: $TOTAL_HOURS hours"
 echo ""
 
 read -p "Update session? (y/n): " CONFIRM
@@ -71,19 +65,15 @@ fi
 # Create backup
 cp "$CLIENT_DASHBOARD" "${CLIENT_DASHBOARD}.backup"
 
-# Update the session
-# Find the Time line after this session heading
-TIME_LINE=$((SESSION_LINE + 1))
+# Update the session using sed to replace placeholders
+# Replace [START] with actual start time
+sed -i '' "s/\[START\]/$START_TIME/g" "$CLIENT_DASHBOARD"
 
-# Build replacement text
-if [ "$REMOTE_HOURS" = "0" ] || [ "$REMOTE_HOURS" = "0.0" ]; then
-    NEW_TIME="**Time:** $START_TIME - $END_TIME = $HOURS hours. Total = $TOTAL_HOURS hours"
-else
-    NEW_TIME="**Time:** $START_TIME - $END_TIME = $HOURS hours + Remote $REMOTE_HOURS hours. Total = $TOTAL_HOURS hours"
-fi
+# Replace [END] with actual end time  
+sed -i '' "s/\[END\]/$END_TIME/g" "$CLIENT_DASHBOARD"
 
-# Replace the Time line
-sed -i '' "${TIME_LINE}s|.*|$NEW_TIME|" "$CLIENT_DASHBOARD"
+# Replace [HOURS] with remote hours (only first occurrence to avoid replacing future sessions)
+sed -i '' "0,/\[HOURS\]/s/\[HOURS\]/$REMOTE_HOURS/" "$CLIENT_DASHBOARD"
 
 echo ""
 echo "✅ Session updated!"

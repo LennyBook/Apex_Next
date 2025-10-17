@@ -44,7 +44,7 @@ class SessionTemplateValidator:
         
         # Check for required fields
         has_time = bool(re.search(r'\*\*Time:\*\*', session_block))
-        has_hours = bool(re.search(r'\*\*Hours:\*\*', session_block))
+        has_remote = bool(re.search(r'\*\*Remote:\*\*', session_block))
         has_invoice = bool(re.search(r'\*\*Invoice:\*\*', session_block))
         has_completed = bool(re.search(r'\*\*Completed:\*\*', session_block))
         
@@ -58,10 +58,13 @@ class SessionTemplateValidator:
         
         # Check for placeholders (but ignore TBA in invoice Sent/Paid fields)
         has_xxx = 'xxx' in session_block
-        # Check for TBA in Time or Hours fields specifically
-        time_has_placeholder = ('xxx' in time_value or 'TBA' in time_value) if time_value else False
-        hours_has_placeholder = 'xxx' in hours_value if hours_value else False
-        has_tba = time_has_placeholder or hours_has_placeholder or 'Not Created' in session_block
+        has_brackets = '[START]' in session_block or '[END]' in session_block or '[HOURS]' in session_block
+        # Check for placeholders in Time or Remote fields specifically
+        time_has_placeholder = (time_value and ('[START]' in time_value or '[END]' in time_value or 'xxx' in time_value or 'TBA' in time_value)) if time_value else False
+        remote_match = re.search(r'\*\*Remote:\*\* ([^\*]+)', session_block)
+        remote_value = remote_match.group(1).strip() if remote_match else None
+        remote_has_placeholder = (remote_value and ('[HOURS]' in remote_value or 'xxx' in remote_value)) if remote_value else False
+        has_tba = time_has_placeholder or remote_has_placeholder or 'Not Created' in session_block
         
         # Validate hours calculation if filled
         calculation_valid = None
@@ -78,14 +81,14 @@ class SessionTemplateValidator:
         return {
             "date": session_date,
             "has_time": has_time,
-            "has_hours": has_hours,
+            "has_remote": has_remote,
             "has_invoice": has_invoice,
             "has_completed": has_completed,
-            "has_placeholders": has_xxx or has_tba,
+            "has_placeholders": has_xxx or has_tba or has_brackets,
             "time_value": time_value,
-            "hours_value": hours_value,
+            "remote_value": remote_value,
             "calculation_valid": calculation_valid,
-            "is_template": has_xxx or (has_tba and time_value == 'xxx - xxx')
+            "is_template": has_brackets or has_xxx or time_has_placeholder or remote_has_placeholder
         }
     
     def validate_client_dashboard(self, dashboard_path: Path) -> Dict[str, Any]:
@@ -111,8 +114,8 @@ class SessionTemplateValidator:
             if not session_data.get('has_time'):
                 issues.append(f"{heading}: Missing **Time:** field")
             
-            if not session_data.get('has_hours'):
-                issues.append(f"{heading}: Missing **Hours:** field")
+            if not session_data.get('has_remote'):
+                issues.append(f"{heading}: Missing **Remote:** field")
             
             if not session_data.get('has_invoice'):
                 issues.append(f"{heading}: Missing **Invoice:** field")
