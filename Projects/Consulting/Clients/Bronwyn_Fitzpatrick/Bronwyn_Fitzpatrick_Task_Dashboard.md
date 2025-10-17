@@ -17,7 +17,7 @@
 
 📧 **Communications:** [[#📧 Communications Log|📧 Log]]
 
-🏃 **Actions:** <a href="obsidian://shell-commands?vault=Projects&execute=fmrd5w5068" title="Generate invoice from unbilled sessions">💰 Invoice</a> **·** <a href="#" title="Send invoice to client (script needs to be created)">📧 Email</a> **·** <a href="#" title="Send general check-in email (script needs to be created)">📨 General</a> **·** <a href="#" title="Send quarterly update email (script needs to be created)">📅 Quarterly</a> **·** <a href="#" title="Send annual review email (script needs to be created)">📆 Annual</a> **·** <a href="obsidian://shell-commands?vault=Projects&execute=1kzecj3u4d" title="Move completed tasks to current session">✅ Move Tasks</a>
+🏃 **Actions:** <a href="#" title="Prepare next session template">📝 Prepare Session</a> **·** <a href="obsidian://shell-commands?vault=Projects&execute=fmrd5w5068" title="Generate invoice from unbilled sessions">💰 Invoice</a> **·** <a href="#" title="Send invoice to client (script needs to be created)">📧 Email</a> **·** <a href="#" title="Send general check-in email (script needs to be created)">📨 General</a> **·** <a href="#" title="Send quarterly update email (script needs to be created)">📅 Quarterly</a> **·** <a href="#" title="Send annual review email (script needs to be created)">📆 Annual</a> **·** <a href="obsidian://shell-commands?vault=Projects&execute=1kzecj3u4d" title="Move completed tasks to current session">✅ Move Tasks</a>
 
 ---
 
@@ -73,29 +73,29 @@
 ## 📅 November 2025
 
 ### 📆 Session Monday 17/11/2025
-**Time:** xxx AM/PM - xxx AM/PM = xxx hours + Remote xxx hours. Total = xxx hours  
+**Time:** TBA  
 **Invoice:** Not Created
 
 **Completed:**
-- [ ] xxx
+- [ ] TBA
 
 ---
 
 ### 📆 Session Monday 10/11/2025
-**Time:** xxx AM/PM - xxx AM/PM = xxx hours + Remote xxx hours. Total = xxx hours  
+**Time:** TBA  
 **Invoice:** Not Created
 
 **Completed:**
-- [ ] xxx
+- [ ] TBA
 
 ---
 
 ### 📆 Session Monday 03/11/2025
-**Time:** xxx AM/PM - xxx AM/PM = xxx hours + Remote xxx hours. Total = xxx hours  
+**Time:** TBA  
 **Invoice:** Not Created
 
 **Completed:**
-- [ ] xxx 
+- [ ] TBA 
 
 [[#Bronwyn Fitzpatrick Task Dashboard|↑ Back to top]]
 
@@ -104,20 +104,20 @@
 ## 📅 October 2025
 
 ### 📆 Session Monday 27/10/2025
-**Time:** xxx AM/PM - xxx AM/PM = xxx hours + Remote xxx hours. Total = xxx hours  
+**Time:** TBA  
 **Invoice:** Not Created
 
 **Completed:**
-- [ ] xxx
+- [ ] TBA
 
 ---
 
 ### 📆 Session Monday 20/10/2025
-**Time:** xxx AM/PM - xxx AM/PM = xxx hours + Remote xxx hours. Total = xxx hours  
+**Time:** TBA  
 **Invoice:** Not Created
 
 **Completed:**
-- [ ] xxx
+- [ ] TBA
 
 ---
 
