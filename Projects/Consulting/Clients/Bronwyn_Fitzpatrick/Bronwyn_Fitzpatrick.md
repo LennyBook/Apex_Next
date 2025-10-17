@@ -33,7 +33,7 @@
 **⏰ DST Reminder:**
 - [ ] ⏰ Time Change Tomorrow: Slovakia falls back Oct 26 - Bronwyn's time shifts to 4:00 PM Sydney (you stay 6:00 AM) (@2025-10-25 18:00)
 
-**Note:** Times shown as Slovakia / Sydney. See [[../Daylight_Saving_Schedule|DST Schedule]] for full details.  
+**Note:** Times shown as Slovakia / Sydney. See [[../../Daylight_Saving_Schedule|DST Schedule]] for full details.  
 **Current (Oct 5-25):** 6:00 AM Slovakia = 3:00 PM Sydney (9-hour difference)  
 **After Oct 26:** 6:00 AM Slovakia = 4:00 PM Sydney (10-hour difference)  
 **Bonus:** When 8-hour difference returns (Apr-Oct 2026), you start at 7:00 AM = 3:00 PM Sydney!
