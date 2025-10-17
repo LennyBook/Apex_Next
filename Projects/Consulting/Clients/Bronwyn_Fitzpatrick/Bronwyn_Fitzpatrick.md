@@ -1,23 +1,27 @@
 # ![[bronwyn_contact.jpg|50]] Bronwyn Dashboard
 
+[[../../Consulting_Dashboard|← Consulting Dashboard]] **/** Bronwyn Fitzpatrick
+
 **Purpose:** Complete Session Management for Bronwyn - Tasks, Scheduling, Session History, Invoicing, and Technical Notes  
 **Last Updated:** 17/10/2025
 
-**Navigation:** [[../../Consulting_Dashboard|← Consulting Dashboard]]
+---
+
+## 🏃 Actions
+
+<a href="#" title="Prepare next session template"><big>📝 Prepare Session</big></a> **·** <a href="obsidian://shell-commands?vault=Projects&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Invoice</big></a> **·** <a href="#" title="Send invoice to client (script needs to be created)"><big>📧 Email</big></a> **·** <a href="#" title="Send general check-in email (script needs to be created)"><big>📨 General</big></a> **·** <a href="#" title="Send quarterly update email (script needs to be created)"><big>📅 Quarterly</big></a> **·** <a href="#" title="Send annual review email (script needs to be created)"><big>📆 Annual</big></a> **·** <a href="obsidian://shell-commands?vault=Projects&execute=1kzecj3u4d" title="Move completed tasks to current session"><big>✅ Move Tasks</big></a>
 
 ---
 
 📁 **Files:** [[👤 Bronwyn_Profile|👤 Profile]] **·** [[💰 Invoices/2025|💰 Invoices]] **·** [[client_history_complete|📜 Archive]]
 
-📚 **Guides:** [[Bronwyn_Workflow_Guide|Workflow Guide]] **·** [[TASKS_AND_HEALTH_ANALYSIS|Health Analysis]]
+📚 **Guides:** [[Bronwyn_Fitzpatrick|Bronwyn Dashboard]] **·** [[TASKS_AND_HEALTH_ANALYSIS|Health Analysis]]
 
 📁 **Tasks:** [[#📅 Future Sessions|📅 Future]] **·** [[#📋 Ongoing Tasks|📋 Tasks]] **·** [[#📅 October 2025|📅 October]] **·** [[#📅 November 2025|📅 November]] **·** [[#📜 Older Sessions|📜 Older]]
 
 📝 **Notes:** [[#📝 Notes for Len|📝 Len]] **·** [[#💬 Notes for Bronwyn|💬 Bronwyn]]
 
 📧 **Communications:** [[#📧 Communications Log|📧 Log]]
-
-🏃 **Actions:** <a href="#" title="Prepare next session template">📝 Prepare Session</a> **·** <a href="obsidian://shell-commands?vault=Projects&execute=fmrd5w5068" title="Generate invoice from unbilled sessions">💰 Invoice</a> **·** <a href="#" title="Send invoice to client (script needs to be created)">📧 Email</a> **·** <a href="#" title="Send general check-in email (script needs to be created)">📨 General</a> **·** <a href="#" title="Send quarterly update email (script needs to be created)">📅 Quarterly</a> **·** <a href="#" title="Send annual review email (script needs to be created)">📆 Annual</a> **·** <a href="obsidian://shell-commands?vault=Projects&execute=1kzecj3u4d" title="Move completed tasks to current session">✅ Move Tasks</a>
 
 ---
 
@@ -38,7 +42,7 @@
 **After Oct 26:** 6:00 AM Slovakia = 4:00 PM Sydney (10-hour difference)  
 **Bonus:** When 8-hour difference returns (Apr-Oct 2026), you start at 7:00 AM = 3:00 PM Sydney!
 
-[[#Bronwyn Fitzpatrick Task Dashboard|↑ Back to top]]
+[[#Bronwyn Dashboard|↑ Top]]
 
 ---
 
@@ -72,7 +76,7 @@
 - [ ] TAX: Check Macquarie bank statement timing (quarterly or 6-monthly from Sept/Oct)
 - [ ] Telstra: Update email correspondence info (HIN number discrepancy from March 2024)
 
-[[#Bronwyn Fitzpatrick Task Dashboard|↑ Back to top]]
+[[#Bronwyn Dashboard|↑ Top]]
 
 ---
 
@@ -106,7 +110,7 @@
 **Completed:**
 - [ ] TBA
 
-[[#Bronwyn Fitzpatrick Task Dashboard|↑ Back to top]]
+[[#Bronwyn Dashboard|↑ Top]]
 
 ---
 
@@ -186,7 +190,7 @@
 - [x] QR Code for Home Wifi - check 1Password iPad open/collapse sidebar is black. Reset WiFi to Fitzpatrick with combo 2.4 and 5G.
 - [x] Tasks file input issues - Fixed it via Remote + Prepped blood pressure reading for the weekend
 
-[[#Bronwyn Fitzpatrick Task Dashboard|↑ Back to top]]
+[[#Bronwyn Dashboard|↑ Top]]
 
 ---
 
@@ -388,7 +392,7 @@
 **Time:** 4 hours via Facetime/Skype  
 **Completed:** Setup Apple Intelligence as part of the Siri setup. Camera via button. Pictures via button. How long phone rings before message bank? Facetime going forward? Timer via Siri. TV Streamer not disconnecting from hearing aids. Test and practice with silent mode via button. iMac Look at Display settings. iPhone - ABC App. Call from home phone with Bluetooth off. Turn off the phone via control centre + buttons. Pair old mouse and keyboard to new computer as backup. How to make phone show emails in other categories in its icon count? Electricity before the 1st.
 
-[[#Bronwyn Fitzpatrick Task Dashboard|↑ Back to top]]
+[[#Bronwyn Dashboard|↑ Top]]
 
 ---
 
@@ -405,7 +409,7 @@
 - [ ] Bring SMS/Email communications into session entries
 - [ ] Apple Indexing - Slow search (Aveo email example)
 
-[[#Bronwyn Fitzpatrick Task Dashboard|↑ Back to top]]
+[[#Bronwyn Dashboard|↑ Top]]
 
 ---
 
@@ -417,7 +421,7 @@
 - Apple Notes are best for mobile phone use
 - Keep tasks simple and actionable
 
-[[#Bronwyn Fitzpatrick Task Dashboard|↑ Back to top]]
+[[#Bronwyn Dashboard|↑ Top]]
 
 ---
 
@@ -430,7 +434,7 @@
 
 **Email Templates:** See [[Bronwyn_Workflow_Guide#Email Templates|Workflow Guide - Email Templates]]
 
-[[#Bronwyn Fitzpatrick Task Dashboard|↑ Back to top]]
+[[#Bronwyn Dashboard|↑ Top]]
 
 ---
 
