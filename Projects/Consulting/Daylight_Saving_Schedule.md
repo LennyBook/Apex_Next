@@ -165,18 +165,19 @@ Repeat: None
 
 ## 📝 Obsidian Reminders Format
 
-Already added to Bronwyn's dashboard:
+**Active reminder is in Bronwyn's dashboard** (Bronwyn_Fitzpatrick.md)
 
-```markdown
-- [ ] ⏰ Time Change Tomorrow: Slovakia falls back Oct 26 - Bronwyn's time shifts to 4:00 PM Sydney (you stay 6:00 AM) (@2025-10-25 18:00)
+**Format used:**
+```
+- [ ] ⏰ Time Change Tomorrow: [Description] (@YYYY-MM-DD HH:mm)
 ```
 
-For future (add in 2026):
+**Current active reminder:**
+- Oct 25, 2025 @ 6:00 PM: Slovakia falls back - Bronwyn shifts to 4PM Sydney
 
-```markdown
-- [ ] ⏰ Time Change Tomorrow: Slovakia springs forward Mar 29 - Bronwyn back to 3:00 PM Sydney (you stay 6:00 AM) (@2026-03-28 18:00)
-- [ ] ⏰ Time Change Tomorrow: Sydney falls back Apr 5 - BONUS! You start at 7:00 AM (Bronwyn stays 3:00 PM) (@2026-04-04 18:00)
-```
+**Future reminders to add in 2026:**
+- Mar 28, 2026 @ 6:00 PM: Slovakia springs forward - Bronwyn back to 3PM Sydney
+- Apr 4, 2026 @ 6:00 PM: Sydney falls back - You start at 7AM (BONUS!)
 
 ---
 

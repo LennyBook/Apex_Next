@@ -3,26 +3,6 @@
   "reminders": {
     "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md": [
       {
-        "title": "[[#📆 Session Monday 17/11/2025|Session: Monday 17/11/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney",
-        "time": "2025-11-17 06:00",
-        "rowNumber": 26
-      },
-      {
-        "title": "[[#📆 Session Monday 10/11/2025|Session: Monday 10/11/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney",
-        "time": "2025-11-10 06:00",
-        "rowNumber": 27
-      },
-      {
-        "title": "[[#📆 Session Monday 03/11/2025|Session: Monday 03/11/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney",
-        "time": "2025-11-03 06:00",
-        "rowNumber": 28
-      },
-      {
-        "title": "[[#📆 Session Monday 27/10/2025|Session: Monday 27/10/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney",
-        "time": "2025-10-27 06:00",
-        "rowNumber": 29
-      },
-      {
         "title": "[[#📆 Session Monday 20/10/2025|Session: Monday 20/10/2025]] - 6:00 AM Slovakia / 3:00 PM Sydney",
         "time": "2025-10-20 06:00",
         "rowNumber": 30
@@ -31,23 +11,26 @@
         "title": "⏰ Time Change Tomorrow: Slovakia falls back Oct 26 - Bronwyn's time shifts to 4:00 PM Sydney (you stay 6:00 AM)",
         "time": "2025-10-25 18:00",
         "rowNumber": 33
-      }
-    ],
-    "Consulting/Daylight_Saving_Schedule.md": [
-      {
-        "title": "⏰ Time Change Tomorrow: Slovakia falls back Oct 26 - Bronwyn's time shifts to 4:00 PM Sydney (you stay 6:00 AM)",
-        "time": "2025-10-25 18:00",
-        "rowNumber": 170
       },
       {
-        "title": "⏰ Time Change Tomorrow: Slovakia springs forward Mar 29 - Bronwyn back to 3:00 PM Sydney (you stay 6:00 AM)",
-        "time": "2026-03-28 18:00",
-        "rowNumber": 176
+        "title": "[[#📆 Session Monday 27/10/2025|Session: Monday 27/10/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney",
+        "time": "2025-10-27 06:00",
+        "rowNumber": 29
       },
       {
-        "title": "⏰ Time Change Tomorrow: Sydney falls back Apr 5 - BONUS! You start at 7:00 AM (Bronwyn stays 3:00 PM)",
-        "time": "2026-04-04 18:00",
-        "rowNumber": 177
+        "title": "[[#📆 Session Monday 03/11/2025|Session: Monday 03/11/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney",
+        "time": "2025-11-03 06:00",
+        "rowNumber": 28
+      },
+      {
+        "title": "[[#📆 Session Monday 10/11/2025|Session: Monday 10/11/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney",
+        "time": "2025-11-10 06:00",
+        "rowNumber": 27
+      },
+      {
+        "title": "[[#📆 Session Monday 17/11/2025|Session: Monday 17/11/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney",
+        "time": "2025-11-17 06:00",
+        "rowNumber": 26
       }
     ]
   },
