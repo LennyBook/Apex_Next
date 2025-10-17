@@ -4,7 +4,7 @@
 
 ---
 ## 🏃 Actions
-<a href="obsidian://shell-commands/?vault=Projects&execute=5sq304aets" title="Add 3 more future session placeholders"><big>📅 Add Sessions</big></a> **·** <a href="obsidian://shell-commands?vault=Projects&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Invoice</big></a> **·** <a href="#" title="Send invoice to client (script needs to be created)"><big>📧 Email</big></a> **·** <a href="#" title="Send general check-in email (script needs to be created)"><big>📨 General</big></a> **·** <a href="#" title="Send quarterly update email (script needs to be created)"><big>📅 Quarterly</big></a> **·** <a href="#" title="Send annual review email (script needs to be created)"><big>📆 Annual</big></a> **·** <a href="obsidian://shell-commands?vault=Projects&execute=1kzecj3u4d" title="Move completed tasks to current session"><big>✅ Move Tasks</big></a>
+<a href="obsidian://shell-commands/?vault=Projects&execute=5sq304aets" title="Add 3 more future session placeholders"><big>📅 Add Future Sessions</big></a> **·** <a href="obsidian://shell-commands?vault=Projects&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Invoice</big></a> **·** <a href="#" title="Send invoice to client (script needs to be created)"><big>📧 Email</big></a> **·** <a href="#" title="Send general check-in email (script needs to be created)"><big>📨 General</big></a> **·** <a href="#" title="Send quarterly update email (script needs to be created)"><big>📅 Quarterly</big></a> **·** <a href="#" title="Send annual review email (script needs to be created)"><big>📆 Annual</big></a> **·** <a href="obsidian://shell-commands?vault=Projects&execute=1kzecj3u4d" title="Move completed tasks to current session"><big>✅ Move Tasks</big></a>
 
 ---
 📁 **Files:** [[👤 Bronwyn_Profile|👤 Profile]] **·** [[💰 Invoices/2025|💰 Invoices]] **·** [[client_history_complete|📜 Archive]]  
@@ -187,6 +187,34 @@
 
 ---
 #### 📆 Session Monday 10/11/2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Completed:**
+- [ ] TBA
+
+
+---
+#### 📆 Session Monday 17/11/2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Completed:**
+- [ ] TBA
+
+---
+#### 📆 Session Monday 24/11/2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Completed:**
+- [ ] TBA
+
+---
+#### 📆 Session Monday 01/12/2025
 **Time:** [START] to [END]  
 **Remote:** [HOURS]  
 **Invoice:** Not Created
