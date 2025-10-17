@@ -3,6 +3,7 @@
   "enabledCssSnippets": [
     "client-files",
     "dashboard-styling",
-    "layout-and-buttons"
+    "layout-and-buttons",
+    "sidebar-labels"
   ]
 }
