@@ -276,9 +276,9 @@
       "variable_default_values": {}
     },
     {
-      "id": "htr7uyahik",
+      "id": "5sq304aets",
       "platform_specific_commands": {
-        "default": "bash System/Config/shell/prepare_next_session.sh Bronwyn_Fitzpatrick"
+        "default": "/Users/len/Apex_Next/System/Scripts/prompts/add_future_sessions_bronwyn.sh"
       },
       "shells": {},
       "alias": "",
