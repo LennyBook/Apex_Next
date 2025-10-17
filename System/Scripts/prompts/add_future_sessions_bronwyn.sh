@@ -137,8 +137,37 @@ for i in $(seq 1 $NUM_SESSIONS); do
     MONTH_SECTION_LINE=$(grep -n "^## 📅 $NEXT_MONTH" "$CLIENT_DASHBOARD" | cut -d: -f1)
     
     if [ -z "$MONTH_SECTION_LINE" ]; then
-        echo "  ⚠️  Month section '$NEXT_MONTH' not found - would need to create it"
-        echo "  Skipping this session for now..."
+        echo "  📝 Creating new month section: $NEXT_MONTH"
+        
+        # Find where to insert the new month section (after November, before Older Sessions)
+        NOVEMBER_LINE=$(grep -n "^## 📅 November 2025" "$CLIENT_DASHBOARD" | cut -d: -f1)
+        
+        if [ -z "$NOVEMBER_LINE" ]; then
+            echo "  ❌ Error: Could not find November section to insert after"
+            continue
+        fi
+        
+        # Find the Top link after November section
+        NOV_TOP_LINE=$(tail -n +$NOVEMBER_LINE "$CLIENT_DASHBOARD" | grep -n "\[\[#Bronwyn Dashboard|↑ Top\]\]" | head -1 | cut -d: -f1)
+        INSERT_MONTH_LINE=$((NOVEMBER_LINE + NOV_TOP_LINE + 1))
+        
+        # Create new month section with the first session
+        NEW_MONTH_SECTION="
+---
+## 📅 $NEXT_MONTH
+
+$SESSION_TEMPLATE
+[[#Bronwyn Dashboard|↑ Top]]
+"
+        
+        # Insert new month section
+        {
+            head -n $((INSERT_MONTH_LINE - 1)) "$CLIENT_DASHBOARD"
+            echo "$NEW_MONTH_SECTION"
+            tail -n +$INSERT_MONTH_LINE "$CLIENT_DASHBOARD"
+        } > "${CLIENT_DASHBOARD}.tmp" && mv "${CLIENT_DASHBOARD}.tmp" "$CLIENT_DASHBOARD"
+        
+        echo "  ✅ Created $NEXT_MONTH section with session"
     else
         # Find the first session in this month section (line after the month heading and blank line)
         # Insert our new session RIGHT AFTER the month heading
