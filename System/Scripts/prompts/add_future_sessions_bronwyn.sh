@@ -1,60 +1,73 @@
 #!/bin/bash
 
-# Add Future Sessions - Create placeholder sessions for upcoming Mondays
-# Usage: Called from Obsidian dashboard button
+# Add Future Sessions - Comprehensive automation
+# Adds sessions to BOTH Future Sessions section AND month sections
+# Handles DST, reverse chronological order, and reminders
 
 set -e
 
 VAULT_PATH="/Users/len/Apex_Next/Projects"
 CLIENT_DASHBOARD="$VAULT_PATH/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md"
-NUM_SESSIONS=3  # Number of sessions to add
+NUM_SESSIONS=3
+DST_CHANGE_DATE="2025-10-26"  # Slovakia falls back
 
-if [ ! -f "$CLIENT_DASHBOARD" ]; then
-    echo "❌ Error: Could not find dashboard"
-    exit 1
-fi
-
-echo "📅 Adding $NUM_SESSIONS future session placeholders..."
+echo "📅 Adding $NUM_SESSIONS future sessions..."
 echo ""
 
-# Find the last session with placeholders (future session)
-LAST_SESSION=$(grep -B2 "\[START\]" "$CLIENT_DASHBOARD" | grep "^#### 📆 Session" | tail -1)
+# Create backup
+cp "$CLIENT_DASHBOARD" "${CLIENT_DASHBOARD}.backup"
 
-if [ -z "$LAST_SESSION" ]; then
-    echo "❌ Error: Could not find any existing sessions"
+# Find the last future session in the "Upcoming" list
+LAST_FUTURE=$(grep -E "^\- \[ \] \[\[#📆 Session Monday [0-9]{2}/[0-9]{2}/[0-9]{4}" "$CLIENT_DASHBOARD" | tail -1)
+
+if [ -z "$LAST_FUTURE" ]; then
+    echo "❌ Error: Could not find future sessions"
     exit 1
 fi
 
-# Extract the date from the last session
-LAST_DATE=$(echo "$LAST_SESSION" | grep -oE '[0-9]{2}/[0-9]{2}/[0-9]{4}')
-echo "Last session found: $LAST_DATE"
+# Extract date from last future session
+LAST_DATE=$(echo "$LAST_FUTURE" | grep -oE '[0-9]{2}/[0-9]{2}/[0-9]{4}' | head -1)
+echo "Last future session: $LAST_DATE"
 
-# Convert DD/MM/YYYY to YYYY-MM-DD for date calculations
+# Convert DD/MM/YYYY to YYYY-MM-DD
 DAY=$(echo "$LAST_DATE" | cut -d/ -f1)
 MONTH=$(echo "$LAST_DATE" | cut -d/ -f2)
 YEAR=$(echo "$LAST_DATE" | cut -d/ -f3)
 LAST_DATE_ISO="$YEAR-$MONTH-$DAY"
 
-# Find which month section to add to (November or October)
-MONTH_NAME=$(date -j -f "%Y-%m-%d" "$LAST_DATE_ISO" "+%B %Y" 2>/dev/null || echo "Unknown")
-
-# Create backup
-cp "$CLIENT_DASHBOARD" "${CLIENT_DASHBOARD}.backup"
-
-# Generate new sessions (next 3 Mondays after last session)
-NEW_SESSIONS=""
+# Generate new sessions
+FUTURE_REMINDERS=""
+MONTH_TEMPLATES=""
 CURRENT_DATE="$LAST_DATE_ISO"
 
 for i in $(seq 1 $NUM_SESSIONS); do
-    # Add 7 days to get next Monday
-    NEXT_DATE=$(date -j -v+7d -f "%Y-%m-%d" "$CURRENT_DATE" "+%d/%m/%Y" 2>/dev/null)
-    NEXT_DATE_DISPLAY=$(date -j -v+7d -f "%Y-%m-%d" "$CURRENT_DATE" "+%A %d/%m/%Y" 2>/dev/null)
-    NEXT_MONTH=$(date -j -v+7d -f "%Y-%m-%d" "$CURRENT_DATE" "+%B %Y" 2>/dev/null)
+    # Calculate next Monday (add 7 days)
+    NEXT_DATE_ISO=$(date -j -v+7d -f "%Y-%m-%d" "$CURRENT_DATE" "+%Y-%m-%d" 2>/dev/null)
+    NEXT_DATE=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%d/%m/%Y" 2>/dev/null)
+    NEXT_DATE_DISPLAY=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%A %d/%m/%Y" 2>/dev/null)
+    NEXT_MONTH=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%B %Y" 2>/dev/null)
     
-    echo "Adding: $NEXT_DATE_DISPLAY"
+    # Determine Sydney time based on DST
+    if [[ "$NEXT_DATE_ISO" < "$DST_CHANGE_DATE" ]]; then
+        SYDNEY_TIME="3:00 PM"
+    else
+        SYDNEY_TIME="4:00 PM"
+    fi
     
-    # Build session template
-    SESSION_TEMPLATE="
+    echo "Adding: $NEXT_DATE_DISPLAY - Slovakia 6:00 AM / Sydney $SYDNEY_TIME"
+    
+    # Build Future Sessions reminder (these go in REVERSE order, so prepend)
+    REMINDER="- [ ] [[#📆 Session $NEXT_DATE_DISPLAY|Session: $NEXT_DATE_DISPLAY]] - 6:00 AM Slovakia / $SYDNEY_TIME Sydney (@$NEXT_DATE_ISO 06:00)"
+    
+    if [ -z "$FUTURE_REMINDERS" ]; then
+        FUTURE_REMINDERS="$REMINDER"
+    else
+        FUTURE_REMINDERS="$REMINDER
+$FUTURE_REMINDERS"
+    fi
+    
+    # Build month section template
+    TEMPLATE="
 ---
 #### 📆 Session $NEXT_DATE_DISPLAY
 **Time:** [START] to [END]  
@@ -64,44 +77,66 @@ for i in $(seq 1 $NUM_SESSIONS); do
 **Completed:**
 - [ ] TBA
 "
+    MONTH_TEMPLATES="${MONTH_TEMPLATES}${TEMPLATE}"
     
-    NEW_SESSIONS="${NEW_SESSIONS}${SESSION_TEMPLATE}"
-    
-    # Update current date for next iteration
-    CURRENT_DATE=$(date -j -v+7d -f "%Y-%m-%d" "$CURRENT_DATE" "+%Y-%m-%d" 2>/dev/null)
+    CURRENT_DATE="$NEXT_DATE_ISO"
 done
 
-# Write new sessions to temp file
-TEMP_FILE=$(mktemp)
-echo "$NEW_SESSIONS" > "$TEMP_FILE"
+echo ""
+echo "📝 Updating Future Sessions section..."
 
-# Find the insertion point (after the last session, before the Top link)
-# Find line number of last session
-LAST_SESSION_LINE=$(grep -n "^#### 📆 Session.*$LAST_DATE" "$CLIENT_DASHBOARD" | tail -1 | cut -d: -f1)
+# Find line number of "**Upcoming (Next 3):**"
+UPCOMING_LINE=$(grep -n "^\*\*Upcoming (Next 3):\*\*" "$CLIENT_DASHBOARD" | cut -d: -f1)
 
-# Find the next "[[#Bronwyn Dashboard|↑ Top]]" after that line
-TOP_LINK_LINE=$(tail -n +$((LAST_SESSION_LINE + 1)) "$CLIENT_DASHBOARD" | grep -n "\[\[#Bronwyn Dashboard|↑ Top\]\]" | head -1 | cut -d: -f1)
-
-if [ -z "$TOP_LINK_LINE" ]; then
-    echo "❌ Error: Could not find insertion point"
-    rm "$TEMP_FILE"
+if [ -z "$UPCOMING_LINE" ]; then
+    echo "❌ Error: Could not find Upcoming section"
     exit 1
 fi
 
-# Calculate actual line number
-INSERT_LINE=$((LAST_SESSION_LINE + TOP_LINK_LINE))
+# Find the line after the last reminder (before DST Reminder section)
+DST_REMINDER_LINE=$(tail -n +$((UPCOMING_LINE + 1)) "$CLIENT_DASHBOARD" | grep -n "^\*\*⏰ DST Reminder:\*\*" | head -1 | cut -d: -f1)
+INSERT_FUTURE_LINE=$((UPCOMING_LINE + DST_REMINDER_LINE))
 
-# Insert new sessions: print lines before insertion point, then new content, then rest
+# Insert new reminders before DST Reminder
 {
-    head -n $((INSERT_LINE - 1)) "$CLIENT_DASHBOARD"
-    cat "$TEMP_FILE"
-    tail -n +$INSERT_LINE "$CLIENT_DASHBOARD"
+    head -n $((INSERT_FUTURE_LINE - 1)) "$CLIENT_DASHBOARD"
+    echo "$FUTURE_REMINDERS"
+    tail -n +$INSERT_FUTURE_LINE "$CLIENT_DASHBOARD"
 } > "${CLIENT_DASHBOARD}.tmp" && mv "${CLIENT_DASHBOARD}.tmp" "$CLIENT_DASHBOARD"
 
-rm "$TEMP_FILE"
+echo "✅ Added reminders to Future Sessions"
+echo ""
+echo "📝 Updating month sections..."
 
+# Find the last session template with placeholders in month sections
+LAST_TEMPLATE_LINE=$(grep -n "^\#### 📆 Session.*$LAST_DATE" "$CLIENT_DASHBOARD" | tail -1 | cut -d: -f1)
+
+if [ -z "$LAST_TEMPLATE_LINE" ]; then
+    echo "❌ Error: Could not find last template session"
+    exit 1
+fi
+
+# Find the next "[[#Bronwyn Dashboard|↑ Top]]" after that
+TOP_LINK_LINE=$(tail -n +$((LAST_TEMPLATE_LINE + 1)) "$CLIENT_DASHBOARD" | grep -n "\[\[#Bronwyn Dashboard|↑ Top\]\]" | head -1 | cut -d: -f1)
+INSERT_TEMPLATE_LINE=$((LAST_TEMPLATE_LINE + TOP_LINK_LINE))
+
+# Insert new templates before Top link
+{
+    head -n $((INSERT_TEMPLATE_LINE - 1)) "$CLIENT_DASHBOARD"
+    echo "$MONTH_TEMPLATES"
+    tail -n +$INSERT_TEMPLATE_LINE "$CLIENT_DASHBOARD"
+} > "${CLIENT_DASHBOARD}.tmp" && mv "${CLIENT_DASHBOARD}.tmp" "$CLIENT_DASHBOARD"
+
+echo "✅ Added templates to month sections"
 echo ""
-echo "✅ Added $NUM_SESSIONS new session placeholders!"
+echo "🎉 Successfully added $NUM_SESSIONS future sessions!"
 echo ""
-echo "Sessions added after: $LAST_DATE"
+echo "Added sessions:"
+CURRENT_DATE="$LAST_DATE_ISO"
+for i in $(seq 1 $NUM_SESSIONS); do
+    NEXT_DATE_ISO=$(date -j -v+7d -f "%Y-%m-%d" "$CURRENT_DATE" "+%Y-%m-%d" 2>/dev/null)
+    NEXT_DATE_DISPLAY=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%A %d/%m/%Y" 2>/dev/null)
+    echo "  - $NEXT_DATE_DISPLAY"
+    CURRENT_DATE="$NEXT_DATE_ISO"
+done
 echo ""
