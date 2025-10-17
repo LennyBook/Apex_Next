@@ -74,7 +74,8 @@
 
 ### 📆 Session Monday 17/11/2025
 **Time:** [START] to [END]  
-**Remote:** [HOURS] **·** **Invoice:** Not Created
+**Remote:** [HOURS]  
+**Invoice:** Not Created
 
 **Completed:**
 - [ ] TBA
@@ -83,7 +84,8 @@
 
 ### 📆 Session Monday 10/11/2025
 **Time:** [START] to [END]  
-**Remote:** [HOURS] **·** **Invoice:** Not Created
+**Remote:** [HOURS]  
+**Invoice:** Not Created
 
 **Completed:**
 - [ ] TBA
@@ -92,7 +94,8 @@
 
 ### 📆 Session Monday 03/11/2025
 **Time:** [START] to [END]  
-**Remote:** [HOURS] **·** **Invoice:** Not Created
+**Remote:** [HOURS]  
+**Invoice:** Not Created
 
 **Completed:**
 - [ ] TBA
@@ -105,7 +108,8 @@
 
 ### 📆 Session Monday 27/10/2025
 **Time:** [START] to [END]  
-**Remote:** [HOURS] **·** **Invoice:** Not Created
+**Remote:** [HOURS]  
+**Invoice:** Not Created
 
 **Completed:**
 - [ ] TBA
@@ -114,7 +118,8 @@
 
 ### 📆 Session Monday 20/10/2025
 **Time:** [START] to [END]  
-**Remote:** [HOURS] **·** **Invoice:** Not Created
+**Remote:** [HOURS]  
+**Invoice:** Not Created
 
 **Completed:**
 - [ ] TBA
@@ -123,7 +128,8 @@
 
 ### 📆 Session: Monday 13/10/2025
 **Time:** 07:00 to 13:15  
-**Remote:** 1.0 **·** **Invoice:** BF13102025 **·** **Created:** 13/10/2025 **·** **Sent:** TBA **·** **Paid:** TBA
+**Remote:** 1.0  
+**Invoice:** BF13102025 **·** **Created:** 13/10/2025 **·** **Sent:** TBA **·** **Paid:** TBA
 
 **Completed:**
 - [x] Test the Move Completed Tasks button ✅ 2025-10-15
@@ -144,7 +150,8 @@
 
 ### 📆 Session: Tuesday 08/10/2025 (Remote)
 **Time:** Remote only  
-**Remote:** 1.50 **·** **Invoice:** Not Created
+**Remote:** 1.50  
+**Invoice:** Not Created
 
 **Completed:**
 - [x] SMS'd Bronwyn to see how she was going with the Task List. She had not done much. I needed to update her Tasks List and Blood Pressure files and then setup better remote access to them via iCloud.
@@ -153,7 +160,8 @@
 
 ### 📆 Session: Monday 06/10/2025
 **Time:** 07:00 to 12:00  
-**Remote:** 0.25 **·** **Invoice:** Not Created
+**Remote:** 0.25  
+**Invoice:** Not Created
 
 **Completed:**
 - [x] Session focussed on re-organising and learning about Primary Tasks File and how to organise and manage data.
@@ -164,7 +172,8 @@
 
 ### 📆 Session: Friday 03/10/2025
 **Time:** 07:05 to 20:45  
-**Remote:** 1.25 **·** **Invoice:** BF13102025 **·** **Created:** 13/10/2025 **·** **Sent:** TBA **·** **Paid:** TBA
+**Remote:** 1.25  
+**Invoice:** BF13102025 **·** **Created:** 13/10/2025 **·** **Sent:** TBA **·** **Paid:** TBA
 
 **Completed:**
 - [x] Bank Login/Payment issue - should be sorted.
