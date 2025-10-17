@@ -69,6 +69,30 @@
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
+
+---
+## 📅 December 2025
+
+#### 📆 Session Monday 08/12/2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Completed:**
+- [ ] TBA
+
+---
+#### 📆 Session Monday 01/12/2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Completed:**
+- [ ] TBA
+
+---
+[[#Bronwyn Dashboard|↑ Top]]
+
 ## 📅 November 2025
 
 #### 📆 Session Monday 24/11/2025
@@ -106,30 +130,6 @@
 **Completed:**
 - [ ] TBA
 
-[[#Bronwyn Dashboard|↑ Top]]
-
-
----
-## 📅 December 2025
-
-#### 📆 Session Monday 08/12/2025
-**Time:** [START] to [END]  
-**Remote:** [HOURS]  
-**Invoice:** Not Created
-
-**Completed:**
-- [ ] TBA
-
----
-#### 📆 Session Monday 01/12/2025
-**Time:** [START] to [END]  
-**Remote:** [HOURS]  
-**Invoice:** Not Created
-
-**Completed:**
-- [ ] TBA
-
----
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---

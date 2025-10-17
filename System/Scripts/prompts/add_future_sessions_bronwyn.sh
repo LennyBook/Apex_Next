@@ -139,18 +139,19 @@ for i in $(seq 1 $NUM_SESSIONS); do
     if [ -z "$MONTH_SECTION_LINE" ]; then
         echo "  📝 Creating new month section: $NEXT_MONTH"
         
-        # Find where to insert the new month section (after November, before Older Sessions)
-        NOVEMBER_LINE=$(grep -n "^## 📅 November 2025" "$CLIENT_DASHBOARD" | cut -d: -f1)
+        # Find where to insert the new month section
+        # New months should be inserted AFTER Ongoing Tasks (newest month first)
+        ONGOING_TASKS_LINE=$(grep -n "^## 📋 Ongoing Tasks" "$CLIENT_DASHBOARD" | cut -d: -f1)
         
-        if [ -z "$NOVEMBER_LINE" ]; then
-            echo "  ❌ Error: Could not find November section to insert after"
+        if [ -z "$ONGOING_TASKS_LINE" ]; then
+            echo "  ❌ Error: Could not find Ongoing Tasks section"
             continue
         fi
         
-        # Find the Top link after November section
-        NOV_TOP_LINE=$(tail -n +$NOVEMBER_LINE "$CLIENT_DASHBOARD" | grep -n "\[\[#Bronwyn Dashboard|↑ Top\]\]" | head -1 | cut -d: -f1)
+        # Find the Top link after Ongoing Tasks section
+        ONGOING_TOP_LINE=$(tail -n +$ONGOING_TASKS_LINE "$CLIENT_DASHBOARD" | grep -n "\[\[#Bronwyn Dashboard|↑ Top\]\]" | head -1 | cut -d: -f1)
         # Insert AFTER the Top link and its blank line (so +2 instead of +1)
-        INSERT_MONTH_LINE=$((NOVEMBER_LINE + NOV_TOP_LINE + 2))
+        INSERT_MONTH_LINE=$((ONGOING_TASKS_LINE + ONGOING_TOP_LINE + 2))
         
         # Create new month section with the first session
         NEW_MONTH_SECTION="
