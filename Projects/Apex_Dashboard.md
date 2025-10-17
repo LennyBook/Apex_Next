@@ -1,13 +1,27 @@
-# 🏗️ Apex System Dashboard
+# Apex Dashboard
 
-**Purpose:** Central hub for Apex system development work  
-**Last Updated:** 16/10/2025
+**Purpose:** Master command center for all projects and system work  
+**Last Updated:** 17/10/2025
 
 ---
 
-📝 **Documentation:** [[_Documentation/Session/NEXT_ACTION|🎯 Next Action]] · [[_Documentation/Session/COMMIT_CONTEXT|💬 Commit Context]] · [[_Documentation/Apex_System|📚 System Guides]] · [[_Documentation/Session/CURRENT_STATUS_2025-10-16|📊 Status]]
+## 🏃 Session Actions
 
-🏃 **Session Actions:** <a href="obsidian://shell-commands?vault=Projects&execute=mf45s1037u" title="Start Apex development session">🚀 Start Session</a> · <a href="obsidian://shell-commands?vault=Projects&execute=1auw9x92h1" title="Add nuance to recent commit">💡 Add Nuance</a> · <a href="obsidian://shell-commands?vault=Projects&execute=3ww4eokvji" title="Create milestone commit">🎯 Milestone</a> · <a href="obsidian://shell-commands?vault=Projects&execute=6gkhcwt50m" title="End session and update NEXT_ACTION">✅ End Session</a>
+<a href="obsidian://shell-commands?vault=Projects&execute=mf45s1037u" title="Start Apex development session">🚀 Start Session</a> · <a href="obsidian://shell-commands?vault=Projects&execute=1auw9x92h1" title="Add nuance to recent commit">💡 Add Nuance</a> · <a href="obsidian://shell-commands?vault=Projects&execute=3ww4eokvji" title="Create milestone commit">🎯 Milestone</a> · <a href="obsidian://shell-commands?vault=Projects&execute=6gkhcwt50m" title="End session and update NEXT_ACTION">✅ End Session</a>
+
+---
+
+## 🗺️ Project Dashboards
+
+- **[[Consulting/Consulting_Dashboard|💼 Consulting]]** - Client work, invoicing, sessions
+- **[[Games/DSNNW_Dashboard|🎮 DSNNW]]** - Deep Sea NN Wars game (planned)
+- **[[Writing/Writing_Dashboard|✍️ Writing]]** - Articles, social media, books (planned)
+
+---
+
+## 📝 Documentation
+
+[[_Documentation/Session/NEXT_ACTION|🎯 Next Action]] · [[_Documentation/Session/COMMIT_CONTEXT|💬 Commit Context]] · [[_Documentation/Apex_System|📚 System Guides]]
 
 ---
 
@@ -87,9 +101,9 @@ git log -5 --oneline
 - [[../Users/Jana/README|👥 Jana (Future)]]
 
 **Projects:**
-- [[../Projects/Consulting/📊_consulting_dashboard|💼 Consulting]]
-- [[../Projects/Games/Deep_Sea_NN_Wars/_Hub|🎮 DSNNW]]
-- [[../Projects/Writing/Articles/_Hub|✍️ Writing]]
+- [[Consulting/Consulting_Dashboard|💼 Consulting]]
+- [[Games/DSNNW_Dashboard|🎮 DSNNW]] (planned)
+- [[Writing/Writing_Dashboard|✍️ Writing]] (planned)
 
 ---
 

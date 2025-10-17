@@ -1,7 +1,9 @@
-# 📊 Consulting Dashboard
+# Consulting Dashboard
 
-**Last Updated:** 15/10/2025  
-**Purpose:** Central Command Center for all Client Work. Provides Quick Access to Active Clients, Upcoming Sessions, and Monthly Summaries. Each Project in Apex_Next uses a Similar Dashboard Structure for Consistent Navigation and Workflow Management.
+**Last Updated:** 17/10/2025  
+**Purpose:** Central Command Center for all Client Work. Provides Quick Access to Active Clients, Upcoming Sessions, and Monthly Summaries.
+
+**Navigation:** [[../Apex_Dashboard|← Back to Apex Dashboard]]
 
 ---
 
@@ -158,6 +160,65 @@ action Shell commands: Execute: /Users/len/Apex_Next/System/Scripts/prompts/end_
 
 ---
 
+## 💰 Invoice Analytics
+
+### Lifetime Earnings
+```dataview
+TABLE WITHOUT ID
+  "Total Revenue" as Metric,
+  "$" + sum(rows.total_amount) as Value
+FROM csv("Consulting/invoices_database.csv")
+WHERE total_amount
+```
+
+### Revenue Per Client
+```dataview
+TABLE WITHOUT ID
+  client as "Client",
+  count(rows) as "Sessions",
+  "$" + sum(rows.total_amount) as "Total Revenue",
+  round(sum(rows.hours), 1) + " hrs" as "Total Hours",
+  "$" + round(sum(rows.total_amount) / count(rows), 2) as "Avg/Session"
+FROM csv("Consulting/invoices_database.csv")
+WHERE client
+GROUP BY client
+SORT sum(rows.total_amount) DESC
+```
+
+### Revenue Per Year
+```dataview
+TABLE WITHOUT ID
+  split(date, "/")[2] as "Year",
+  count(rows) as "Invoices",
+  "$" + sum(rows.total_amount) as "Revenue",
+  round(sum(rows.hours), 1) + " hrs" as "Hours"
+FROM csv("Consulting/invoices_database.csv")
+WHERE date
+GROUP BY split(date, "/")[2]
+SORT split(date, "/")[2] DESC
+```
+
+### Recent Activity (Last 10 Invoices)
+```dataview
+TABLE WITHOUT ID
+  date as "Date",
+  client as "Client",
+  hours + " hrs" as "Hours",
+  "$" + total_amount as "Amount",
+  invoice_number as "Invoice #"
+FROM csv("Consulting/invoices_database.csv")
+WHERE date
+SORT date DESC
+LIMIT 10
+```
+
+**Update Data:**
+```bash
+cd /Users/len/Apex_Next/Projects/Consulting/scripts
+python3 extract_invoice_data.py \
+  '/Users/len/Apex/Projects/Finances/Invoicing/Stored/Paid Invoices' \
+  ../invoices_database.csv
+```
 
 ---
 

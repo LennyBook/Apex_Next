@@ -4,109 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "7758da804c90bac7",
+        "id": "5833184369cb69a9",
         "type": "tabs",
         "children": [
           {
-            "id": "25747cc0a8df0747",
+            "id": "c0c1005e3baa2fb0",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "_Templates/hub.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "hub"
-            }
-          },
-          {
-            "id": "018417f43fc39903",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025.md",
-                "mode": "preview",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "📝 Bronwyn_Tasks_2025"
-            }
-          },
-          {
-            "id": "0e3e321db2c4b05a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Consulting/Clients/Bronwyn_Fitzpatrick/👤 Bronwyn_Profile.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "👤 Bronwyn_Profile"
-            }
-          },
-          {
-            "id": "361086fa32988b00",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Consulting/Clients/Bronwyn_Fitzpatrick/client_history_complete.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "client_history_complete"
-            }
-          },
-          {
-            "id": "7b884a4c695e08df",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Consulting/📊_consulting_dashboard.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "📊_consulting_dashboard"
-            }
-          },
-          {
-            "id": "7204660922da52a8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick_Task_Dashboard.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Bronwyn_Fitzpatrick_Task_Dashboard"
-            }
-          },
-          {
-            "id": "afc7c7d6605d9d61",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "📊_apex_dashboard.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "📊_apex_dashboard"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -279,9 +190,19 @@
               "icon": "code-glyph",
               "title": "Shell commands: Custom variables"
             }
+          },
+          {
+            "id": "cef7e8f3b4f13914",
+            "type": "leaf",
+            "state": {
+              "type": "SC-custom-variables-view",
+              "state": {},
+              "icon": "code-glyph",
+              "title": "Shell commands: Custom variables"
+            }
           }
         ],
-        "currentTab": 7
+        "currentTab": 8
       }
     ],
     "direction": "horizontal",
@@ -301,14 +222,25 @@
       "obsidian-shellcommands:Shell commands: Custom variables": false
     }
   },
-  "active": "7b884a4c695e08df",
+  "active": "c0c1005e3baa2fb0",
   "lastOpenFiles": [
-    "📊_apex_dashboard.md",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick_Task_Dashboard.md",
-    "Consulting/📊_consulting_dashboard.md",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/client_history_complete.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/👤 Bronwyn_Profile.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/client_history_complete.md",
+    "Consulting/📊_invoice_analytics_dashboard.md",
+    "Consulting/📊_consulting_dashboard.md",
+    "Consulting/Consulting_Dashboard.md",
+    "Apex_Dashboard.md",
+    "_Dashboard.md",
+    "Untitled 1.base",
+    "Untitled 1.canvas",
+    "Untitled.canvas",
+    "Untitled.base",
+    "_Documentation/Tools/Obsidian_Configuration_Guide.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick_Task_Dashboard.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025.md",
+    "_Templates/hub.md",
+    "Writing/Social_Media/_Hub.md",
+    "📊_apex_dashboard.md",
     "_For_Consideration/Prompts/consulting_workflow_context.md",
     "_For_Consideration/Prompts/session_start_checklist.md",
     "_For_Consideration/Prompts/health_check.md",
@@ -326,19 +258,10 @@
     "_For_Consideration/Prompts/creative_mode.txt",
     "_For_Consideration/Prompts",
     "_For_Consideration/Planned_Systems",
-    "_For_Consideration",
-    "_Templates/hub.md",
     "_Documentation/Session/SESSION_WORKFLOW_COMPLETE.md",
     "_Documentation/Session/_Complete/documentation_cleanup_2025-10-16.md",
-    "_Documentation/Session/_Complete",
     "_Documentation/Session/session_workflow_reference.md",
     "Consulting/_Active/invoice_system_implementation.md",
-    "Consulting/Reference/workflow_strategy.md",
-    "Consulting/Reference/automation_strategy.md",
-    "Consulting/Reference/task_file_guide.md",
-    "Consulting/Reference/reminders_guide.md",
-    "Consulting/Reference/quick_start_guide.md",
-    "Consulting/Reference/invoice_workflow_guide.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/bronwyn_contact_fixed.jpg",
     "Consulting/Clients/Bronwyn_Fitzpatrick/bronwyn_contact.jpg",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Screenshots/Tasks List page 3-4.png",
