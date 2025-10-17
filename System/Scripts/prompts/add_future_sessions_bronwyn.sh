@@ -17,8 +17,8 @@ fi
 echo "📅 Adding $NUM_SESSIONS future session placeholders..."
 echo ""
 
-# Find the last session date in the file
-LAST_SESSION=$(grep -E "^#### 📆 Session.*[0-9]{2}/[0-9]{2}/[0-9]{4}" "$CLIENT_DASHBOARD" | tail -1)
+# Find the last session with placeholders (future session)
+LAST_SESSION=$(grep -B2 "\[START\]" "$CLIENT_DASHBOARD" | grep "^#### 📆 Session" | tail -1)
 
 if [ -z "$LAST_SESSION" ]; then
     echo "❌ Error: Could not find any existing sessions"
@@ -71,27 +71,34 @@ for i in $(seq 1 $NUM_SESSIONS); do
     CURRENT_DATE=$(date -j -v+7d -f "%Y-%m-%d" "$CURRENT_DATE" "+%Y-%m-%d" 2>/dev/null)
 done
 
-# Find the insertion point (after the last session in the appropriate month section)
-# We'll insert before the "[[#Bronwyn Dashboard|↑ Top]]" that comes after the last session
+# Write new sessions to temp file
+TEMP_FILE=$(mktemp)
+echo "$NEW_SESSIONS" > "$TEMP_FILE"
 
+# Find the insertion point (after the last session, before the Top link)
 # Find line number of last session
 LAST_SESSION_LINE=$(grep -n "^#### 📆 Session.*$LAST_DATE" "$CLIENT_DASHBOARD" | tail -1 | cut -d: -f1)
 
 # Find the next "[[#Bronwyn Dashboard|↑ Top]]" after that line
-TOP_LINK_LINE=$(awk -v start="$LAST_SESSION_LINE" 'NR > start && /\[\[#Bronwyn Dashboard\|↑ Top\]\]/ {print NR; exit}' "$CLIENT_DASHBOARD")
+TOP_LINK_LINE=$(tail -n +$((LAST_SESSION_LINE + 1)) "$CLIENT_DASHBOARD" | grep -n "\[\[#Bronwyn Dashboard|↑ Top\]\]" | head -1 | cut -d: -f1)
 
 if [ -z "$TOP_LINK_LINE" ]; then
     echo "❌ Error: Could not find insertion point"
+    rm "$TEMP_FILE"
     exit 1
 fi
 
-# Insert new sessions before the Top link
-awk -v insert_line="$TOP_LINK_LINE" -v new_content="$NEW_SESSIONS" '
-    NR == insert_line {
-        print new_content
-    }
-    {print}
-' "$CLIENT_DASHBOARD" > "${CLIENT_DASHBOARD}.tmp" && mv "${CLIENT_DASHBOARD}.tmp" "$CLIENT_DASHBOARD"
+# Calculate actual line number
+INSERT_LINE=$((LAST_SESSION_LINE + TOP_LINK_LINE))
+
+# Insert new sessions: print lines before insertion point, then new content, then rest
+{
+    head -n $((INSERT_LINE - 1)) "$CLIENT_DASHBOARD"
+    cat "$TEMP_FILE"
+    tail -n +$INSERT_LINE "$CLIENT_DASHBOARD"
+} > "${CLIENT_DASHBOARD}.tmp" && mv "${CLIENT_DASHBOARD}.tmp" "$CLIENT_DASHBOARD"
+
+rm "$TEMP_FILE"
 
 echo ""
 echo "✅ Added $NUM_SESSIONS new session placeholders!"
