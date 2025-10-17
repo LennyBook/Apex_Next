@@ -3,7 +3,7 @@
 [[../../Consulting_Dashboard|← Consulting Dashboard]] **/** Bronwyn Fitzpatrick **·** Last Updated: 17/10/2025
 
 ---
-## 🏃 Actions
+## ==🏃 Actions==
 <a href="obsidian://shell-commands?vault=Projects&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Invoice</big></a> **·** <a href="#" title="Send invoice to client (script needs to be created)"><big>📧 Email</big></a> **·** <a href="#" title="Send general check-in email (script needs to be created)"><big>📨 General</big></a> **·** <a href="#" title="Send quarterly update email (script needs to be created)"><big>📅 Quarterly</big></a> **·** <a href="#" title="Send annual review email (script needs to be created)"><big>📆 Annual</big></a> **·** <a href="obsidian://shell-commands?vault=Projects&execute=1kzecj3u4d" title="Move completed tasks to current session"><big>✅ Move Tasks</big></a>
 
 ---
@@ -14,7 +14,7 @@
 📧 **Communications:** [[#📧 Communications Log|📧 Log]]
 
 ---
-## 📅 Future Sessions
+## ==📅 Future Sessions==
 **Upcoming (Next 3):**
 - [ ] [[#📆 Session Monday 20/10/2025|Session: Monday 20/10/2025]] - 6:00 AM Slovakia / 3:00 PM Sydney (@2025-10-20 06:00)
 - [ ] [[#📆 Session Monday 27/10/2025|Session: Monday 27/10/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney (@2025-10-27 06:00)
@@ -31,7 +31,7 @@
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
-## 📋 Ongoing Tasks
+## ==📋 Ongoing Tasks==
 
 **Note:** Use the ✅ Move Tasks action to relocated completed tasks to the associated session.
 
@@ -64,7 +64,7 @@
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
-## 📅 November 2025
+## ==📅 November 2025==
 
 ### 📆 Session Monday 17/11/2025
 **Time:** [START] to [END]  
@@ -95,7 +95,7 @@
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
-## 📅 October 2025
+## ==📅 October 2025==
 
 ### 📆 Session Monday 27/10/2025
 **Time:** [START] to [END]  
@@ -136,7 +136,6 @@
 - [x] Discussed adding items to Calendar/Diary. Calendar is for Scheduling not keeping a diary. A dedicated file for storing information is better, with each file storing one years worth of content. ✅ 2025-10-13
 
 ---
-
 ### 📆 Session: Tuesday 08/10/2025 (Remote)
 **Time:** Remote only  
 **Remote:** 1.50  
@@ -146,7 +145,6 @@
 - [x] SMS'd Bronwyn to see how she was going with the Task List. She had not done much. I needed to update her Tasks List and Blood Pressure files and then setup better remote access to them via iCloud.
 
 ---
-
 ### 📆 Session: Monday 06/10/2025
 **Time:** 07:00 to 12:00  
 **Remote:** 0.25  
@@ -158,7 +156,6 @@
 - [x] Mentioned Apple Watch ability to track BP, etc. which could prove useful - but that we need to keep things simple and not get into the habit of tracking everything for the sake of it as it can become overwhelming.
 
 ---
-
 ### 📆 Session: Friday 03/10/2025
 **Time:** 07:05 to 20:45  
 **Remote:** 1.25  
@@ -172,7 +169,7 @@
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
-## 📜 Older Sessions
+## ==📜 Older Sessions==
 
 **Archive:** All completed sessions moved here after invoicing. For sessions before 2025, see [[client_history_complete|Archive]].
 
@@ -261,7 +258,6 @@
 **Completed:** YOGA IMPORTANT. Somersault - ensure Bronwyn does it correctly. Do some breathing exercises.
 
 ---
-
 ### May 2025
 
 **Session: 26/05/2025**
@@ -281,7 +277,6 @@
 **Completed:** YOGA IMPORTANT. Somersault - ensure bronwyn does it correctly. Do some breathing exercises. Copy to iPhone from iMac - Clipboard is not copying what the standard clipboard copies.
 
 ---
-
 ### April 2025
 
 **Session: 30/04/2025**
@@ -305,7 +300,6 @@
 **Completed:** Wedding was last week on Thursday and Bronwyn back on Saturday. All went well. Helped bronwyn with printing and discussed the stair climber. Updated iMac to 15.4. Check Guide dogs Docusign.
 
 ---
-
 ### March 2025
 
 **Session: 31/03/2025**
@@ -328,7 +322,6 @@
 **Completed:** YOGA IMPORTANT. Telstra, Service NSW Security, Westpac Statement, Westpac Card in Wallet, Credit Card in Wallet - Westpac on Phone, St George Credit Card in Wallet, ABC App, Docusign for Guide Dogs, MyGov, Macquarie.
 
 ---
-
 ### February 2025
 
 **Session: 24/02/2025**
@@ -348,7 +341,6 @@
 **Completed:** YOGA! iOS 18.3. Find out why the mouse control needs toggling off and then back on to light up the cursor at my end to request control.
 
 ---
-
 ### January 2025
 
 **Session: 27/01/2025**
@@ -373,7 +365,7 @@
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
-## 📝 Notes for Len
+## ==📝 Notes for Len==
 
 **Technical:**
 - Use new Client file each year
@@ -389,7 +381,7 @@
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
-## 💬 Notes for Bronwyn
+## ==💬 Notes for Bronwyn==
 
 **Key Principles:**
 - Use new Task file each year
@@ -400,7 +392,7 @@
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
-## 📧 Communications Log
+## ==📧 Communications Log==
 
 **Recent:**
 - 2025-10-14: Invoice sent (BF13102025) for sessions 03/10 + 13/10
