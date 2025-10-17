@@ -1,16 +1,23 @@
 # ![[bronwyn_contact.jpg|50]] Bronwyn Fitzpatrick Task Dashboard
 
+**Purpose:** Complete Session Management for Bronwyn - Tasks, Scheduling, Session History, Invoicing, and Technical Notes  
+**Last Updated:** 17/10/2025
+
+**Navigation:** [[../../Consulting_Dashboard|← Consulting Dashboard]]
+
 ---
 
-📁 **Files:** [[👤 Bronwyn_Profile|👤 Profile]] · [[Bronwyn_Workflow_Guide|📖 Workflow]] · [[client_history_complete|📜 Archive]] · [[💰 Invoices/2025|💰 Invoices]]
+📁 **Files:** [[👤 Bronwyn_Profile|👤 Profile]] | [[💰 Invoices/2025|💰 Invoices]] | [[client_history_complete|📜 Archive]]
 
-📑 **Tasks:** [[#📅 Future Sessions|📅 Future]] · [[#📋 Ongoing Tasks|📋 Tasks]] · [[#📅 October 2025|📅 October]] · [[#📅 November 2025|📅 November]] · [[#📜 Older Sessions|📜 Older]]
+📚 **Guides:** [[Bronwyn_Workflow_Guide|Workflow Guide]] | [[TASKS_AND_HEALTH_ANALYSIS|Health Analysis]]
 
-📝 **Notes:** [[#📝 Notes for Len|📝 Len]] · [[#💬 Notes for Bronwyn|💬 Bronwyn]]
+📑 **Tasks:** [[#📅 Future Sessions|📅 Future]] | [[#📋 Ongoing Tasks|📋 Tasks]] | [[#📅 October 2025|📅 October]] | [[#📅 November 2025|📅 November]] | [[#📜 Older Sessions|📜 Older]]
+
+📝 **Notes:** [[#📝 Notes for Len|📝 Len]] | [[#💬 Notes for Bronwyn|💬 Bronwyn]]
 
 📧 **Communications:** [[#📧 Communications Log|📧 Log]]
 
-🏃 **Actions:** <a href="obsidian://shell-commands?vault=Projects&execute=fmrd5w5068" title="Generate invoice from unbilled sessions">💰 Invoice</a> · <a href="#" title="Send invoice to client (script needs to be created)">📧 Email</a> · <a href="#" title="Send general check-in email (script needs to be created)">📨 General</a> · <a href="#" title="Send quarterly update email (script needs to be created)">📅 Quarterly</a> · <a href="#" title="Send annual review email (script needs to be created)">📆 Annual</a> · <a href="obsidian://shell-commands?vault=Projects&execute=1kzecj3u4d" title="Move completed tasks to current session">✅ Move Tasks</a>
+🏃 **Actions:** <a href="obsidian://shell-commands?vault=Projects&execute=fmrd5w5068" title="Generate invoice from unbilled sessions">💰 Invoice</a> | <a href="#" title="Send invoice to client (script needs to be created)">📧 Email</a> | <a href="#" title="Send general check-in email (script needs to be created)">📨 General</a> | <a href="#" title="Send quarterly update email (script needs to be created)">📅 Quarterly</a> | <a href="#" title="Send annual review email (script needs to be created)">📆 Annual</a> | <a href="obsidian://shell-commands?vault=Projects&execute=1kzecj3u4d" title="Move completed tasks to current session">✅ Move Tasks</a>
 
 ---
 

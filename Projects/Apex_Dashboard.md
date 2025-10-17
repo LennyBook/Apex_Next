@@ -1,6 +1,6 @@
 # Apex Dashboard
 
-**Purpose:** Master command center for all projects and system work  
+**Purpose:** Master Command Center for All Projects, System Development, and Session Management  
 **Last Updated:** 17/10/2025
 
 ---
@@ -13,15 +13,15 @@
 
 ## 🗺️ Project Dashboards
 
-- **[[Consulting/Consulting_Dashboard|💼 Consulting]]** - Client work, invoicing, sessions
-- **[[Games/DSNNW_Dashboard|🎮 DSNNW]]** - Deep Sea NN Wars game (planned)
-- **[[Writing/Writing_Dashboard|✍️ Writing]]** - Articles, social media, books (planned)
+- **[[Consulting/Consulting_Dashboard|💼 Consulting]]** - Client Work, Invoicing, Sessions
+- **[[Games/DSNNW_Dashboard|🎮 DSNNW]]** - Deep Sea NN Wars Game (Planned)
+- **[[Writing/Writing_Dashboard|✍️ Writing]]** - Articles, Social Media, Books (Planned)
 
 ---
 
-## 📝 Documentation
+## 📝 Resources
 
-[[_Documentation/Session/NEXT_ACTION|🎯 Next Action]] | [[_Documentation/Session/COMMIT_CONTEXT|💬 Commit Context]] | [[_Documentation/Apex_System|📚 System Guides]]
+[[_Documentation/Session/NEXT_ACTION|🎯 Next Action]] | [[_Documentation/Documentation_Dashboard|📚 Documentation]] | [[_Documentation/Session/COMMIT_CONTEXT|💬 Commit Context]]
 
 ---
 

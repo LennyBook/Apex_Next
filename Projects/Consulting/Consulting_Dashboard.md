@@ -1,9 +1,9 @@
 # Consulting Dashboard
 
-**Purpose:** Central command center for all client work - sessions, invoicing, and analytics  
+**Purpose:** Command Center for All Client Work - Sessions, Invoicing, Analytics, and Metrics Tracking  
 **Last Updated:** 17/10/2025
 
-**Navigation:** [[../Apex_Dashboard|← Back to Apex Dashboard]]
+**Navigation:** [[../Apex_Dashboard|← Apex Dashboard]]
 
 ---
 
