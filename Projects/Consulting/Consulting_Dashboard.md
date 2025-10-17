@@ -15,7 +15,7 @@
 
 ## 👥 Clients
 
-- **[[Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick_Task_Dashboard|Bronwyn Fitzpatrick]]** - Last: 13/10 (6.75h) **·** Next: 20/10 07:00 **·** Unbilled: 6.75h
+- **[[Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick|Bronwyn Fitzpatrick]]** - Last: 13/10 (6.75h) **·** Next: 20/10 07:00 **·** Unbilled: 6.75h
 - **[[Clients/Tim_Boyce/📝 Tim_Tasks_2025|Tim Boyce]]** - Last: 09/10 (1.75h) **·** Next: TBA **·** Unbilled: 1.75h
 - **[[Clients/Elizabeth_Calnan/📝 Elizabeth_Tasks_2025|Elizabeth Calnan]]** - Last: TBA **·** Next: TBA
 - **[[Clients/Jennifer_Hole/📝 Jennifer_Tasks_2025|Jennifer Hole]]** - Last: TBA **·** Next: TBA

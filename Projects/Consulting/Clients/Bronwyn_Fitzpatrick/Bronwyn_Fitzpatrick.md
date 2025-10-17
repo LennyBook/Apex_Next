@@ -73,8 +73,8 @@
 ## 📅 November 2025
 
 ### 📆 Session Monday 17/11/2025
-**Time:** [START] to [END]  
-**Remote:** [HOURS]  
+**Time:** 07:00 to 13:00  
+**Remote:** 1.0  
 **Invoice:** Not Created
 
 **Completed:**

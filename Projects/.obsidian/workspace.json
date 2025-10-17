@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick_Task_Dashboard.md",
+                "file": "Apex_Dashboard.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Bronwyn_Fitzpatrick_Task_Dashboard"
+              "title": "Apex_Dashboard"
             }
           }
         ],
@@ -258,9 +258,11 @@
   },
   "active": "c0c1005e3baa2fb0",
   "lastOpenFiles": [
+    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md.backup",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick_Task_Dashboard.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md",
     "Apex_Dashboard.md",
     "Consulting/Consulting_Dashboard.md",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick_Task_Dashboard.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/Archived/📝 Bronwyn_Tasks_2025.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/Archived",
@@ -294,8 +296,6 @@
     "_For_Consideration/Prompts/writing_mode.txt",
     "_For_Consideration/Prompts/creative_mode.txt",
     "_Documentation/Session/SESSION_WORKFLOW_COMPLETE.md",
-    "_Documentation/Session/_Complete/documentation_cleanup_2025-10-16.md",
-    "_Documentation/Session/session_workflow_reference.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/bronwyn_contact_fixed.jpg",
     "Consulting/Clients/Bronwyn_Fitzpatrick/bronwyn_contact.jpg",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Screenshots/Tasks List page 3-4.png",

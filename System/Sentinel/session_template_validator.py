@@ -144,7 +144,10 @@ class SessionTemplateValidator:
     def scan_all_clients(self) -> Dict[str, Any]:
         """Scan all client dashboards"""
         
-        client_dashboards = list(self.apex_root.glob("Projects/Consulting/Clients/*/*Dashboard*.md"))
+        # Find all markdown files in client directories (new naming: Client_Name.md)
+        client_dashboards = list(self.apex_root.glob("Projects/Consulting/Clients/*/*.md"))
+        # Filter out backup files
+        client_dashboards = [d for d in client_dashboards if not d.name.endswith('.backup')]
         
         results = []
         total_issues = 0

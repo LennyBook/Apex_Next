@@ -14,8 +14,8 @@ if [ -z "$CLIENT_NAME" ]; then
     exit 1
 fi
 
-# Find client dashboard
-CLIENT_DASHBOARD=$(find "$VAULT_PATH/Consulting/Clients" -name "*${CLIENT_NAME}*Dashboard*.md" | head -1)
+# Find client dashboard (try new naming first, then fall back to old)
+CLIENT_DASHBOARD=$(find "$VAULT_PATH/Consulting/Clients" -name "*${CLIENT_NAME}*.md" | head -1)
 
 if [ -z "$CLIENT_DASHBOARD" ]; then
     echo "❌ Error: Could not find dashboard for $CLIENT_NAME"
@@ -26,7 +26,15 @@ echo "📋 Preparing next session for $CLIENT_NAME"
 echo ""
 
 # Find next session with template placeholders
-NEXT_SESSION=$(grep -n "^### 📆 Session" "$CLIENT_DASHBOARD" | grep -A 5 "\[START\]\|\[END\]\|\[HOURS\]" | head -1)
+# First get all session line numbers, then check if file has placeholders after that line
+NEXT_SESSION=$(grep -n "^### 📆 Session" "$CLIENT_DASHBOARD" | while read line; do
+    LINE_NUM=$(echo "$line" | cut -d: -f1)
+    # Check next 5 lines for placeholders
+    if sed -n "${LINE_NUM},$((LINE_NUM + 5))p" "$CLIENT_DASHBOARD" | grep -q "\[START\]\|\[END\]\|\[HOURS\]"; then
+        echo "$line"
+        break
+    fi
+done | head -1)
 
 if [ -z "$NEXT_SESSION" ]; then
     echo "✅ No template sessions found - all sessions filled in!"
@@ -65,15 +73,15 @@ fi
 # Create backup
 cp "$CLIENT_DASHBOARD" "${CLIENT_DASHBOARD}.backup"
 
-# Update the session using sed to replace placeholders
-# Replace [START] with actual start time
-sed -i '' "s/\[START\]/$START_TIME/g" "$CLIENT_DASHBOARD"
+# Update the session using awk for reliable first-occurrence replacement
+# Replace [START] with actual start time (first occurrence only)
+awk -v time="$START_TIME" '{if (!done && /\[START\]/) {sub(/\[START\]/, time); done=1} print}' "$CLIENT_DASHBOARD" > "${CLIENT_DASHBOARD}.tmp" && mv "${CLIENT_DASHBOARD}.tmp" "$CLIENT_DASHBOARD"
 
-# Replace [END] with actual end time  
-sed -i '' "s/\[END\]/$END_TIME/g" "$CLIENT_DASHBOARD"
+# Replace [END] with actual end time (first occurrence only)
+awk -v time="$END_TIME" '{if (!done && /\[END\]/) {sub(/\[END\]/, time); done=1} print}' "$CLIENT_DASHBOARD" > "${CLIENT_DASHBOARD}.tmp" && mv "${CLIENT_DASHBOARD}.tmp" "$CLIENT_DASHBOARD"
 
-# Replace [HOURS] with remote hours (only first occurrence to avoid replacing future sessions)
-sed -i '' "0,/\[HOURS\]/s/\[HOURS\]/$REMOTE_HOURS/" "$CLIENT_DASHBOARD"
+# Replace [HOURS] with remote hours (first occurrence only)
+awk -v hours="$REMOTE_HOURS" '{if (!done && /\[HOURS\]/) {sub(/\[HOURS\]/, hours); done=1} print}' "$CLIENT_DASHBOARD" > "${CLIENT_DASHBOARD}.tmp" && mv "${CLIENT_DASHBOARD}.tmp" "$CLIENT_DASHBOARD"
 
 echo ""
 echo "✅ Session updated!"
