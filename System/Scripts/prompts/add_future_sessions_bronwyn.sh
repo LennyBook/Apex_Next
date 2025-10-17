@@ -17,8 +17,9 @@ echo ""
 # Create backup
 cp "$CLIENT_DASHBOARD" "${CLIENT_DASHBOARD}.backup"
 
-# Find the last future session in the "Upcoming" list
-LAST_FUTURE=$(grep -E "^\- \[ \] \[\[#📆 Session Monday [0-9]{2}/[0-9]{2}/[0-9]{4}" "$CLIENT_DASHBOARD" | tail -1)
+# Find the last (newest) future session in the "Upcoming" list (which is in reverse chronological order)
+# So we use head -1 to get the first (newest) entry
+LAST_FUTURE=$(grep -E "^\- \[ \] \[\[#📆 Session Monday [0-9]{2}/[0-9]{2}/[0-9]{4}" "$CLIENT_DASHBOARD" | head -1)
 
 if [ -z "$LAST_FUTURE" ]; then
     echo "❌ Error: Could not find future sessions"
