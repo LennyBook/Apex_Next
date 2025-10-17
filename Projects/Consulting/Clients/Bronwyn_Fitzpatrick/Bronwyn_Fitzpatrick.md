@@ -16,14 +16,6 @@
 ---
 ## 📅 Future Sessions
 **Upcoming (Reverse Chronological):**
-- [ ] [[#📆 Session Monday 08/12/2025|Session: Monday 08/12/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney (@2025-12-08 06:00)
-- [ ] [[#📆 Session Monday 01/12/2025|Session: Monday 01/12/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney (@2025-12-01 06:00)
-- [ ] [[#📆 Session Monday 24/11/2025|Session: Monday 24/11/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney (@2025-11-24 06:00)
-- [ ] [[#📆 Session Monday 17/11/2025|Session: Monday 17/11/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney (@2025-11-17 06:00)
-- [ ] [[#📆 Session Monday 10/11/2025|Session: Monday 10/11/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney (@2025-11-10 06:00)
-- [ ] [[#📆 Session Monday 03/11/2025|Session: Monday 03/11/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney (@2025-11-03 06:00)
-- [ ] [[#📆 Session Monday 27/10/2025|Session: Monday 27/10/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney (@2025-10-27 06:00)
-- [ ] [[#📆 Session Monday 20/10/2025|Session: Monday 20/10/2025]] - 6:00 AM Slovakia / 3:00 PM Sydney (@2025-10-20 06:00)
 
 **⏰ DST Reminder:**
 - [ ] ⏰ Time Change Tomorrow: Slovakia falls back Oct 26 - Bronwyn's time shifts to 4:00 PM Sydney (you stay 6:00 AM) (@2025-10-25 18:00)
@@ -69,90 +61,8 @@
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
-
----
-## 📅 December 2025
-
-#### 📆 Session Monday 08/12/2025
-**Time:** [START] to [END]  
-**Remote:** [HOURS]  
-**Invoice:** Not Created
-
-**Completed:**
-- [ ] TBA
-
----
-#### 📆 Session Monday 01/12/2025
-**Time:** [START] to [END]  
-**Remote:** [HOURS]  
-**Invoice:** Not Created
-
-**Completed:**
-- [ ] TBA
-
----
-[[#Bronwyn Dashboard|↑ Top]]
-
-## 📅 November 2025
-
-#### 📆 Session Monday 24/11/2025
-**Time:** [START] to [END]  
-**Remote:** [HOURS]  
-**Invoice:** Not Created
-
-**Completed:**
-- [ ] TBA
-
----
-#### 📆 Session Monday 17/11/2025
-**Time:** [START] to [END]  
-**Remote:** [HOURS]  
-**Invoice:** Not Created
-
-**Completed:**
-- [ ] TBA
-
----
-#### 📆 Session Monday 10/11/2025
-**Time:** [START] to [END]  
-**Remote:** [HOURS]  
-**Invoice:** Not Created
-
-**Completed:**
-- [ ] TBA
-
----
-#### 📆 Session Monday 03/11/2025
-**Time:** [START] to [END]  
-**Remote:** [HOURS]  
-**Invoice:** Not Created
-
-**Completed:**
-- [ ] TBA
-
-[[#Bronwyn Dashboard|↑ Top]]
-
----
 ## 📅 October 2025
 
-#### 📆 Session Monday 27/10/2025
-**Time:** [START] to [END]  
-**Remote:** [HOURS]  
-**Invoice:** Not Created
-
-**Completed:**
-- [ ] TBA
-
----
-#### 📆 Session Monday 20/10/2025
-**Time:** [START] to [END]  
-**Remote:** [HOURS]  
-**Invoice:** Not Created
-
-**Completed:**
-- [ ] TBA
-
----
 #### 📆 Session: Monday 13/10/2025
 **Time:** 07:00 to 13:15  
 **Remote:** 1.0  
