@@ -138,7 +138,6 @@ Unit 7, 247 Raglan Street, Mosman NSW 2088
 - Use relaxation response and exhale/holding out for comfort in postures
 
 ---
----
 ## Payment Information
 
 **Bank Details:** [Stored in 1Password]  

@@ -1,4 +1,4 @@
-# ![[bronwyn_contact.jpg|50]] Bronwyn Fitzpatrick Task Dashboard
+# ![[bronwyn_contact.jpg|50]] Bronwyn Dashboard
 
 **Purpose:** Complete Session Management for Bronwyn - Tasks, Scheduling, Session History, Invoicing, and Technical Notes  
 **Last Updated:** 17/10/2025
@@ -24,13 +24,22 @@
 ## 📅 Future Sessions
 
 **Upcoming (Reverse Chronological):**
-- [ ] [[#📆 Session Monday 17/11/2025|Session: Monday 17/11/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-11-17 06:00)
-- [ ] [[#📆 Session Monday 10/11/2025|Session: Monday 10/11/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-11-10 06:00)
-- [ ] [[#📆 Session Monday 03/11/2025|Session: Monday 03/11/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-11-03 06:00)
-- [ ] [[#📆 Session Monday 27/10/2025|Session: Monday 27/10/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-10-27 06:00)
-- [ ] [[#📆 Session Monday 20/10/2025|Session: Monday 20/10/2025]] - 6:00 AM / 4:00 PM Sydney (@2025-10-20 06:00)
+- [ ] [[#📆 Session Monday 17/11/2025|Session: Monday 17/11/2025]] - 7:00 AM / 4:00 PM Sydney (@2025-11-17 07:00)
+- [ ] [[#📆 Session Monday 10/11/2025|Session: Monday 10/11/2025]] - 7:00 AM / 4:00 PM Sydney (@2025-11-10 07:00)
+- [ ] [[#📆 Session Monday 03/11/2025|Session: Monday 03/11/2025]] - 7:00 AM / 4:00 PM Sydney (@2025-11-03 07:00)
+- [ ] [[#📆 Session Monday 27/10/2025|Session: Monday 27/10/2025]] - 7:00 AM / 4:00 PM Sydney (@2025-10-27 07:00)
+- [ ] [[#📆 Session Monday 20/10/2025|Session: Monday 20/10/2025]] - 7:00 AM / 3:00 PM Sydney (@2025-10-20 07:00)
 
-**Note:** Times shown as Slovakia / Sydney. From 27 Oct: 6:00 AM / 4:00 PM (DST)
+**⏰ DST Reminders:**
+- [ ] ⏰ DST Change: Sydney springs forward Oct 5 - Update session times to 3PM Sydney (@2025-10-04 18:00)
+- [ ] ⏰ DST Change: Slovakia falls back Oct 26 - Update session times to 4PM Sydney (@2025-10-25 18:00)
+- [ ] ⏰ DST Change: Slovakia springs forward Mar 29 - Update session times to 3PM Sydney (@2026-03-28 18:00)
+- [ ] ⏰ DST Change: Sydney falls back Apr 5 - Update session times to 4PM Sydney (@2026-04-04 18:00)
+
+**Note:** Times shown as Slovakia / Sydney. See [[../Daylight_Saving_Schedule|DST Schedule]] for full details.  
+**Current:** 7:00 AM Slovakia = 4:00 PM Sydney (9-hour difference)  
+**Oct 5-25:** 7:00 AM Slovakia = 3:00 PM Sydney (8-hour difference)  
+**Oct 26+:** 7:00 AM Slovakia = 4:00 PM Sydney (9-hour difference)
 
 [[#Bronwyn Fitzpatrick Task Dashboard|↑ Back to top]]
 

@@ -8,20 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "6e65c0a7ad6cc3c3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Apex_Dashboard.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Apex_Dashboard"
-            }
-          },
-          {
             "id": "1dc213539be3d4fe",
             "type": "leaf",
             "state": {
@@ -36,21 +22,35 @@
             }
           },
           {
+            "id": "6e65c0a7ad6cc3c3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Bronwyn_Fitzpatrick"
+            }
+          },
+          {
             "id": "c0c1005e3baa2fb0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Apex_Dashboard.md",
-                "mode": "preview",
+                "file": "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Workflow_Guide.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Apex_Dashboard"
+              "title": "Bronwyn_Workflow_Guide"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -171,13 +171,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Consulting/Clients/Bronwyn_Fitzpatrick/Backups/📝 Bronwyn_Tasks_2025_OLD.md",
+                "file": "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of 📝 Bronwyn_Tasks_2025_OLD"
+              "title": "Outline of Bronwyn_Fitzpatrick"
             }
           },
           {
@@ -235,12 +235,11 @@
             }
           }
         ],
-        "currentTab": 8
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 396.5,
-    "collapsed": true
+    "width": 396.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -256,18 +255,20 @@
       "obsidian-shellcommands:Shell commands: Custom variables": false
     }
   },
-  "active": "c0c1005e3baa2fb0",
+  "active": "43f3f036d3ae24e7",
   "lastOpenFiles": [
-    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md.backup",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick_Task_Dashboard.md",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md",
+    "Consulting/Daylight_Saving_Schedule.md",
     "Apex_Dashboard.md",
     "Consulting/Consulting_Dashboard.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Workflow_Guide.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/👤 Bronwyn_Profile.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md.backup",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick_Task_Dashboard.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📝 Bronwyn_Tasks_2025.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/Archived/📝 Bronwyn_Tasks_2025.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/Archived",
     "Consulting/Clients/Bronwyn_Fitzpatrick/untitled folder",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/👤 Bronwyn_Profile.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/client_history_complete.md",
     "Consulting/📊_invoice_analytics_dashboard.md",
     "Consulting/📊_consulting_dashboard.md",
@@ -294,8 +295,6 @@
     "_For_Consideration/Prompts/reflection_mode.txt",
     "_For_Consideration/Prompts/social_media_mode.txt",
     "_For_Consideration/Prompts/writing_mode.txt",
-    "_For_Consideration/Prompts/creative_mode.txt",
-    "_Documentation/Session/SESSION_WORKFLOW_COMPLETE.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/bronwyn_contact_fixed.jpg",
     "Consulting/Clients/Bronwyn_Fitzpatrick/bronwyn_contact.jpg",
     "Consulting/Clients/Bronwyn_Fitzpatrick/📚 Reference/Screenshots/Tasks List page 3-4.png",
