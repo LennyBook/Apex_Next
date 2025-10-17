@@ -85,21 +85,21 @@ done
 echo ""
 echo "📝 Updating Future Sessions section..."
 
-# Find line number of "**Upcoming (Next 3):**"
-UPCOMING_LINE=$(grep -n "^\*\*Upcoming (Next 3):\*\*" "$CLIENT_DASHBOARD" | cut -d: -f1)
+# Find line number of "**Upcoming (Reverse Chronological):**"
+UPCOMING_LINE=$(grep -n "^\*\*Upcoming (Reverse Chronological):\*\*" "$CLIENT_DASHBOARD" | cut -d: -f1)
 
 if [ -z "$UPCOMING_LINE" ]; then
     echo "❌ Error: Could not find Upcoming section"
     exit 1
 fi
 
-# Find the line after the last reminder (before DST Reminder section)
-DST_REMINDER_LINE=$(tail -n +$((UPCOMING_LINE + 1)) "$CLIENT_DASHBOARD" | grep -n "^\*\*⏰ DST Reminder:\*\*" | head -1 | cut -d: -f1)
-INSERT_FUTURE_LINE=$((UPCOMING_LINE + DST_REMINDER_LINE))
+# Insert new reminders RIGHT AFTER the "Upcoming" line (at the TOP of the list)
+# This maintains reverse chronological order with newest at top
+INSERT_FUTURE_LINE=$((UPCOMING_LINE + 1))
 
-# Insert new reminders before DST Reminder
+# Insert new reminders at top of list
 {
-    head -n $((INSERT_FUTURE_LINE - 1)) "$CLIENT_DASHBOARD"
+    head -n $UPCOMING_LINE "$CLIENT_DASHBOARD"
     echo "$FUTURE_REMINDERS"
     tail -n +$INSERT_FUTURE_LINE "$CLIENT_DASHBOARD"
 } > "${CLIENT_DASHBOARD}.tmp" && mv "${CLIENT_DASHBOARD}.tmp" "$CLIENT_DASHBOARD"
