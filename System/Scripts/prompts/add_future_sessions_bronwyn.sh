@@ -149,7 +149,8 @@ for i in $(seq 1 $NUM_SESSIONS); do
         
         # Find the Top link after November section
         NOV_TOP_LINE=$(tail -n +$NOVEMBER_LINE "$CLIENT_DASHBOARD" | grep -n "\[\[#Bronwyn Dashboard|↑ Top\]\]" | head -1 | cut -d: -f1)
-        INSERT_MONTH_LINE=$((NOVEMBER_LINE + NOV_TOP_LINE + 1))
+        # Insert AFTER the Top link and its blank line (so +2 instead of +1)
+        INSERT_MONTH_LINE=$((NOVEMBER_LINE + NOV_TOP_LINE + 2))
         
         # Create new month section with the first session
         NEW_MONTH_SECTION="
