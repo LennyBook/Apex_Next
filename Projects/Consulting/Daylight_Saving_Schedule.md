@@ -21,42 +21,51 @@
 ### 3️⃣ Sydney (Australia) - Spring Forward
 **Date:** Sunday, October 5, 2025  
 **Time:** 2:00 AM → 3:00 AM (forward 1 hour)  
-**Status:** ⏰ **UPCOMING - 12 days away!**  
-**Impact:** Time difference changes from 9 hours back to 8 hours
+**Status:** ✅ **Already happened (12 days ago)**  
+**Impact:** Time difference changed from 8 hours to 9 hours
 
-**Action Required:**
-- Bronwyn's session time returns to: **3:00 PM Sydney = 7:00 AM Slovakia**
-- Update calendar reminders
-- Notify Bronwyn of time change
+**Result:**
+- Session time now: **3:00 PM Sydney = 6:00 AM Slovakia**
+- 9-hour time difference (both on DST)
+- Lasts until Oct 26
 
 ### 4️⃣ Slovakia (Europe) - Fall Back
 **Date:** Sunday, October 26, 2025  
 **Time:** 3:00 AM → 2:00 AM (back 1 hour)  
-**Status:** ⏰ **UPCOMING - 9 days after Sydney**  
-**Impact:** Time difference changes from 8 hours to 9 hours again
+**Status:** ⏰ **UPCOMING - 9 days away**  
+**Impact:** Time difference changes from 9 hours to 10 hours
 
 **Action Required:**
-- Bronwyn's session time changes to: **4:00 PM Sydney = 7:00 AM Slovakia**
+- Bronwyn's session time changes to: **4:00 PM Sydney = 6:00 AM Slovakia**
 - Update calendar reminders
-- Notify Bronwyn of time change
+- Discuss with Bronwyn on Oct 20 session
 
 ---
 
 ## 🕐 Session Time Summary
 
-### Current Schedule (Oct 17, 2025)
+### Current Schedule (Oct 5-25, 2025)
 **Time Difference:** Sydney is 9 hours ahead of Slovakia  
-**Bronwyn's Session:** 4:00 PM Sydney = 7:00 AM Slovakia
-
-### After Oct 5, 2025 (Sydney springs forward)
-**Time Difference:** Sydney is 8 hours ahead of Slovakia  
-**Bronwyn's Session:** 3:00 PM Sydney = 7:00 AM Slovakia  
-**Duration:** Oct 5 - Oct 25 (21 days)
+**Bronwyn's Session:** 3:00 PM Sydney = 6:00 AM Slovakia  
+**Your Start Time:** 6:00 AM (meets your minimum)
 
 ### After Oct 26, 2025 (Slovakia falls back)
-**Time Difference:** Sydney is 9 hours ahead of Slovakia  
-**Bronwyn's Session:** 4:00 PM Sydney = 7:00 AM Slovakia  
+**Time Difference:** Sydney is 10 hours ahead of Slovakia  
+**Bronwyn's Session:** 4:00 PM Sydney = 6:00 AM Slovakia  
+**Your Start Time:** 6:00 AM (stays the same)  
 **Duration:** Oct 26, 2025 - March 29, 2026
+
+### After Mar 29, 2026 (Slovakia springs forward)
+**Time Difference:** Sydney is 9 hours ahead of Slovakia  
+**Bronwyn's Session:** 3:00 PM Sydney = 6:00 AM Slovakia  
+**Your Start Time:** 6:00 AM  
+**Duration:** Mar 29 - Apr 5, 2026
+
+### After Apr 5, 2026 (Sydney falls back) - BONUS!
+**Time Difference:** Sydney is 8 hours ahead of Slovakia  
+**Bronwyn's Session:** 3:00 PM Sydney = 7:00 AM Slovakia  
+**Your Start Time:** 7:00 AM (you get to start later!)  
+**Duration:** Apr 5 - Oct 4, 2026
 
 ---
 
@@ -86,21 +95,14 @@
 
 ## 🔔 Reminder Schedule
 
-### Immediate Reminders (2025)
+### Immediate Reminder (2025)
 
-**1. October 5, 2025 (Saturday) - Day Before Sydney Change**
-- ⏰ Set reminder: 6:00 PM Slovakia time
-- 📧 Email Bronwyn: "Time change tomorrow - next session will be 3:00 PM Sydney time (7:00 AM Slovakia)"
-- 📱 Update Apple Calendar for all future sessions
-- 📝 Update Obsidian Calendar
-- ✏️ Update Bronwyn's dashboard with new time
-
-**2. October 26, 2025 (Saturday) - Day Before Slovakia Change**
-- ⏰ Set reminder: 6:00 PM Slovakia time
-- 📧 Email Bronwyn: "Time change tomorrow - next session will be 4:00 PM Sydney time (7:00 AM Slovakia)"
-- 📱 Update Apple Calendar for all future sessions
-- 📝 Update Obsidian Calendar
-- ✏️ Update Bronwyn's dashboard with new time
+**October 25, 2025 (Saturday) - Day Before Slovakia Change**
+- ⏰ Reminder set: 6:00 PM Slovakia time (already in Bronwyn's dashboard)
+- 💬 Discuss with Bronwyn on Oct 20: "Starting Oct 27, our session will be 4:00 PM Sydney time (I stay at 6:00 AM)"
+- 📱 Update Apple Calendar recurring event (change Sydney time to 4:00 PM)
+- 📝 Obsidian Calendar already updated
+- ✏️ Bronwyn's dashboard already updated
 
 ### Future Reminders (2026)
 
@@ -120,51 +122,42 @@
 
 ### To Add to Apple Calendar:
 
-**Reminder 1: October 4, 2025 @ 6:00 PM**
+**Reminder 1: October 25, 2025 @ 6:00 PM**
 ```
-Title: ⏰ DST Change - Sydney Springs Forward Tomorrow
-Alert: 6:00 PM, October 4, 2025
-Notes: 
-- Sydney changes to daylight saving tomorrow (Oct 5)
-- Bronwyn's session time changes to 3:00 PM Sydney = 7:00 AM Slovakia
-- Update all future session times
-- Email Bronwyn about time change
-Repeat: None
-```
-
-**Reminder 2: October 25, 2025 @ 6:00 PM**
-```
-Title: ⏰ DST Change - Slovakia Falls Back Tomorrow
+Title: ⏰ Time Change Tomorrow - Slovakia Falls Back
 Alert: 6:00 PM, October 25, 2025
 Notes:
-- Slovakia ends daylight saving tomorrow (Oct 26)
-- Bronwyn's session time changes to 4:00 PM Sydney = 7:00 AM Slovakia
-- Update all future session times
-- Email Bronwyn about time change
+- Slovakia ends daylight saving tomorrow (Oct 26 @ 3:00 AM → 2:00 AM)
+- Time difference becomes 10 hours (was 9)
+- Bronwyn's session time changes to 4:00 PM Sydney
+- Your time stays at 6:00 AM Slovakia
+- Update Apple Calendar recurring event
 Repeat: None
 ```
 
-**Reminder 3: March 28, 2026 @ 6:00 PM**
+**Reminder 2: March 28, 2026 @ 6:00 PM**
 ```
-Title: ⏰ DST Change - Slovakia Springs Forward Tomorrow
+Title: ⏰ Time Change Tomorrow - Slovakia Springs Forward
 Alert: 6:00 PM, March 28, 2026
 Notes:
-- Slovakia starts daylight saving tomorrow (Mar 29)
-- Bronwyn's session time changes to 3:00 PM Sydney = 7:00 AM Slovakia
-- Update all future session times
-- Email Bronwyn about time change
+- Slovakia starts daylight saving tomorrow (Mar 29 @ 2:00 AM → 3:00 AM)
+- Time difference becomes 9 hours (was 10)
+- Bronwyn's session time changes to 3:00 PM Sydney
+- Your time stays at 6:00 AM Slovakia
+- Update Apple Calendar
 Repeat: None
 ```
 
-**Reminder 4: April 4, 2026 @ 6:00 PM**
+**Reminder 3: April 4, 2026 @ 6:00 PM**
 ```
-Title: ⏰ DST Change - Sydney Falls Back Tomorrow
+Title: ⏰ Time Change Tomorrow - Sydney Falls Back (BONUS!)
 Alert: 6:00 PM, April 4, 2026
 Notes:
-- Sydney ends daylight saving tomorrow (Apr 5)
-- Bronwyn's session time changes to 4:00 PM Sydney = 7:00 AM Slovakia
-- Update all future session times
-- Email Bronwyn about time change
+- Sydney ends daylight saving tomorrow (Apr 5 @ 3:00 AM → 2:00 AM)
+- Time difference becomes 8 hours (was 9)
+- Bronwyn stays at 3:00 PM Sydney
+- Your time changes to 7:00 AM Slovakia (you get to start later!)
+- Update Apple Calendar
 Repeat: None
 ```
 
@@ -172,13 +165,17 @@ Repeat: None
 
 ## 📝 Obsidian Reminders Format
 
-Add these to Bronwyn's dashboard:
+Already added to Bronwyn's dashboard:
 
 ```markdown
-- [ ] ⏰ DST Change: Sydney springs forward - Update session times to 3PM Sydney (@2025-10-04 18:00)
-- [ ] ⏰ DST Change: Slovakia falls back - Update session times to 4PM Sydney (@2025-10-25 18:00)
-- [ ] ⏰ DST Change: Slovakia springs forward - Update session times to 3PM Sydney (@2026-03-28 18:00)
-- [ ] ⏰ DST Change: Sydney falls back - Update session times to 4PM Sydney (@2026-04-04 18:00)
+- [ ] ⏰ Time Change Tomorrow: Slovakia falls back Oct 26 - Bronwyn's time shifts to 4:00 PM Sydney (you stay 6:00 AM) (@2025-10-25 18:00)
+```
+
+For future (add in 2026):
+
+```markdown
+- [ ] ⏰ Time Change Tomorrow: Slovakia springs forward Mar 29 - Bronwyn back to 3:00 PM Sydney (you stay 6:00 AM) (@2026-03-28 18:00)
+- [ ] ⏰ Time Change Tomorrow: Sydney falls back Apr 5 - BONUS! You start at 7:00 AM (Bronwyn stays 3:00 PM) (@2026-04-04 18:00)
 ```
 
 ---
@@ -187,11 +184,10 @@ Add these to Bronwyn's dashboard:
 
 | Period | Sydney Time | Slovakia Time | Time Difference | Status |
 |--------|-------------|---------------|-----------------|--------|
-| Now - Oct 4 | 4:00 PM | 7:00 AM | +9 hours | Current |
-| Oct 5 - Oct 25 | 3:00 PM | 7:00 AM | +8 hours | Upcoming |
-| Oct 26 - Mar 28, 2026 | 4:00 PM | 7:00 AM | +9 hours | Upcoming |
-| Mar 29 - Apr 4, 2026 | 3:00 PM | 7:00 AM | +8 hours | Future |
-| Apr 5, 2026+ | 4:00 PM | 7:00 AM | +9 hours | Future |
+| Oct 5 - Oct 25, 2025 | 3:00 PM | 6:00 AM | +9 hours | **Current** |
+| Oct 26 - Mar 28, 2026 | 4:00 PM | 6:00 AM | +10 hours | Upcoming |
+| Mar 29 - Apr 4, 2026 | 3:00 PM | 6:00 AM | +9 hours | Future |
+| Apr 5 - Oct 4, 2026 | 3:00 PM | 7:00 AM | +8 hours | Future (Bonus!) |
 
 ---
 
