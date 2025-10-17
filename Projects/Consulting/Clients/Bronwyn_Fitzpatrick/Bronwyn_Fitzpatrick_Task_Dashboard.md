@@ -123,7 +123,7 @@
 
 ### 📆 Session: Monday 13/10/2025
 **Time:** 7:00 AM - 1:15 PM = 5.75 hours + Remote 1 hours. Total = 6.75 hours  
-**Invoice:** BF13102025 **·** Created **·** Sent: TBA **·** Paid: TBA
+**Invoice:** BF13102025 **·** Created: 13/10/2025 **·** Sent: TBA **·** Paid: TBA
 
 **Completed:**
 - [x] Test the Move Completed Tasks button ✅ 2025-10-15
@@ -164,7 +164,7 @@
 
 ### 📆 Session: Friday 03/10/2025
 **Time:** 7:05 AM - 8:45 PM = 5.50 hours + Remote 1.25 hours. Total = 6.75 hours  
-**Invoice:** BF13102025 **·** Created **·** Sent: TBA **·** Paid: TBA
+**Invoice:** BF13102025 **·** Created: 13/10/2025 **·** Sent: TBA **·** Paid: TBA
 
 **Completed:**
 - [x] Bank Login/Payment issue - should be sorted.
