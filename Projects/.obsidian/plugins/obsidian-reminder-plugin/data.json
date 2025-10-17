@@ -3,9 +3,24 @@
   "reminders": {
     "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md": [
       {
+        "title": "[[#📆 Session Monday 20/10/2025|Session: Monday 20/10/2025]] - 6:00 AM Slovakia / 3:00 PM Sydney",
+        "time": "2025-10-20 06:00",
+        "rowNumber": 20
+      },
+      {
         "title": "⏰ Time Change Tomorrow: Slovakia falls back Oct 26 - Bronwyn's time shifts to 4:00 PM Sydney (you stay 6:00 AM)",
         "time": "2025-10-25 18:00",
-        "rowNumber": 20
+        "rowNumber": 23
+      },
+      {
+        "title": "[[#📆 Session Monday 27/10/2025|Session: Monday 27/10/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney",
+        "time": "2025-10-27 06:00",
+        "rowNumber": 19
+      },
+      {
+        "title": "[[#📆 Session Monday 03/11/2025|Session: Monday 03/11/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney",
+        "time": "2025-11-03 06:00",
+        "rowNumber": 18
       }
     ]
   },

@@ -22,19 +22,38 @@ cp "$CLIENT_DASHBOARD" "${CLIENT_DASHBOARD}.backup"
 LAST_FUTURE=$(grep -E "^\- \[ \] \[\[#📆 Session Monday [0-9]{2}/[0-9]{2}/[0-9]{4}" "$CLIENT_DASHBOARD" | head -1)
 
 if [ -z "$LAST_FUTURE" ]; then
-    echo "❌ Error: Could not find future sessions"
-    exit 1
+    echo "⚠️  No existing future sessions found"
+    echo "📅 Starting from next Monday..."
+    
+    # Calculate next Monday from today
+    TODAY=$(date "+%Y-%m-%d")
+    DAY_OF_WEEK=$(date -j -f "%Y-%m-%d" "$TODAY" "+%u" 2>/dev/null)
+    
+    # If today is Monday (1), next Monday is in 7 days
+    # Otherwise, calculate days until next Monday
+    if [ "$DAY_OF_WEEK" -eq 1 ]; then
+        DAYS_TO_MONDAY=7
+    else
+        DAYS_TO_MONDAY=$((8 - DAY_OF_WEEK))
+    fi
+    
+    LAST_DATE_ISO=$(date -j -v+${DAYS_TO_MONDAY}d -f "%Y-%m-%d" "$TODAY" "+%Y-%m-%d" 2>/dev/null)
+    # Subtract 7 days because the loop will add 7 days for the first session
+    LAST_DATE_ISO=$(date -j -v-7d -f "%Y-%m-%d" "$LAST_DATE_ISO" "+%Y-%m-%d" 2>/dev/null)
+    LAST_DATE=$(date -j -f "%Y-%m-%d" "$LAST_DATE_ISO" "+%d/%m/%Y" 2>/dev/null)
+    
+    echo "Starting from: $LAST_DATE (will add sessions after this)"
+else
+    # Extract date from last future session
+    LAST_DATE=$(echo "$LAST_FUTURE" | grep -oE '[0-9]{2}/[0-9]{2}/[0-9]{4}' | head -1)
+    echo "Last future session: $LAST_DATE"
+    
+    # Convert DD/MM/YYYY to YYYY-MM-DD
+    DAY=$(echo "$LAST_DATE" | cut -d/ -f1)
+    MONTH=$(echo "$LAST_DATE" | cut -d/ -f2)
+    YEAR=$(echo "$LAST_DATE" | cut -d/ -f3)
+    LAST_DATE_ISO="$YEAR-$MONTH-$DAY"
 fi
-
-# Extract date from last future session
-LAST_DATE=$(echo "$LAST_FUTURE" | grep -oE '[0-9]{2}/[0-9]{2}/[0-9]{4}' | head -1)
-echo "Last future session: $LAST_DATE"
-
-# Convert DD/MM/YYYY to YYYY-MM-DD
-DAY=$(echo "$LAST_DATE" | cut -d/ -f1)
-MONTH=$(echo "$LAST_DATE" | cut -d/ -f2)
-YEAR=$(echo "$LAST_DATE" | cut -d/ -f3)
-LAST_DATE_ISO="$YEAR-$MONTH-$DAY"
 
 # Generate new sessions
 FUTURE_REMINDERS=""
