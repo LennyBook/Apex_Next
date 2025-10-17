@@ -73,7 +73,8 @@
 ## 📅 November 2025
 
 ### 📆 Session Monday 17/11/2025
-**Time:** TBA  
+**Time:** xxx - xxx  
+**Hours:** xxx in-person **·** xxx remote **·** xxx total  
 **Invoice:** Not Created
 
 **Completed:**
@@ -82,7 +83,8 @@
 ---
 
 ### 📆 Session Monday 10/11/2025
-**Time:** TBA  
+**Time:** xxx - xxx  
+**Hours:** xxx in-person **·** xxx remote **·** xxx total  
 **Invoice:** Not Created
 
 **Completed:**
@@ -91,7 +93,8 @@
 ---
 
 ### 📆 Session Monday 03/11/2025
-**Time:** TBA  
+**Time:** xxx - xxx  
+**Hours:** xxx in-person **·** xxx remote **·** xxx total  
 **Invoice:** Not Created
 
 **Completed:**
@@ -104,7 +107,8 @@
 ## 📅 October 2025
 
 ### 📆 Session Monday 27/10/2025
-**Time:** TBA  
+**Time:** xxx - xxx  
+**Hours:** xxx in-person **·** xxx remote **·** xxx total  
 **Invoice:** Not Created
 
 **Completed:**
@@ -113,7 +117,8 @@
 ---
 
 ### 📆 Session Monday 20/10/2025
-**Time:** TBA  
+**Time:** xxx - xxx  
+**Hours:** xxx in-person **·** xxx remote **·** xxx total  
 **Invoice:** Not Created
 
 **Completed:**
@@ -122,7 +127,8 @@
 ---
 
 ### 📆 Session: Monday 13/10/2025
-**Time:** 7:00 AM - 1:15 PM = 5.75 hours + Remote 1 hours. Total = 6.75 hours  
+**Time:** 7:00 AM - 1:15 PM  
+**Hours:** 5.75 in-person **·** 1.0 remote **·** 6.75 total  
 **Invoice:** BF13102025 **·** **Created:** 13/10/2025 **·** **Sent:** TBA **·** **Paid:** TBA
 
 **Completed:**
@@ -143,7 +149,8 @@
 ---
 
 ### 📆 Session: Tuesday 08/10/2025 (Remote)
-**Time:** Remote 1.50 hours. Total = 1.50 hours  
+**Time:** Remote only  
+**Hours:** 0 in-person **·** 1.50 remote **·** 1.50 total  
 **Invoice:** Not Created
 
 **Completed:**
@@ -152,7 +159,8 @@
 ---
 
 ### 📆 Session: Monday 06/10/2025
-**Time:** 7:00 AM - 12:00 PM = 5.00 hours + Remote 0.25 hours. Total = 5.25 hours  
+**Time:** 7:00 AM - 12:00 PM  
+**Hours:** 5.00 in-person **·** 0.25 remote **·** 5.25 total  
 **Invoice:** Not Created
 
 **Completed:**
@@ -163,7 +171,8 @@
 ---
 
 ### 📆 Session: Friday 03/10/2025
-**Time:** 7:05 AM - 8:45 PM = 5.50 hours + Remote 1.25 hours. Total = 6.75 hours  
+**Time:** 7:05 AM - 8:45 PM  
+**Hours:** 5.50 in-person **·** 1.25 remote **·** 6.75 total  
 **Invoice:** BF13102025 **·** **Created:** 13/10/2025 **·** **Sent:** TBA **·** **Paid:** TBA
 
 **Completed:**
