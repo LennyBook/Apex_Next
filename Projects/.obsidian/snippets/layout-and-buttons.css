@@ -1,8 +1,10 @@
-/* Client Files Custom Styles
-   Handles all customizations for client files in Apex_Next
-   - Wider content area for better readability
-   - Inline buttons for workflow actions
-   - Sticky headers for navigation
+/* Layout and Buttons - Content Width and Workflow Actions
+   Purpose: Wider content area and inline button layout
+   Applies to: All Obsidian files in Apex_Next
+   
+   Features:
+   - Wider content area (1400px) for better readability
+   - Inline buttons for workflow actions (not stacked vertically)
 */
 
 /* ========================================
