@@ -28,7 +28,7 @@
               "type": "markdown",
               "state": {
                 "file": "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -272,9 +272,9 @@
   "active": "f4b79180732e2f3e",
   "lastOpenFiles": [
     "Consulting/Consulting_Dashboard.md",
+    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Workflow_Guide.md",
     "Consulting/Daylight_Saving_Schedule.md",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md",
     "Consulting/Obsidian_Calendar_Setup.md",
     "Consulting/SETUP_COMPLETE.md",
     "Apex_Dashboard.md",
