@@ -16,9 +16,9 @@
 ---
 ## 📅 Future Sessions
 **Upcoming (Reverse Chronological):**
-- [ ] [[#📆 Session Monday 03/11/2025|Session: Monday 03/11/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney (@2025-11-03 06:00)
-- [ ] [[#📆 Session Monday 27/10/2025|Session: Monday 27/10/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney (@2025-10-27 06:00)
-- [ ] [[#📆 Session Monday 20/10/2025|Session: Monday 20/10/2025]] - 6:00 AM Slovakia / 3:00 PM Sydney (@2025-10-20 06:00)
+- [ ] [[#📆 Monday 03/11/2025|Bronwyn Session]] - 6:00 AM SK / 4:00 PM SYD (@03/11/2025 06:00)
+- [ ] [[#📆 Monday 27/10/2025|Bronwyn Session]] - 6:00 AM SK / 4:00 PM SYD (@27/10/2025 06:00)
+- [ ] [[#📆 Monday 20/10/2025|Bronwyn Session]] - 6:00 AM SK / 3:00 PM SYD (@20/10/2025 06:00)
 
 **⏰ DST Reminder:**
 - [ ] ⏰ Time Change Tomorrow: Slovakia falls back Oct 26 - Bronwyn's time shifts to 4:00 PM Sydney (you stay 6:00 AM) (@2025-10-25 18:00)
@@ -68,7 +68,7 @@
 ---
 ## 📅 November 2025
 
-#### 📆 Session Monday 03/11/2025
+#### 📆 Monday 03/11/2025
 **Time:** [START] to [END]  
 **Remote:** [HOURS]  
 **Invoice:** Not Created
@@ -81,7 +81,7 @@
 
 ## 📅 October 2025
 
-#### 📆 Session Monday 27/10/2025
+#### 📆 Monday 27/10/2025
 **Time:** [START] to [END]  
 **Remote:** [HOURS]  
 **Invoice:** Not Created
@@ -90,7 +90,7 @@
 - [ ] TBA
 
 ---
-#### 📆 Session Monday 20/10/2025
+#### 📆 Monday 20/10/2025
 **Time:** [START] to [END]  
 **Remote:** [HOURS]  
 **Invoice:** Not Created

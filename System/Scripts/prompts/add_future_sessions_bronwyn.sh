@@ -74,10 +74,10 @@ for i in $(seq 1 $NUM_SESSIONS); do
         SYDNEY_TIME="4:00 PM"
     fi
     
-    echo "Adding: $NEXT_DATE_DISPLAY - Slovakia 6:00 AM / Sydney $SYDNEY_TIME"
+    echo "Adding: $NEXT_DATE_DISPLAY - SK 6:00 AM / SYD $SYDNEY_TIME"
     
     # Build Future Sessions reminder (these go in REVERSE order, so prepend)
-    REMINDER="- [ ] [[#📆 Session $NEXT_DATE_DISPLAY|Session: $NEXT_DATE_DISPLAY]] - 6:00 AM Slovakia / $SYDNEY_TIME Sydney (@$NEXT_DATE_ISO 06:00)"
+    REMINDER="- [ ] [[#📆 $NEXT_DATE_DISPLAY|Bronwyn Session]] - 6:00 AM SK / $SYDNEY_TIME SYD (@$NEXT_DATE 06:00)"
     
     if [ -z "$FUTURE_REMINDERS" ]; then
         FUTURE_REMINDERS="$REMINDER"
@@ -89,7 +89,7 @@ $FUTURE_REMINDERS"
     # Build month section template
     TEMPLATE="
 ---
-#### 📆 Session $NEXT_DATE_DISPLAY
+#### 📆 $NEXT_DATE_DISPLAY
 **Time:** [START] to [END]  
 **Remote:** [HOURS]  
 **Invoice:** Not Created
@@ -142,7 +142,7 @@ for i in $(seq 1 $NUM_SESSIONS); do
     echo "Adding template for: $NEXT_DATE_DISPLAY in $NEXT_MONTH section"
     
     # Build session template for this specific session
-    SESSION_TEMPLATE="#### 📆 Session $NEXT_DATE_DISPLAY
+    SESSION_TEMPLATE="#### 📆 $NEXT_DATE_DISPLAY
 **Time:** [START] to [END]  
 **Remote:** [HOURS]  
 **Invoice:** Not Created

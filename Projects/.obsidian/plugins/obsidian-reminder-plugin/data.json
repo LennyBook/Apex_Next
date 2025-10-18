@@ -3,8 +3,13 @@
   "reminders": {
     "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md": [
       {
-        "title": "[[#📆 Session Monday 20/10/2025|Session: Monday 20/10/2025]] - 6:00 AM Slovakia / 3:00 PM Sydney",
-        "time": "2025-10-20 06:00",
+        "title": "[[#📆 Monday 03/11/2025|Bronwyn Session]] - 6:00 AM SK / 4:00 PM SYD",
+        "time": "2003-11-20 06:00",
+        "rowNumber": 18
+      },
+      {
+        "title": "[[#📆 Monday 20/10/2025|Bronwyn Session]] - 6:00 AM SK / 3:00 PM SYD",
+        "time": "2020-10-20 06:00",
         "rowNumber": 20
       },
       {
@@ -13,14 +18,9 @@
         "rowNumber": 23
       },
       {
-        "title": "[[#📆 Session Monday 27/10/2025|Session: Monday 27/10/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney",
-        "time": "2025-10-27 06:00",
+        "title": "[[#📆 Monday 27/10/2025|Bronwyn Session]] - 6:00 AM SK / 4:00 PM SYD",
+        "time": "2027-10-20 06:00",
         "rowNumber": 19
-      },
-      {
-        "title": "[[#📆 Session Monday 03/11/2025|Session: Monday 03/11/2025]] - 6:00 AM Slovakia / 4:00 PM Sydney",
-        "time": "2025-11-03 06:00",
-        "rowNumber": 18
       }
     ]
   },
