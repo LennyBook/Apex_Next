@@ -62,7 +62,6 @@ node_modules/
 .idea/
 
 # Backup files (Apex Backup Policy - Tier 1: Automatic)
-.backups/
 *.backup
 *.old
 *_backup.*
@@ -71,12 +70,30 @@ node_modules/
 test_*.md
 scratch_*.md
 
-# Obsidian
-Projects/.obsidian/workspace.json
-Projects/.obsidian/workspace
-Projects/.obsidian/workspace-mobile.json
-Projects/.obsidian/cache
+# ============================================================================
+# USER DATA (Not tracked in Git)
+# ============================================================================
+
+# All user workspaces (Projects, Archive, Config)
+Users/*/Projects/
+Users/*/Archive/
+Users/*/Config/
+
+# But keep the structure (empty folders)
+!Users/*/Projects/.gitkeep
+!Users/*/Archive/.gitkeep
+!Users/*/Config/.gitkeep
+
+# User-specific files
+Users/*/Session_History/
+Users/*/*.md
+
+# Obsidian workspace (machine-specific)
+Users/*/Projects/.obsidian/workspace.json
+Users/*/Projects/.obsidian/workspace
+Users/*/Projects/.obsidian/workspace-mobile.json
+Users/*/Projects/.obsidian/cache
 
 # Keep Obsidian config but not workspace
-!Projects/.obsidian/
-!Projects/.obsidian/*.json
+!Users/*/Projects/.obsidian/
+!Users/*/Projects/.obsidian/*.json

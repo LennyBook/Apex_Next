@@ -6,8 +6,18 @@
 
 set -e
 
-VAULT_PATH="/Users/len/Apex_Next/Projects"
-CLIENT_DASHBOARD="$VAULT_PATH/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md"
+# Determine script location and Apex root
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+APEX_ROOT="$(cd "$SCRIPT_DIR/../../.." && pwd)"
+
+# Standard paths
+USERS_DIR="$APEX_ROOT/Users"
+CURRENT_USER="${APEX_USER:-Len}"
+USER_WORKSPACE="$USERS_DIR/$CURRENT_USER"
+USER_PROJECTS="$USER_WORKSPACE/Projects"
+
+# Script-specific paths
+CLIENT_DASHBOARD="$USER_PROJECTS/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md"
 NUM_SESSIONS=3
 DST_CHANGE_DATE="2025-10-26"  # Slovakia falls back
 
@@ -15,7 +25,7 @@ echo "📅 Adding $NUM_SESSIONS future sessions..."
 echo ""
 
 # Create backup in .backups folder with timestamp
-BACKUP_DIR="/Users/len/Apex_Next/.backups"
+BACKUP_DIR="$USER_PROJECTS/.backups"
 mkdir -p "$BACKUP_DIR"
 TIMESTAMP=$(date "+%Y%m%d_%H%M%S")
 BACKUP_FILE="$BACKUP_DIR/Bronwyn_Fitzpatrick_${TIMESTAMP}.md"

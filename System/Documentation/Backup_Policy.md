@@ -10,7 +10,7 @@ This document defines the standard backup approach for all Apex projects and sys
 
 ### Tier 1: Automatic Script Backups (Hidden)
 
-**Location:** `/Users/len/Apex_Next/.backups/`
+**Location:** `/Users/len/Apex_Next/Users/Len/Projects/.backups/`
 
 **Purpose:** 
 - Automatic safety net created by scripts before making changes
@@ -42,11 +42,11 @@ Example: Bronwyn_Fitzpatrick_20251018_080000.md
 
 ### Tier 2: Manual Archives (Visible)
 
-**Location:** `/Users/len/Apex_Next/Archive/`
+**Location:** `/Users/len/Apex_Next/Users/Len/Archive/`
 
 **Structure:**
 ```
-Archive/
+Users/Len/Archive/
 ├── 2024/
 │   ├── Clients/
 │   ├── Projects/
@@ -84,8 +84,9 @@ Archive/
 
 **Settings → Files and links → Excluded files:**
 ```
-Archive/**
-.backups/**
+Users/*/Archive/**
+Users/*/Projects/.backups/**
+Users/*/Session_History/**
 ```
 
 This prevents Obsidian and its plugins from scanning backup/archive folders.
@@ -96,14 +97,17 @@ This prevents Obsidian and its plugins from scanning backup/archive folders.
 
 **`.gitignore` should include:**
 ```
-.backups/
+Users/*/Projects/
+Users/*/Archive/
+Users/*/Config/
 *.backup
 *_backup.*
 ```
 
-**Archive folder:**
-- Should be committed to Git (permanent records)
-- Provides version history for archived files
+**User data:**
+- NOT committed to Git (privacy and size)
+- Synced via Syncthing or backed up via Time Machine
+- System folder IS committed (portable Apex core)
 
 ---
 
@@ -131,16 +135,17 @@ This prevents Obsidian and its plugins from scanning backup/archive folders.
 ## Recovery Procedures
 
 ### Recent Changes (< 7 days)
-1. Check `.backups/` folder
+1. Check `Users/Len/Projects/.backups/` folder
 2. Find timestamped backup
 3. Copy back to original location
 
-### Older Changes
-1. Check Git history: `git log --all -- <filename>`
-2. Restore from Git: `git checkout <commit> -- <filename>`
+### Older Changes (System files only)
+1. Check Git history: `git log --all -- System/<filename>`
+2. Restore from Git: `git checkout <commit> -- System/<filename>`
+3. Note: User data not in Git, use Time Machine or Syncthing
 
 ### Archived Files
-1. Navigate to `Archive/YYYY/`
+1. Navigate to `Users/Len/Archive/YYYY/`
 2. Copy file back to active location
 3. Update as needed
 
@@ -149,16 +154,19 @@ This prevents Obsidian and its plugins from scanning backup/archive folders.
 ## Folder Visibility
 
 ### Hidden Folders (Dotfiles)
-- `.backups/` - Automatic backups
+- `Users/*/Projects/.backups/` - Automatic backups
 - `.git/` - Version control
 - `.vscode/` - Editor settings
+- `Users/*/Projects/.obsidian/` - Obsidian config
 
 **View in Finder:** Press `Cmd+Shift+.`
 
 ### Visible Folders
-- `Archive/` - Long-term storage
-- `Projects/` - Active work
-- `System/` - Configuration and scripts
+- `System/` - Apex core (portable, in Git)
+- `Users/` - User workspaces
+- `Users/Len/Projects/` - Active work
+- `Users/Len/Archive/` - Long-term storage
+- `Users/Len/Config/` - User settings
 
 ---
 
