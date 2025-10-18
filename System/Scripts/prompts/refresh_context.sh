@@ -11,8 +11,8 @@ PROMPT=$(cat << 'EOF'
 Context refresh triggered. Reloading key files...
 
 Please reload (FULL CONTENT):
-1. /Users/len/Apex_Next/Projects/_Documentation/Session/DOCUMENTATION_STRATEGY.md
-2. /Users/len/Apex_Next/Projects/_Documentation/Session/NEXT_ACTION.md
+1. /Users/len/Apex_Next/Users/Len/Projects/_Documentation/Session/DOCUMENTATION_STRATEGY.md
+2. /Users/len/Apex_Next/Users/Len/Projects/_Documentation/Session/NEXT_ACTION.md
 
 Recent work (last 3 commits):
 EOF

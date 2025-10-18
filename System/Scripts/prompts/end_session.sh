@@ -18,7 +18,7 @@ Session end protocol:
 3. Confirm completion
 
 File location:
-- NEXT_ACTION.md: /Users/len/Apex_Next/Projects/_Documentation/Session/NEXT_ACTION.md
+- NEXT_ACTION.md: /Users/len/Apex_Next/Users/Len/Projects/_Documentation/Session/NEXT_ACTION.md
 
 Current status:
 EOF

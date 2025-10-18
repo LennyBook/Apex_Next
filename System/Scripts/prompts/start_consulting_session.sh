@@ -32,7 +32,7 @@ Then read last 5 git commits for context:
 (Run in /Users/len/Apex_Next: git log -5 --oneline)
 
 Then read COMMIT_CONTEXT.md (last 3 entries only):
-7. /Users/len/Apex_Next/Projects/_Documentation/Session/COMMIT_CONTEXT.md
+7. /Users/len/Apex_Next/Users/Len/Projects/_Documentation/Session/COMMIT_CONTEXT.md
 
 Confirm understanding and ready to work.
 
