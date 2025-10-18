@@ -69,7 +69,7 @@ def process_file(filepath):
 
 def main():
     """Process all client work logs."""
-    base_dir = "/Users/len/Apex_Next/Projects/Consulting/Clients"
+    base_dir = "/Users/len/Apex_Next/Users/Len/Projects/Consulting/Clients"
     
     if not os.path.exists(base_dir):
         print(f"Error: Directory not found: {base_dir}")

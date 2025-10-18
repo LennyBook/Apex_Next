@@ -333,8 +333,8 @@ Focus: ${focus_name}
 Read these files (FULL CONTENT):
 1. /Users/len/Apex_Next/Quick_Context.md
 2. /Users/len/Apex_Next/System/Documentation/Reference/AI_COLLABORATION_GUIDE.md
-3. /Users/len/Apex_Next/Projects/_Voice/voice_profile.md
-4. /Users/len/Apex_Next/Projects/_Voice/how_len_thinks.md
+3. /Users/len/Apex_Next/Users/Len/Voice/voice_profile.md
+4. /Users/len/Apex_Next/Users/Len/Voice/how_len_thinks.md
 5. /Users/len/Apex_Next/Session_Summary_Latest.md
 6. /Users/len/Apex_Next/PROJECT_STATUS.md
 7. /Users/len/Apex_Next/DECISIONS.md

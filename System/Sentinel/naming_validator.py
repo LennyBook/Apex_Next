@@ -207,7 +207,7 @@ def main():
             print(f"\n   ... and {results['violations'] - 10} more violations")
         
         print(f"\n💡 Recommendation: Rename files to follow Word_Word convention")
-        print(f"   See: /Users/len/Apex_Next/Projects/_Documentation/Apex_System/NAMING_CONVENTIONS.md")
+        print(f"   See: /Users/len/Apex_Next/Users/Len/Projects/_Documentation/Apex_System/NAMING_CONVENTIONS.md")
     else:
         print(f"\n✅ All files follow naming conventions!")
 
