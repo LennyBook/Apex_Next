@@ -1,31 +1,80 @@
-/* Dashboard Styling - Larger Emojis for Better Visibility
-   Purpose: Make dashboard emojis and icons more visible on high-res monitors
-   Applies to: All dashboard files (Apex_Dashboard, Consulting_Dashboard, Client Dashboards)
+/* Dashboard Styling - Fixed for Both Reading and Edit Modes
+   Purpose: Consistent styling across both modes
+   Applies to: All dashboard files
 */
 
-/* Make emojis in action links larger */
-a[href*="obsidian://"] {
-    font-size: 1.3em;
-}
+/* ========================================
+   EMOJI SIZING - Larger and consistent across modes
+   ======================================== */
 
-/* Make emojis in regular links larger */
-.markdown-preview-view a {
-    font-size: 1.2em;
-}
-
-/* Make heading emojis larger */
-.markdown-preview-view h2 {
+/* Section heading emojis (🏃, 📅, 📋, etc.) - Make larger */
+.markdown-preview-view h2,
+.cm-header-2 {
     font-size: 1.5em;
 }
 
-/* Make section label emojis (📁, 📑, 📚, etc.) larger */
-.markdown-preview-view strong {
-    font-size: 1.2em;
+/* Section label emojis in bold text (📁 Files:, 📚 Guides:, etc.) - Make larger */
+.markdown-preview-view strong,
+.cm-strong {
+    font-size: 1.3em;
 }
 
-/* Increase line height for better readability */
-.markdown-preview-view p {
+/* Action button links - Make larger to match */
+.markdown-preview-view a[href*="obsidian://"],
+.cm-link[href*="obsidian://"] {
+    font-size: 1.3em;
+}
+
+/* Regular internal links - Make larger to match */
+.markdown-preview-view a,
+.cm-link {
+    font-size: 1.3em;
+}
+
+/* ========================================
+   LINE HEIGHT - Better readability
+   ======================================== */
+
+/* Increase line height for better readability in both modes */
+.markdown-preview-view p,
+.cm-line {
     line-height: 1.8;
 }
 
-/* Note: Bold dots (**·**) are handled by markdown bold syntax */
+/* ========================================
+   ACTION BUTTONS - Inline layout
+   ======================================== */
+
+/* Make action buttons display inline in Reading Mode */
+.markdown-preview-view p:has(a[href*="obsidian://"]) {
+    display: inline-block !important;
+    margin-right: 8px;
+    margin-bottom: 4px;
+}
+
+/* Make action buttons display inline in Edit Mode */
+/* Make the editor wider to fit more content on one line */
+.markdown-source-view.mod-cm6 .cm-content {
+    max-width: 1800px !important; /* Much wider to fit Actions on one line */
+}
+
+.markdown-source-view.mod-cm6 .cm-sizer {
+    max-width: 1800px !important; /* Match content width */
+}
+
+/* Reduce font size slightly in Edit mode to fit more */
+.cm-content {
+    font-size: 0.95em; /* Slightly smaller to fit more on one line */
+}
+
+/* ========================================
+   SPECIFIC EMOJI SIZING
+   Only enlarge emojis where we want them larger
+   ======================================== */
+
+/* Enlarge ONLY the emoji at the start of h2 headings */
+.markdown-preview-view h2::first-letter {
+    font-size: 1.2em;
+}
+
+/* Keep everything else at normal size for consistency */
