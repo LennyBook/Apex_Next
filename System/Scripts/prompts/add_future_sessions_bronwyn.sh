@@ -83,25 +83,25 @@ for i in $(seq 1 $NUM_SESSIONS); do
     # Calculate next Monday (add 7 days)
     NEXT_DATE_ISO=$(date -j -v+7d -f "%Y-%m-%d" "$CURRENT_DATE" "+%Y-%m-%d" 2>/dev/null)
     NEXT_DATE=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%d/%m/%Y" 2>/dev/null)
-    # Australian format: Mon 20 Oct 2025
-    NEXT_DATE_DISPLAY=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%a %d %b %Y" 2>/dev/null)
+    # Australian format: DD-MM-YYYY
+    NEXT_DATE_DISPLAY=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%d-%m-%Y" 2>/dev/null)
     # For section headers: Monday 20 Oct 2025
     NEXT_DATE_FULL=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%A %d %b %Y" 2>/dev/null)
     NEXT_MONTH=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%B %Y" 2>/dev/null)
     
-    # Determine Sydney time based on DST
+    # Determine Sydney time based on DST (24-hour format)
     if [[ "$NEXT_DATE_ISO" < "$DST_CHANGE_DATE" ]]; then
-        SYDNEY_TIME="3:00 PM"
+        SYDNEY_TIME="15:00"
     else
-        SYDNEY_TIME="4:00 PM"
+        SYDNEY_TIME="16:00"
     fi
     
-    echo "Adding: $NEXT_DATE_DISPLAY - 6:00 AM ($SYDNEY_TIME Sydney)"
+    echo "Adding: $NEXT_DATE_DISPLAY 06:00 ($SYDNEY_TIME SYD)"
     
     # Build Future Sessions reminder (these go in REVERSE order, so prepend)
-    # Use Tasks plugin format: 📅 YYYY-MM-DD ⏰ HH:MM (shows on calendar)
-    # Australian format: Mon 20 Oct 2025
-    REMINDER="- [ ] Bronwyn Session - 6:00 AM ($SYDNEY_TIME Sydney) $NEXT_DATE_DISPLAY 📅 $NEXT_DATE_ISO ⏰ 06:00 [[#📆 $NEXT_DATE_FULL|→]]"
+    # Tasks plugin needs ISO format (YYYY-MM-DD) after 📅 emoji
+    # Display format: DD-MM-YYYY for human readability
+    REMINDER="- [ ] Bronwyn Session $NEXT_DATE_DISPLAY 📅 $NEXT_DATE_ISO ⏰ 06:00 ($SYDNEY_TIME SYD) [[#📆 $NEXT_DATE_FULL|→]]"
     
     if [ -z "$FUTURE_REMINDERS" ]; then
         FUTURE_REMINDERS="$REMINDER"
@@ -160,8 +160,8 @@ for i in $(seq 1 $NUM_SESSIONS); do
     # Calculate next Monday
     NEXT_DATE_ISO=$(date -j -v+7d -f "%Y-%m-%d" "$CURRENT_DATE" "+%Y-%m-%d" 2>/dev/null)
     NEXT_DATE=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%d/%m/%Y" 2>/dev/null)
-    # Australian format for display
-    NEXT_DATE_DISPLAY=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%a %d %b %Y" 2>/dev/null)
+    # Australian format: DD-MM-YYYY
+    NEXT_DATE_DISPLAY=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%d-%m-%Y" 2>/dev/null)
     # Full format for headers: Monday 20 Oct 2025
     NEXT_DATE_FULL=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%A %d %b %Y" 2>/dev/null)
     NEXT_MONTH=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%B %Y" 2>/dev/null)
