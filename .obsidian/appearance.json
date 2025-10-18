@@ -1,0 +1,9 @@
+{
+  "baseFontSizeAction": true,
+  "enabledCssSnippets": [
+    "client-files",
+    "sidebar-labels",
+    "layout-and-buttons",
+    "dashboard-styling"
+  ]
+}

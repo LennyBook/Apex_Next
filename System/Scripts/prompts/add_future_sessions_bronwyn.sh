@@ -96,7 +96,8 @@ for i in $(seq 1 $NUM_SESSIONS); do
     echo "Adding: $NEXT_DATE_DISPLAY - SK 6:00 AM / SYD $SYDNEY_TIME"
     
     # Build Future Sessions reminder (these go in REVERSE order, so prepend)
-    REMINDER="- [ ] [[#📆 $NEXT_DATE_DISPLAY|Bronwyn Session]] - 6:00 AM SK / $SYDNEY_TIME SYD (@$NEXT_DATE 06:00)"
+    # Use ISO format (YYYY-MM-DD) for reminder dates
+    REMINDER="- [ ] [[#📆 $NEXT_DATE_DISPLAY|Bronwyn Session]] - 6:00 AM SK / $SYDNEY_TIME SYD (@$NEXT_DATE_ISO 06:00)"
     
     if [ -z "$FUTURE_REMINDERS" ]; then
         FUTURE_REMINDERS="$REMINDER"

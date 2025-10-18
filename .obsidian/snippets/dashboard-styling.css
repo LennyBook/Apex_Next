@@ -1,0 +1,31 @@
+/* Dashboard Styling - Larger Emojis for Better Visibility
+   Purpose: Make dashboard emojis and icons more visible on high-res monitors
+   Applies to: All dashboard files (Apex_Dashboard, Consulting_Dashboard, Client Dashboards)
+*/
+
+/* Make emojis in action links larger */
+a[href*="obsidian://"] {
+    font-size: 1.3em;
+}
+
+/* Make emojis in regular links larger */
+.markdown-preview-view a {
+    font-size: 1.2em;
+}
+
+/* Make heading emojis larger */
+.markdown-preview-view h2 {
+    font-size: 1.5em;
+}
+
+/* Make section label emojis (📁, 📑, 📚, etc.) larger */
+.markdown-preview-view strong {
+    font-size: 1.2em;
+}
+
+/* Increase line height for better readability */
+.markdown-preview-view p {
+    line-height: 1.8;
+}
+
+/* Note: Bold dots (**·**) are handled by markdown bold syntax */
