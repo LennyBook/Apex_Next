@@ -28,7 +28,7 @@
               "type": "markdown",
               "state": {
                 "file": "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -230,8 +230,10 @@
       "obsidian-shellcommands:Shell commands: Custom variables": false
     }
   },
-  "active": "43f3f036d3ae24e7",
+  "active": "3cf9451fc3f3b711",
   "lastOpenFiles": [
+    "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md.backup-format",
+    "System/Scripts/convert_to_australian_format.sh",
     "System/Documentation/Tasks_Plugin_Setup.md",
     "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md.backup-tasks",
     "System/Scripts/convert_reminders_to_tasks.py",
@@ -265,9 +267,7 @@
     "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Workflow_Guide.md",
     "Consulting/Daylight_Saving_Schedule.md",
     "Consulting/Obsidian_Calendar_Setup.md",
-    "Consulting/SETUP_COMPLETE.md",
     "Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md.backup",
-    "Consulting/Clients/Bronwyn_Fitzpatrick/Archived",
     "Untitled 1.canvas",
     "Untitled.canvas",
     "Consulting/Clients/Bronwyn_Fitzpatrick/bronwyn_contact_fixed.jpg",

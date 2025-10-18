@@ -83,7 +83,10 @@ for i in $(seq 1 $NUM_SESSIONS); do
     # Calculate next Monday (add 7 days)
     NEXT_DATE_ISO=$(date -j -v+7d -f "%Y-%m-%d" "$CURRENT_DATE" "+%Y-%m-%d" 2>/dev/null)
     NEXT_DATE=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%d/%m/%Y" 2>/dev/null)
-    NEXT_DATE_DISPLAY=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%A %d/%m/%Y" 2>/dev/null)
+    # Australian format: Mon 20 Oct 2025
+    NEXT_DATE_DISPLAY=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%a %d %b %Y" 2>/dev/null)
+    # For section headers: Monday 20 Oct 2025
+    NEXT_DATE_FULL=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%A %d %b %Y" 2>/dev/null)
     NEXT_MONTH=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%B %Y" 2>/dev/null)
     
     # Determine Sydney time based on DST
@@ -93,11 +96,12 @@ for i in $(seq 1 $NUM_SESSIONS); do
         SYDNEY_TIME="4:00 PM"
     fi
     
-    echo "Adding: $NEXT_DATE_DISPLAY - SK 6:00 AM / SYD $SYDNEY_TIME"
+    echo "Adding: $NEXT_DATE_DISPLAY - 6:00 AM ($SYDNEY_TIME Sydney)"
     
     # Build Future Sessions reminder (these go in REVERSE order, so prepend)
     # Use Tasks plugin format: 📅 YYYY-MM-DD ⏰ HH:MM (shows on calendar)
-    REMINDER="- [ ] [[#📆 $NEXT_DATE_DISPLAY|Bronwyn Session]] - 6:00 AM SK / $SYDNEY_TIME SYD 📅 $NEXT_DATE_ISO ⏰ 06:00"
+    # Australian format: Mon 20 Oct 2025
+    REMINDER="- [ ] Bronwyn Session - 6:00 AM ($SYDNEY_TIME Sydney) $NEXT_DATE_DISPLAY 📅 $NEXT_DATE_ISO ⏰ 06:00 [[#📆 $NEXT_DATE_FULL|→]]"
     
     if [ -z "$FUTURE_REMINDERS" ]; then
         FUTURE_REMINDERS="$REMINDER"
@@ -156,13 +160,17 @@ for i in $(seq 1 $NUM_SESSIONS); do
     # Calculate next Monday
     NEXT_DATE_ISO=$(date -j -v+7d -f "%Y-%m-%d" "$CURRENT_DATE" "+%Y-%m-%d" 2>/dev/null)
     NEXT_DATE=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%d/%m/%Y" 2>/dev/null)
-    NEXT_DATE_DISPLAY=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%A %d/%m/%Y" 2>/dev/null)
+    # Australian format for display
+    NEXT_DATE_DISPLAY=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%a %d %b %Y" 2>/dev/null)
+    # Full format for headers: Monday 20 Oct 2025
+    NEXT_DATE_FULL=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%A %d %b %Y" 2>/dev/null)
     NEXT_MONTH=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%B %Y" 2>/dev/null)
     
-    echo "Adding template for: $NEXT_DATE_DISPLAY in $NEXT_MONTH section"
+    echo "Adding template for: $NEXT_DATE_FULL in $NEXT_MONTH section"
     
     # Build session template for this specific session
-    SESSION_TEMPLATE="#### 📆 $NEXT_DATE_DISPLAY
+    # Use full format for headers: Monday 20 Oct 2025
+    SESSION_TEMPLATE="#### 📆 $NEXT_DATE_FULL
 **Time:** [START] to [END]  
 **Remote:** [HOURS]  
 **Invoice:** Not Created
