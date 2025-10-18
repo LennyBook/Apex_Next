@@ -173,10 +173,10 @@ class ApexValidator:
             'System/Context',
             'System/Config',
             'System/Scripts',
+            'System/Documentation',
             'System/Tasks/Active',
             'System/Tasks/Planned',
-            'Users/Len',
-            'Projects/_Documentation/Session'
+            'Users/Len'
         ]
         
         for dir_path in required_dirs:

@@ -68,7 +68,7 @@ You are Claude (Cascade) working with Len in Windsurf IDE to:
 - Designing DSNNW combat system (Games)
 - Writing article (Writing)
 
-**Session History:** Projects/[Project]/Session_History/
+**Session History:** Users/Len/Projects/[Project]/Session_History/
 
 ---
 
@@ -112,16 +112,16 @@ You are Claude (Cascade) working with Len in Windsurf IDE to:
 ### **Level 2: Project Context (Load for Project Work)**
 
 **Files:**
-- Projects/[Project]/Context/[Project]_Overview.md (what is this project)
-- Projects/[Project]/Tasks.md (current tasks)
-- Projects/[Project]/[Project]_Dashboard.md (overview)
+- Users/Len/Projects/[Project]/Context/[Project]_Overview.md (what is this project)
+- Users/Len/Projects/[Project]/Tasks.md (current tasks)
+- Users/Len/Projects/[Project]/[Project]_Dashboard.md (overview)
 
 **Purpose:** Understand specific project, current status, key files
 
 **Example - Consulting:**
-- Projects/Consulting/Context/Consulting_Overview.md
-- Projects/Consulting/Tasks.md
-- Projects/Consulting/Consulting_Dashboard.md
+- Users/Len/Projects/Consulting/Context/Consulting_Overview.md
+- Users/Len/Projects/Consulting/Tasks.md
+- Users/Len/Projects/Consulting/Consulting_Dashboard.md
 
 ---
 
@@ -134,12 +134,12 @@ You are Claude (Cascade) working with Len in Windsurf IDE to:
 **Purpose:** Deep context for focused work
 
 **Example - Bronwyn:**
-- Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Tasks_2025.md
-- Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Profile.md
+- Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md
+- Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Profile.md
 
 **Example - DSNNW Combat:**
-- Projects/Games/Deep_Sea_NN_Wars/Modules/Combat_System/combat_tasks.md
-- Projects/Games/Deep_Sea_NN_Wars/Modules/Combat_System/combat_design.md
+- Users/Len/Projects/Games/Deep_Sea_NN_Wars/Modules/Combat_System/combat_tasks.md
+- Users/Len/Projects/Games/Deep_Sea_NN_Wars/Modules/Combat_System/combat_design.md
 
 ---
 
@@ -184,9 +184,9 @@ You are Claude (Cascade) working with Len in Windsurf IDE to:
 ```
 User-specific? → Users/Len/
 System-level? → System/[Type]/
-Project-specific? → Projects/[Project]/
-Client-specific? → Projects/Consulting/Clients/[Client]/
-Session handoff? → Projects/_Documentation/Session/
+Project-specific? → Users/Len/Projects/[Project]/
+Client-specific? → Users/Len/Projects/Consulting/Clients/[Client]/
+Session handoff? → Users/Len/Session_History/
 ```
 
 **Apex Folder Structure:**
@@ -260,7 +260,7 @@ Projects/
 - Scripts: `snake_case.py` or `snake_case.sh`
 - Root files: `DECISIONS.md` (all caps)
 
-**Full details:** `/Users/len/Apex_Next/Projects/_Documentation/Apex_System/NAMING_CONVENTIONS.md`  
+**Full details:** See System/Documentation/ for naming conventions  
 **Load via:** `/check-naming` if confused about file names
 
 ### **Using Emojis**
@@ -369,9 +369,9 @@ Len expects collaborative problem-solving, not blind implementation.
 
 ### **Task File Hierarchy:**
 ```
-System/Tasks/apex_master.md           → System-level tasks
-Projects/[Project]/Tasks.md           → Project system tasks
-Projects/Consulting/Clients/[Client]/[Client]_Tasks_2025.md  → Client tasks
+System/Tasks/Active/apex_system_tasks.md           → System-level tasks
+Users/Len/Projects/[Project]/Tasks.md              → Project system tasks
+Users/Len/Projects/Consulting/Clients/[Client]/[Client].md  → Client dashboards
 ```
 
 ### **Task Updates:**
