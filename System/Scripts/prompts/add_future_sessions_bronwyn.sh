@@ -14,8 +14,17 @@ DST_CHANGE_DATE="2025-10-26"  # Slovakia falls back
 echo "📅 Adding $NUM_SESSIONS future sessions..."
 echo ""
 
-# Create backup
-cp "$CLIENT_DASHBOARD" "${CLIENT_DASHBOARD}.backup"
+# Create backup in .backups folder with timestamp
+BACKUP_DIR="/Users/len/Apex_Next/.backups"
+mkdir -p "$BACKUP_DIR"
+TIMESTAMP=$(date "+%Y%m%d_%H%M%S")
+BACKUP_FILE="$BACKUP_DIR/Bronwyn_Fitzpatrick_${TIMESTAMP}.md"
+cp "$CLIENT_DASHBOARD" "$BACKUP_FILE"
+echo "📦 Backup created: $(basename "$BACKUP_FILE")"
+
+# Clean up old backups (keep last 7 days)
+find "$BACKUP_DIR" -name "Bronwyn_Fitzpatrick_*.md" -mtime +7 -delete
+echo "🧹 Cleaned up backups older than 7 days"
 
 # Find the last (newest) future session in the "Upcoming" list (which is in reverse chronological order)
 # So we use head -1 to get the first (newest) entry

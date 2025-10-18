@@ -19,6 +19,9 @@
 - [ ] [[#📆 Monday 03/11/2025|Bronwyn Session]] - 6:00 AM SK / 4:00 PM SYD (@03/11/2025 06:00)
 - [ ] [[#📆 Monday 27/10/2025|Bronwyn Session]] - 6:00 AM SK / 4:00 PM SYD (@27/10/2025 06:00)
 - [ ] [[#📆 Monday 20/10/2025|Bronwyn Session]] - 6:00 AM SK / 3:00 PM SYD (@20/10/2025 06:00)
+- [ ] [[#📆 Monday 03/11/2025|Bronwyn Session]] - 6:00 AM SK / 4:00 PM SYD (@03/11/2025 06:00)
+- [ ] [[#📆 Monday 27/10/2025|Bronwyn Session]] - 6:00 AM SK / 4:00 PM SYD (@27/10/2025 06:00)
+- [ ] [[#📆 Monday 20/10/2025|Bronwyn Session]] - 6:00 AM SK / 3:00 PM SYD (@20/10/2025 06:00)
 
 **⏰ DST Reminder:**
 - [ ] ⏰ On 26/10/2025 Slovakia clocks go back 1 hour - Bronwyn's time shifts to 4:00 PM SYD (you stay 6:00 AM SK) (@25/10/2025 18:00)
@@ -64,10 +67,17 @@
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
-
----
 ## 📅 November 2025
 
+#### 📆 Monday 03/11/2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Completed:**
+- [ ] TBA
+
+---
 #### 📆 Monday 03/11/2025
 **Time:** [START] to [END]  
 **Remote:** [HOURS]  
@@ -81,6 +91,24 @@
 
 ## 📅 October 2025
 
+#### 📆 Monday 27/10/2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Completed:**
+- [ ] TBA
+
+---
+#### 📆 Monday 20/10/2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Completed:**
+- [ ] TBA
+
+---
 #### 📆 Monday 27/10/2025
 **Time:** [START] to [END]  
 **Remote:** [HOURS]  

@@ -61,9 +61,11 @@ node_modules/
 .vscode/
 .idea/
 
-# Backup files
+# Backup files (Apex Backup Policy - Tier 1: Automatic)
+.backups/
 *.backup
 *.old
+*_backup.*
 
 # Temporary test files
 test_*.md
