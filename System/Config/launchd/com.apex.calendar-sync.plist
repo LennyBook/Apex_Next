@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.apex.calendar-sync</string>
+    
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/len/Apex_Next/System/Scripts/watch_and_sync.sh</string>
+    </array>
+    
+    <key>RunAtLoad</key>
+    <true/>
+    
+    <key>KeepAlive</key>
+    <true/>
+    
+    <key>StandardOutPath</key>
+    <string>/Users/len/Apex_Next/Users/Len/Projects/.logs/calendar_sync_stdout.log</string>
+    
+    <key>StandardErrorPath</key>
+    <string>/Users/len/Apex_Next/Users/Len/Projects/.logs/calendar_sync_stderr.log</string>
+    
+    <key>WorkingDirectory</key>
+    <string>/Users/len/Apex_Next</string>
+</dict>
+</plist>
