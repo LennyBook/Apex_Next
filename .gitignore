@@ -84,6 +84,10 @@ Users/*/Config/
 !Users/*/Archive/.gitkeep
 !Users/*/Config/.gitkeep
 
+# EXCEPTION: Allow Cascade to read Consulting folder for assistance
+!Users/*/Projects/Consulting/
+!Users/*/Projects/Consulting/**
+
 # User-specific files
 Users/*/Session_History/
 Users/*/*.md
