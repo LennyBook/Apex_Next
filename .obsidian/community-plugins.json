@@ -4,5 +4,6 @@
   "obsidian-tasks-plugin",
   "obsidian-icon-folder",
   "languagetool",
-  "obsidian-shellcommands"
+  "obsidian-shellcommands",
+  "obsidian-git"
 ]
