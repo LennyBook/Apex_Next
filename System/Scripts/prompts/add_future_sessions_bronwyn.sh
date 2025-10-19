@@ -118,7 +118,7 @@ $FUTURE_REMINDERS"
 **Remote:** [HOURS]  
 **Invoice:** Not Created
 
-**Completed:**
+**Tasks:**
 - [ ] TBA
 "
     MONTH_TEMPLATES="${MONTH_TEMPLATES}${TEMPLATE}"

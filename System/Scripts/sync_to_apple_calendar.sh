@@ -61,6 +61,20 @@ grep -E "^- \[ \].*[0-9]{2}-[0-9]{2}-[0-9]{4}.*⏰" "$CLIENT_FILE" | while read 
         NOTES="${SYDNEY_TIME} Sydney Time is ${SLOVAKIA_TIME_12H} Bratislava Time during Winter."
     fi
     
+    # Extract tasks from session section if it exists
+    # Find the session section with this date
+    SESSION_SECTION=$(awk "/^#### 📆 $DATE_DD_MM_YYYY/,/^---/" "$CLIENT_FILE" 2>/dev/null)
+    
+    if [ -n "$SESSION_SECTION" ]; then
+        # Extract tasks (lines starting with - [ ])
+        SESSION_TASKS=$(echo "$SESSION_SECTION" | grep "^- \[ \]" | sed 's/^- \[ \] /• /')
+        
+        if [ -n "$SESSION_TASKS" ] && [ "$SESSION_TASKS" != "• TBA" ]; then
+            # Add tasks to notes
+            NOTES="${NOTES}\\n\\nSession Tasks:\\n${SESSION_TASKS}"
+        fi
+    fi
+    
     echo "➕ Adding: $DESCRIPTION on $APPLE_DATE"
     
     # AppleScript to create event
