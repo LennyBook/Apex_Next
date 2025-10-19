@@ -37,8 +37,9 @@ find "$BACKUP_DIR" -name "Bronwyn_Fitzpatrick_*.md" -mtime +7 -delete
 echo "🧹 Cleaned up backups older than 7 days"
 
 # Find the last (newest) future session in the "Upcoming" list (which is in reverse chronological order)
+# Format: - [ ] Bronwyn Session 03-11-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 03 Nov 2025|→]]
 # So we use head -1 to get the first (newest) entry
-LAST_FUTURE=$(grep -E "^\- \[ \] \[\[#📆 Session Monday [0-9]{2}/[0-9]{2}/[0-9]{4}" "$CLIENT_DASHBOARD" | head -1)
+LAST_FUTURE=$(grep -E "^\- \[ \] Bronwyn Session [0-9]{2}-[0-9]{2}-[0-9]{4}" "$CLIENT_DASHBOARD" | head -1)
 
 if [ -z "$LAST_FUTURE" ]; then
     echo "⚠️  No existing future sessions found"
@@ -59,18 +60,15 @@ if [ -z "$LAST_FUTURE" ]; then
     LAST_DATE_ISO=$(date -j -v+${DAYS_TO_MONDAY}d -f "%Y-%m-%d" "$TODAY" "+%Y-%m-%d" 2>/dev/null)
     # Subtract 7 days because the loop will add 7 days for the first session
     LAST_DATE_ISO=$(date -j -v-7d -f "%Y-%m-%d" "$LAST_DATE_ISO" "+%Y-%m-%d" 2>/dev/null)
-    LAST_DATE=$(date -j -f "%Y-%m-%d" "$LAST_DATE_ISO" "+%d/%m/%Y" 2>/dev/null)
-    
-    echo "Starting from: $LAST_DATE (will add sessions after this)"
 else
-    # Extract date from last future session
-    LAST_DATE=$(echo "$LAST_FUTURE" | grep -oE '[0-9]{2}/[0-9]{2}/[0-9]{4}' | head -1)
-    echo "Last future session: $LAST_DATE"
+    # Extract date from last future session (DD-MM-YYYY format)
+    LAST_DATE_DISPLAY=$(echo "$LAST_FUTURE" | grep -oE '[0-9]{2}-[0-9]{2}-[0-9]{4}' | head -1)
+    echo "Last future session: $LAST_DATE_DISPLAY"
     
-    # Convert DD/MM/YYYY to YYYY-MM-DD
-    DAY=$(echo "$LAST_DATE" | cut -d/ -f1)
-    MONTH=$(echo "$LAST_DATE" | cut -d/ -f2)
-    YEAR=$(echo "$LAST_DATE" | cut -d/ -f3)
+    # Convert DD-MM-YYYY to YYYY-MM-DD
+    DAY=$(echo "$LAST_DATE_DISPLAY" | cut -d- -f1)
+    MONTH=$(echo "$LAST_DATE_DISPLAY" | cut -d- -f2)
+    YEAR=$(echo "$LAST_DATE_DISPLAY" | cut -d- -f3)
     LAST_DATE_ISO="$YEAR-$MONTH-$DAY"
 fi
 
