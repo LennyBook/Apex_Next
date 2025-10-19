@@ -102,11 +102,7 @@ tell application "Calendar"
     if not eventExists then
         tell theCalendar
             set newEvent to make new event with properties {summary:"$DESCRIPTION", start date:date "$APPLE_DATE", end date:date "$APPLE_DATE" + 1 * hours, description:"$NOTES"}
-            
-            -- Add reminder: 1 day before at 9:00 AM
-            tell newEvent
-                make new display alarm at end with properties {trigger interval:-1440} -- 1440 minutes = 1 day
-            end tell
+            -- Reminder will be added automatically based on calendar's default alert setting
         end tell
     end if
 end tell
