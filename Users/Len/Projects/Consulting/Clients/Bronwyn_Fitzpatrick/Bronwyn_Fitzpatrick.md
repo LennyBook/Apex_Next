@@ -7,8 +7,8 @@
 
 **Client Timezone:** `Australia/Sydney`  
 **Your Timezone:** `Europe/Bratislava`  
-**Your Default Time:** `06:00` (regular Monday sessions)  
-**Session Day:** Monday
+**Typical Session Start (Your Time):** `06:00` Slovakia  
+**Regular Session Day:** Monday
 
 **Timezone Handling:**
 - All times automatically calculated with DST adjustments
@@ -22,7 +22,7 @@
 - **Apr-Oct:** 14:00 Sydney (8-hour difference) - Slovakia DST, Sydney standard
 - **Oct:** 15:00 Sydney (9-hour difference) - Both on standard
 
-See [[../Daylight_Saving_Schedule|DST Schedule]] for detailed change dates.
+See [[../../Daylight_Saving_Schedule|DST Schedule]] for detailed change dates.
 
 ---
 ## 🏃 Actions
@@ -38,6 +38,9 @@ See [[../Daylight_Saving_Schedule|DST Schedule]] for detailed change dates.
 ---
 ## 📅 Future Sessions
 **Upcoming (Reverse Chronological):**
+- [ ] Bronwyn Session 03-11-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 03 Nov 2025|→]]
+- [ ] Bronwyn Session 27-10-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 27 Oct 2025|→]]
+- [ ] Bronwyn Session 20-10-2025 ⏰ 06:00 (15:00 SYD) [[#📆 Monday 20 Oct 2025|→]]
 
 **⏰ DST Reminder:**
 - [ ] DST Change 📅 2025-10-25 ⏰ 18:00 (Slovakia -1hr, Bronwyn → 16:00 SYD)
@@ -85,6 +88,45 @@ See [[../Daylight_Saving_Schedule|DST Schedule]] for detailed change dates.
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
+## 📅 November 2025
+
+#### 📆 Monday 03 Nov 2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Tasks:**
+- [ ] TBA
+
+---
+[[#Bronwyn Dashboard|↑ Top]]
+
+
+---
+## 📅 October 2025
+
+#### 📆 Monday 27 Oct 2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Tasks:**
+- [ ] TBA
+
+---
+#### 📆 Monday 20 Oct 2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Tasks:**
+- [ ] Go through Bronwyn's list of tasks
+- [ ] Discuss ongoing Tasks entries and mark off what is done
+- [ ] Discuss blood pressure and her readings file - start to move to the numbers file.
+- [ ] Have a relaxation session.
+
+---
+[[#Bronwyn Dashboard|↑ Top]]
 
 ---
 ## 📜 Older Sessions
