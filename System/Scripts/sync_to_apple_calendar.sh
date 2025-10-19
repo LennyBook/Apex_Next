@@ -21,13 +21,19 @@ echo "📅 Calendar: $CALENDAR_NAME"
 echo ""
 
 # Extract tasks with dates
-# Format: - [ ] Bronwyn Session 20-10-2025 📅 2025-10-20 ⏰ 06:00 (15:00 SYD)
+# Format: - [ ] Bronwyn Session 📅 2025-10-20 ⏰ 06:00 (15:00 SYD)
 grep -E "^- \[ \].*📅.*⏰" "$CLIENT_FILE" | while read -r line; do
     # Extract components
-    DESCRIPTION=$(echo "$line" | sed 's/^- \[ \] //' | sed 's/ 📅.*//')
+    TASK_NAME=$(echo "$line" | sed 's/^- \[ \] //' | sed 's/ 📅.*//')
     DATE=$(echo "$line" | grep -oE '📅 [0-9]{4}-[0-9]{2}-[0-9]{2}' | sed 's/📅 //')
     TIME=$(echo "$line" | grep -oE '⏰ [0-9]{2}:[0-9]{2}' | sed 's/⏰ //')
     SYDNEY_TIME=$(echo "$line" | grep -oE '\([0-9]{2}:[0-9]{2} SYD\)' | sed 's/[()]//g')
+    
+    # Convert ISO date to DD-MM-YYYY for display
+    DATE_DD_MM_YYYY=$(date -j -f "%Y-%m-%d" "$DATE" "+%d-%m-%Y" 2>/dev/null)
+    
+    # Build event title with DD-MM-YYYY format
+    DESCRIPTION="$TASK_NAME $DATE_DD_MM_YYYY"
     
     if [ -z "$DATE" ] || [ -z "$TIME" ]; then
         continue
@@ -42,29 +48,18 @@ grep -E "^- \[ \].*📅.*⏰" "$CLIENT_FILE" | while read -r line; do
         continue
     fi
     
-    # Build notes with DST info and session details
-    NOTES="Session Time: $TIME Slovakia / $SYDNEY_TIME\\n\\n"
+    # Build notes with DST info matching manual format
+    # Extract Slovakia time (HH:MM format from TIME variable)
+    SLOVAKIA_TIME_12H=$(date -j -f "%H:%M" "$TIME" "+%I:%M%p" 2>/dev/null | sed 's/^0//')
     
     # Add DST information based on date
     if [[ "$DATE" < "2025-10-26" ]]; then
-        NOTES+="⏰ DST Info (Oct 5-25):\\n"
-        NOTES+="• 6:00 AM Slovakia = 3:00 PM Sydney (9-hour difference)\\n"
-        NOTES+="• Slovakia on Summer Time, Sydney on Standard Time\\n\\n"
-    elif [[ "$DATE" < "2026-04-06" ]]; then
-        NOTES+="⏰ DST Info (Oct 26 - Apr 5):\\n"
-        NOTES+="• 6:00 AM Slovakia = 4:00 PM Sydney (10-hour difference)\\n"
-        NOTES+="• Both on Standard Time\\n\\n"
+        # Summer period: 9-hour difference
+        NOTES="${SYDNEY_TIME} Sydney Time is ${SLOVAKIA_TIME_12H} Bratislava Time during Summer."
     else
-        NOTES+="⏰ DST Info (Apr 6+):\\n"
-        NOTES+="• 7:00 AM Slovakia = 3:00 PM Sydney (8-hour difference)\\n"
-        NOTES+="• Best time zone alignment!\\n\\n"
+        # Winter period: 10-hour difference  
+        NOTES="${SYDNEY_TIME} Sydney Time is ${SLOVAKIA_TIME_12H} Bratislava Time during Winter."
     fi
-    
-    # Add client info
-    CLIENT_NAME=$(basename "$CLIENT_FILE" .md | sed 's/_/ /g')
-    NOTES+="📁 Client: $CLIENT_NAME\\n"
-    NOTES+="📝 View in Obsidian for full session details\\n"
-    NOTES+="✅ Mark complete in Obsidian after session"
     
     echo "➕ Adding: $DESCRIPTION on $APPLE_DATE"
     
