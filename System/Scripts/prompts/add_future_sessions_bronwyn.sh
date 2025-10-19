@@ -173,7 +173,7 @@ for i in $(seq 1 $NUM_SESSIONS); do
 **Remote:** [HOURS]  
 **Invoice:** Not Created
 
-**Completed:**
+**Tasks:**
 - [ ] TBA
 
 ---"
