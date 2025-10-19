@@ -99,9 +99,9 @@ for i in $(seq 1 $NUM_SESSIONS); do
     echo "Adding: $NEXT_DATE_DISPLAY 06:00 ($SYDNEY_TIME SYD)"
     
     # Build Future Sessions reminder (these go in REVERSE order, so prepend)
-    # Tasks plugin needs ISO format (YYYY-MM-DD) after 📅 emoji
-    # Display format: DD-MM-YYYY for human readability
-    REMINDER="- [ ] Bronwyn Session $NEXT_DATE_DISPLAY 📅 $NEXT_DATE_ISO ⏰ 06:00 ($SYDNEY_TIME SYD) [[#📆 $NEXT_DATE_FULL|→]]"
+    # Apple Calendar sync needs ISO format (YYYY-MM-DD) after 📅 emoji
+    # Clean format without redundant date in description
+    REMINDER="- [ ] Bronwyn Session 📅 $NEXT_DATE_ISO ⏰ 06:00 ($SYDNEY_TIME SYD) [[#📆 $NEXT_DATE_FULL|→]]"
     
     if [ -z "$FUTURE_REMINDERS" ]; then
         FUTURE_REMINDERS="$REMINDER"
