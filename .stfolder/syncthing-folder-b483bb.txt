@@ -1,0 +1,5 @@
+# This directory is a Syncthing folder marker.
+# Do not delete.
+
+folderID: hwal2-gpenz
+created: 2025-10-18T20:15:18+02:00
