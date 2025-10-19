@@ -5,27 +5,9 @@
 ---
 ## ⚙️ Session Configuration
 
-### Timezone
-**Client Timezone:** `Australia/Sydney`  
-**Your Timezone:** `Europe/Bratislava`
-
-### Session Time
-**Typical Session Start (Your Time):** `06:00` Slovakia  
-**Regular Session Day:** Monday
-
-**Timezone Handling:**
-- All times automatically calculated with DST adjustments
-- Your calendar shows YOUR local time (6:00 AM Slovakia)
-- Calendar notes include Bronwyn's time (varies by season)
-- No manual updates needed when DST changes!
-
-**Time Differences by Season:**
-- **Oct-Mar:** 16:00 Sydney (10-hour difference) - Slovakia standard, Sydney DST
-- **Mar-Apr:** 15:00 Sydney (9-hour difference) - Both on DST  
-- **Apr-Oct:** 14:00 Sydney (8-hour difference) - Slovakia DST, Sydney standard
-- **Oct:** 15:00 Sydney (9-hour difference) - Both on standard
-
-See [[../../Daylight_Saving_Schedule|DST Schedule]] for detailed change dates.
+**Client:** `Australia/Sydney` · **Your Time:** `Europe/Bratislava` · **Session Start:** `06:00` Slovakia · **Day:** Monday  
+**Current:** 15:00 Sydney (9-hour difference) · **After Oct 26:** 16:00 Sydney (10-hour difference)  
+**Details:** [[../../Daylight_Saving_Schedule|DST Schedule]]
 
 ---
 ## 🏃 Actions
@@ -44,14 +26,7 @@ See [[../../Daylight_Saving_Schedule|DST Schedule]] for detailed change dates.
 - [ ] Bronwyn Session 03-11-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 03 Nov 2025|→]]
 - [ ] Bronwyn Session 27-10-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 27 Oct 2025|→]]
 - [ ] Bronwyn Session 20-10-2025 ⏰ 06:00 (15:00 SYD) [[#📆 Monday 20 Oct 2025|→]]
-
-**⏰ DST Reminder:**
 - [ ] DST Change 📅 2025-10-25 ⏰ 18:00 (Slovakia -1hr, Bronwyn → 16:00 SYD)
-
-**Note:** Times shown as Slovakia / Sydney. See [[../../Daylight_Saving_Schedule|DST Schedule]] for full details.  
-**Current (Oct 5-25):** 6:00 AM Slovakia = 3:00 PM Sydney (9-hour difference)  
-**After Oct 26:** 6:00 AM Slovakia = 4:00 PM Sydney (10-hour difference)  
-**Bonus:** When 8-hour difference returns (Apr-Oct 2026), you start at 7:00 AM = 3:00 PM Sydney!
 
 [[#Bronwyn Dashboard|↑ Top]]
 
