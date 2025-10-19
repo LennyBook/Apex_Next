@@ -234,50 +234,18 @@ Len
 
 ---
 
-## 🔧 Integration Checklist
-
-### When Time Changes:
-- [ ] Update Bronwyn's dashboard (session time in header)
-- [ ] Update Consulting Dashboard (next session time)
-- [ ] Update Apple Calendar (all future sessions)
-- [ ] Update Obsidian Calendar
-- [ ] Send email to Bronwyn (day before change)
-- [ ] Test reminder notifications
-- [ ] Verify time zone calculations
-
-### Automation Ideas:
-- Create script to update dashboard session times
-- Add time zone calculator to dashboard
-- Integrate with calendar sync
-- Auto-generate email reminders
-
----
-
 ## 📊 Pattern Recognition
 
 **Observation:** Time changes happen twice per year, creating 4 adjustment periods:
 
 1. **March-April:** Slovakia changes first (Mar 29-30), then Sydney (Apr 5-6)
-   - Brief period of 8-hour difference between changes
+   - Brief period of 9-hour difference between changes
    
 2. **October:** Sydney changes first (Oct 4-5), then Slovakia (Oct 25-26)
-   - Brief period of 8-hour difference between changes
+   - Brief period of 9-hour difference between changes
 
-**Key Insight:** There's always a 3-week window where the time difference is 8 hours instead of 9 hours.
+**Key Insight:** There's always a 3-week window where the time difference is 9 hours instead of 8 or 10 hours.
 
 ---
 
-## 🎯 Action Items
-
-### Immediate (Before Oct 5):
-- [ ] Add all 4 reminders to Apple Calendar
-- [ ] Add Obsidian reminders to Bronwyn's dashboard
-- [ ] Create email draft for Oct 5 change
-- [ ] Test Obsidian Reminders plugin
-- [ ] Verify calendar sync working
-
-### Future Enhancements:
-- [ ] Create automated time zone converter
-- [ ] Add DST indicator to dashboard
-- [ ] Build script to auto-update session times
-- [ ] Integrate with invoice generation (time tracking)
+**Note:** For tasks related to DST changes, see Bronwyn's dashboard Future Sessions section.
