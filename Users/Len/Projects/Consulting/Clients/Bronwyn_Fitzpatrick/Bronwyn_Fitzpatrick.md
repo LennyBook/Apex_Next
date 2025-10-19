@@ -155,6 +155,8 @@ See [[../../Daylight_Saving_Schedule|DST Schedule]] for detailed change dates.
 **Time:** 7:10 AM > 12:50 PM = 5.50 hours  
 **Completed:** Ensure Bronwyn is OK with using the new Pages file for tracking tasks + Spreadsheet for Blood Pressure.
 
+[[#Bronwyn Dashboard|↑ Top]]
+
 ---
 ### August 2025
 
@@ -174,8 +176,9 @@ See [[../../Daylight_Saving_Schedule|DST Schedule]] for detailed change dates.
 **Time:** 6.00 hours including Remote  
 **Completed:** Updates and planning for managing ongoing tasks. We can try a combination of calendar and notes and or pages files.
 
----
+[[#Bronwyn Dashboard|↑ Top]]
 
+---
 ### July 2025
 
 **Session: 28/07/2025**
@@ -193,8 +196,9 @@ See [[../../Daylight_Saving_Schedule|DST Schedule]] for detailed change dates.
 **Time:** 5.25 Hours + Remote update to Chrome/Security  
 **Completed:** Overhauled filing system and updated records in 1Password. MyGov, Scanning, etc.
 
----
+[[#Bronwyn Dashboard|↑ Top]]
 
+---
 ### June 2025
 
 **Session: 30/06/2025**
@@ -216,6 +220,8 @@ See [[../../Daylight_Saving_Schedule|DST Schedule]] for detailed change dates.
 **Time:** 5 hours  
 **Completed:** YOGA IMPORTANT. Somersault - ensure Bronwyn does it correctly. Do some breathing exercises.
 
+[[#Bronwyn Dashboard|↑ Top]]
+
 ---
 ### May 2025
 
@@ -234,6 +240,8 @@ See [[../../Daylight_Saving_Schedule|DST Schedule]] for detailed change dates.
 **Session: 05/05/2025**
 **Time:** 8:00 AM (3:00 PM) = 4 hours  
 **Completed:** YOGA IMPORTANT. Somersault - ensure bronwyn does it correctly. Do some breathing exercises. Copy to iPhone from iMac - Clipboard is not copying what the standard clipboard copies.
+
+[[#Bronwyn Dashboard|↑ Top]]
 
 ---
 ### April 2025
@@ -258,6 +266,8 @@ See [[../../Daylight_Saving_Schedule|DST Schedule]] for detailed change dates.
 **Time:** 2.5 hours  
 **Completed:** Wedding was last week on Thursday and Bronwyn back on Saturday. All went well. Helped bronwyn with printing and discussed the stair climber. Updated iMac to 15.4. Check Guide dogs Docusign.
 
+[[#Bronwyn Dashboard|↑ Top]]
+
 ---
 ### March 2025
 
@@ -280,6 +290,8 @@ See [[../../Daylight_Saving_Schedule|DST Schedule]] for detailed change dates.
 **Session: 03/03/2025**
 **Completed:** YOGA IMPORTANT. Telstra, Service NSW Security, Westpac Statement, Westpac Card in Wallet, Credit Card in Wallet - Westpac on Phone, St George Credit Card in Wallet, ABC App, Docusign for Guide Dogs, MyGov, Macquarie.
 
+[[#Bronwyn Dashboard|↑ Top]]
+
 ---
 ### February 2025
 
@@ -298,6 +310,8 @@ See [[../../Daylight_Saving_Schedule|DST Schedule]] for detailed change dates.
 **Session: 03/02/2025**
 **Time:** 4 hours  
 **Completed:** YOGA! iOS 18.3. Find out why the mouse control needs toggling off and then back on to light up the cursor at my end to request control.
+
+[[#Bronwyn Dashboard|↑ Top]]
 
 ---
 ### January 2025
