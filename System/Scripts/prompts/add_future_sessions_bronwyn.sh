@@ -19,7 +19,12 @@ USER_PROJECTS="$USER_WORKSPACE/Projects"
 # Script-specific paths
 CLIENT_DASHBOARD="$USER_PROJECTS/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md"
 NUM_SESSIONS=3
-DST_CHANGE_DATE="2025-10-26"  # Slovakia falls back
+TIMEZONE_CALCULATOR="$APEX_ROOT/System/Scripts/utils/timezone_calculator.py"
+
+# Timezone configuration (read from dashboard in future)
+YOUR_TIMEZONE="Europe/Bratislava"
+CLIENT_TIMEZONE="Australia/Sydney"
+YOUR_DEFAULT_TIME="06:00"
 
 echo "📅 Adding $NUM_SESSIONS future sessions..."
 echo ""
@@ -87,19 +92,20 @@ for i in $(seq 1 $NUM_SESSIONS); do
     NEXT_DATE_FULL=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%A %d %b %Y" 2>/dev/null)
     NEXT_MONTH=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%B %Y" 2>/dev/null)
     
-    # Determine Sydney time based on DST (24-hour format)
-    if [[ "$NEXT_DATE_ISO" < "$DST_CHANGE_DATE" ]]; then
-        SYDNEY_TIME="15:00"
-    else
-        SYDNEY_TIME="16:00"
+    # Calculate client time using timezone calculator (automatic DST handling)
+    CLIENT_TIME=$(python3 "$TIMEZONE_CALCULATOR" "$NEXT_DATE_ISO" "$YOUR_DEFAULT_TIME" "$YOUR_TIMEZONE" "$CLIENT_TIMEZONE" 2>/dev/null | grep "Target:" | awk '{print $2}' | cut -d':' -f1-2)
+    
+    if [ -z "$CLIENT_TIME" ]; then
+        echo "⚠️  Warning: Could not calculate timezone for $NEXT_DATE_ISO, using fallback"
+        CLIENT_TIME="16:00"
     fi
     
-    echo "Adding: $NEXT_DATE_DISPLAY 06:00 ($SYDNEY_TIME SYD)"
+    echo "Adding: $NEXT_DATE_DISPLAY $YOUR_DEFAULT_TIME ($CLIENT_TIME SYD)"
     
     # Build Future Sessions reminder (these go in REVERSE order, so prepend)
     # Format: Bronwyn Session DD-MM-YYYY (Australian/British format)
     # No ISO date needed - Apple Calendar sync extracts date from description
-    REMINDER="- [ ] Bronwyn Session $NEXT_DATE_DISPLAY ⏰ 06:00 ($SYDNEY_TIME SYD) [[#📆 $NEXT_DATE_FULL|→]]"
+    REMINDER="- [ ] Bronwyn Session $NEXT_DATE_DISPLAY ⏰ $YOUR_DEFAULT_TIME ($CLIENT_TIME SYD) [[#📆 $NEXT_DATE_FULL|→]]"
     
     if [ -z "$FUTURE_REMINDERS" ]; then
         FUTURE_REMINDERS="$REMINDER"
