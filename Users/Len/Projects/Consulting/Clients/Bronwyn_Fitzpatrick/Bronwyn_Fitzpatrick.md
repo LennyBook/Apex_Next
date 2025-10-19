@@ -16,9 +16,6 @@
 ---
 ## 📅 Future Sessions
 **Upcoming (Reverse Chronological):**
-- [ ] Bronwyn Session 24-11-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 24 Nov 2025|→]]
-- [ ] Bronwyn Session 17-11-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 17 Nov 2025|→]]
-- [ ] Bronwyn Session 10-11-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 10 Nov 2025|→]]
 - [ ] Bronwyn Session 03-11-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 03 Nov 2025|→]]
 - [ ] Bronwyn Session 27-10-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 27 Oct 2025|→]]
 - [ ] Bronwyn Session 20-10-2025 ⏰ 06:00 (15:00 SYD) [[#📆 Monday 20 Oct 2025|→]]
@@ -71,33 +68,6 @@
 ---
 ## 📅 November 2025
 
-#### 📆 Monday 24 Nov 2025
-**Time:** [START] to [END]  
-**Remote:** [HOURS]  
-**Invoice:** Not Created
-
-**Completed:**
-- [ ] TBA
-
----
-#### 📆 Monday 17 Nov 2025
-**Time:** [START] to [END]  
-**Remote:** [HOURS]  
-**Invoice:** Not Created
-
-**Completed:**
-- [ ] TBA
-
----
-#### 📆 Monday 10 Nov 2025
-**Time:** [START] to [END]  
-**Remote:** [HOURS]  
-**Invoice:** Not Created
-
-**Completed:**
-- [ ] TBA
-
----
 #### 📆 Monday 03 Nov 2025
 **Time:** [START] to [END]  
 **Remote:** [HOURS]  
