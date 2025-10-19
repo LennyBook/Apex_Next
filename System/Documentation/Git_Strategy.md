@@ -1,77 +1,75 @@
 # Apex Next - Git Strategy
 
 **Date:** 2025-10-19  
-**Status:** Active
+**Status:** Active  
+**Approach:** SIMPLE - One repo for everything
 
 ---
 
 ## Overview
 
-**Git is used to protect all important work with automatic, silent commits.**
+**Git protects ALL your work with automatic, silent commits.**
 
-### Two-Tier Strategy:
+### Simple Strategy:
 
-1. **Main Apex Repo** → System files (scripts, docs, templates)
-2. **Per-Project Repos** → Each important project (games, writing, etc.)
+**ONE Git repo for EVERYTHING in Apex_Next:**
+- System files (scripts, docs, templates)
+- Consulting work (client files, dashboards)
+- Projects (games, writing, research)
+- Documentation
+- Everything!
 
 ---
 
-## Main Apex Repository
+## For Len: One Big Repo
 
 ### **What's Tracked:**
 
 ```
 /Users/len/Apex_Next/
-├── System/              ✅ Scripts, documentation, templates
-├── .obsidian/           ✅ Plugin configs, buttons, settings
-├── .gitignore           ✅ Git configuration
-└── Users/               ❌ NOT tracked (see per-project repos)
+├── System/              ✅ Everything
+├── .obsidian/           ✅ Everything
+├── Users/Len/           ✅ Everything
+│   ├── Projects/        ✅ Consulting, Games, Writing, ALL
+│   ├── Archive/         ✅ Everything
+│   └── Config/          ✅ Everything
+└── (Everything!)        ✅ One repo, simple!
 ```
 
-### **Purpose:**
-- Protect system infrastructure
-- Version control for scripts and automation
-- Rollback when AI makes mistakes
-- Pre-commit validation
+### **Why One Repo:**
+- You work on system AND use it (overlap)
+- Everything is connected
+- Simpler = better
+- One place to restore from
+- No confusion about what's tracked
 
 ### **Who Commits:**
+- **Obsidian Git:** Auto-commits every 10 minutes (silent)
 - **AI (Cascade):** When making system changes
-- **You:** Never (handled automatically)
+- **You:** Never (all automatic)
 
 ---
 
-## Per-Project Repositories
+## For Jana: Separate Repo
 
-### **What Gets Its Own Repo:**
+### **When Jana gets Apex:**
 
-**Important projects that need version history:**
-- Games (code + story + assets)
-- Writing projects (novels, articles)
-- Research projects
-- Any work you want to protect
-
-**Don't need separate repo:**
-- Consulting notes (Syncthing + Time Machine sufficient)
-- Temporary scratch files
-- Quick notes
-
-### **How to Set Up:**
-
-**When starting a new important project:**
-
-```bash
-# Navigate to project folder
-cd /Users/len/Apex_Next/Users/Len/Projects/Games/MyNewGame
-
-# Initialize Git
-git init
-
-# Create initial commit
-git add .
-git commit -m "Initial commit: MyNewGame"
+**She gets her own Apex_Next folder:**
+```
+/Users/jana/Apex_Next/
+├── System/              (synced from Len via Syncthing)
+├── .obsidian/           (synced from Len via Syncthing)
+├── Users/Jana/          (her own Git repo)
+│   ├── Projects/        (her work)
+│   └── Archive/         (her archive)
+└── .git/                (separate from Len's repo)
 ```
 
-**That's it! Obsidian Git will auto-commit from now on.**
+### **Why Separate:**
+- Her work is hers
+- System updates come via Syncthing
+- No conflicts with Len's repo
+- Same simple approach (one repo for everything)
 
 ---
 
@@ -164,58 +162,23 @@ AI: "Checking Git history... Found it from 2 hours ago. Restored!"
 
 ## Examples
 
-### **Example 1: Game Project**
+### **Example 1: Everything Protected**
 
-**Setup:**
-```bash
-cd /Users/len/Apex_Next/Users/Len/Projects/Games/SpaceAdventure
-git init
-git add .
-git commit -m "Initial commit"
+**Your work:**
+```
+/Users/len/Apex_Next/
+├── System/Scripts/sync_to_apple_calendar.sh    ✅ Protected
+├── Users/Len/Projects/Consulting/Bronwyn.md    ✅ Protected
+├── Users/Len/Projects/Games/SpaceGame/story.md ✅ Protected
+├── Users/Len/Projects/Writing/Novel/chapter1.md ✅ Protected
+└── (Everything else)                            ✅ Protected
 ```
 
-**Structure:**
-```
-SpaceAdventure/
-├── .git/                    (Git repo)
-├── story/
-│   ├── chapter1.md
-│   ├── chapter2.md
-│   └── characters.md
-├── code/
-│   └── game.py
-└── assets/
-    └── images/
-```
-
-**Protection:**
-- ✅ Every file auto-committed every 10 min
-- ✅ Full version history
+**All in ONE Git repo:**
+- ✅ Auto-committed every 10 minutes
+- ✅ Full version history for everything
 - ✅ Can restore any file anytime
-- ✅ Isolated from other projects
-
----
-
-### **Example 2: Consulting Work**
-
-**Setup:**
-```
-Consulting/
-├── Clients/
-│   └── Bronwyn_Fitzpatrick/
-│       └── Bronwyn_Fitzpatrick.md
-└── (NO .git folder)
-```
-
-**Protection:**
-- ✅ Syncthing syncs across devices
-- ✅ Time Machine backs up
-- ✅ Simple, no Git needed
-
-**Why no Git:**
-- Client notes don't need version history
-- Syncthing handles sync
-- Simpler workflow
+- ✅ Simple and clean
 
 ---
 
@@ -296,18 +259,19 @@ git log --follow path/to/file
 
 ## Summary
 
-**Simple strategy:**
-- ✅ System files → Main Apex Git (AI manages)
-- ✅ Important projects → Per-project Git (auto-commits)
-- ✅ Consulting → Syncthing only (simpler)
-- ✅ Everything silent → No popups
-- ✅ AI handles Git → You never touch it
+**SIMPLE strategy:**
+- ✅ ONE Git repo for EVERYTHING
+- ✅ Auto-commits every 10 minutes (silent)
+- ✅ No popups, no notifications
+- ✅ AI handles rollback/restore
+- ✅ You never touch Git
 
 **Result:**
-- Full protection for all important work
-- Zero Git complexity for you
+- Full protection for ALL your work
+- Zero Git complexity
 - Easy rollback when needed
 - Clean, silent workflow
+- No overthinking!
 
 ---
 
