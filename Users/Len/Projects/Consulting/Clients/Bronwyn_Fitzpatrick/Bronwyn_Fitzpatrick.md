@@ -73,7 +73,7 @@
 **Remote:** [HOURS]  
 **Invoice:** Not Created
 
-**Completed:**
+**Tasks:**
 - [ ] TBA
 
 ---
@@ -84,7 +84,7 @@
 **Remote:** [HOURS]  
 **Invoice:** Not Created
 
-**Completed:**
+**Tasks:**
 - [ ] TBA
 
 ---
@@ -93,7 +93,7 @@
 **Remote:** [HOURS]  
 **Invoice:** Not Created
 
-**Completed:**
+**Tasks:**
 - [ ] TBA
 
 ---
