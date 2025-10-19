@@ -101,21 +101,20 @@ See [[../../Daylight_Saving_Schedule|DST Schedule]] for detailed change dates.
 ---
 [[#Bronwyn Dashboard|↑ Top]]
 
-
 ---
 ## 📅 October 2025
 
 #### 📆 Monday 27 Oct 2025
-**Time:** [START] to [END]  
+**Time:** [06:00] to [END]  
 **Remote:** [HOURS]  
 **Invoice:** Not Created
 
 **Tasks:**
-- [ ] TBA
-
+- [ ] Try to do a Yoga session during today's session
+- [ ] Go through Bronwyn's list of tasks
 ---
 #### 📆 Monday 20 Oct 2025
-**Time:** [START] to [END]  
+**Time:** [06:00] to [END]  
 **Remote:** [HOURS]  
 **Invoice:** Not Created
 
@@ -133,6 +132,7 @@ See [[../../Daylight_Saving_Schedule|DST Schedule]] for detailed change dates.
 
 **Archive:** All completed sessions moved here after invoicing. For sessions before 2025, see [[client_history_complete|Archive]].
 
+---
 ### September 2025
 
 **Session: 24 September 2025**
@@ -156,7 +156,6 @@ See [[../../Daylight_Saving_Schedule|DST Schedule]] for detailed change dates.
 **Completed:** Ensure Bronwyn is OK with using the new Pages file for tracking tasks + Spreadsheet for Blood Pressure.
 
 ---
-
 ### August 2025
 
 **Session: 25/08/2025**
