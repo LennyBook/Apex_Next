@@ -19,6 +19,9 @@
 - [ ] Bronwyn Session 03-11-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 03 Nov 2025|→]]
 - [ ] Bronwyn Session 27-10-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 27 Oct 2025|→]]
 - [ ] Bronwyn Session 20-10-2025 ⏰ 06:00 (15:00 SYD) [[#📆 Monday 20 Oct 2025|→]]
+- [ ] Bronwyn Session 03-11-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 03 Nov 2025|→]]
+- [ ] Bronwyn Session 27-10-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 27 Oct 2025|→]]
+- [ ] Bronwyn Session 20-10-2025 ⏰ 06:00 (15:00 SYD) [[#📆 Monday 20 Oct 2025|→]]
 
 **⏰ DST Reminder:**
 - [ ] DST Change 📅 2025-10-25 ⏰ 18:00 (Slovakia -1hr, Bronwyn → 16:00 SYD)
@@ -73,12 +76,39 @@
 **Remote:** [HOURS]  
 **Invoice:** Not Created
 
+**Completed:**
+- [ ] TBA
+
+---
+#### 📆 Monday 03 Nov 2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
 **Tasks:**
 - [ ] TBA
 
 ---
 ## 📅 October 2025
 
+#### 📆 Monday 27 Oct 2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Completed:**
+- [ ] TBA
+
+---
+#### 📆 Monday 20 Oct 2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Completed:**
+- [ ] TBA
+
+---
 #### 📆 Monday 27 Oct 2025
 **Time:** [START] to [END]  
 **Remote:** [HOURS]  
