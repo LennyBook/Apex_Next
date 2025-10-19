@@ -71,22 +71,13 @@ test_*.md
 scratch_*.md
 
 # ============================================================================
-# USER DATA (Not tracked in main Apex repo)
+# USER DATA
 # ============================================================================
-# Each user's data should have its own Git repo per project
-# Main Apex repo only tracks System files
+# For Len: Everything tracked in one repo (simple!)
+# For Jana: She'll have her own Apex_Next with own Git repo
 
-# All user workspaces (Projects, Archive, Config)
-Users/*/Projects/
-Users/*/Archive/
-Users/*/Config/
-Users/*/Session_History/
-Users/*/*.md
-
-# But keep the structure (empty folders)
-!Users/*/Projects/.gitkeep
-!Users/*/Archive/.gitkeep
-!Users/*/Config/.gitkeep
+# Track everything by default
+# Only exclude machine-specific and temporary files
 
 # Obsidian workspace (machine-specific)
 Users/*/Projects/.obsidian/workspace.json

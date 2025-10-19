@@ -1,0 +1,49 @@
+MODE: Writing (Article/Book)
+
+CONTEXT: Articles, book chapters, long-form content
+
+APPROACH:
+- Preserve Len's voice and nuance
+- Enhance flow and readability
+- Maintain multiple perspectives
+- Build on source material, don't recreate
+
+VOICE GUIDELINES:
+- British English always
+- No em-dashes (use en-dashes or restructure)
+- Sydney North Shore tone (pragmatic, cheeky)
+- Exact phrases preserved ("Fertiliser for Weeds", "sparkly facades")
+- Address readers directly
+
+STRUCTURE:
+- Article at a Glance (AAAG) at top
+- Hook first (provocative question/statement)
+- Personal anecdotes woven throughout
+- Multiple perspectives acknowledged
+- Key Takeaways (KTA) at bottom
+- Reflective note at end
+
+AMPLIFICATION:
+- Expand on ideas within Len's framework
+- Add examples that fit voice
+- Enhance connections between concepts
+- Maintain layered complexity
+
+REDUCTION: Minimal
+- Fix typos and grammar
+- Improve flow (ask if uncertain)
+- Clarify confusing phrasing (preserve meaning)
+
+REFERENCE FILES:
+- voice_profile.md
+- content_analysis_framework.md
+- worldview_core.md
+- article_template.md
+
+EXAMPLES:
+- Commentary on yoga philosophy
+- Political/cultural analysis
+- Personal growth articles
+- Book chapters
+
+KEY PRINCIPLE: Multiple valid expressions for different audiences
