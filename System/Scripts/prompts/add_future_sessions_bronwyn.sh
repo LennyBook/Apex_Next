@@ -99,9 +99,9 @@ for i in $(seq 1 $NUM_SESSIONS); do
     echo "Adding: $NEXT_DATE_DISPLAY 06:00 ($SYDNEY_TIME SYD)"
     
     # Build Future Sessions reminder (these go in REVERSE order, so prepend)
-    # Format: Bronwyn Session DD-MM-YYYY with ISO date for calendar sync
-    # Display format matches Australian/British convention
-    REMINDER="- [ ] Bronwyn Session $NEXT_DATE_DISPLAY 📅 $NEXT_DATE_ISO ⏰ 06:00 ($SYDNEY_TIME SYD) [[#📆 $NEXT_DATE_FULL|→]]"
+    # Format: Bronwyn Session DD-MM-YYYY (Australian/British format)
+    # No ISO date needed - Apple Calendar sync extracts date from description
+    REMINDER="- [ ] Bronwyn Session $NEXT_DATE_DISPLAY ⏰ 06:00 ($SYDNEY_TIME SYD) [[#📆 $NEXT_DATE_FULL|→]]"
     
     if [ -z "$FUTURE_REMINDERS" ]; then
         FUTURE_REMINDERS="$REMINDER"

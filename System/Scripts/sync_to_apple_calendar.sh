@@ -21,19 +21,19 @@ echo "📅 Calendar: $CALENDAR_NAME"
 echo ""
 
 # Extract tasks with dates
-# Format: - [ ] Bronwyn Session 📅 2025-10-20 ⏰ 06:00 (15:00 SYD)
-grep -E "^- \[ \].*📅.*⏰" "$CLIENT_FILE" | while read -r line; do
+# Format: - [ ] Bronwyn Session 20-10-2025 ⏰ 06:00 (15:00 SYD)
+grep -E "^- \[ \].*[0-9]{2}-[0-9]{2}-[0-9]{4}.*⏰" "$CLIENT_FILE" | while read -r line; do
     # Extract components
-    TASK_NAME=$(echo "$line" | sed 's/^- \[ \] //' | sed 's/ 📅.*//')
-    DATE=$(echo "$line" | grep -oE '📅 [0-9]{4}-[0-9]{2}-[0-9]{2}' | sed 's/📅 //')
+    DESCRIPTION=$(echo "$line" | sed 's/^- \[ \] //' | sed 's/ ⏰.*//')
+    DATE_DD_MM_YYYY=$(echo "$line" | grep -oE '[0-9]{2}-[0-9]{2}-[0-9]{4}')
     TIME=$(echo "$line" | grep -oE '⏰ [0-9]{2}:[0-9]{2}' | sed 's/⏰ //')
     SYDNEY_TIME=$(echo "$line" | grep -oE '\([0-9]{2}:[0-9]{2} SYD\)' | sed 's/[()]//g')
     
-    # Convert ISO date to DD-MM-YYYY for display
-    DATE_DD_MM_YYYY=$(date -j -f "%Y-%m-%d" "$DATE" "+%d-%m-%Y" 2>/dev/null)
-    
-    # Build event title with DD-MM-YYYY format
-    DESCRIPTION="$TASK_NAME $DATE_DD_MM_YYYY"
+    # Convert DD-MM-YYYY to ISO format for date calculations
+    DAY=$(echo "$DATE_DD_MM_YYYY" | cut -d- -f1)
+    MONTH=$(echo "$DATE_DD_MM_YYYY" | cut -d- -f2)
+    YEAR=$(echo "$DATE_DD_MM_YYYY" | cut -d- -f3)
+    DATE="$YEAR-$MONTH-$DAY"
     
     if [ -z "$DATE" ] || [ -z "$TIME" ]; then
         continue
