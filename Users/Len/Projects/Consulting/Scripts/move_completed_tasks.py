@@ -72,18 +72,10 @@ def extract_completed_tasks(content):
     return completed_tasks
 
 def move_tasks_to_session(file_path, dry_run=False):
-    """Move completed tasks from Ongoing Tasks to the most recent session"""
+    """Move completed tasks from Ongoing Tasks to their completion date sessions"""
     
     with open(file_path, 'r', encoding='utf-8') as f:
         content = f.read()
-    
-    # Find most recent session
-    recent_session_date = find_most_recent_session(content)
-    if not recent_session_date:
-        print("❌ Could not find recent session")
-        return False
-    
-    print(f"📅 Most recent session: {recent_session_date}")
     
     # Extract completed tasks
     completed_tasks = extract_completed_tasks(content)
@@ -99,43 +91,67 @@ def move_tasks_to_session(file_path, dry_run=False):
         print("\n🔍 DRY RUN - No changes made")
         return True
     
-    # Remove tasks from Ongoing Tasks section
-    modified_content = content
+    # Group tasks by completion date
+    tasks_by_date = {}
     for task in completed_tasks:
-        # Remove the entire line including newline
-        modified_content = modified_content.replace(task['full_line'] + '\n', '')
+        date = task['date']
+        if date not in tasks_by_date:
+            tasks_by_date[date] = []
+        tasks_by_date[date].append(task)
     
-    # Find the session and add tasks to its Completed section
-    # Format: ### 📆 Session: Monday 13/10/2025
-    session_pattern = rf'(###\s+📆\s+Session:?\s+(?:[A-Za-z]+\s+)?{re.escape(recent_session_date)}.*?\*\*Completed:\*\*\n)'
+    print(f"\n📅 Tasks span {len(tasks_by_date)} date(s)")
     
-    print(f"DEBUG: Looking for session pattern with date: {recent_session_date}")
-    match = re.search(session_pattern, modified_content, re.DOTALL)
+    # Process each date
+    modified_content = content
+    moved_count = 0
+    skipped_count = 0
     
-    if not match:
-        # Try simpler pattern
-        print("DEBUG: Trying simpler pattern...")
-        session_pattern = rf'###\s+📆\s+Session:.*?{re.escape(recent_session_date)}.*?\*\*Completed:\*\*'
+    for completion_date, tasks in tasks_by_date.items():
+        print(f"\n🗓️  Processing {len(tasks)} task(s) from {completion_date}:")
+        
+        # Find session for this date
+        session_date, session_pos = find_session_by_date(modified_content, completion_date)
+        
+        if not session_date:
+            print(f"  ⚠️  Skipping - no session found for {completion_date}")
+            skipped_count += len(tasks)
+            continue
+        
+        # Find the Tasks section in this session
+        # Format: #### 📆 DD-MM-YYYY ... **Tasks:**
+        session_pattern = rf'(####\s+📆\s+{re.escape(session_date)}.*?\*\*Tasks:\*\*\n)'
         match = re.search(session_pattern, modified_content, re.DOTALL)
-    
-    if match:
+        
+        if not match:
+            print(f"  ⚠️  Could not find Tasks section in session {session_date}")
+            skipped_count += len(tasks)
+            continue
+        
         insert_pos = match.end()
         
-        # Build the tasks to insert
-        tasks_to_insert = '\n'.join([task['full_line'] for task in completed_tasks]) + '\n'
+        # Remove tasks from Ongoing Tasks section
+        for task in tasks:
+            modified_content = modified_content.replace(task['full_line'] + '\n', '')
         
-        # Insert tasks
+        # Build tasks to insert (remove completion date emoji for session)
+        tasks_to_insert = '\n'.join([task['full_line'] for task in tasks]) + '\n'
+        
+        # Insert tasks into session
         modified_content = modified_content[:insert_pos] + tasks_to_insert + modified_content[insert_pos:]
         
-        # Write back to file
+        moved_count += len(tasks)
+        print(f"  ✓ Moved {len(tasks)} task(s) to session {session_date}")
+    
+    # Write back to file
+    if moved_count > 0:
         with open(file_path, 'w', encoding='utf-8') as f:
             f.write(modified_content)
-        
-        print(f"\n✅ Moved {len(completed_tasks)} task(s) to session {recent_session_date}")
-        return True
-    else:
-        print(f"\n❌ Could not find session {recent_session_date} to insert tasks")
-        return False
+        print(f"\n✅ Successfully moved {moved_count} task(s)")
+    
+    if skipped_count > 0:
+        print(f"⚠️  Skipped {skipped_count} task(s) (no matching session)")
+    
+    return moved_count > 0
 
 if __name__ == "__main__":
     if len(sys.argv) < 2:
