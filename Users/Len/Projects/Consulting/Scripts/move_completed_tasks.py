@@ -118,8 +118,9 @@ def move_tasks_to_session(file_path, dry_run=False):
             continue
         
         # Find the Tasks section in this session
-        # Format: #### 📆 DD-MM-YYYY ... **Tasks:**
-        session_pattern = rf'(####\s+📆\s+{re.escape(session_date)}.*?\*\*Tasks:\*\*\n)'
+        # Format: #### 📆 DD-MM-YYYY ... **Tasks:** (with newline after)
+        # Need to find the line after **Tasks:** to insert tasks there
+        session_pattern = rf'####\s+📆\s+{re.escape(session_date)}.*?\*\*Tasks:\*\*\n'
         match = re.search(session_pattern, modified_content, re.DOTALL)
         
         if not match:
