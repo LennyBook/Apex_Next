@@ -94,7 +94,10 @@
 **Invoice:** Not Created
 
 **Tasks:**
-- [ ] TBA
+- [ ] Go through Bronwyn's list of tasks
+- [ ] Discuss ongoing Tasks entries and mark off what is done
+- [ ] Discuss blood pressure and her readings file - start to move to the numbers file.
+- [ ] Have a relaxation session.
 
 ---
 ## 📜 Older Sessions
