@@ -101,16 +101,14 @@ def move_tasks_to_session(file_path, dry_run=False):
     
     print(f"\n📅 Tasks span {len(tasks_by_date)} date(s)")
     
-    # Process each date
-    modified_content = content
-    moved_count = 0
-    skipped_count = 0
+    # First, find all insertion points (before modifying content)
+    insertions = []  # List of (position, tasks_text, session_date)
     
     for completion_date, tasks in tasks_by_date.items():
         print(f"\n🗓️  Processing {len(tasks)} task(s) from {completion_date}:")
         
         # Find session for this date
-        session_date, session_pos = find_session_by_date(modified_content, completion_date)
+        session_date, session_pos = find_session_by_date(content, completion_date)
         
         if not session_date:
             print(f"  ⚠️  Skipping - no session found for {completion_date}")
@@ -118,10 +116,8 @@ def move_tasks_to_session(file_path, dry_run=False):
             continue
         
         # Find the Tasks section in this session
-        # Need to find: #### 📆 19-10-2025 ... **Tasks:** and insert after the newline
-        # Use a more specific pattern that doesn't cross session boundaries
         session_start = rf'####\s+📆\s+{re.escape(session_date)}'
-        session_match = re.search(session_start, modified_content)
+        session_match = re.search(session_start, content)
         
         if not session_match:
             print(f"  ⚠️  Could not find session {session_date}")
@@ -130,11 +126,11 @@ def move_tasks_to_session(file_path, dry_run=False):
         
         # Find **Tasks:** after this session header but before next ---
         session_pos = session_match.start()
-        next_separator = modified_content.find('\n---', session_pos)
+        next_separator = content.find('\n---', session_pos)
         if next_separator == -1:
-            next_separator = len(modified_content)
+            next_separator = len(content)
         
-        session_content = modified_content[session_pos:next_separator]
+        session_content = content[session_pos:next_separator]
         tasks_match = re.search(r'\*\*Tasks:\*\*\n', session_content)
         
         if not tasks_match:
@@ -145,18 +141,27 @@ def move_tasks_to_session(file_path, dry_run=False):
         # Calculate absolute position in file
         insert_pos = session_pos + tasks_match.end()
         
-        # Remove tasks from Ongoing Tasks section
-        for task in tasks:
-            modified_content = modified_content.replace(task['full_line'] + '\n', '')
-        
-        # Build tasks to insert (remove completion date emoji for session)
+        # Build tasks to insert
         tasks_to_insert = '\n'.join([task['full_line'] for task in tasks]) + '\n'
         
-        # Insert tasks into session
-        modified_content = modified_content[:insert_pos] + tasks_to_insert + modified_content[insert_pos:]
-        
-        moved_count += len(tasks)
-        print(f"  ✓ Moved {len(tasks)} task(s) to session {session_date}")
+        insertions.append((insert_pos, tasks_to_insert, session_date, len(tasks)))
+        print(f"  ✓ Will move {len(tasks)} task(s) to session {session_date}")
+    
+    # Sort insertions by position (reverse order so positions don't shift)
+    insertions.sort(key=lambda x: x[0], reverse=True)
+    
+    # Now modify content: first insert all tasks, then remove from Ongoing
+    modified_content = content
+    moved_count = 0
+    
+    # Insert tasks into sessions (from bottom to top)
+    for insert_pos, tasks_text, session_date, count in insertions:
+        modified_content = modified_content[:insert_pos] + tasks_text + modified_content[insert_pos:]
+        moved_count += count
+    
+    # Remove tasks from Ongoing Tasks section
+    for task in completed_tasks:
+        modified_content = modified_content.replace(task['full_line'] + '\n', '')
     
     # Write back to file
     if moved_count > 0:
