@@ -1,6 +1,28 @@
 # Bronwyn Dashboard
 
-[[../../Consulting_Dashboard|← Consulting Dashboard]] **/** Bronwyn Fitzpatrick **·** Last Updated: 17/10/2025
+[[../../Consulting_Dashboard|← Consulting Dashboard]] **/** Bronwyn Fitzpatrick **·** Last Updated: 19/10/2025
+
+---
+## ⚙️ Session Configuration
+
+**Client Timezone:** `Australia/Sydney`  
+**Your Timezone:** `Europe/Bratislava`  
+**Your Default Time:** `06:00` (regular Monday sessions)  
+**Session Day:** Monday
+
+**Timezone Handling:**
+- All times automatically calculated with DST adjustments
+- Your calendar shows YOUR local time (6:00 AM Slovakia)
+- Calendar notes include Bronwyn's time (varies by season)
+- No manual updates needed when DST changes!
+
+**Time Differences by Season:**
+- **Oct-Mar:** 16:00 Sydney (10-hour difference) - Slovakia standard, Sydney DST
+- **Mar-Apr:** 15:00 Sydney (9-hour difference) - Both on DST  
+- **Apr-Oct:** 14:00 Sydney (8-hour difference) - Slovakia DST, Sydney standard
+- **Oct:** 15:00 Sydney (9-hour difference) - Both on standard
+
+See [[../Daylight_Saving_Schedule|DST Schedule]] for detailed change dates.
 
 ---
 ## 🏃 Actions
