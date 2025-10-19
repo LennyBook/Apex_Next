@@ -118,17 +118,32 @@ def move_tasks_to_session(file_path, dry_run=False):
             continue
         
         # Find the Tasks section in this session
-        # Format: #### 📆 DD-MM-YYYY ... **Tasks:** (with newline after)
-        # Need to find the line after **Tasks:** to insert tasks there
-        session_pattern = rf'####\s+📆\s+{re.escape(session_date)}.*?\*\*Tasks:\*\*\n'
-        match = re.search(session_pattern, modified_content, re.DOTALL)
+        # Need to find: #### 📆 19-10-2025 ... **Tasks:** and insert after the newline
+        # Use a more specific pattern that doesn't cross session boundaries
+        session_start = rf'####\s+📆\s+{re.escape(session_date)}'
+        session_match = re.search(session_start, modified_content)
         
-        if not match:
+        if not session_match:
+            print(f"  ⚠️  Could not find session {session_date}")
+            skipped_count += len(tasks)
+            continue
+        
+        # Find **Tasks:** after this session header but before next ---
+        session_pos = session_match.start()
+        next_separator = modified_content.find('\n---', session_pos)
+        if next_separator == -1:
+            next_separator = len(modified_content)
+        
+        session_content = modified_content[session_pos:next_separator]
+        tasks_match = re.search(r'\*\*Tasks:\*\*\n', session_content)
+        
+        if not tasks_match:
             print(f"  ⚠️  Could not find Tasks section in session {session_date}")
             skipped_count += len(tasks)
             continue
         
-        insert_pos = match.end()
+        # Calculate absolute position in file
+        insert_pos = session_pos + tasks_match.end()
         
         # Remove tasks from Ongoing Tasks section
         for task in tasks:

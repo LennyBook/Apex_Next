@@ -35,16 +35,11 @@
 
 **Note:** Use the ✅ Move Tasks Action to relocate completed tasks to the associated session.
 
-**Test Tasks (for testing Move Tasks script):**
-- [x] Test task completed on 19th October ✅ 2025-10-19
-- [x] Another test task from 19th ✅ 2025-10-19
-- [x] Test task completed on 20th October ✅ 2025-10-20
-- [x] Test task completed on 27th October ✅ 2025-10-27
-- [x] Another task from 27th ✅ 2025-10-27
-- [ ] Uncompleted task (should stay here)
+**Test Tasks:**
+- [x] Test A ✅ 2025-10-19
+- [x] Test B ✅ 2025-10-20
 
 **Real Tasks:**
-- [x] **Testing a new entry on the MacMini to see if Obsidian Task Plugin works. ✅ 2025-10-19
 - [ ]  **Task for Len: Test from Len MacBook Air for syncing to MacMini**
 - [ ] From 16/10/2025 Bronwyn is waiting on an email for her MS teams meeting with the Dietician - it should arrive this week. She SMS's me about it as I think she is worried about whether it will work or not.
 - [ ] Test Collaboration via Facetime to see if we can both update the Tasks File
