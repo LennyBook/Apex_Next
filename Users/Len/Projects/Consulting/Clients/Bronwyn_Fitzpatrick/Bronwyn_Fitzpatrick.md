@@ -16,6 +16,12 @@
 ---
 ## 📅 Future Sessions
 **Upcoming (Reverse Chronological):**
+- [ ] Bronwyn Session 15-12-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 15 Dec 2025|→]]
+- [ ] Bronwyn Session 08-12-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 08 Dec 2025|→]]
+- [ ] Bronwyn Session 01-12-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 01 Dec 2025|→]]
+- [ ] Bronwyn Session 24-11-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 24 Nov 2025|→]]
+- [ ] Bronwyn Session 17-11-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 17 Nov 2025|→]]
+- [ ] Bronwyn Session 10-11-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 10 Nov 2025|→]]
 - [ ] Bronwyn Session 03-11-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 03 Nov 2025|→]]
 - [ ] Bronwyn Session 27-10-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 27 Oct 2025|→]]
 - [ ] Bronwyn Session 20-10-2025 ⏰ 06:00 (15:00 SYD) [[#📆 Monday 20 Oct 2025|→]]
@@ -66,8 +72,68 @@
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
+
+---
+## 📅 December 2025
+
+#### 📆 Monday 15 Dec 2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Tasks:**
+- [ ] TBA
+
+---
+#### 📆 Monday 08 Dec 2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Tasks:**
+- [ ] TBA
+
+---
+#### 📆 Monday 01 Dec 2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Tasks:**
+- [ ] TBA
+
+---
+[[#Bronwyn Dashboard|↑ Top]]
+
 ## 📅 November 2025
 
+#### 📆 Monday 24 Nov 2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Tasks:**
+- [ ] TBA
+
+---
+#### 📆 Monday 17 Nov 2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Tasks:**
+- [ ] TBA
+
+---
+#### 📆 Monday 10 Nov 2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Tasks:**
+- [ ] TBA
+
+---
 #### 📆 Monday 03 Nov 2025
 **Time:** [START] to [END]  
 **Remote:** [HOURS]  
