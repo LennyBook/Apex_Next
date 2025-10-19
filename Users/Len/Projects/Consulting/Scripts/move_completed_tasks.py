@@ -21,25 +21,26 @@ def find_session_by_date(content, target_date):
         target_date: Date in YYYY-MM-DD format (from task completion)
     
     Returns:
-        Tuple of (session_date_str, session_start_pos) or (None, None)
+        Tuple of (session_pattern_str, session_start_pos) or (None, None)
     """
-    # Convert YYYY-MM-DD to DD-MM-YYYY for session format
+    # Convert YYYY-MM-DD to "Monday 20 Oct 2025" format
     try:
         dt = datetime.strptime(target_date, '%Y-%m-%d')
-        session_date = dt.strftime('%d-%m-%Y')
+        # Format: Monday 20 Oct 2025
+        session_date_full = dt.strftime('%A %d %b %Y')
     except ValueError:
         print(f"ERROR: Invalid date format: {target_date}")
         return None, None
     
-    # Find session with format: #### 📆 DD-MM-YYYY
-    session_pattern = rf'####\s+📆\s+{re.escape(session_date)}'
+    # Find session with format: #### 📆 Monday 20 Oct 2025
+    session_pattern = rf'####\s+📆\s+{re.escape(session_date_full)}'
     match = re.search(session_pattern, content)
     
     if match:
-        print(f"  ✓ Found session for {target_date} → {session_date}")
-        return session_date, match.start()
+        print(f"  ✓ Found session for {target_date} → {session_date_full}")
+        return session_date_full, match.start()
     else:
-        print(f"  ✗ No session found for {target_date} (looking for: {session_date})")
+        print(f"  ✗ No session found for {target_date} (looking for: {session_date_full})")
         return None, None
 
 def extract_completed_tasks(content):

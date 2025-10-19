@@ -35,10 +35,6 @@
 
 **Note:** Use the ✅ Move Tasks Action to relocate completed tasks to the associated session.
 
-**Test Tasks:**
-- [x] Test A ✅ 2025-10-19
-- [x] Test B ✅ 2025-10-20
-
 **Real Tasks:**
 - [ ]  **Task for Len: Test from Len MacBook Air for syncing to MacMini**
 - [ ] From 16/10/2025 Bronwyn is waiting on an email for her MS teams meeting with the Dietician - it should arrive this week. She SMS's me about it as I think she is worried about whether it will work or not.
@@ -83,15 +79,6 @@
 ---
 ## 📅 October 2025
 
-#### 📆 19-10-2025
-**Time:** 06:00 to 07:00  
-**Remote:** 1.0  
-**Invoice:** Not Created
-
-**Tasks:**
-- [ ] TBA
-
----
 #### 📆 Monday 27 Oct 2025
 **Time:** [START] to [END]  
 **Remote:** [HOURS]  
