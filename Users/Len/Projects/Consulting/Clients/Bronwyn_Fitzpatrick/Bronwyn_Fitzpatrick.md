@@ -5,8 +5,11 @@
 ---
 ## ⚙️ Session Configuration
 
+### Timezone
 **Client Timezone:** `Australia/Sydney`  
-**Your Timezone:** `Europe/Bratislava`  
+**Your Timezone:** `Europe/Bratislava`
+
+### Session Time
 **Typical Session Start (Your Time):** `06:00` Slovakia  
 **Regular Session Day:** Monday
 
