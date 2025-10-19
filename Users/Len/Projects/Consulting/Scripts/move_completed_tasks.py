@@ -13,35 +13,34 @@ import sys
 from pathlib import Path
 from datetime import datetime
 
-def find_most_recent_session(content):
-    """Find the most recent session in month sections (October 2025, November 2025, etc.)"""
+def find_session_by_date(content, target_date):
+    """Find session section matching a specific date
     
-    # Look for month sections (## 📅 October 2025, ## 📅 November 2025, etc.)
-    # Find all session headers with dates
-    # Format: ### 📆 Session: Monday 13/10/2025 or ### 📆 Session Monday 13/10/2025
-    session_pattern = r'###\s+📆\s+Session:?\s+(?:[A-Za-z]+\s+)?(\d{2}/\d{2}/\d{4})'
-    matches = list(re.finditer(session_pattern, content))
+    Args:
+        content: File content
+        target_date: Date in YYYY-MM-DD format (from task completion)
     
-    print(f"DEBUG: Found {len(matches)} session(s)")
+    Returns:
+        Tuple of (session_date_str, session_start_pos) or (None, None)
+    """
+    # Convert YYYY-MM-DD to DD-MM-YYYY for session format
+    try:
+        dt = datetime.strptime(target_date, '%Y-%m-%d')
+        session_date = dt.strftime('%d-%m-%Y')
+    except ValueError:
+        print(f"ERROR: Invalid date format: {target_date}")
+        return None, None
     
-    if not matches:
-        print("DEBUG: No sessions found with pattern")
-        return None
+    # Find session with format: #### 📆 DD-MM-YYYY
+    session_pattern = rf'####\s+📆\s+{re.escape(session_date)}'
+    match = re.search(session_pattern, content)
     
-    # Find the most recent PAST session (not future)
-    from datetime import datetime
-    today = datetime.now()
-    
-    for match in matches:
-        date_str = match.group(1)
-        session_date = datetime.strptime(date_str, '%d/%m/%Y')
-        print(f"  Checking session: {date_str} (past: {session_date <= today})")
-        if session_date <= today:
-            print(f"  → Using session: {date_str}")
-            return date_str
-    
-    print("DEBUG: No past sessions found")
-    return None
+    if match:
+        print(f"  ✓ Found session for {target_date} → {session_date}")
+        return session_date, match.start()
+    else:
+        print(f"  ✗ No session found for {target_date} (looking for: {session_date})")
+        return None, None
 
 def extract_completed_tasks(content):
     """Extract completed tasks from Ongoing Tasks section"""

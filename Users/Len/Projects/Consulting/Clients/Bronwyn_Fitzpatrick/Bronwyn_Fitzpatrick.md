@@ -35,8 +35,8 @@
 
 **Note:** Use the ✅ Move Tasks Action to relocate completed tasks to the associated session.
 
-- [ ] Test from Len MacBook Air for syncing to MacMini
-- [ ] Testing a new entry on the MacMini
+- [x] **Testing a new entry on the MacMini to see if Obsidian Task Plugin works. ✅ 2025-10-19
+- [ ]  **Task for Len: Test from Len MacBook Air for syncing to MacMini**
 - [ ] From 16/10/2025 Bronwyn is waiting on an email for her MS teams meeting with the Dietician - it should arrive this week. She SMS's me about it as I think she is worried about whether it will work or not.
 - [ ] Test Collaboration via Facetime to see if we can both update the Tasks File
 - [ ] Organise Health Diary and linked references
