@@ -50,7 +50,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -142,12 +142,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Users/Len/Projects/Consulting/Consulting_Dashboard.md",
+                "file": "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Consulting_Dashboard"
+              "title": "Outgoing links from Bronwyn_Fitzpatrick"
             }
           },
           {
@@ -242,8 +242,14 @@
       "obsidian-shellcommands:Shell commands: Custom variables": false
     }
   },
-  "active": "2c424d38880bb7d4",
+  "active": "3cf9451fc3f3b711",
   "lastOpenFiles": [
+    "Users/Len/Projects/Consulting/Scripts/test_invoice_line_items_20102025.html",
+    "Users/Len/Projects/Consulting/Scripts/test_invoice_line_items.py",
+    "Users/Len/Projects/Consulting/Consulting_Dashboard.md",
+    "Clients/Elizabeth_Calnan/📝 Elizabeth_Tasks_2025.md",
+    "Clients/Elizabeth_Calnan",
+    "Clients",
     "Users/Len/Session_History/2025-10-20/Session_Summary_2025-10-20.md",
     "Users/Len/Session_History/2025-10-20",
     "System/Context/Session_Context_Documentation_Audit.md",
@@ -263,14 +269,10 @@
     "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Workflow_Guide.md",
     "Users/Len/Projects/Consulting/Daylight_Saving_Schedule.md",
     "System/Documentation/Intelligence_System_Plan.md",
-    "Users/Len/Projects/Consulting/Consulting_Dashboard.md",
     "System/Documentation/Script_vs_AI_Architecture.md",
     "System/Scripts/utils/timezone_calculator.py",
-    "System/Scripts/utils",
     "System/Documentation/Apple_Calendar_Integration_Status.md",
     "System/Documentation/Deployment_Strategy.md",
-    "System/Scripts/Installers/install_apex.ps1",
-    "System/Scripts/Installers/install_apex.sh",
     "System/Tasks/Intelligence_System_Development.md",
     "System/Documentation/Multi_User_Multi_Platform_Strategy.md",
     "System/Documentation/MacBook_Shell_Commands_Setup.md",
@@ -278,8 +280,6 @@
     "System/Documentation/Remote_SSH_Quick_Reference.md",
     "System/Documentation/MacBook_Setup_Commands.md",
     "Users/Len/Projects/Consulting_Mobile/Clients/Jennifer_Hole/📧 Communications/sms_recent_2024-2025.md",
-    "Users/Len/Projects/Consulting_Mobile/Clients/Tim_Boyce/📧 Communications/sms_recent_2024-2025.md",
-    "Users/Len/Projects/Consulting_Mobile/Clients/Tim_Boyce/💰 Invoices/invoice_10102025_old.md",
     "Users/Len/Projects/Consulting_Mobile/Clients/Bronwyn_Fitzpatrick/bronwyn_contact.jpg",
     "Untitled 1.canvas",
     "Untitled.canvas",

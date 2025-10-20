@@ -114,18 +114,24 @@
 **Remote:** [1.0]  
 **Invoice:** Not Created
 
+**Invoice Line Items:**
+- 20/10/2025: Facetime session - Appetite for Change appointment verification, banking updates (Westpac, St George), iPhone app configuration, email organization, blood pressure tracking setup (6.0 hours)
+- 20/10/2025: Remote - Chrome updates, system maintenance check (1.0 hours)
+
 **Tasks:**
 - [x] Phone Appetite for Change - verify appointment in system (20 Oct 8:30am) ✅ 2025-10-20
 - [x] Get Westpac & St George eStatements ✅ 2025-10-20
 - [x] St George internet banking - ensure it all works ✅ 2025-10-20
 - [x] Apps on new iPhone - install and configure ✅ 2025-10-20
 - [x] Telstra: Update email correspondence info (HIN number discrepancy from March 2024) re: Tax. Not an issue. ✅ 2025-10-20
-- [ ] Go through Bronwyn's list of tasks
-- [ ] Find old apartment folder in finder - there is one in email
-- [ ] Discuss ongoing Tasks entries and mark off what is done
-- [ ] Discuss blood pressure and her readings file - start to move to the numbers file.
-- [ ] Mention upcoming DST change and meeting at 4:00PM for next week
-- [ ] Attend to tasks from the Ongoing Tasks Section
+- [x] Go through Bronwyn's list of tasks ✅ 2025-10-20
+- [x] Find old apartment folder in finder - there is one in email. We created folders in both email and finder to consolidate and match naming in both locations and moved data around to make it easier to find what is needed. ✅ 2025-10-20
+- [x] Discuss ongoing Tasks entries and mark off what is done ✅ 2025-10-20
+- [x] Discuss blood pressure and her readings file - start to move to the numbers file next week or when we get to it. I have setup a nice template to use in the pages file for now. ✅ 2025-10-20
+- [x] Mention upcoming DST change and meeting at 4:00PM for next week ✅ 2025-10-20
+- [x] Attend to tasks from the Ongoing Tasks Section ✅ 2025-10-20
+- [x] Remotely updated Chrome and checked for system updates. ✅ 2025-10-20
+- [ ] Look at spellchecking and why it does not seem to be available in pages.
 
 ---
 [[#Bronwyn Dashboard|↑ Top]]
