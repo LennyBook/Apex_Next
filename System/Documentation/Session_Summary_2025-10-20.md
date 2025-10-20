@@ -65,28 +65,32 @@
 
 ## ⚠️ Incomplete Tasks
 
-### 1. Move Tasks Script - BROKEN
-**Status:** CRITICAL BUG - Tasks disappear when moved
+### 1. Move Tasks Script - REWRITTEN (Ready for Testing)
+**Status:** REWRITTEN with safer approach - Ready for next session
 
-**Problem:**
+**Problem (Original):**
 - Script successfully finds completed tasks
 - Script finds target session
 - Script removes tasks from Ongoing Tasks
-- **BUT:** Tasks are NOT inserted into target session
-- Result: Tasks vanish (go to /dev/null)
+- **BUT:** Tasks were NOT inserted into target session
+- Result: Tasks vanished (went to /dev/null)
 
-**What we know:**
-- Dry-run mode shows correct logic
-- Script reports "Successfully moved 5 task(s)"
-- But tasks don't appear in output file
-- Dashboard has been reverted 3 times to restore lost tasks
+**Solution (New Approach):**
+- **STEP 1:** Copy tasks to target sessions (don't remove yet)
+- **STEP 2:** Verify tasks were inserted (check they appear twice)
+- **STEP 3:** Remove from Ongoing Tasks (only if verification passed)
+
+**Benefits:**
+- Never lose data - tasks stay in Ongoing if insertion fails
+- Verification step catches insertion problems
+- Clear step-by-step output for debugging
+- Abort early if verification fails
 
 **Next steps:**
-1. Add more debug output to trace insertion
-2. Check if insertion position is correct
-3. Verify string replacement logic
-4. Test with single task first
-5. Consider rewriting insertion logic
+1. Test with dry-run mode
+2. Test with real data
+3. Verify tasks appear in correct session
+4. Confirm tasks removed from Ongoing Tasks
 
 **Files involved:**
 - `/Users/len/Apex_Next/Users/Len/Projects/Consulting/Scripts/move_completed_tasks.py`
