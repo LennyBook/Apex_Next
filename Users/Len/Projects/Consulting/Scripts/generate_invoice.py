@@ -188,7 +188,7 @@ class InvoiceGenerator:
         
         .totals {{
             text-align: right;
-            margin: 40px 0 20px 0;
+            margin: 80px 0 0 0;
             padding-right: 0;
             font-size: 14pt;
         }}
@@ -201,14 +201,15 @@ class InvoiceGenerator:
             border-top: 1px solid #999;
             padding-top: 12px;
             margin-top: 12px;
+            margin-bottom: 20px;
         }}
         
         .footer {{
             text-align: center;
             font-style: italic;
             color: #666;
-            margin-top: 30px;
-            margin-bottom: 20px;
+            margin-top: 10px;
+            margin-bottom: 30px;
         }}
         
         @media print {{
