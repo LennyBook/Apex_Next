@@ -265,18 +265,42 @@ Date: [YYYY-MM-DD]
 
 ## Pre-Commit Hook Implementation
 
-**Add to Sentinel or create new hook:**
+**Current state:** Comprehensive pre-commit hook already exists at `.git/hooks/pre-commit`
+
+**Existing checks (13 total):**
+1. YAML frontmatter on documentation
+2. Task files have YAML frontmatter
+3. Naming conventions
+4. File locations
+5. Session handoff files
+6. Duplicate filenames
+7. Empty files
+8. Script permissions
+9. Broken internal links
+10. Large files
+11. Commit statistics
+12. Python comprehensive validator
+13. Sentinel (naming conventions, dashboard separators)
+
+**Need to ADD Check 14: Documentation Map Enforcement**
+
+**Add this section to existing pre-commit hook (after CHECK 13, before FINAL RESULT):**
 
 ```bash
-#!/bin/bash
-# Documentation Map Enforcement
+# ============================================
+# CHECK 14: Documentation Map Enforcement
+# ============================================
+echo "📚 Checking documentation map..."
 
 # Check if new documentation file is being added
 NEW_DOCS=$(git diff --cached --name-only --diff-filter=A | grep "^System/Documentation/.*\.md$")
 
 if [ -n "$NEW_DOCS" ]; then
+    echo ""
     echo "⚠️  New documentation file(s) detected:"
-    echo "$NEW_DOCS"
+    for doc in $NEW_DOCS; do
+        echo "   - $doc"
+    done
     
     # Check if DOCUMENTATION_MAP.md is also being updated
     MAP_UPDATED=$(git diff --cached --name-only | grep "DOCUMENTATION_MAP.md")
@@ -294,19 +318,23 @@ if [ -n "$NEW_DOCS" ]; then
         echo "This ensures we don't duplicate work or create conflicting docs."
         echo ""
         echo "Commit rejected."
-        exit 1
+        ERRORS=1
+    else
+        echo "   ✅ DOCUMENTATION_MAP.md updated - proceeding"
     fi
-    
-    echo "✅ DOCUMENTATION_MAP.md updated - proceeding with commit"
 fi
+
+echo ""
 ```
 
 **Benefits:**
+- Integrates with existing validation system
 - Forces consultation of map
 - No reliance on AI memory
 - Automatic enforcement
 - Clear error messages
 - Prevents duplication at commit time
+- Consistent with existing check format
 
 ---
 
