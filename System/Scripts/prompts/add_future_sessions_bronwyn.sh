@@ -124,9 +124,9 @@ $FUTURE_REMINDERS"
 **Invoice:** Not Created
 
 **Tasks:**
-- [ ] Aim to do a Yoga session during today's session
-- [ ] Go through Bronwyn's list of tasks
-- [ ] Attend to tasks from the [[#📋 Ongoing Tasks|Ongoing Tasks]] Section
+- [ ] Aim to do a Yoga Session During Today's Session
+- [ ] Attend to Bronwyns Tasks Lists 2025
+- [ ] Attend to Tasks from the [[#📋 Ongoing Tasks|Ongoing Tasks]] Section
 "
     MONTH_TEMPLATES="${MONTH_TEMPLATES}${TEMPLATE}"
     
@@ -183,9 +183,9 @@ for i in $(seq 1 $NUM_SESSIONS); do
 **Invoice:** Not Created
 
 **Tasks:**
-- [ ] Aim to do a Yoga session during today's session
-- [ ] Go through Bronwyn's list of tasks
-- [ ] Attend to tasks from the [[#📋 Ongoing Tasks|Ongoing Tasks]] Section
+- [ ] Aim to do a Yoga Session During Today's Session
+- [ ] Attend to Bronwyns Tasks Lists 2025
+- [ ] Attend to Tasks from the [[#📋 Ongoing Tasks|Ongoing Tasks]] Section
 
 ---"
     

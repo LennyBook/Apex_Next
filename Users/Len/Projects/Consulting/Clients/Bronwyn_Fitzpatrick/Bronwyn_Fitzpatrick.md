@@ -2,11 +2,11 @@
 [[../../Consulting_Dashboard|← Consulting Dashboard]] **/** Bronwyn Fitzpatrick **·** Last Updated: 19/10/2025
 ## 💬 Notes for Bronwyn
 **Key Principles:**
-- Keep tasks simple and actionable
-- Help Bronwyn to Relax whenever possible
-- Use new Task file each year
-- Calendar is for Scheduling, not keeping a diary
-- Apple Notes are best for mobile phone use
+- Keep Tasks Simple and Actionable
+- Help Bronwyn to Relax Whenever Possible
+- Use New Task File Each Year
+- Calendar is for Scheduling, Not Keeping a Diary
+- Apple Notes are Best for Mobile Phone Use
 ---
 ## ⚙️ Session Information
 **Client:** `Australia/Sydney` · **Your Time:** `Europe/Bratislava` · **Session Start:** `06:00` Slovakia · **Day:** Monday  
@@ -43,23 +43,23 @@
 - [ ] [[#📆 Monday 27 Oct 2025|Bronwyn Session 27-10-2025]] ⏰ 06:00 (16:00 SYD) [[#📆 Monday 27 Oct 2025|→]]
 ---
 ## 📋 Ongoing Tasks
-**Note:** Use the ✅ Move Tasks Action to relocate completed tasks to the associated session.
+**Note:** Use the ✅ Move Tasks Action to Relocate Completed Tasks to the Associated Session.
 
-**Len To Investigate for Apex/Client work:**
-- [ ] Find way to control iPad remotely where we can both view it
-- [ ] iPhone Mirroring: Access control centre (try AirPlay?)
-- [ ] Bring SMS/Email communications into session entries
-- [ ] Test from Len MacBook Air syncing to MacMini** (For testing Apex work when travelling)
-- [ ] Test from Len iMac syncing to MacMini** (Separate user accounts to test Apex for each user in Mac environment )
+**Len To Investigate for Apex/Client Work:**
+- [ ] Find Way to Control iPad Remotely Where We Can Both View It
+- [ ] iPhone Mirroring: Access Control Centre (Try AirPlay?)
+- [ ] Bring SMS/Email Communications Into Session Entries
+- [ ] Test from Len MacBook Air Syncing to MacMini** (For Testing Apex Work When Travelling)
+- [ ] Test from Len iMac Syncing to MacMini** (Separate User Accounts to Test Apex for Each User in Mac Environment)
 
 **For Bronwyn:**
-- [ ] From 16/10/2025 Bronwyn is waiting on an email for her MS teams meeting with the Dietician - it should arrive this week. She SMS's me about it as I think she is worried about whether it will work or not. Received an email with a link and it worked.`j 
-- [ ] Test Collaboration via Facetime to see if we can both update the Tasks File
-- [ ] Organise Health Diary and linked references
-- [ ] Central technical information storage management
-- [ ] Hearing Aids connect to PC for Facetime Calls
-- [ ] Cremorne Medical Centre Health records - enter into Health File
-- [ ] PASSKEYS (Telstra + possibly others)
+- [ ] From 16/10/2025 Bronwyn is Waiting on an Email for Her MS Teams Meeting With the Dietician - It Should Arrive This Week. She SMS's Me About It as I Think She is Worried About Whether It Will Work or Not. Received an Email With a Link and It Worked.`j 
+- [ ] Test Collaboration via Facetime to See if We Can Both Update the Tasks File
+- [ ] Organise Health Diary and Linked References
+- [ ] Central Technical Information Storage Management
+- [ ] Hearing Aids Connect to PC for Facetime Calls
+- [ ] Cremorne Medical Centre Health Records - Enter Into Health File
+- [ ] PASSKEYS (Telstra + Possibly Others)
 - [x] Phone Appetite for Change - verify appointment in system (20 Oct 8:30am) ✅ 2025-10-20
 - [x] Get Westpac & St George eStatements ✅ 2025-10-20
 - [ ] Check Spellchecking in Pages
@@ -92,8 +92,8 @@
 **Invoice:** Not Created
 
 **Tasks:**
-- [ ] Aim to do a Yoga Session During Today's Session
-- [ ] Attend to Bronwyns Tasks Lists 2025
+- [ ] Aim to do a Yoga Session During today's Session
+- [ ] Attend to **Bronwyns Tasks Lists 2025**
 - [ ] Attend to Tasks from the [[#📋 Ongoing Tasks|Ongoing Tasks]] Section
 
 ---
@@ -108,10 +108,10 @@
 **Invoice:** Not Created
 
 **Tasks:**
-- [ ] Aim to do a Yoga session during today's session
-- [ ] Go through Bronwyn's list of tasks
+- [ ] Aim to do a Yoga Session During today's Session
+- [ ] Attend to **Bronwyns Tasks Lists 2025**
+- [ ] Attend to Tasks from the [[#📋 Ongoing Tasks|Ongoing Tasks]] Section
 - [ ] Blood pressure readings file - start to move from Pages to Numbers
-- [ ] Attend to tasks from the [[#📋 Ongoing Tasks|Ongoing Tasks]] Section
 
 ---
 #### 📆 Monday 20 Oct 2025
