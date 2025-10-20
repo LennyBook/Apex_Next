@@ -188,7 +188,7 @@ class InvoiceGenerator:
         
         .totals {{
             text-align: right;
-            margin: 80px 0 0 0;
+            margin: 200px 0 0 0;
             padding-right: 0;
             font-size: 14pt;
         }}
