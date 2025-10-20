@@ -28,7 +28,7 @@
 <a href="obsidian://shell-commands/?vault=Apex_Next&execute=5sq304aets" title="Add 3 more future session placeholders"><big>📅 Add Future Sessions</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=2z2lg7bvf0" title="Sync tasks to Apple Calendar"><big>📆 Sync Calendar</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Invoice</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=1kzecj3u4d" title="Move completed tasks to current session"><big>✅ Move Tasks</big></a>
 
 **Git Actions (Manual Save/Restore):**
-<a href="obsidian://shell-commands/?vault=Apex_Next&execute=git_save" title="Create manual save point"><big>💾 Save Point</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=git_history" title="View recent commits"><big>📜 History</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=git_status" title="Show what's changed"><big>📊 Status</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=git_undo" title="Undo last commit (keeps changes)"><big>↩️ Undo Last</big></a>
+<a href="obsidian://shell-commands/?vault=Apex_Next&execute=521903c2uy" title="Create manual save point"><big>💾 Save Point</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=hynkzkqjzx" title="View recent commits"><big>📜 History</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=7loe81u668" title="Show what's changed"><big>📊 Status</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=rlbcnx3va8" title="Undo last commit (keeps changes)"><big>↩️ Undo Last</big></a>
 
 ---
 ## File Links
