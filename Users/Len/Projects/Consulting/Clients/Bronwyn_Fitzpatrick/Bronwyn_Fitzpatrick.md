@@ -1,10 +1,14 @@
 # Bronwyn Dashboard
-
 [[../../Consulting_Dashboard|← Consulting Dashboard]] **/** Bronwyn Fitzpatrick **·** Last Updated: 19/10/2025
-
+## 💬 Notes for Bronwyn
+**Key Principles:**
+- Keep tasks simple and actionable
+- Help Bronwyn to Relax whenever possible
+- Use new Task file each year
+- Calendar is for Scheduling, not keeping a diary
+- Apple Notes are best for mobile phone use
 ---
-## ⚙️ Session Configuration
-
+## ⚙️ Session Information
 **Client:** `Australia/Sydney` · **Your Time:** `Europe/Bratislava` · **Session Start:** `06:00` Slovakia · **Day:** Monday  
 **Current:** 15:00 Sydney (9-hour difference) · **After Oct 26:** 16:00 Sydney (10-hour difference)  
 **Next Session:** Monday 27 Oct 2025 at 06:00 Slovakia / 16:00 Sydney  
@@ -22,52 +26,57 @@
 <a href="obsidian://shell-commands/?vault=Apex_Next&execute=5sq304aets" title="Add 3 more future session placeholders"><big>📅 Add Future Sessions</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=2z2lg7bvf0" title="Sync tasks to Apple Calendar"><big>📆 Sync Calendar</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Invoice</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=1kzecj3u4d" title="Move completed tasks to current session"><big>✅ Move Tasks</big></a>
 
 ---
+## File Links
 📁 **Files:** [[Bronwyn_Profile|👤 Profile]] **·** [[💰 Invoices/2025|💰 Invoices]] **·** [[client_history_complete|📜 Archive]]
 📚 **Guides:** [[Bronwyn_Fitzpatrick|Bronwyn Dashboard]] **·** [[TASKS_AND_HEALTH_ANALYSIS|Health Analysis]]
 📁 **Tasks:** [[#📅 Future Sessions|📅 Future]] **·** [[#📋 Ongoing Tasks|📋 Tasks]] **·** [[#📅 October 2025|📅 October]] **·** [[#📅 November 2025|📅 November]] **·** [[#📜 Older Sessions|📜 Older]]
-📝 **Notes:** [[#📝 Notes for Len|📝 Len]] **·** [[#💬 Notes for Bronwyn|💬 Bronwyn]]
-📧 **Communications:** [[#📧 Communications Log|📧 Log]]
 
 ---
 ## 📅 Future Sessions
 **Upcoming (Reverse Chronological):**
 - [ ] Bronwyn Session 03-11-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 03 Nov 2025|→]]
 - [ ] Bronwyn Session 27-10-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 27 Oct 2025|→]]
-
-[[#Bronwyn Dashboard|↑ Top]]
-
+- [ ] Bronwyn Session 20-10-2025 ⏰ 06:00 (15:00 SYD) [[#📆 Monday 20 Oct 2025|→]]
+- [ ] DST Change 📅 2025-10-25 ⏰ 18:00 (Slovakia -1hr, Bronwyn → 16:00 SYD)
 ---
 ## 📋 Ongoing Tasks
-
 **Note:** Use the ✅ Move Tasks Action to relocate completed tasks to the associated session.
 
-**Real Tasks:**
-- [ ]  **Task for Len: Test from Len MacBook Air for syncing to MacMini**
-- [ ] From 16/10/2025 Bronwyn is waiting on an email for her MS teams meeting with the Dietician - it should arrive this week. She SMS's me about it as I think she is worried about whether it will work or not.
+**Len To Investigate for Apex/Client work:**
+- [ ] Find way to control iPad remotely where we can both view it
+- [ ] iPhone Mirroring: Access control centre (try AirPlay?)
+- [ ] Bring SMS/Email communications into session entries
+- [ ] Test from Len MacBook Air syncing to MacMini** (For testing Apex work when travelling)
+- [ ] Test from Len iMac syncing to MacMini** (Separate user accounts to test Apex for each user in Mac environment )
+
+**For Bronwyn:**
+- [ ] From 16/10/2025 Bronwyn is waiting on an email for her MS teams meeting with the Dietician - it should arrive this week. She SMS's me about it as I think she is worried about whether it will work or not. Received an email with a link and it worked.`j 
 - [ ] Test Collaboration via Facetime to see if we can both update the Tasks File
 - [ ] Organise Health Diary and linked references
 - [ ] Central technical information storage management
 - [ ] Hearing Aids connect to PC for Facetime Calls
 - [ ] Cremorne Medical Centre Health records - enter into Health File
 - [ ] PASSKEYS (Telstra + possibly others)
-- [ ] Phone Appetite for Change - verify appointment in system (20 Oct 8:30am)
-- [ ] Get Westpac eStatement
+- [x] Phone Appetite for Change - verify appointment in system (20 Oct 8:30am) ✅ 2025-10-20
+- [x] Get Westpac & St George eStatements ✅ 2025-10-20
+- [ ] Check Spellchecking in Pages
+- [ ] Check what card Appetite for Change will use when billing
 - [ ] Macquarie Bank Statements - save into tax 2026
 - [ ] Telstra Dividend payment - scan and store Tax 2026
-- [ ] St George internet banking - ensure it all works
+- [x] St George internet banking - ensure it all works ✅ 2025-10-20
 - [ ] Consolidate health information into one file
 - [ ] Move blood pressure readings from Pages to Numbers as a spreadsheet should make managing this ongoing tasks easier
 - [ ] Subscriptions and payments: New Visa card - add to 1Password and Apple Wallet
 - [ ] ApplePay: Monitor November data payment (card number same, CCV/expiry different)
-- [ ] Banking: Close "save" box if it reappears
+- [ ] St George Banking: Close "save" to new 1Password record box if it reappears. Only occurs seldomly.
 - [ ] Plan Partners: Check payments and funds (NDIS in progress)
-- [ ] Apps on new iPhone - install and configure
+- [x] Apps on new iPhone - install and configure ✅ 2025-10-20
 - [ ] Next Bus App - install
 - [ ] U3A summit web - test new system
 - [ ] TAX: Colonial First State Annual statement
 - [ ] TAX: iShares annual Tax Statement (ready)
 - [ ] TAX: Check Macquarie bank statement timing (quarterly or 6-monthly from Sept/Oct)
-- [ ] Telstra: Update email correspondence info (HIN number discrepancy from March 2024)
+- [x] Telstra: Update email correspondence info (HIN number discrepancy from March 2024) re: Tax. Not an issue. ✅ 2025-10-20
 
 [[#Bronwyn Dashboard|↑ Top]]
 
@@ -96,17 +105,22 @@
 **Tasks:**
 - [ ] Try to do a Yoga session during today's session
 - [ ] Go through Bronwyn's list of tasks
+- [ ] Blood pressure readings file - start to move from Pages to Numbers
+- [ ] Attend to tasks from the Ongoing Tasks Section
+
 ---
 #### 📆 Monday 20 Oct 2025
-**Time:** [06:00] to [END]  
+**Time:** [06:00] to [12:00]  
 **Remote:** [HOURS]  
 **Invoice:** Not Created
 
 **Tasks:**
 - [ ] Go through Bronwyn's list of tasks
+- [ ] Find old apartment folder in finder - there is one in email
 - [ ] Discuss ongoing Tasks entries and mark off what is done
 - [ ] Discuss blood pressure and her readings file - start to move to the numbers file.
-- [ ] Have a relaxation session.
+- [ ] Mention upcoming DST change and meeting at 4:00PM for next week
+- [ ] Attend to tasks from the Ongoing Tasks Section
 
 ---
 [[#Bronwyn Dashboard|↑ Top]]
@@ -322,40 +336,6 @@
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
-## 📝 Notes for Len
 
-**Technical:**
-- Use new Client file each year
-- New iMac Deskview Camera settings (per application, purple video/audio icon)
-- [x] Turn off Collaboration when using Facetime ✅ 2025-10-13
-
-**To Investigate:**
-- [ ] Find way to control iPad remotely where we can both view it
-- [ ] iPhone Mirroring: Access control centre (try AirPlay?)
-- [ ] Bring SMS/Email communications into session entries
-- [ ] Apple Indexing - Slow search (Aveo email example)
-
-[[#Bronwyn Dashboard|↑ Top]]
 
 ---
-## 💬 Notes for Bronwyn
-
-**Key Principles:**
-- Use new Task file each year
-- Calendar is for Scheduling, not keeping a diary
-- Apple Notes are best for mobile phone use
-- Keep tasks simple and actionable
-
-[[#Bronwyn Dashboard|↑ Top]]
-
----
-## 📧 Communications Log
-
-**Recent:**
-- 2025-10-14: Invoice sent (BF13102025) for sessions 03/10 + 13/10
-- 2025-10-08: Remote session scheduled
-- 2025-10-06: Session confirmed for Monday
-
-**Email Templates:** See [[Bronwyn_Workflow_Guide#Email Templates|Workflow Guide - Email Templates]]
-
-[[#Bronwyn Dashboard|↑ Top]]
