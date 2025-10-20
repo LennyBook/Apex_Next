@@ -111,7 +111,7 @@
 ---
 #### 📆 Monday 20 Oct 2025
 **Time:** [06:00] to [12:00]  
-**Remote:** [HOURS]  
+**Remote:** [1.0]  
 **Invoice:** Not Created
 
 **Tasks:**
