@@ -39,6 +39,9 @@
 ---
 ## 📅 Future Sessions
 **Upcoming (Reverse Chronological):**
+- [ ] [[#📆 Monday 24 Nov 2025|Bronwyn Session 24-11-2025]] ⏰ 06:00 (16:00 SYD) [[#📆 Monday 24 Nov 2025|→]]
+- [ ] [[#📆 Monday 17 Nov 2025|Bronwyn Session 17-11-2025]] ⏰ 06:00 (16:00 SYD) [[#📆 Monday 17 Nov 2025|→]]
+- [ ] [[#📆 Monday 10 Nov 2025|Bronwyn Session 10-11-2025]] ⏰ 06:00 (16:00 SYD) [[#📆 Monday 10 Nov 2025|→]]
 - [ ] [[#📆 Monday 03 Nov 2025|Bronwyn Session 03-11-2025]] ⏰ 06:00 (16:00 SYD) [[#📆 Monday 03 Nov 2025|→]]
 - [ ] [[#📆 Monday 27 Oct 2025|Bronwyn Session 27-10-2025]] ⏰ 06:00 (16:00 SYD) [[#📆 Monday 27 Oct 2025|→]]
 ---
@@ -86,6 +89,39 @@
 ---
 ## 📅 November 2025
 
+#### 📆 Monday 24 Nov 2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Tasks:**
+- [ ] Aim to do a Yoga Session During Today's Session
+- [ ] Attend to Bronwyns Tasks Lists 2025
+- [ ] Attend to Tasks from the [[#📋 Ongoing Tasks|Ongoing Tasks]] Section
+
+---
+#### 📆 Monday 17 Nov 2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Tasks:**
+- [ ] Aim to do a Yoga Session During Today's Session
+- [ ] Attend to Bronwyns Tasks Lists 2025
+- [ ] Attend to Tasks from the [[#📋 Ongoing Tasks|Ongoing Tasks]] Section
+
+---
+#### 📆 Monday 10 Nov 2025
+**Time:** [START] to [END]  
+**Remote:** [HOURS]  
+**Invoice:** Not Created
+
+**Tasks:**
+- [ ] Aim to do a Yoga Session During Today's Session
+- [ ] Attend to Bronwyns Tasks Lists 2025
+- [ ] Attend to Tasks from the [[#📋 Ongoing Tasks|Ongoing Tasks]] Section
+
+---
 #### 📆 Monday 03 Nov 2025
 **Time:** [START] to [END]  
 **Remote:** [HOURS]  

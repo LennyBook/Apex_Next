@@ -104,6 +104,7 @@ def move_tasks_to_session(file_path, dry_run=False):
     
     # First, find all insertion points (before modifying content)
     insertions = []  # List of (position, tasks_text, session_date)
+    skipped_count = 0
     
     for completion_date, tasks in tasks_by_date.items():
         print(f"\n🗓️  Processing {len(tasks)} task(s) from {completion_date}:")
