@@ -115,7 +115,7 @@ for i in $(seq 1 $NUM_SESSIONS); do
 $FUTURE_REMINDERS"
     fi
     
-    # Build month section template
+    # Build month section template with default tasks
     TEMPLATE="
 ---
 #### 📆 $NEXT_DATE_DISPLAY
@@ -124,7 +124,9 @@ $FUTURE_REMINDERS"
 **Invoice:** Not Created
 
 **Tasks:**
-- [ ] TBA
+- [ ] Aim to do a Yoga session during today's session
+- [ ] Go through Bronwyn's list of tasks
+- [ ] Attend to tasks from the Ongoing Tasks Section
 "
     MONTH_TEMPLATES="${MONTH_TEMPLATES}${TEMPLATE}"
     
@@ -181,7 +183,9 @@ for i in $(seq 1 $NUM_SESSIONS); do
 **Invoice:** Not Created
 
 **Tasks:**
-- [ ] TBA
+- [ ] Aim to do a Yoga session during today's session
+- [ ] Go through Bronwyn's list of tasks
+- [ ] Attend to tasks from the Ongoing Tasks Section
 
 ---"
     
