@@ -133,8 +133,6 @@ class InvoiceGenerator:
         }}
         
         .content-wrapper {{
-            max-height: calc(29.7cm - 30mm - 210px);
-            overflow: hidden;
             margin-bottom: 20px;
         }}
         
@@ -188,35 +186,12 @@ class InvoiceGenerator:
             background-color: #EBF5FB;
         }}
         
-        .footer-block {{
-            position: absolute;
-            bottom: 10mm;
-            left: 10mm;
-            right: 10mm;
-            width: calc(100% - 20mm);
-        }}
-        
-        .totals {{
-            text-align: right;
-            margin: 0 0 20px 0;
-            padding-top: 25px;
-            font-size: 14pt;
-        }}
-        
-        .totals p {{
-            margin: 6px 0;
-        }}
-        
-        .totals p:last-child {{
-            border-top: 1px solid #999;
-            padding-top: 8px;
-            margin-top: 8px;
-        }}
-        
         .footer {{
             text-align: center;
             font-style: italic;
             color: #666;
+            margin-top: 30px;
+            margin-bottom: 20px;
         }}
         
         @media print {{
@@ -233,12 +208,8 @@ class InvoiceGenerator:
                 color: #0066CC;
             }}
             
-            h1, .header-boxes, table.invoice-table, .footer-block {{
+            h1, .header-boxes, table.invoice-table, .footer {{
                 page-break-inside: avoid;
-            }}
-            
-            .footer-block {{
-                page-break-before: avoid;
             }}
             
             /* Chrome-specific fix for border rendering */
@@ -310,18 +281,27 @@ class InvoiceGenerator:
 """
         
         # Calculate empty rows dynamically
-        # With absolute footer and max-height wrapper, we can be generous for short invoices
-        # But NO empty rows for long invoices (4+ items) to avoid overflow
+        # Aim for consistent invoice height with totals in table
         if len(line_items) <= 2:
-            num_empty_rows = 7
-        elif len(line_items) == 3:
             num_empty_rows = 5
+        elif len(line_items) == 3:
+            num_empty_rows = 3
         else:
-            # 4+ items: no empty rows, content is already substantial
-            num_empty_rows = 0
+            # 4+ items: minimal empty rows
+            num_empty_rows = 1
         
-        for _ in range(num_empty_rows):
-            html += """            <tr>
+        for i in range(num_empty_rows):
+            # Last row contains the totals
+            if i == num_empty_rows - 1:
+                html += f"""            <tr>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td style="text-align: right; font-weight: 600;">Paid:</td>
+                <td style="font-weight: 600;">$0.00</td>
+            </tr>
+"""
+            else:
+                html += """            <tr>
                 <td>&nbsp;</td>
                 <td>&nbsp;</td>
                 <td>&nbsp;</td>
@@ -329,19 +309,19 @@ class InvoiceGenerator:
             </tr>
 """
         
-        html += f"""        </tbody>
+        # Final row with total due
+        html += f"""            <tr>
+                <td>&nbsp;</td>
+                <td>&nbsp;</td>
+                <td style="text-align: right; font-weight: 700; border-top: 1px solid #999; padding-top: 8px;">Total Due:</td>
+                <td style="font-weight: 700; border-top: 1px solid #999; padding-top: 8px;">${total_amount:,.2f}</td>
+            </tr>
+        </tbody>
         </table>
     </div>
     
-    <div class="footer-block">
-        <div class="totals">
-            <p><strong>Paid:</strong> $0.00</p>
-            <p><strong>Total Due:</strong> ${total_amount:,.2f}</p>
-        </div>
-        
-        <div class="footer">
-            <p>Thank you for your Business!</p>
-        </div>
+    <div class="footer">
+        <p>Thank you for your Business!</p>
     </div>
 </body>
 </html>
