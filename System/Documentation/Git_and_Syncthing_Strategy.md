@@ -8,9 +8,45 @@ This document clarifies how Git and Syncthing work together in Apex_Next to prov
 
 ---
 
-## The Two Git Workflows
+## The Three-Tier Git Strategy
 
-### 1. Windsurf (AI) Git Commits
+### 1. Obsidian Git Plugin (Auto-Commits)
+
+**Purpose:** Safety net for all work (AI and independent)
+
+**How it works:**
+- Auto-commits every 10 minutes
+- Simple message: `vault backup: 2025-10-20 16:34:52`
+- Does NOT trigger pre-commit hooks (bypasses validation)
+- Backs up ALL Apex_Next content (entire vault)
+
+**User role:** Nothing - fully automatic
+
+---
+
+### 2. Manual Git Buttons (User Control)
+
+**Purpose:** Save points for independent work
+
+**How it works:**
+- Click buttons in dashboard
+- Creates commits with timestamps
+- View history, check status, undo commits
+- No command-line knowledge needed
+
+**Available buttons:**
+- **💾 Save Point** - Create manual checkpoint
+- **📜 History** - View last 20 commits
+- **📊 Status** - Show what's changed
+- **↩️ Undo Last** - Remove last commit (keeps changes)
+
+**User role:** Click when you want a save point
+
+**See:** [[Git_Buttons_Setup|Git Buttons Setup Guide]] for full details
+
+---
+
+### 3. Windsurf (AI) Git Commits
 
 **Purpose:** Meaningful, structured commits for AI-driven work
 
