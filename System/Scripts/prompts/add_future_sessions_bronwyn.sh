@@ -93,7 +93,8 @@ for i in $(seq 1 $NUM_SESSIONS); do
     NEXT_MONTH=$(date -j -f "%Y-%m-%d" "$NEXT_DATE_ISO" "+%B %Y" 2>/dev/null)
     
     # Calculate client time using timezone calculator (automatic DST handling)
-    CLIENT_TIME=$(python3 "$TIMEZONE_CALCULATOR" "$NEXT_DATE_ISO" "$YOUR_DEFAULT_TIME" "$YOUR_TIMEZONE" "$CLIENT_TIMEZONE" 2>/dev/null | grep "Target:" | awk '{print $2}' | cut -d':' -f1-2)
+    # Output format: "   Target: 2025-11-10 16:00 AEDT"
+    CLIENT_TIME=$(python3 "$TIMEZONE_CALCULATOR" "$NEXT_DATE_ISO" "$YOUR_DEFAULT_TIME" "$YOUR_TIMEZONE" "$CLIENT_TIMEZONE" 2>/dev/null | grep "Target:" | awk '{print $3}')
     
     if [ -z "$CLIENT_TIME" ]; then
         echo "⚠️  Warning: Could not calculate timezone for $NEXT_DATE_ISO, using fallback"

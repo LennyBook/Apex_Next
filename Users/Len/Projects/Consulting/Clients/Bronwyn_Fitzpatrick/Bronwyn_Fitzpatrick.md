@@ -41,7 +41,6 @@
 **Upcoming (Reverse Chronological):**
 - [ ] Bronwyn Session 03-11-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 03 Nov 2025|→]]
 - [ ] Bronwyn Session 27-10-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 27 Oct 2025|→]]
-- [ ] Bronwyn Session 20-10-2025 ⏰ 06:00 (15:00 SYD) [[#📆 Monday 20 Oct 2025|→]]
 ---
 ## 📋 Ongoing Tasks
 **Note:** Use the ✅ Move Tasks Action to relocate completed tasks to the associated session.
@@ -93,7 +92,9 @@
 **Invoice:** Not Created
 
 **Tasks:**
-- [ ] TBA
+- [ ] Aim to do a Yoga session during today's session
+- [ ] Go through Bronwyn's list of tasks
+- [ ] Attend to tasks from the Ongoing Tasks Section
 
 ---
 [[#Bronwyn Dashboard|↑ Top]]
@@ -107,7 +108,7 @@
 **Invoice:** Not Created
 
 **Tasks:**
-- [ ] Try to do a Yoga session during today's session
+- [ ] Aim to do a Yoga session during today's session
 - [ ] Go through Bronwyn's list of tasks
 - [ ] Blood pressure readings file - start to move from Pages to Numbers
 - [ ] Attend to tasks from the Ongoing Tasks Section
