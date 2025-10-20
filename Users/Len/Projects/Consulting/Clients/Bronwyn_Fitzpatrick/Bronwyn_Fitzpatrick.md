@@ -23,7 +23,12 @@
 
 ---
 ## 🏃 Actions
+
+**Project Actions:**
 <a href="obsidian://shell-commands/?vault=Apex_Next&execute=5sq304aets" title="Add 3 more future session placeholders"><big>📅 Add Future Sessions</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=2z2lg7bvf0" title="Sync tasks to Apple Calendar"><big>📆 Sync Calendar</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Invoice</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=1kzecj3u4d" title="Move completed tasks to current session"><big>✅ Move Tasks</big></a>
+
+**Git Actions (Manual Save/Restore):**
+<a href="obsidian://shell-commands/?vault=Apex_Next&execute=git_save" title="Create manual save point"><big>💾 Save Point</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=git_history" title="View recent commits"><big>📜 History</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=git_status" title="Show what's changed"><big>📊 Status</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=git_undo" title="Undo last commit (keeps changes)"><big>↩️ Undo Last</big></a>
 
 ---
 ## File Links
@@ -37,7 +42,6 @@
 - [ ] Bronwyn Session 03-11-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 03 Nov 2025|→]]
 - [ ] Bronwyn Session 27-10-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 27 Oct 2025|→]]
 - [ ] Bronwyn Session 20-10-2025 ⏰ 06:00 (15:00 SYD) [[#📆 Monday 20 Oct 2025|→]]
-- [ ] DST Change 📅 2025-10-25 ⏰ 18:00 (Slovakia -1hr, Bronwyn → 16:00 SYD)
 ---
 ## 📋 Ongoing Tasks
 **Note:** Use the ✅ Move Tasks Action to relocate completed tasks to the associated session.
@@ -48,7 +52,6 @@
 - [ ] Bring SMS/Email communications into session entries
 - [ ] Test from Len MacBook Air syncing to MacMini** (For testing Apex work when travelling)
 - [ ] Test from Len iMac syncing to MacMini** (Separate user accounts to test Apex for each user in Mac environment )
-- [ ] [[]]
 
 **For Bronwyn:**
 - [ ] From 16/10/2025 Bronwyn is waiting on an email for her MS teams meeting with the Dietician - it should arrive this week. She SMS's me about it as I think she is worried about whether it will work or not. Received an email with a link and it worked.`j 
