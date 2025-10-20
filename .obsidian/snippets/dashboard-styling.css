@@ -14,9 +14,17 @@
 }
 
 /* Section label emojis in bold text (📁 Files:, 📚 Guides:, etc.) - Make larger */
+/* Only enlarge bold text at the start of lines (labels), not inline bold */
+.markdown-preview-view p > strong:first-child,
+.cm-line > .cm-strong:first-child {
+    font-size: 1.3em;
+}
+
+/* Keep inline bold text at normal size for readability */
 .markdown-preview-view strong,
 .cm-strong {
-    font-size: 1.3em;
+    font-size: inherit;
+    font-weight: 600;
 }
 
 /* Action button links - Make larger to match */
