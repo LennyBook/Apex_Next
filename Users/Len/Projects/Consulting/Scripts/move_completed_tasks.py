@@ -89,8 +89,10 @@ def move_tasks_to_session(file_path, dry_run=False):
         print(f"  - {task['text']} (completed {task['date']})")
     
     if dry_run:
-        print("\n🔍 DRY RUN - No changes made")
-        return True
+        print("\n🔍 DRY RUN - Would process these tasks")
+        # Still show what would happen
+    else:
+        print("\n📝 Processing tasks...")
     
     # Group tasks by completion date
     tasks_by_date = {}
@@ -167,9 +169,12 @@ def move_tasks_to_session(file_path, dry_run=False):
     
     # Write back to file
     if moved_count > 0:
-        with open(file_path, 'w', encoding='utf-8') as f:
-            f.write(modified_content)
-        print(f"\n✅ Successfully moved {moved_count} task(s)")
+        if not dry_run:
+            with open(file_path, 'w', encoding='utf-8') as f:
+                f.write(modified_content)
+            print(f"\n✅ Successfully moved {moved_count} task(s)")
+        else:
+            print(f"\n🔍 DRY RUN - Would move {moved_count} task(s)")
     
     if skipped_count > 0:
         print(f"⚠️  Skipped {skipped_count} task(s) (no matching session)")
