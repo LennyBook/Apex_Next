@@ -106,7 +106,7 @@ for i in $(seq 1 $NUM_SESSIONS); do
     # Build Future Sessions reminder (these go in REVERSE order, so prepend)
     # Format: Bronwyn Session DD-MM-YYYY (Australian/British format)
     # No ISO date needed - Apple Calendar sync extracts date from description
-    REMINDER="- [ ] Bronwyn Session $NEXT_DATE_DISPLAY ⏰ $YOUR_DEFAULT_TIME ($CLIENT_TIME SYD) [[#📆 $NEXT_DATE_FULL|→]]"
+    REMINDER="- [ ] [[#📆 $NEXT_DATE_FULL|Bronwyn Session $NEXT_DATE_DISPLAY]] ⏰ $YOUR_DEFAULT_TIME ($CLIENT_TIME SYD) [[#📆 $NEXT_DATE_FULL|→]]"
     
     if [ -z "$FUTURE_REMINDERS" ]; then
         FUTURE_REMINDERS="$REMINDER"

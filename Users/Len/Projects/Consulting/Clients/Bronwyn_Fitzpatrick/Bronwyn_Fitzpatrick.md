@@ -39,8 +39,8 @@
 ---
 ## 📅 Future Sessions
 **Upcoming (Reverse Chronological):**
-- [ ] Bronwyn Session 03-11-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 03 Nov 2025|→]]
-- [ ] Bronwyn Session 27-10-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 27 Oct 2025|→]]
+- [ ] [[#📆 Monday 03 Nov 2025|Bronwyn Session 03-11-2025]] ⏰ 06:00 (16:00 SYD) [[#📆 Monday 03 Nov 2025|→]]
+- [ ] [[#📆 Monday 27 Oct 2025|Bronwyn Session 27-10-2025]] ⏰ 06:00 (16:00 SYD) [[#📆 Monday 27 Oct 2025|→]]
 ---
 ## 📋 Ongoing Tasks
 **Note:** Use the ✅ Move Tasks Action to relocate completed tasks to the associated session.
