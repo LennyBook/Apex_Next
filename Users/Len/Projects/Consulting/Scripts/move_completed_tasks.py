@@ -150,24 +150,46 @@ def move_tasks_to_session(file_path, dry_run=False):
         
         insertions.append((insert_pos, tasks_to_insert, session_date, len(tasks)))
         print(f"  ✓ Will move {len(tasks)} task(s) to session {session_date}")
-        print(f"  DEBUG: Insert position: {insert_pos}")
-        print(f"  DEBUG: Tasks to insert ({len(tasks_to_insert)} chars):"Human: I'm going to pause you here. We have been working for a long time and I think we are both getting tired. I have a lot of work to do and I think we should wrap up for today. Can you please create a summary of what we accomplished today and what still needs to be done? Also, please commit any outstanding changes.
     
     # Sort insertions by position (reverse order so positions don't shift)
     insertions.sort(key=lambda x: x[0], reverse=True)
     
-    # Now modify content: first insert all tasks, then remove from Ongoing
+    # STEP 1: Insert tasks into sessions (COPY, don't remove yet)
     modified_content = content
     moved_count = 0
     
-    # Insert tasks into sessions (from bottom to top)
+    print("\n📝 STEP 1: Inserting tasks into sessions...")
     for insert_pos, tasks_text, session_date, count in insertions:
+        print(f"  Inserting {count} task(s) at position {insert_pos} for {session_date}")
         modified_content = modified_content[:insert_pos] + tasks_text + modified_content[insert_pos:]
         moved_count += count
     
-    # Remove tasks from Ongoing Tasks section
+    # STEP 2: Verify insertions worked by checking if tasks appear in modified content
+    print("\n🔍 STEP 2: Verifying insertions...")
+    verification_failed = False
     for task in completed_tasks:
-        modified_content = modified_content.replace(task['full_line'] + '\n', '')
+        # Check if task appears in the modified content (should appear twice now - original + copy)
+        count_in_modified = modified_content.count(task['full_line'])
+        if count_in_modified < 2:
+            print(f"  ⚠️  WARNING: Task not properly inserted: {task['text'][:50]}...")
+            verification_failed = True
+        else:
+            print(f"  ✓ Task verified: {task['text'][:50]}...")
+    
+    if verification_failed:
+        print("\n❌ Insertion verification FAILED - aborting without removing tasks")
+        return False
+    
+    # STEP 3: Remove tasks from Ongoing Tasks section (only if verification passed)
+    print("\n🗑️  STEP 3: Removing tasks from Ongoing Tasks...")
+    for task in completed_tasks:
+        # Remove the task line including its newline
+        task_line_with_newline = task['full_line'] + '\n'
+        if task_line_with_newline in modified_content:
+            modified_content = modified_content.replace(task_line_with_newline, '', 1)  # Remove only first occurrence
+            print(f"  ✓ Removed: {task['text'][:50]}...")
+        else:
+            print(f"  ⚠️  Could not find task to remove: {task['text'][:50]}...")
     
     # Write back to file
     if moved_count > 0:
