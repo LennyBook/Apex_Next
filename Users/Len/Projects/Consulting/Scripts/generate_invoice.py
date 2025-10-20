@@ -186,6 +186,23 @@ class InvoiceGenerator:
             background-color: #EBF5FB;
         }}
         
+        .totals {{
+            text-align: right;
+            margin: 40px 0 20px 0;
+            padding-right: 0;
+            font-size: 14pt;
+        }}
+        
+        .totals p {{
+            margin: 8px 0;
+        }}
+        
+        .totals .total-due {{
+            border-top: 1px solid #999;
+            padding-top: 12px;
+            margin-top: 12px;
+        }}
+        
         .footer {{
             text-align: center;
             font-style: italic;
@@ -280,44 +297,14 @@ class InvoiceGenerator:
             </tr>
 """
         
-        # Calculate empty rows dynamically
-        # Aim for consistent invoice height with totals in table
-        if len(line_items) <= 2:
-            num_empty_rows = 5
-        elif len(line_items) == 3:
-            num_empty_rows = 3
-        else:
-            # 4+ items: minimal empty rows
-            num_empty_rows = 1
-        
-        for i in range(num_empty_rows):
-            # Last row contains the totals
-            if i == num_empty_rows - 1:
-                html += f"""            <tr>
-                <td>&nbsp;</td>
-                <td>&nbsp;</td>
-                <td style="text-align: right; font-weight: 600;">Paid:</td>
-                <td style="font-weight: 600;">$0.00</td>
-            </tr>
-"""
-            else:
-                html += """            <tr>
-                <td>&nbsp;</td>
-                <td>&nbsp;</td>
-                <td>&nbsp;</td>
-                <td>&nbsp;</td>
-            </tr>
-"""
-        
-        # Final row with total due
-        html += f"""            <tr>
-                <td>&nbsp;</td>
-                <td>&nbsp;</td>
-                <td style="text-align: right; font-weight: 700; border-top: 1px solid #999; padding-top: 8px;">Total Due:</td>
-                <td style="font-weight: 700; border-top: 1px solid #999; padding-top: 8px;">${total_amount:,.2f}</td>
-            </tr>
-        </tbody>
+        # No empty rows - table contains only actual line items
+        html += """        </tbody>
         </table>
+    </div>
+    
+    <div class="totals">
+        <p><strong>Paid:</strong> $0.00</p>
+        <p class="total-due"><strong>Total Due:</strong> ${:,.2f}</p>
     </div>
     
     <div class="footer">
@@ -325,7 +312,7 @@ class InvoiceGenerator:
     </div>
 </body>
 </html>
-"""
+""".format(total_amount)
         
         return html
     
