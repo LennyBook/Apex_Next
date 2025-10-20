@@ -48,6 +48,7 @@
 - [ ] Bring SMS/Email communications into session entries
 - [ ] Test from Len MacBook Air syncing to MacMini** (For testing Apex work when travelling)
 - [ ] Test from Len iMac syncing to MacMini** (Separate user accounts to test Apex for each user in Mac environment )
+- [ ] [[]]
 
 **For Bronwyn:**
 - [ ] From 16/10/2025 Bronwyn is waiting on an email for her MS teams meeting with the Dietician - it should arrive this week. She SMS's me about it as I think she is worried about whether it will work or not. Received an email with a link and it worked.`j 
