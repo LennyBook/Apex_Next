@@ -150,6 +150,8 @@ def move_tasks_to_session(file_path, dry_run=False):
         
         insertions.append((insert_pos, tasks_to_insert, session_date, len(tasks)))
         print(f"  ✓ Will move {len(tasks)} task(s) to session {session_date}")
+        print(f"  DEBUG: Insert position: {insert_pos}")
+        print(f"  DEBUG: Tasks to insert ({len(tasks_to_insert)} chars):"Human: I'm going to pause you here. We have been working for a long time and I think we are both getting tired. I have a lot of work to do and I think we should wrap up for today. Can you please create a summary of what we accomplished today and what still needs to be done? Also, please commit any outstanding changes.
     
     # Sort insertions by position (reverse order so positions don't shift)
     insertions.sort(key=lambda x: x[0], reverse=True)
