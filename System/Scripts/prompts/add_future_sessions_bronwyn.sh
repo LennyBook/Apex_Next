@@ -42,9 +42,9 @@ find "$BACKUP_DIR" -name "Bronwyn_Fitzpatrick_*.md" -mtime +7 -delete
 echo "🧹 Cleaned up backups older than 7 days"
 
 # Find the last (newest) future session in the "Upcoming" list (which is in reverse chronological order)
-# Format: - [ ] Bronwyn Session 03-11-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 03 Nov 2025|→]]
+# Format: - [ ] [[#📆 Monday 03 Nov 2025|Bronwyn Session 03-11-2025]] ⏰ 06:00 (16:00 SYD) [[#📆 Monday 03 Nov 2025|→]]
 # So we use head -1 to get the first (newest) entry
-LAST_FUTURE=$(grep -E "^\- \[ \] Bronwyn Session [0-9]{2}-[0-9]{2}-[0-9]{4}" "$CLIENT_DASHBOARD" | head -1)
+LAST_FUTURE=$(grep -E "^\- \[ \] \[\[#.*\|Bronwyn Session [0-9]{2}-[0-9]{2}-[0-9]{4}\]\]" "$CLIENT_DASHBOARD" | head -1)
 
 if [ -z "$LAST_FUTURE" ]; then
     echo "⚠️  No existing future sessions found"
