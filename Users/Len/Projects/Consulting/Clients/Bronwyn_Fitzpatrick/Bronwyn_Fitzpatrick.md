@@ -94,7 +94,7 @@
 **Tasks:**
 - [ ] Aim to do a Yoga session during today's session
 - [ ] Go through Bronwyn's list of tasks
-- [ ] Attend to tasks from the Ongoing Tasks Section
+- [ ] Attend to tasks from the [[#📋 Ongoing Tasks|Ongoing Tasks]] Section
 
 ---
 [[#Bronwyn Dashboard|↑ Top]]
