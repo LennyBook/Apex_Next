@@ -134,6 +134,28 @@
 - [ ] Look at spellchecking and why it does not seem to be available in pages.
 
 ---
+#### 📆 Monday 13 Oct 2025
+**Time:** [07:00] to [13:15]  
+**Remote:** [1.0]  
+**Invoice:** Not Created
+
+**Invoice Line Items:**
+- 13/10/2025: Facetime session - Contacts management training, Microsoft Teams setup for dietician appointments, MyGov access, file organization (Andy Kean receipt), blood pressure document updates, calendar vs diary discussion (5.75 hours)
+- 13/10/2025: Remote - System configuration and file updates (1.0 hours)
+
+**Tasks:**
+- [x] Not happy with how contacts are working - gave lesson on usage ✅ 2025-10-13
+- [x] Central technical information storage discussion ✅ 2025-10-13
+- [x] Learn how to edit contact entries ✅ 2025-10-13
+- [x] Setup Microsoft Teams for Dietician Appointments ✅ 2025-10-13
+- [x] MyGov email - logged on to check ✅ 2025-10-13
+- [x] Find Andy Kean tax receipt in finder ✅ 2025-10-13
+- [x] Check Blood Pressure document re font change ✅ 2025-10-13
+- [x] Setup contact for DR GABRIELLA HEREC ✅ 2025-10-13
+- [x] Check email from Movement 101 ✅ 2025-10-13
+- [x] Discussed Calendar vs Diary usage ✅ 2025-10-13
+
+---
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
