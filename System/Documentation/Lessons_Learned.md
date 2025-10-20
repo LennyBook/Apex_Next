@@ -552,10 +552,53 @@ This document is a step toward that vision - capturing experience and making it 
 
 ## Related Documents
 
-- [[Intelligence_System_Development|Intelligence System Development]] - Overall vision
-- [[Session_Summary_2025-10-20|Session Summary]] - Today's detailed record
-- [[Script_Conventions|Script Conventions]] - Coding standards
-- [[Git_and_Syncthing_Strategy|Git Strategy]] - Version control approach
+### Core Context (Always Load)
+- `System/Context/AI_Instructions.md` - How AI should work with Apex
+- `System/Context/Apex_Overview.md` - What Apex is
+- `System/Context/Session_Protocol.md` - Start/end procedures
+
+### Knowledge Base
+- `System/LIMITATIONS_AND_NOTES.md` - Failed attempts and known limitations
+- `System/Documentation/Lessons_Learned.md` - This document (patterns and insights)
+- `System/Documentation/Session_Summary_2025-10-20.md` - Today's detailed record
+
+### Technical References
+- `System/Documentation/Script_Conventions.md` - Coding standards
+- `System/Documentation/Git_and_Syncthing_Strategy.md` - Version control approach
+- `System/Tasks/Intelligence_System_Development.md` - Overall vision
+
+---
+
+## How to Use This Document
+
+### At Session Start
+1. **AI should read:**
+   - `System/Context/AI_Instructions.md` (Level 1 context)
+   - `System/LIMITATIONS_AND_NOTES.md` (known issues)
+   - `System/Documentation/Lessons_Learned.md` (this file)
+   - Latest session summary
+
+2. **Apply relevant patterns:**
+   - Check if current task matches known patterns
+   - Use established solutions for similar problems
+   - Avoid repeating failed attempts
+
+### During Work
+1. **Reference when stuck:**
+   - Check if similar problem was solved before
+   - Apply relevant testing strategy
+   - Use established development patterns
+
+2. **Add new lessons:**
+   - Document new patterns discovered
+   - Record failures and why they failed
+   - Capture insights for future use
+
+### At Session End
+1. **Update this document:**
+   - Add new lessons learned
+   - Update patterns with new examples
+   - Cross-reference with session summary
 
 ---
 
@@ -564,6 +607,8 @@ This document is a step toward that vision - capturing experience and making it 
 **Vision:** Apex learns from experience and gets better over time, just like a human developer.
 
 ---
+
+**Integration:** This document is part of the Intelligence System - enabling self-awareness and continuous improvement across sessions and projects.
 
 **Last Updated:** 2025-10-20  
 **Next Review:** After next major session  
