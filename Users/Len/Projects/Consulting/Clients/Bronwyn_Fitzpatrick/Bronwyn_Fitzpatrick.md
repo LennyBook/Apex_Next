@@ -60,26 +60,21 @@
 - [ ] Hearing Aids Connect to PC for Facetime Calls
 - [ ] Cremorne Medical Centre Health Records - Enter Into Health File
 - [ ] PASSKEYS (Telstra + Possibly Others)
-- [x] Phone Appetite for Change - verify appointment in system (20 Oct 8:30am) ✅ 2025-10-20
-- [x] Get Westpac & St George eStatements ✅ 2025-10-20
 - [ ] Check Spellchecking in Pages
 - [ ] Check what card Appetite for Change will use when billing
 - [ ] Macquarie Bank Statements - save into tax 2026
 - [ ] Telstra Dividend payment - scan and store Tax 2026
-- [x] St George internet banking - ensure it all works ✅ 2025-10-20
 - [ ] Consolidate health information into one file
 - [ ] Move blood pressure readings from Pages to Numbers as a spreadsheet should make managing this ongoing tasks easier
 - [ ] Subscriptions and payments: New Visa card - add to 1Password and Apple Wallet
 - [ ] ApplePay: Monitor November data payment (card number same, CCV/expiry different)
 - [ ] St George Banking: Close "save" to new 1Password record box if it reappears. Only occurs seldomly.
 - [ ] Plan Partners: Check payments and funds (NDIS in progress)
-- [x] Apps on new iPhone - install and configure ✅ 2025-10-20
 - [ ] Next Bus App - install
 - [ ] U3A summit web - test new system
 - [ ] TAX: Colonial First State Annual statement
 - [ ] TAX: iShares annual Tax Statement (ready)
 - [ ] TAX: Check Macquarie bank statement timing (quarterly or 6-monthly from Sept/Oct)
-- [x] Telstra: Update email correspondence info (HIN number discrepancy from March 2024) re: Tax. Not an issue. ✅ 2025-10-20
 
 [[#Bronwyn Dashboard|↑ Top]]
 
@@ -120,6 +115,11 @@
 **Invoice:** Not Created
 
 **Tasks:**
+- [x] Phone Appetite for Change - verify appointment in system (20 Oct 8:30am) ✅ 2025-10-20
+- [x] Get Westpac & St George eStatements ✅ 2025-10-20
+- [x] St George internet banking - ensure it all works ✅ 2025-10-20
+- [x] Apps on new iPhone - install and configure ✅ 2025-10-20
+- [x] Telstra: Update email correspondence info (HIN number discrepancy from March 2024) re: Tax. Not an issue. ✅ 2025-10-20
 - [ ] Go through Bronwyn's list of tasks
 - [ ] Find old apartment folder in finder - there is one in email
 - [ ] Discuss ongoing Tasks entries and mark off what is done
