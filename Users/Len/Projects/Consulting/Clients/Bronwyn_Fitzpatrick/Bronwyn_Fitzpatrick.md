@@ -7,7 +7,15 @@
 
 **Client:** `Australia/Sydney` · **Your Time:** `Europe/Bratislava` · **Session Start:** `06:00` Slovakia · **Day:** Monday  
 **Current:** 15:00 Sydney (9-hour difference) · **After Oct 26:** 16:00 Sydney (10-hour difference)  
+**Next Session:** Monday 27 Oct 2025 at 06:00 Slovakia / 16:00 Sydney  
+**Last Session:** 20 Oct 2025 (today)  
 **Details:** [[../../Daylight_Saving_Schedule|DST Schedule]]
+
+**DST Reminders (Sync to Apple Calendar):**
+- [ ] DST Change 📅 2025-10-25 ⏰ 18:00 (Slovakia -1hr, Bronwyn → 16:00 SYD)
+- [ ] DST Change 📅 2026-03-28 ⏰ 18:00 (Slovakia +1hr, Bronwyn → 15:00 SYD)
+- [ ] DST Change 📅 2026-04-04 ⏰ 18:00 (Sydney -1hr, YOU start at 07:00!)
+- [ ] DST Change 📅 2026-10-24 ⏰ 18:00 (Slovakia -1hr, Bronwyn → 16:00 SYD)
 
 ---
 ## 🏃 Actions
@@ -25,8 +33,6 @@
 **Upcoming (Reverse Chronological):**
 - [ ] Bronwyn Session 03-11-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 03 Nov 2025|→]]
 - [ ] Bronwyn Session 27-10-2025 ⏰ 06:00 (16:00 SYD) [[#📆 Monday 27 Oct 2025|→]]
-- [ ] Bronwyn Session 20-10-2025 ⏰ 06:00 (15:00 SYD) [[#📆 Monday 20 Oct 2025|→]]
-- [ ] DST Change 📅 2025-10-25 ⏰ 18:00 (Slovakia -1hr, Bronwyn → 16:00 SYD)
 
 [[#Bronwyn Dashboard|↑ Top]]
 
