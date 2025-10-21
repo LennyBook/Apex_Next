@@ -44,8 +44,79 @@
 *(Use Add Future Sessions button to create new session placeholders)*
 
 ---
+## 📅 December 2025 (TEST DATA - ACTIVE TESTING)
+
+#### 📆 Monday 08 Dec 2025
+**Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
+**Invoice:** Not yet Created
+
+**Reminders:**
+- Aim to do a Yoga Session During today's Session
+- Attend to **Bronwyns Tasks Lists 2025**
+- Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
+
+**Session Time:** [<small>START</small>] to [<small>END</small>]  
+**Remote work:** [<small>HOURS</small>]
+
+**Invoice Line Items:**
+- 08/12/2025: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
+- 08/12/2025: Remote Support. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
+
+**Tasks:**
+- [ ] xxx
+- [ ] xxx
+- [ ] xxx
+- [ ] xxx
+
+---
+#### 📆 Monday 01 Dec 2025
+**Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
+**Invoice:** Not yet Created
+
+**Reminders:**
+- Aim to do a Yoga Session During today's Session
+- Attend to **Bronwyns Tasks Lists 2025**
+- Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
+
+**Session Time:** [<small>START</small>] to [<small>END</small>]  
+**Remote work:** [<small>HOURS</small>]
+
+**Invoice Line Items:**
+- 01/12/2025: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
+- 01/12/2025: Remote Support. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
+
+**Tasks:**
+- [ ] xxx
+- [ ] xxx
+- [ ] xxx
+- [ ] xxx
+
+---
 ## 📅 November 2025
 
+#### 📆 Monday 24 Nov 2025
+**Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
+**Invoice:** Not yet Created
+
+**Reminders:**
+- Aim to do a Yoga Session During today's Session
+- Attend to **Bronwyns Tasks Lists 2025**
+- Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
+
+**Session Time:** [<small>START</small>] to [<small>END</small>]  
+**Remote work:** [<small>HOURS</small>]
+
+**Invoice Line Items:**
+- 24/11/2025: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
+- 24/11/2025: Remote Support. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
+
+**Tasks:**
+- [ ] xxx
+- [ ] xxx
+- [ ] xxx
+- [ ] xxx
+
+---
 #### 📆 Monday 17 Nov 2025
 **Time:** [06:30] to [11:00]  
 **Remote:** [1.0]  
