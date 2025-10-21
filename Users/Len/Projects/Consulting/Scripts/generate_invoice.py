@@ -255,7 +255,7 @@ class InvoiceGenerator:
             font-style: normal;
             color: #666;
             margin-top: 10px;
-            font-size: 19px;
+            font-size: 17px;
             font-weight: 600;
         }}
         
@@ -284,7 +284,7 @@ class InvoiceGenerator:
             }}
             
             h1 {{
-                font-size: 34px;
+                font-size: 36px;
             }}
             
             .company-tagline {{
@@ -314,7 +314,7 @@ class InvoiceGenerator:
             <div class="logo">LG</div>
             <div>
                 <h1>Len Gillespie Consulting Services</h1>
-                <div class="company-tagline">Talk to me about what you need</div>
+                <div class="company-tagline">Talk to me about what You need...</div>
             </div>
         </div>
         
