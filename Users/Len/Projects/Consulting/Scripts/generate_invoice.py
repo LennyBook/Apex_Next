@@ -81,14 +81,14 @@ class InvoiceGenerator:
         }}
         
         .logo {{
-            width: 70px;
-            height: 70px;
+            width: 88px;
+            height: 88px;
             border-radius: 50%;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 32px;
+            font-size: 40px;
             font-weight: 700;
             color: white;
             letter-spacing: 2px;
@@ -96,7 +96,7 @@ class InvoiceGenerator:
         }}
         
         h1 {{
-            font-size: 32px;
+            font-size: 40px;
             font-weight: 600;
             margin: 0;
             padding: 0;
@@ -105,9 +105,9 @@ class InvoiceGenerator:
         }}
         
         .company-tagline {{
-            font-size: 15px;
+            font-size: 19px;
             color: #666;
-            margin-top: 3px;
+            margin-top: 4px;
             font-weight: 400;
             font-style: italic;
         }}
