@@ -55,18 +55,23 @@
 - Attend to **Bronwyns Tasks Lists 2025**
 - Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
 
-**Session Time:** [<small><span style="color: #FF6B6B; font-weight: bold;">START</span></small>] to [<small><span style="color: #FF6B6B; font-weight: bold;">END</span></small>]  
-**Remote work:** [<small><span style="color: #FF6B6B; font-weight: bold;">HOURS</span></small>] 
+**Session Time:** [<small><span style="color: #FF6B6B; font-weight: bold;">07:00</span></small>] to [<small><span style="color: #FF6B6B; font-weight: bold;">12:30</span></small>]  
+**Remote work:** [<small><span style="color: #FF6B6B; font-weight: bold;">1.5</span></small>] 
 
 **Invoice Line Items:**
 - 01/12/2025: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
 - 01/12/2025: Remote Support. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
 
 **Tasks:**
-- [ ] xxx
-- [ ] xxx
-- [ ] xxx
-- [ ] xxx
+- [x] Review and update 1Password with new credentials ✅ 2025-12-01
+- [x] Setup new email filters for better organization ✅ 2025-12-01
+- [x] Training session on iPhone calendar vs reminders usage ✅ 2025-12-01
+- [x] Configure accessibility features for better readability ✅ 2025-12-01
+- [x] Organize files in Finder - create new folder structure ✅ 2025-12-01
+- [x] Discuss upcoming appointments and add to calendar ✅ 2025-12-01
+- [x] Review Bronwyn's task list and prioritize items ✅ 2025-12-01
+- [x] Remote: System updates and Chrome browser update ✅ 2025-12-01
+- [x] Remote: Backup verification and iCloud storage check ✅ 2025-12-01
 
 ---
 ## 📅 November 2025 (TEST DATA - TEMPLATE REFERENCE)
