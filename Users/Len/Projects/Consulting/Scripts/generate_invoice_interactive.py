@@ -25,25 +25,20 @@ def main():
         print("❌ Invalid date format. Please use DD/MM/YYYY")
         sys.exit(1)
     
-    # Ask if combining with other dates
-    combine = input("\n🔗 Combine with other session dates? (y/n): ").strip().lower()
-    
-    # Default to 'n' if empty
-    if not combine:
-        combine = 'n'
-    
+    # Ask for additional dates (empty = single invoice)
+    print("\n🔗 Additional session dates to combine? (press Enter for single invoice)")
     additional_dates = []
-    if combine == 'y':
-        print("\n📝 Enter additional dates (one per line, empty line to finish):")
-        while True:
-            date = input("   Date (DD/MM/YYYY): ").strip()
-            if not date:
-                break
-            try:
-                datetime.strptime(date, '%d/%m/%Y')
-                additional_dates.append(date)
-            except ValueError:
-                print("   ⚠️  Invalid format, skipping...")
+    
+    while True:
+        date = input("   Date (DD/MM/YYYY) or Enter to finish: ").strip()
+        if not date:
+            break
+        try:
+            datetime.strptime(date, '%d/%m/%Y')
+            additional_dates.append(date)
+            print("   ✅ Added")
+        except ValueError:
+            print("   ⚠️  Invalid format, try again or press Enter to finish")
     
     # Dashboard file
     dashboard_file = Path(__file__).parent.parent / 'Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md'
