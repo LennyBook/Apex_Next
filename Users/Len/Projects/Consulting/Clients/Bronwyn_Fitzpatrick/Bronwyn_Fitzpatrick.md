@@ -45,7 +45,7 @@
 - [ ] [[#📆 Monday 27 Oct 2025|Bronwyn Session 27-10-2025]] ⏰ 06:00 (16:00 SYD) [[#📆 Monday 27 Oct 2025|→]]
 ---
 ## 📅 November 2025 (TEST DATA)
-
+---
 #### 📆 Monday 24 Nov 2025
 **Time:** [START] to [END]  
 **Remote:** [HOURS]  
@@ -59,12 +59,9 @@
 - Aim to do a Yoga Session During today's Session
 - Attend to **Bronwyns Tasks Lists 2025**
 - Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section
-
----
-
 **Invoice Line Items:**
-- 24/11/2025: End-user Support. Training. Systems configuration. [Categories will be generated from completed tasks below] (X.X hours)
-- 24/11/2025: Remote Support. Systems configuration. [Categories will be generated from completed tasks below] (X.X hours)
+- 24/11/2025: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
+- 24/11/2025: Remote Support. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
 
 ---
 
