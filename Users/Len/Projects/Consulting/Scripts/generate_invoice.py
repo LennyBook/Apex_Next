@@ -60,7 +60,7 @@ class InvoiceGenerator:
         }}
         
         .invoice-header {{
-            padding: 15mm 10mm 0 10mm;
+            padding: 10mm 10mm 0 10mm;
         }}
         
         .invoice-content {{
@@ -73,12 +73,42 @@ class InvoiceGenerator:
             margin-top: auto;
         }}
         
-        h1 {{
-            font-size: 42px;
+        .logo-container {{
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 25px;
+        }}
+        
+        .logo {{
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
             font-weight: 700;
-            margin: 0 0 25px 0;
+            color: white;
+            letter-spacing: 2px;
+            flex-shrink: 0;
+        }}
+        
+        h1 {{
+            font-size: 28px;
+            font-weight: 600;
+            margin: 0;
             padding: 0;
+            color: #333;
+            white-space: nowrap;
+        }}
+        
+        .company-tagline {{
+            font-size: 13px;
             color: #666;
+            margin-top: 2px;
+            font-weight: 400;
         }}
         
         .header-boxes {{
@@ -221,9 +251,10 @@ class InvoiceGenerator:
         
         .footer-message {{
             text-align: center;
-            font-style: italic;
+            font-style: normal;
             color: #666;
             margin-top: 10px;
+            font-size: 13px;
         }}
         
         @media print {{
@@ -255,7 +286,13 @@ class InvoiceGenerator:
 </head>
 <body>
     <div class="invoice-header">
-        <h1>Len Gillespie Consulting Services</h1>
+        <div class="logo-container">
+            <div class="logo">LG</div>
+            <div>
+                <h1>Len Gillespie Consulting Services</h1>
+                <div class="company-tagline">Talk to me about what you need</div>
+            </div>
+        </div>
         
         <div class="header-boxes">
         <div class="header-box">
