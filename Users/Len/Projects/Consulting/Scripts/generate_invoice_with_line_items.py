@@ -59,13 +59,17 @@ def extract_session_data(dashboard_file: str, session_date: str):
     remote_hours = 0.0
     
     # Look for Session Time: [START] to [END] (new format)
-    time_match = re.search(r'\*\*Session Time:\*\*\s*\[.*?([0-9:]+).*?\]\s*to\s*\[.*?([0-9:]+).*?\]', session_text)
-    if time_match:
-        start_time = time_match.group(1)
-        end_time = time_match.group(2)
-        
-        # Calculate hours if actual times provided
-        if ':' in start_time and ':' in end_time:
+    # Extract all time values from the Session Time line
+    time_line_match = re.search(r'\*\*Session Time:\*\*.*?\n', session_text)
+    if time_line_match:
+        time_line = time_line_match.group(0)
+        # Find all time patterns (HH:MM)
+        times = re.findall(r'(\d{1,2}:\d{2})', time_line)
+        if len(times) >= 2:
+            start_time = times[0]
+            end_time = times[1]
+            
+            # Calculate hours
             try:
                 start_h, start_m = map(int, start_time.split(':'))
                 end_h, end_m = map(int, end_time.split(':'))
@@ -74,12 +78,16 @@ def extract_session_data(dashboard_file: str, session_date: str):
                 pass
     
     # Look for Remote work: [HOURS] (new format)
-    remote_match = re.search(r'\*\*Remote work:\*\*\s*\[.*?([0-9.]+).*?\]', session_text)
-    if remote_match:
-        try:
-            remote_hours = float(remote_match.group(1))
-        except:
-            pass
+    remote_line_match = re.search(r'\*\*Remote work:\*\*.*?\n', session_text)
+    if remote_line_match:
+        remote_line = remote_line_match.group(0)
+        # Find decimal number pattern
+        remote_num = re.search(r'(\d+\.?\d*)', remote_line)
+        if remote_num:
+            try:
+                remote_hours = float(remote_num.group(1))
+            except:
+                pass
     
     # Extract completed tasks
     tasks = extract_tasks_from_text(session_text)
