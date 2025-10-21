@@ -95,7 +95,7 @@
 
 ---
 #### 📆 Monday 13 Oct 2025
-**Session Time:** [07:00] to [13:15]  
+**Session Time:** [07:00] to [12:45]  
 **Remote work:** [1.0]  
 **Invoice:** Not Created
 
