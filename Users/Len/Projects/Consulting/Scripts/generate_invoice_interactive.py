@@ -10,6 +10,7 @@ from generate_invoice_by_date import extract_session_line_items
 from generate_invoice import InvoiceGenerator
 from read_client_profile import get_bronwyn_profile
 from datetime import datetime
+import subprocess
 
 def main():
     print("🎯 Interactive Invoice Generator")
@@ -17,13 +18,19 @@ def main():
     
     while True:
         # Ask for primary date
-        primary_date = input("\n📅 Enter invoice date (DD/MM/YYYY): ").strip()
+        primary_date = input("\n📅 Enter invoice date (DD/MM/YYYY or DD/MM): ").strip()
+        
+        # Add current year if only DD/MM provided
+        if len(primary_date.split('/')) == 2:
+            current_year = datetime.now().year
+            primary_date = f"{primary_date}/{current_year}"
+            print(f"   → Using: {primary_date}")
         
         # Validate date format
         try:
             datetime.strptime(primary_date, '%d/%m/%Y')
         except ValueError:
-            print("❌ Invalid date format. Please use DD/MM/YYYY")
+            print("❌ Invalid date format. Please use DD/MM/YYYY or DD/MM")
             continue
         
         # Ask for additional dates (empty = single invoice)
@@ -31,13 +38,19 @@ def main():
         additional_dates = []
     
         while True:
-            date = input("   Date (DD/MM/YYYY) or Enter to finish: ").strip()
+            date = input("   Date (DD/MM/YYYY or DD/MM) or Enter to finish: ").strip()
             if not date:
                 break
+            
+            # Add current year if only DD/MM provided
+            if len(date.split('/')) == 2:
+                current_year = datetime.now().year
+                date = f"{date}/{current_year}"
+            
             try:
                 datetime.strptime(date, '%d/%m/%Y')
                 additional_dates.append(date)
-                print("   ✅ Added")
+                print(f"   ✅ Added {date}")
             except ValueError:
                 print("   ⚠️  Invalid format, try again or press Enter to finish")
         
@@ -101,16 +114,15 @@ def main():
         print(f"   Invoice #: BF{invoice_date.replace('/', '')}")
         print(f"   Date: {invoice_date}")
         
-        # Open in browser
-        import subprocess
-        subprocess.run(['open', str(output_file)])
+        # Open in browser (background, keep Terminal focus)
+        subprocess.Popen(['open', str(output_file)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         print(f"\n🌐 Opening in browser...")
         
         # Ask to continue
         next_action = input("\n📋 (N)ew invoice or (C)lose? ").strip().lower()
-        if next_action == 'c':
+        if next_action == 'c' or next_action == 'q':
             print("\n👋 Done!")
-            break
+            sys.exit(0)
 
 if __name__ == '__main__':
     main()
