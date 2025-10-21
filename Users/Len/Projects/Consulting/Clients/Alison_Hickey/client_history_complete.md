@@ -6,11 +6,11 @@
 125 Young Street
 Cremorne, NSW 2090
 Australia
-Home: Telstra that is now answered
+Home: Telstra that is not answered
 Mobile: ‭+61 (0) 425 203 984‬
 Email: alihi1@bigpond.com
 Email: xxx@icloud.com
-Partner is: xxx
+Husband is Trevor
 Grandson is: Alex (19 ish) as at March 2023
 **1Password Password is:** 84R85H38gg!
 2023 MacBook Air password is: Alibarb3

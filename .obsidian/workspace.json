@@ -50,6 +50,20 @@
             }
           },
           {
+            "id": "6fdc4e97e91b1a66",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/client_history_complete.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "client_history_complete"
+            }
+          },
+          {
             "id": "fe6018ea5c37bf73",
             "type": "leaf",
             "state": {
@@ -61,6 +75,104 @@
               },
               "icon": "lucide-file",
               "title": "Bronwyn_Profile"
+            }
+          },
+          {
+            "id": "cd5678f9479292ef",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Users/Len/Projects/Consulting/Clients/Elizabeth_Calnan/client_history_complete.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "client_history_complete"
+            }
+          },
+          {
+            "id": "9e33e0a6ecb3f6c9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Users/Len/Projects/Consulting/Clients/Jennifer_Hole/Jennifer_Tasks_2025.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Jennifer_Tasks_2025"
+            }
+          },
+          {
+            "id": "7a21350f0ae983d0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Users/Len/Projects/Consulting/Clients/Jennifer_Hole/client_history_complete.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "client_history_complete"
+            }
+          },
+          {
+            "id": "67af878d84da4a18",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Users/Len/Projects/Consulting/Clients/Tim_Boyce/Tim_Tasks_2025.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Tim_Tasks_2025"
+            }
+          },
+          {
+            "id": "2c9cad16e582858c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Users/Len/Projects/Consulting/Clients/Tim_Boyce/client_history_complete.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "client_history_complete"
+            }
+          },
+          {
+            "id": "73faff787b17605e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Users/Len/Projects/Consulting/Clients/Alison_Hickey/Alison_Tasks_2025.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Alison_Tasks_2025"
+            }
+          },
+          {
+            "id": "925276fcc316de26",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Users/Len/Projects/Consulting/Clients/Alison_Hickey/Alison_Tasks_2025.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Alison_Tasks_2025"
             }
           },
           {
@@ -78,7 +190,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -170,12 +282,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Profile.md",
+                "file": "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Bronwyn_Profile"
+              "title": "Outgoing links from Bronwyn_Fitzpatrick"
             }
           },
           {
@@ -256,7 +368,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 569.5
+    "width": 569.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -270,12 +383,24 @@
       "obsidian-shellcommands:Shell commands: Custom variables": false
     }
   },
-  "active": "fe6018ea5c37bf73",
+  "active": "3cf9451fc3f3b711",
   "lastOpenFiles": [
+    "Users/Len/Projects/Consulting/Scripts/generate_invoice_interactive.py",
+    "Users/Len/Projects/Consulting/Consulting_Dashboard.md",
+    "Users/Len/Projects/Consulting/Daylight_Saving_Schedule.md",
+    "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/client_history_complete.md",
     "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md",
+    "Users/Len/Projects/Consulting/Clients/Alison_Hickey/Alison_Tasks_2025.md",
+    "Users/Len/Projects/Consulting/Archives/Computer_Work_2025.md",
+    "Users/Len/Projects/Consulting/Clients/Alison_Hickey/client_history_complete.md",
+    "Users/Len/Projects/Consulting/Clients/Tim_Boyce/client_history_complete.md",
+    "Users/Len/Projects/Consulting/Clients/Tim_Boyce/Tim_Tasks_2025.md",
+    "Users/Len/Projects/Consulting/Clients/Jennifer_Hole/client_history_complete.md",
+    "Users/Len/Projects/Consulting/Clients/Jennifer_Hole/Jennifer_Tasks_2025.md",
+    "Users/Len/Projects/Consulting/Clients/Elizabeth_Calnan/client_history_complete.md",
+    "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Profile.md",
     "Users/Len/Projects/Consulting/Clients/Elizabeth_Calnan/Elizabeth_Tasks_2025.md",
     "Users/Len/Projects/Consulting/Scripts/__pycache__/generate_invoice.cpython-313.pyc.4375258736",
-    "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Profile.md",
     "Users/Len/Projects/Consulting/Scripts/__pycache__/read_client_profile.cpython-313.pyc",
     "Users/Len/Projects/Consulting/Scripts/read_client_profile.py",
     "Users/Len/Projects/Consulting/Scripts/invoice_BF08102025.html",
@@ -286,7 +411,6 @@
     "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/INVOICE_CATEGORIES.md",
     "Users/Len/Projects/Consulting/Scripts/invoice_BF20102025.html",
     "Users/Len/Projects/Consulting/Scripts/invoice_BF13102025.html",
-    "Users/Len/Projects/Consulting/Consulting_Dashboard.md",
     "Clients/Elizabeth_Calnan/📝 Elizabeth_Tasks_2025.md",
     "Users/Len/Session_History/2025-10-20/Session_Summary_2025-10-20.md",
     "System/Context/Session_Context_Documentation_Audit.md",
@@ -297,17 +421,6 @@
     "System/Documentation/Session_Summary_2025-10-20.md",
     "System/Documentation/Git_Buttons_Setup.md",
     "System/Documentation/Git_and_Syncthing_Strategy.md",
-    "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Workflow_Guide.md",
-    "Users/Len/Projects/Consulting/Daylight_Saving_Schedule.md",
-    "System/Documentation/Intelligence_System_Plan.md",
-    "System/Documentation/Script_vs_AI_Architecture.md",
-    "System/Documentation/Apple_Calendar_Integration_Status.md",
-    "System/Documentation/Deployment_Strategy.md",
-    "System/Tasks/Intelligence_System_Development.md",
-    "System/Documentation/Multi_User_Multi_Platform_Strategy.md",
-    "System/Documentation/MacBook_Shell_Commands_Setup.md",
-    "System/Documentation/MacBook_Setup_Simple.md",
-    "System/Documentation/Remote_SSH_Quick_Reference.md",
     "Users/Len/Projects/Consulting_Mobile/Clients/Bronwyn_Fitzpatrick/bronwyn_contact.jpg",
     "Untitled 1.canvas",
     "Untitled.canvas",
