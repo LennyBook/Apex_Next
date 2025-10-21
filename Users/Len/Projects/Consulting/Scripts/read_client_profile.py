@@ -54,11 +54,11 @@ def read_client_profile(profile_path: str) -> Dict:
         profile['address'] = [line.strip() for line in address_lines if line.strip()]
     
     # Extract phone numbers (supports international format with + and -)
-    phone_match = re.search(r'Home:\s*([\+0-9\s\-]+)', content)
+    phone_match = re.search(r'Home:\s*([\+0-9\s\-]+?)(?:\n|$)', content)
     if phone_match:
         profile['phone'] = phone_match.group(1).strip()
     
-    mobile_match = re.search(r'Mobile:\s*([\+0-9\s\-]+)', content)
+    mobile_match = re.search(r'Mobile:\s*([\+0-9\s\-]+?)(?:\n|$)', content)
     if mobile_match:
         profile['mobile'] = mobile_match.group(1).strip()
     
