@@ -64,8 +64,8 @@ def generate_session_template(session_date):
 - Attend to **Bronwyns Tasks Lists 2025**
 - Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
 
-**Session Time:** [<small>**START**</small>] to [<small>**END**</small>]  
-**Remote work:** [<small>**HOURS**</small>] 
+**Session Time:** <small>[START] to [END]</small>  
+**Remote work:** <small>[HOURS]</small> 
 
 **Invoice Line Items:**
 - {session_date}: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
