@@ -118,18 +118,27 @@ $FUTURE_REMINDERS"
     # Build month section template with default tasks
     TEMPLATE="
 ---
-#### 📆 $NEXT_DATE_DISPLAY
-**Time:** [START] to [END]  
-**Remote:** [HOURS]  
-**Invoice:** Not Created
+#### 📆 $NEXT_DATE_FULL
+**Actions:** <a href=\"obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068\" title=\"Generate invoice from unbilled sessions\"><big>💰 Generate Invoice</big></a>
+**Invoice:** Not yet Created
+
+**Reminders:**
+- Aim to do a Yoga Session During today's Session
+- Attend to **Bronwyns Tasks Lists 2025**
+- Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
+
+**Session Time:** [<small><span style=\"color: #9370DB; font-weight: bold;\">START</span></small>] to [<small><span style=\"color: #9370DB; font-weight: bold;\">END</span></small>]  
+**Remote work:** [<small><span style=\"color: #9370DB; font-weight: bold;\">HOURS</span></small>]
 
 **Invoice Line Items:**
-- $NEXT_DATE_DISPLAY: End-user Support. Training. Systems configuration. [Add other categories as needed] (X.X hours)
+- $NEXT_DATE: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
+- $NEXT_DATE: Remote Support. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
 
 **Tasks:**
-- [ ] Aim to do a Yoga Session During Today's Session
-- [ ] Attend to Bronwyns Tasks Lists 2025
-- [ ] Attend to Tasks from the [[#📋 Ongoing Tasks|Ongoing Tasks]] Section
+- [ ] xxx
+- [ ] xxx
+- [ ] xxx
+- [ ] xxx
 "
     MONTH_TEMPLATES="${MONTH_TEMPLATES}${TEMPLATE}"
     
@@ -181,14 +190,26 @@ for i in $(seq 1 $NUM_SESSIONS); do
     # Build session template for this specific session
     # Use full format for headers: Monday 20 Oct 2025
     SESSION_TEMPLATE="#### 📆 $NEXT_DATE_FULL
-**Time:** [START] to [END]  
-**Remote:** [HOURS]  
-**Invoice:** Not Created
+**Actions:** <a href=\"obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068\" title=\"Generate invoice from unbilled sessions\"><big>💰 Generate Invoice</big></a>
+**Invoice:** Not yet Created
+
+**Reminders:**
+- Aim to do a Yoga Session During today's Session
+- Attend to **Bronwyns Tasks Lists 2025**
+- Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
+
+**Session Time:** [<small><span style=\"color: #9370DB; font-weight: bold;\">START</span></small>] to [<small><span style=\"color: #9370DB; font-weight: bold;\">END</span></small>]  
+**Remote work:** [<small><span style=\"color: #9370DB; font-weight: bold;\">HOURS</span></small>]
+
+**Invoice Line Items:**
+- $NEXT_DATE: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
+- $NEXT_DATE: Remote Support. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
 
 **Tasks:**
-- [ ] Aim to do a Yoga Session During Today's Session
-- [ ] Attend to Bronwyns Tasks Lists 2025
-- [ ] Attend to Tasks from the [[#📋 Ongoing Tasks|Ongoing Tasks]] Section
+- [ ] xxx
+- [ ] xxx
+- [ ] xxx
+- [ ] xxx
 
 ---"
     
