@@ -1,0 +1,359 @@
+#!/usr/bin/env python3
+"""
+Integrated Invoice Generator with Line Items
+
+Complete workflow:
+1. Analyzes completed tasks from session(s)
+2. Generates invoice line items automatically
+3. Updates dashboard with line items
+4. Creates invoice HTML
+5. Opens in browser
+
+This combines the functionality of:
+- generate_line_items.py
+- generate_invoice_interactive.py
+"""
+
+import sys
+import re
+from pathlib import Path
+from datetime import datetime
+import subprocess
+import time
+
+from task_to_category_mapping import extract_tasks_from_text, categorize_tasks, format_categories_for_invoice
+from generate_invoice import InvoiceGenerator
+from read_client_profile import get_bronwyn_profile
+
+def extract_session_data(dashboard_file: str, session_date: str):
+    """
+    Extract session data including tasks, hours, and existing line items.
+    
+    Returns:
+        dict with session info or None if not found
+    """
+    with open(dashboard_file, 'r', encoding='utf-8') as f:
+        content = f.read()
+    
+    # Find the session section
+    dt = datetime.strptime(session_date, '%d/%m/%Y')
+    session_header_pattern = rf'####\s*📆\s*{dt.strftime("%A %d %b %Y")}'
+    
+    session_match = re.search(session_header_pattern, content)
+    if not session_match:
+        return None
+    
+    session_start = session_match.start()
+    
+    # Find next session
+    next_session = re.search(r'\n---\n####\s*📆', content[session_start + 10:])
+    if next_session:
+        session_end = session_start + 10 + next_session.start()
+    else:
+        session_end = len(content)
+    
+    session_text = content[session_start:session_end]
+    
+    # Extract hours
+    facetime_hours = 0.0
+    remote_hours = 0.0
+    
+    # Look for Time: [START] to [END]
+    time_match = re.search(r'\*\*Time:\*\*\s*\[([^\]]+)\]\s*to\s*\[([^\]]+)\]', session_text)
+    if time_match:
+        start_time = time_match.group(1)
+        end_time = time_match.group(2)
+        
+        # Calculate hours if actual times provided
+        if ':' in start_time and ':' in end_time:
+            try:
+                start_h, start_m = map(int, start_time.split(':'))
+                end_h, end_m = map(int, end_time.split(':'))
+                facetime_hours = (end_h * 60 + end_m - start_h * 60 - start_m) / 60
+            except:
+                pass
+    
+    # Look for Remote: [HOURS]
+    remote_match = re.search(r'\*\*Remote:\*\*\s*\[([^\]]+)\]', session_text)
+    if remote_match:
+        try:
+            remote_hours = float(remote_match.group(1))
+        except:
+            pass
+    
+    # Extract completed tasks
+    tasks = extract_tasks_from_text(session_text)
+    
+    # Check if line items already exist
+    line_items_match = re.search(r'\*\*Invoice Line Items:\*\*\s*\n((?:- .+\n)+)', session_text)
+    has_line_items = bool(line_items_match and line_items_match.group(1).strip())
+    
+    return {
+        'tasks': tasks,
+        'facetime_hours': facetime_hours,
+        'remote_hours': remote_hours,
+        'session_text': session_text,
+        'session_start': session_start,
+        'session_end': session_end,
+        'has_line_items': has_line_items,
+        'date': session_date
+    }
+
+def generate_line_items_for_session(session_date: str, tasks: list, facetime_hours: float, remote_hours: float) -> list:
+    """
+    Generate line items from tasks and hours.
+    
+    Returns:
+        List of dicts with 'date', 'description', 'hours'
+    """
+    line_items = []
+    
+    # Generate Facetime line item if hours > 0
+    if facetime_hours > 0:
+        categories = categorize_tasks(tasks, max_categories=4)
+        categories.discard('Remote Support')
+        if not categories:
+            categories = {'End-user Support'}
+        
+        description = format_categories_for_invoice(categories, facetime_hours)
+        # Remove the hours part as we'll add it separately
+        description = description.rsplit('(', 1)[0].strip()
+        
+        line_items.append({
+            'date': session_date,
+            'description': description,
+            'hours': facetime_hours
+        })
+    
+    # Generate Remote line item if hours > 0
+    if remote_hours > 0:
+        remote_categories = categorize_tasks(tasks, max_categories=3)
+        remote_categories.add('Remote Support')
+        
+        description = format_categories_for_invoice(remote_categories, remote_hours)
+        description = description.rsplit('(', 1)[0].strip()
+        
+        line_items.append({
+            'date': session_date,
+            'description': description,
+            'hours': remote_hours
+        })
+    
+    return line_items
+
+def update_dashboard_line_items(dashboard_file: str, session_date: str, line_items: list):
+    """
+    Update the dashboard with generated line items.
+    """
+    with open(dashboard_file, 'r', encoding='utf-8') as f:
+        content = f.read()
+    
+    # Find the session
+    dt = datetime.strptime(session_date, '%d/%m/%Y')
+    session_header_pattern = rf'####\s*📆\s*{dt.strftime("%A %d %b %Y")}'
+    
+    session_match = re.search(session_header_pattern, content)
+    if not session_match:
+        return False
+    
+    session_start = session_match.start()
+    
+    # Find next session
+    next_session = re.search(r'\n---\n####\s*📆', content[session_start + 10:])
+    if next_session:
+        session_end = session_start + 10 + next_session.start()
+    else:
+        session_end = len(content)
+    
+    session_text = content[session_start:session_end]
+    
+    # Find Invoice Line Items section
+    line_items_match = re.search(r'\*\*Invoice Line Items:\*\*\s*\n((?:- .+\n)*)', session_text)
+    
+    if not line_items_match:
+        return False
+    
+    # Build new line items text
+    new_line_items_text = '\n'.join([
+        f"- {item['date']}: {item['description']} ({item['hours']:.2f} hours)"
+        for item in line_items
+    ]) + '\n'
+    
+    # Replace old line items with new ones
+    old_line_items_start = session_start + line_items_match.start(1)
+    old_line_items_end = session_start + line_items_match.end(1)
+    
+    new_content = (
+        content[:old_line_items_start] +
+        new_line_items_text +
+        content[old_line_items_end:]
+    )
+    
+    # Write back
+    with open(dashboard_file, 'w', encoding='utf-8') as f:
+        f.write(new_content)
+    
+    return True
+
+def main():
+    print("💰 Invoice Generator with Line Items")
+    print("=" * 50)
+    
+    dashboard_file = Path(__file__).parent.parent / 'Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md'
+    
+    while True:
+        # Ask for primary date
+        primary_date = input("\n📅 Enter invoice date (DD/MM/YYYY or DD/MM): ").strip()
+        
+        # Add current year if only DD/MM provided
+        if len(primary_date.split('/')) == 2:
+            current_year = datetime.now().year
+            primary_date = f"{primary_date}/{current_year}"
+            print(f"   → Using: {primary_date}")
+        
+        # Validate date format
+        try:
+            datetime.strptime(primary_date, '%d/%m/%Y')
+        except ValueError:
+            print("❌ Invalid date format. Please use DD/MM/YYYY or DD/MM")
+            continue
+        
+        # Ask for additional dates
+        print("\n🔗 Additional session dates to combine? (press Enter for single invoice)")
+        additional_dates = []
+        
+        while True:
+            date = input("   Date (DD/MM/YYYY or DD/MM) or Enter to finish: ").strip()
+            if not date:
+                break
+            
+            # Add current year if only DD/MM provided
+            if len(date.split('/')) == 2:
+                current_year = datetime.now().year
+                date = f"{date}/{current_year}"
+            
+            try:
+                datetime.strptime(date, '%d/%m/%Y')
+                additional_dates.append(date)
+                print(f"   ✅ Added {date}")
+            except ValueError:
+                print("   ⚠️  Invalid format, try again or press Enter to finish")
+        
+        # Process all dates
+        all_dates = [primary_date] + additional_dates
+        all_session_data = []
+        all_line_items = []
+        
+        print(f"\n🔍 Processing sessions...")
+        
+        for date in all_dates:
+            session_data = extract_session_data(str(dashboard_file), date)
+            
+            if not session_data:
+                print(f"   ❌ Session not found for {date}")
+                continue
+            
+            all_session_data.append(session_data)
+            
+            # Check if line items need to be generated
+            if not session_data['has_line_items']:
+                print(f"   📋 Generating line items for {date}...")
+                print(f"      Tasks: {len(session_data['tasks'])}, Facetime: {session_data['facetime_hours']:.2f}h, Remote: {session_data['remote_hours']:.2f}h")
+                
+                line_items = generate_line_items_for_session(
+                    date,
+                    session_data['tasks'],
+                    session_data['facetime_hours'],
+                    session_data['remote_hours']
+                )
+                
+                if line_items:
+                    # Show generated line items
+                    for item in line_items:
+                        print(f"      • {item['description']} ({item['hours']:.2f}h)")
+                    
+                    # Update dashboard
+                    if update_dashboard_line_items(str(dashboard_file), date, line_items):
+                        print(f"      ✅ Dashboard updated")
+                        all_line_items.extend(line_items)
+                    else:
+                        print(f"      ❌ Failed to update dashboard")
+                else:
+                    print(f"      ⚠️  No line items generated (no hours?)")
+            else:
+                print(f"   ✅ Line items already exist for {date}")
+                # Extract existing line items for invoice
+                line_items_match = re.search(r'\*\*Invoice Line Items:\*\*\s*\n((?:- .+\n)+)', session_data['session_text'])
+                if line_items_match:
+                    for line in line_items_match.group(1).strip().split('\n'):
+                        # Parse: - DD/MM/YYYY: Description (X.XX hours)
+                        match = re.match(r'-\s*(\d{2}/\d{2}/\d{4}):\s*(.+?)\s*\(([0-9.]+)\s*hours?\)', line)
+                        if match:
+                            all_line_items.append({
+                                'date': match.group(1),
+                                'description': match.group(2).strip(),
+                                'hours': float(match.group(3))
+                            })
+        
+        if not all_line_items:
+            print("\n❌ No invoice line items available")
+            continue
+        
+        # Show invoice summary
+        total_hours = sum(item['hours'] for item in all_line_items)
+        print(f"\n📊 Invoice Summary:")
+        for item in all_line_items:
+            print(f"   {item['date']}: {item['hours']:.2f}h")
+        print(f"   Total hours: {total_hours:.2f}")
+        print(f"   Total amount: ${total_hours * 110:,.2f} AUD")
+        
+        # Confirm invoice generation
+        confirm = input("\n✅ Generate invoice? (y/n): ").strip().lower()
+        if confirm != 'y':
+            print("❌ Cancelled")
+            continue
+        
+        # Generate invoice
+        print("\n📄 Generating invoice...")
+        
+        generator = InvoiceGenerator()
+        client_info = get_bronwyn_profile()
+        
+        # Use the latest date as invoice date
+        dates = [datetime.strptime(item['date'], '%d/%m/%Y') for item in all_line_items]
+        latest_date = max(dates)
+        invoice_date = latest_date.strftime('%d/%m/%Y')
+        
+        # Generate HTML
+        html = generator.create_invoice(
+            client_info=client_info,
+            line_items=all_line_items,
+            invoice_date=invoice_date
+        )
+        
+        # Save to file
+        output_file = Path(__file__).parent / f'invoice_BF{invoice_date.replace("/", "")}.html'
+        with open(output_file, 'w', encoding='utf-8') as f:
+            f.write(html)
+        
+        print(f"\n✅ Invoice generated: {output_file.name}")
+        print(f"   Invoice #: BF{invoice_date.replace('/', '')}")
+        print(f"   Date: {invoice_date}")
+        
+        # Open in browser (background, keep Terminal focus)
+        subprocess.Popen(['open', str(output_file)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        print(f"\n🌐 Opening in browser...")
+        
+        # Bring Terminal back to focus
+        time.sleep(0.5)
+        subprocess.run(['osascript', '-e', 'tell application "Terminal" to activate'], 
+                      stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        
+        # Ask to continue
+        next_action = input("\n📋 (N)ew invoice or (C)lose? ").strip().lower()
+        if next_action == 'c' or next_action == 'q':
+            print("\n👋 Done!")
+            sys.exit(0)
+
+if __name__ == '__main__':
+    main()
