@@ -58,8 +58,8 @@ def extract_session_data(dashboard_file: str, session_date: str):
     facetime_hours = 0.0
     remote_hours = 0.0
     
-    # Look for Time: [START] to [END]
-    time_match = re.search(r'\*\*Time:\*\*\s*\[([^\]]+)\]\s*to\s*\[([^\]]+)\]', session_text)
+    # Look for Session Time: [START] to [END] (new format)
+    time_match = re.search(r'\*\*Session Time:\*\*\s*\[.*?([0-9:]+).*?\]\s*to\s*\[.*?([0-9:]+).*?\]', session_text)
     if time_match:
         start_time = time_match.group(1)
         end_time = time_match.group(2)
@@ -73,8 +73,8 @@ def extract_session_data(dashboard_file: str, session_date: str):
             except:
                 pass
     
-    # Look for Remote: [HOURS]
-    remote_match = re.search(r'\*\*Remote:\*\*\s*\[([^\]]+)\]', session_text)
+    # Look for Remote work: [HOURS] (new format)
+    remote_match = re.search(r'\*\*Remote work:\*\*\s*\[.*?([0-9.]+).*?\]', session_text)
     if remote_match:
         try:
             remote_hours = float(remote_match.group(1))
@@ -89,8 +89,10 @@ def extract_session_data(dashboard_file: str, session_date: str):
     has_line_items = False
     if line_items_match:
         line_items_text = line_items_match.group(1).strip()
-        # Check if it's a real line item (has date and hours) not a placeholder
-        if re.search(r'\d{2}/\d{2}/\d{4}:.*\([0-9.]+\s*hours?\)', line_items_text):
+        # Check if it's a placeholder (contains [Auto-generated from tasks] or X.X hours)
+        is_placeholder = bool(re.search(r'\[Auto-generated from tasks\]|\(X\.X hours\)', line_items_text))
+        # Check if it's a real line item (has date and actual hours)
+        if not is_placeholder and re.search(r'\d{2}/\d{2}/\d{4}:.*\([0-9.]+\s*hours?\)', line_items_text):
             has_line_items = True
     
     return {
