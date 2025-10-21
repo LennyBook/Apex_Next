@@ -15,12 +15,8 @@ CURRENT_USER="${APEX_USER:-Len}"
 USER_WORKSPACE="$USERS_DIR/$CURRENT_USER"
 USER_PROJECTS="$USER_WORKSPACE/Projects"
 
-echo ""
-echo "=== 💰 GENERATING INVOICE FOR BRONWYN ==="
-echo ""
-
-# Run the interactive invoice generator
-cd "$USER_PROJECTS/Consulting/Scripts"
-python3 generate_invoice_interactive.py
-
-echo ""
+# Open in Terminal for interactive input
+osascript -e "tell application \"Terminal\"
+    activate
+    do script \"cd '$USER_PROJECTS/Consulting/Scripts' && echo '' && echo '=== 💰 GENERATING INVOICE FOR BRONWYN ===' && echo '' && python3 generate_invoice_interactive.py && echo '' && echo 'Press any key to close...' && read -n 1\"
+end tell"
