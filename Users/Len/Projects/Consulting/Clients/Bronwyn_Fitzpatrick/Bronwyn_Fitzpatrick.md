@@ -70,20 +70,13 @@
 
 ---
 #### 📆 Monday 20 Oct 2025
-**Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
+**Session Time:** [06:00] to [12:00]  
+**Remote work:** [1.0]  
 **Invoice:** Not Created
 
-**Reminders:**
-- Aim to do a Yoga Session During today's Session
-- Attend to **Bronwyns Tasks Lists 2025**
-- Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
-
-**Session Time:** [06:00] to [12:00]  
-**Remote work:** [1.0]
-
 **Invoice Line Items:**
-- 20/10/2025: End-user Support. Systems configuration. Training. <small>[Auto-generated from tasks]</small> (6.0 hours)
-- 20/10/2025: Remote Support. Software updates. Systems configuration. <small>[Auto-generated from tasks]</small> (1.0 hours)
+- 20/10/2025: End-user Support. Systems configuration. Training. (6.0 hours)
+- 20/10/2025: Remote Support. Software updates. Systems configuration. (1.0 hours)
 
 **Tasks:**
 - [x] Phone Appetite for Change - verify appointment in system (20 Oct 8:30am) ✅ 2025-10-20
@@ -102,20 +95,13 @@
 
 ---
 #### 📆 Monday 13 Oct 2025
-**Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
+**Session Time:** [07:00] to [13:15]  
+**Remote work:** [1.0]  
 **Invoice:** Not Created
 
-**Reminders:**
-- Aim to do a Yoga Session During today's Session
-- Attend to **Bronwyns Tasks Lists 2025**
-- Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
-
-**Session Time:** [07:00] to [13:15]  
-**Remote work:** [1.0]
-
 **Invoice Line Items:**
-- 13/10/2025: End-user Support. Training. Systems configuration. Data/File Setup. <small>[Auto-generated from tasks]</small> (5.75 hours)
-- 13/10/2025: Remote Support. Systems configuration. Data/File Setup. <small>[Auto-generated from tasks]</small> (1.0 hours)
+- 13/10/2025: End-user Support. Training. Systems configuration. Data/File Setup. (5.75 hours)
+- 13/10/2025: Remote Support. Systems configuration. Data/File Setup. (1.0 hours)
 
 **Tasks:**
 - [x] Not happy with how contacts are working - gave lesson on usage ✅ 2025-10-13
