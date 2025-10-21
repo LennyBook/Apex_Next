@@ -44,7 +44,32 @@
 - [ ] [[#📆 Monday 03 Nov 2025|Bronwyn Session 03-11-2025]] ⏰ 06:00 (16:00 SYD) [[#📆 Monday 03 Nov 2025|→]]
 - [ ] [[#📆 Monday 27 Oct 2025|Bronwyn Session 27-10-2025]] ⏰ 06:00 (16:00 SYD) [[#📆 Monday 27 Oct 2025|→]]
 ---
-## 📅 November 2025 (TEST DATA)
+## 📅 December 2025 (TEST DATA - ACTIVE TESTING)
+
+#### 📆 Monday 01 Dec 2025
+**Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
+**Invoice:** Not yet Created
+
+**Reminders:**
+- Aim to do a Yoga Session During today's Session
+- Attend to **Bronwyns Tasks Lists 2025**
+- Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
+
+**Session Time:** [<small><span style="color: #FF6B6B; font-weight: bold;">START</span></small>] to [<small><span style="color: #FF6B6B; font-weight: bold;">END</span></small>]  
+**Remote work:** [<small><span style="color: #FF6B6B; font-weight: bold;">HOURS</span></small>] 
+
+**Invoice Line Items:**
+- 01/12/2025: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
+- 01/12/2025: Remote Support. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
+
+**Tasks:**
+- [ ] xxx
+- [ ] xxx
+- [ ] xxx
+- [ ] xxx
+
+---
+## 📅 November 2025 (TEST DATA - TEMPLATE REFERENCE)
 ---
 #### 📆 Monday 24 Nov 2025
 **Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
@@ -63,7 +88,7 @@
 - 24/11/2025: Remote Support. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
 
 **Tasks:**
-- [ ] xxx
+- [ ] xxxGe
 - [ ] xxx
 - [ ] xxx
 - [ ] xxx
