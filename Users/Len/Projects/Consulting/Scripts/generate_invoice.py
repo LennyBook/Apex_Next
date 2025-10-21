@@ -53,15 +53,30 @@ class InvoiceGenerator:
             width: 21cm;
             height: 29.7cm;
             margin: 0 auto;
-            padding: 15mm 10mm 10mm 10mm;
+            padding: 0;
             box-sizing: border-box;
-            position: relative;
+            display: flex;
+            flex-direction: column;
+        }}
+        
+        .invoice-header {{
+            padding: 15mm 10mm 0 10mm;
+        }}
+        
+        .invoice-content {{
+            flex: 1;
+            padding: 0 10mm;
+        }}
+        
+        .invoice-footer {{
+            padding: 0 10mm 15mm 10mm;
+            margin-top: auto;
         }}
         
         h1 {{
             font-size: 42px;
             font-weight: 700;
-            margin: 0 0 15px 0;
+            margin: 0 0 25px 0;
             padding: 0;
             color: #666;
         }}
@@ -188,7 +203,7 @@ class InvoiceGenerator:
         
         .totals {{
             text-align: right;
-            margin: 200px 0 0 0;
+            margin: 0;
             padding-right: 0;
             font-size: 14pt;
         }}
@@ -201,15 +216,14 @@ class InvoiceGenerator:
             border-top: 1px solid #999;
             padding-top: 12px;
             margin-top: 12px;
-            margin-bottom: 20px;
+            margin-bottom: 15px;
         }}
         
-        .footer {{
+        .footer-message {{
             text-align: center;
             font-style: italic;
             color: #666;
             margin-top: 10px;
-            margin-bottom: 30px;
         }}
         
         @media print {{
@@ -240,9 +254,10 @@ class InvoiceGenerator:
     </style>
 </head>
 <body>
-    <h1>Len Gillespie Consulting Services</h1>
-    
-    <div class="header-boxes">
+    <div class="invoice-header">
+        <h1>Len Gillespie Consulting Services</h1>
+        
+        <div class="header-boxes">
         <div class="header-box">
             <p style="font-size: 22px; font-weight: 700; margin: 0 0 6px 0;">INV: {invoice_number}</p>
             <p style="white-space: nowrap;"><span class="label">Date:</span> {invoice_date} &nbsp; <span class="label">Terms:</span> Net 30</p>
@@ -270,8 +285,10 @@ class InvoiceGenerator:
         
         html += """        </div>
     </div>
+    </div>
     
-    <div class="content-wrapper">
+    <div class="invoice-content">
+        <div class="content-wrapper">
         <table class="invoice-table">
             <thead>
                 <tr>
@@ -301,15 +318,18 @@ class InvoiceGenerator:
         # No empty rows - table contains only actual line items
         html += """        </tbody>
         </table>
+        </div>
     </div>
     
-    <div class="totals">
-        <p><strong>Paid:</strong> $0.00</p>
-        <p class="total-due"><strong>Total Due:</strong> ${:,.2f}</p>
-    </div>
-    
-    <div class="footer">
-        <p>Thank you for your Business!</p>
+    <div class="invoice-footer">
+        <div class="totals">
+            <p><strong>Paid:</strong> $0.00</p>
+            <p class="total-due"><strong>Total Due:</strong> ${:,.2f}</p>
+        </div>
+        
+        <div class="footer-message">
+            <p>Thank you for your Business!</p>
+        </div>
     </div>
 </body>
 </html>
