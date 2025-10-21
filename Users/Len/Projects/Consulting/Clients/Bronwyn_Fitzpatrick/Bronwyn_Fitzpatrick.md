@@ -162,6 +162,25 @@
 - [x] Discussed Calendar vs Diary usage ✅ 2025-10-13
 
 ---
+#### 📆 Tuesday 08 Oct 2025
+**Time:** Remote Only
+**Remote:** [1.50]
+**Invoice:** Created (Combined with 06/10/2025)
+
+**Invoice Line Items:**
+- 06/10/2025: End-user Support. Testing. Training. Systems configuration. (5.25 hours)
+- 08/10/2025: Remote Support. Systems configuration. Security configuration. Data/File Setup. (1.50 hours)
+
+**Tasks:**
+- [x] SMS'd Bronwyn about Task List progress ✅ 2025-10-08
+- [x] Updated Tasks List and Blood Pressure files ✅ 2025-10-08
+- [x] Setup better remote access via iCloud ✅ 2025-10-08
+
+**Notes:**
+- Remote only session (no Facetime call)
+- Billed together with Oct 6 session
+
+---
 #### 📆 Monday 06 Oct 2025
 **Time:** [07:00] to [12:00]
 **Remote:** [0.25]
@@ -169,15 +188,12 @@
 
 **Invoice Line Items:**
 - 06/10/2025: End-user Support. Testing. Training. Systems configuration. (5.25 hours)
-- 08/10/2025: Systems configuration. Security configuration. Data/File Setup. (1.50 hours)
+- 08/10/2025: Remote Support. Systems configuration. Security configuration. Data/File Setup. (1.50 hours)
 
 **Tasks:**
 - [x] Session focussed on re-organising and learning about Primary Tasks File ✅ 2025-10-06
 - [x] Apple payment for data went through as normal ✅ 2025-10-06
 - [x] Discussed Apple Watch BP tracking - keeping things simple ✅ 2025-10-06
-- [x] SMS'd Bronwyn about Task List progress ✅ 2025-10-08
-- [x] Updated Tasks List and Blood Pressure files ✅ 2025-10-08
-- [x] Setup better remote access via iCloud ✅ 2025-10-08
 
 **Notes:**
 - Need to bring in SMS/Email communications records into this file
