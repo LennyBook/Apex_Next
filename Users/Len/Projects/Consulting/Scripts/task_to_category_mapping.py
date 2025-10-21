@@ -140,8 +140,31 @@ def format_categories_for_invoice(categories: Set[str], hours: float) -> str:
     Returns:
         Formatted string like "End-user Support. Training. Systems configuration. (6.75 hours)"
     """
-    # Sort categories for consistency (alphabetical)
-    sorted_categories = sorted(categories)
+    # Define priority order for categories
+    priority_order = [
+        'End-user Support',
+        'Remote Support',
+        'Training',
+        'Testing',
+        'Systems configuration',
+        'Security configuration',
+        'Data/File Setup',
+        'Communications',
+        'Software updates',
+        'Device setup',
+        'Accessibility',
+        'Health tracking setup',
+        'Wellness'
+    ]
+    
+    # Sort categories by priority, then alphabetically for any not in the list
+    def sort_key(cat):
+        try:
+            return (0, priority_order.index(cat))
+        except ValueError:
+            return (1, cat)
+    
+    sorted_categories = sorted(categories, key=sort_key)
     
     # Join with periods
     categories_str = '. '.join(sorted_categories)
