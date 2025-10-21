@@ -65,7 +65,7 @@ def generate_session_template(session_date):
 - Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
 
 **Session Time:** [<small>START</small>] to [<small>END</small>]  
-**Remote work:** [<small>HOURS</small>] 
+**Remote work:** [<small>HOURS</small>]
 
 **Invoice Line Items:**
 - {session_date}: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)

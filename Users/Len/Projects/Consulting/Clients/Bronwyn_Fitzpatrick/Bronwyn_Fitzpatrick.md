@@ -41,64 +41,11 @@
 <a href="obsidian://shell-commands/?vault=Apex_Next&execute=5sq304aets" title="Add 3 more future session placeholders"><big>📅 Add Future Sessions</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
 
 **Upcoming (Reverse Chronological):**
-- [ ] [[#📆 Monday 03 Nov 2025|Bronwyn Session 03-11-2025]] ⏰ 06:00 (16:00 SYD) [[#📆 Monday 03 Nov 2025|→]]
-- [ ] [[#📆 Monday 27 Oct 2025|Bronwyn Session 27-10-2025]] ⏰ 06:00 (16:00 SYD) [[#📆 Monday 27 Oct 2025|→]]
----
-## 📅 December 2025 (TEST DATA - ACTIVE TESTING)
-
-#### 📆 Monday 01 Dec 2025
-**Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
-**Invoice:** Not yet Created
-
-**Reminders:**
-- Aim to do a Yoga Session During today's Session
-- Attend to **Bronwyns Tasks Lists 2025**
-- Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
-
-**Session Time:** [07:00] to [12:30]  
-**Remote work:** [1.5] 
-
-**Invoice Line Items:**
-- 01/12/2025: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
-- 01/12/2025: Remote Support. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
-
-**Tasks:**
-- [x] Review and update 1Password with new credentials ✅ 2025-12-01
-- [x] Setup new email filters for better organization ✅ 2025-12-01
-- [x] Training session on iPhone calendar vs reminders usage ✅ 2025-12-01
-- [x] Configure accessibility features for better readability ✅ 2025-12-01
-- [x] Organize files in Finder - create new folder structure ✅ 2025-12-01
-- [x] Discuss upcoming appointments and add to calendar ✅ 2025-12-01
-- [x] Review Bronwyn's task list and prioritize items ✅ 2025-12-01
-- [x] Remote: System updates and Chrome browser update ✅ 2025-12-01
-- [x] Remote: Backup verification and iCloud storage check ✅ 2025-12-01
+*(Use Add Future Sessions button to create new session placeholders)*
 
 ---
-## 📅 November 2025 (TEST DATA - TEMPLATE REFERENCE)
----
-#### 📆 Monday 24 Nov 2025
-**Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
-**Invoice:** Not yet Created
+## 📅 November 2025
 
-**Reminders:**
-- Aim to do a Yoga Session During today's Session
-- Attend to **Bronwyns Tasks Lists 2025**
-- Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
-
-**Session Time:** [<small>START</small>] to [<small>END</small>]  
-**Remote work:** [<small>HOURS</small>] 
-
-**Invoice Line Items:**
-- 24/11/2025: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
-- 24/11/2025: Remote Support. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
-
-**Tasks:**
-- [ ] xxxGe
-- [ ] xxx
-- [ ] xxx
-- [ ] xxx
-
----
 #### 📆 Monday 17 Nov 2025
 **Time:** [06:30] to [11:00]  
 **Remote:** [1.0]  
@@ -180,42 +127,9 @@
 [[#Bronwyn Dashboard|↑ Top]]
 
 ---
-## 📅 November 2025
-
-#### 📆 Monday 03 Nov 2025
-**Session Time:** [<small>START</small>] to [<small>END</small>]  
-**Remote work:** [<small>HOURS</small>]  
-**Invoice:** Not Created
-
-**Invoice Line Items:**
-- 03/11/2025: End-user Support. Training. Systems configuration. [Add other categories as needed] (X.X hours)
-
-**Tasks:**
-- [ ] Aim to do a Yoga Session During today's Session
-- [ ] Attend to **Bronwyns Tasks Lists 2025**
-- [ ] Attend to Tasks from the [[#📋 Ongoing Tasks|Ongoing Tasks]] Section
-
----
-[[#Bronwyn Dashboard|↑ Top]]
-
----
 ## 📅 October 2025
 
-#### 📆 Monday 27 Oct 2025
-**Session Time:** [<small>START</small>] to [<small>END</small>]  
-**Remote work:** [<small>HOURS</small>]  
-**Invoice:** Not Created
 
-**Invoice Line Items:**
-- 27/10/2025: End-user Support. Training. Systems configuration. [Add other categories as needed] (X.X hours)
-
-**Tasks:**
-- [ ] Aim to do a Yoga Session During today's Session
-- [ ] Attend to **Bronwyns Tasks Lists 2025**
-- [ ] Attend to Tasks from the [[#📋 Ongoing Tasks|Ongoing Tasks]] Section
-- [ ] Blood pressure readings file - start to move from Pages to Numbers
-
----
 #### 📆 Monday 20 Oct 2025
 **Time:** [06:00] to [12:00]  
 **Remote:** [1.0]  
