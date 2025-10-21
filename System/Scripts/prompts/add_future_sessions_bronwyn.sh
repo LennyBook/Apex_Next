@@ -106,7 +106,7 @@ for i in $(seq 1 $NUM_SESSIONS); do
     # Build Future Sessions reminder (these go in REVERSE order, so prepend)
     # Format: Bronwyn Session DD-MM-YYYY (Australian/British format)
     # No ISO date needed - Apple Calendar sync extracts date from description
-    REMINDER="- [ ] [[#📆 $NEXT_DATE_FULL|Bronwyn Session $NEXT_DATE_DISPLAY]] ⏰ $YOUR_DEFAULT_TIME ($CLIENT_TIME SYD) [[#📆 $NEXT_DATE_FULL|→]]"
+    REMINDER="- [ ] [[#📆 $NEXT_DATE_FULL|Bronwyn Session $NEXT_DATE_DISPLAY]] ⏰ $YOUR_DEFAULT_TIME ($CLIENT_TIME SYD) [[#📆 $NEXT_DATE_FULL|→]] <a href=\"obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068\" title=\"Generate invoice\"><big>💰</big></a>"
     
     if [ -z "$FUTURE_REMINDERS" ]; then
         FUTURE_REMINDERS="$REMINDER"
