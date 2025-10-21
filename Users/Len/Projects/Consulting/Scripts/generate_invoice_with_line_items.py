@@ -133,6 +133,8 @@ def generate_line_items_for_session(session_date: str, tasks: list, facetime_hou
     # Generate Remote line item if hours > 0
     if remote_hours > 0:
         remote_categories = categorize_tasks(tasks, max_categories=3)
+        # Replace End-user Support with Remote Support
+        remote_categories.discard('End-user Support')
         remote_categories.add('Remote Support')
         
         description = format_categories_for_invoice(remote_categories, remote_hours)
@@ -283,9 +285,9 @@ def main():
                 )
                 
                 if line_items:
-                    # Show generated line items
+                    # Show generated line items (preview)
                     for item in line_items:
-                        print(f"      • {date}: {item['description']} ({item['hours']:.2f}h)")
+                        print(f"      • {item['description']} ({item['hours']:.2f}h)")
                     
                     # Update dashboard
                     if update_dashboard_line_items(str(dashboard_file), date, line_items):
@@ -318,8 +320,8 @@ def main():
         total_hours = sum(item['hours'] for item in all_line_items)
         print(f"\n📊 Invoice Summary:")
         for item in all_line_items:
-            print(f"   {item['date']}: {item['hours']:.2f}h")
-        print(f"   Total hours: {total_hours:.2f}")
+            print(f"   {item['date']}: {item['description']} ({item['hours']:.2f}h)")
+        print(f"   \n   Total hours: {total_hours:.2f}")
         print(f"   Total amount: ${total_hours * 110:,.2f} AUD")
         
         # Confirm invoice generation
