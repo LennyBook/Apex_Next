@@ -208,7 +208,12 @@ def main():
     
     while True:
         # Ask for primary date
-        primary_date = input("\n📅 Enter invoice date (DD/MM/YYYY or DD/MM): ").strip()
+        primary_date = input("\n📅 Enter invoice date (DD/MM/YYYY or DD/MM) or 'q' to quit: ").strip()
+        
+        # Check for quit
+        if primary_date.lower() in ['q', 'quit', 'c', 'close', 'exit']:
+            print("\n👋 Cancelled")
+            sys.exit(0)
         
         # Add current year if only DD/MM provided
         if len(primary_date.split('/')) == 2:
@@ -231,6 +236,11 @@ def main():
             date = input("   Date (DD/MM/YYYY or DD/MM) or Enter to finish: ").strip()
             if not date:
                 break
+            
+            # Check for quit
+            if date.lower() in ['q', 'quit', 'c', 'close', 'exit']:
+                print("\n👋 Cancelled")
+                sys.exit(0)
             
             # Add current year if only DD/MM provided
             if len(date.split('/')) == 2:
@@ -275,7 +285,7 @@ def main():
                 if line_items:
                     # Show generated line items
                     for item in line_items:
-                        print(f"      • {item['description']} ({item['hours']:.2f}h)")
+                        print(f"      • {date}: {item['description']} ({item['hours']:.2f}h)")
                     
                     # Update dashboard
                     if update_dashboard_line_items(str(dashboard_file), date, line_items):
