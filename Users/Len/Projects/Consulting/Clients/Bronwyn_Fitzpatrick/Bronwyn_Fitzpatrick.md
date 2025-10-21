@@ -183,8 +183,8 @@
 ## 📅 November 2025
 
 #### 📆 Monday 03 Nov 2025
-**Time:** [START] to [END]  
-**Remote:** [HOURS]  
+**Session Time:** [<small>START</small>] to [<small>END</small>]  
+**Remote work:** [<small>HOURS</small>]  
 **Invoice:** Not Created
 
 **Invoice Line Items:**
@@ -202,8 +202,8 @@
 ## 📅 October 2025
 
 #### 📆 Monday 27 Oct 2025
-**Time:** [START] to [END]  
-**Remote:** [HOURS]  
+**Session Time:** [<small>START</small>] to [<small>END</small>]  
+**Remote work:** [<small>HOURS</small>]  
 **Invoice:** Not Created
 
 **Invoice Line Items:**
