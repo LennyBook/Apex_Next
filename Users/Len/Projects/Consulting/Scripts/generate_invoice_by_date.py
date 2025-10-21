@@ -8,6 +8,7 @@ import re
 import sys
 from pathlib import Path
 from generate_invoice import InvoiceGenerator
+from read_client_profile import get_bronwyn_profile
 
 def extract_session_line_items(dashboard_file, target_date):
     """Extract invoice line items for a specific session date"""
@@ -95,18 +96,8 @@ def main():
     
     generator = InvoiceGenerator()
     
-    # Client info for Bronwyn
-    client_info = {
-        'name': 'Bronwyn Fitzpatrick',
-        'address': [
-            '12/1 Milson Road',
-            'Cremorne Point NSW 2090'
-        ],
-        'phone': '9953 7348',
-        'mobile': '0411 033 264',
-        'email': 'bronwyn.fitzpatrick@optusnet.com.au',
-        'invoice_prefix': 'BF'
-    }
+    # Read client info from profile
+    client_info = get_bronwyn_profile()
     
     # Use the latest date from line items as invoice date (for combined invoices)
     from datetime import datetime

@@ -258,6 +258,8 @@
   },
   "active": "fe6018ea5c37bf73",
   "lastOpenFiles": [
+    "Users/Len/Projects/Consulting/Scripts/__pycache__/read_client_profile.cpython-313.pyc",
+    "Users/Len/Projects/Consulting/Scripts/read_client_profile.py",
     "Users/Len/Projects/Consulting/Scripts/invoice_BF08102025.html",
     "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md",
     "Users/Len/Projects/Consulting/Scripts/invoice_BF06102025.html",
@@ -269,8 +271,6 @@
     "Users/Len/Projects/Consulting/Scripts/invoice_BF13102025.html",
     "Users/Len/Projects/Consulting/Scripts/generate_invoice_by_date.py",
     "Users/Len/Projects/Consulting/Scripts/test_invoice_line_items_13102025.html",
-    "Users/Len/Projects/Consulting/Scripts/test_invoice_line_items_20102025.html",
-    "Users/Len/Projects/Consulting/Scripts/test_invoice_line_items.py",
     "Users/Len/Projects/Consulting/Consulting_Dashboard.md",
     "Clients/Elizabeth_Calnan/📝 Elizabeth_Tasks_2025.md",
     "Users/Len/Session_History/2025-10-20/Session_Summary_2025-10-20.md",

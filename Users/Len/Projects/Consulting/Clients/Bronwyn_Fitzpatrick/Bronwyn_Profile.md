@@ -8,9 +8,9 @@
 ## Contact Information
 
 **Address:**
+The Manners of Mosman (Kanangra)  
 Unit 28, 6 Hale Road  
-Mosman, NSW, 2088  
-Australia
+Mosman, NSW, 2088
 
 **Phone:**
 - Home: 9960 3863
