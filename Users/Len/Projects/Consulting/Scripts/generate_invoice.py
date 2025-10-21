@@ -333,7 +333,7 @@ class InvoiceGenerator:
         </div>
         
         <div class="header-box">
-            <p style="font-size: 22px; font-weight: 700; margin: 0 0 6px 0;">{client_info['name']}</p>
+            <p style="font-size: 26px; font-weight: 700; margin: 0 0 6px 0;">{client_info['name']}</p>
             <p>{address_lines}</p>
 """
         
