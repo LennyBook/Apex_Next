@@ -58,9 +58,9 @@ def extract_session_data(dashboard_file: str, session_date: str):
     facetime_hours = 0.0
     remote_hours = 0.0
     
-    # Look for Session Time: [START] to [END] (new format)
-    # Extract all time values from the Session Time line
-    time_line_match = re.search(r'\*\*Session Time:\*\*.*?\n', session_text)
+    # Look for Session Time or Time: [START] to [END] (support both old and new format)
+    # Try new format first
+    time_line_match = re.search(r'\*\*(Session Time|Time):\*\*.*?\n', session_text)
     if time_line_match:
         time_line = time_line_match.group(0)
         # Find all time patterns (HH:MM)
@@ -77,10 +77,10 @@ def extract_session_data(dashboard_file: str, session_date: str):
             except:
                 pass
     
-    # Look for Remote work: [HOURS] (new format)
-    remote_line_match = re.search(r'\*\*Remote work:\*\*\s*\[(.*?)\]', session_text)
+    # Look for Remote work or Remote: [HOURS] (support both old and new format)
+    remote_line_match = re.search(r'\*\*(Remote work|Remote):\*\*\s*\[(.*?)\]', session_text)
     if remote_line_match:
-        remote_content = remote_line_match.group(1)
+        remote_content = remote_line_match.group(2)
         # Find decimal number pattern within the brackets
         remote_num = re.search(r'(\d+\.?\d*)', remote_content)
         if remote_num:

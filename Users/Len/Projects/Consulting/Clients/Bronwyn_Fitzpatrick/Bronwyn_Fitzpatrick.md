@@ -55,8 +55,8 @@
 - Attend to **Bronwyns Tasks Lists 2025**
 - Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
 
-**Session Time:** <small>[07:00] to [12:30]</small>  
-**Remote work:** <small>[1.5]</small> 
+**Session Time:** [07:00] to [12:30]  
+**Remote work:** [1.5] 
 
 **Invoice Line Items:**
 - 01/12/2025: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
@@ -85,8 +85,8 @@
 - Attend to **Bronwyns Tasks Lists 2025**
 - Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
 
-**Session Time:** <small>[START] to [END]</small>  
-**Remote work:** <small>[HOURS]</small> 
+**Session Time:** [<small>START</small>] to [<small>END</small>]  
+**Remote work:** [<small>HOURS</small>] 
 
 **Invoice Line Items:**
 - 24/11/2025: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
@@ -202,7 +202,7 @@
 ## 📅 October 2025
 
 #### 📆 Monday 27 Oct 2025
-**Time:** [06:00] to [END]  
+**Time:** [START] to [END]  
 **Remote:** [HOURS]  
 **Invoice:** Not Created
 
