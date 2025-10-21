@@ -48,15 +48,15 @@
 ---
 #### 📆 Monday 24 Nov 2025
 **Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
+**Invoice:** Not yet Created
 
-**Session Reminders:**
+**Reminders:**
 - Aim to do a Yoga Session During today's Session
 - Attend to **Bronwyns Tasks Lists 2025**
 - Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
 
-**Time:** [START] to [END]  
-**Remote:** [HOURS]  
-**Invoice:** Not Created
+**Session Time:** [<small>START</small>] to [<small>END</small>]  
+**Remote work:** [<small>HOURS</small>] 
 
 **Invoice Line Items:**
 - 24/11/2025: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
