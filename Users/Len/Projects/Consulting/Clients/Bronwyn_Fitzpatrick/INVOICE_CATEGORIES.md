@@ -11,7 +11,8 @@ Based on actual invoices sent to Bronwyn:
 - **Training** - Teaching and skill development
 - **Testing** - Verifying systems and functionality
 - **Systems configuration** - Setup and optimization
-- **File management** - Organization and data handling
+- **Security configuration** - Security setup and hardening
+- **Data/File Setup** - File organization and data management
 
 ### Additional Categories (Use as Needed):
 - **Software updates** - Installing and configuring updates
@@ -34,14 +35,18 @@ DD/MM/YYYY: Category1. Category2. Category3. [Add others as needed] (X.X hours)
 
 **Examples:**
 
+**Single session:**
 ```
 03/10/2025: End-user Support. Testing. Training. Systems configuration. (6.75 hours)
 ```
 
+**Multiple sessions on same invoice (separate line items):**
 ```
-06/10/2025 & 08/10/2025: End-user Support. Training. Systems configuration. File management. (6.5 hours)
+06/10/2025: End-user Support. Testing. Training. Systems configuration. (5.25 hours)
+08/10/2025: Systems configuration. Security configuration. Data/File Setup. (1.50 hours)
 ```
 
+**Another example:**
 ```
 13/10/2025: End-user Support. Training. Systems configuration. Communications. (6.75 hours)
 ```
