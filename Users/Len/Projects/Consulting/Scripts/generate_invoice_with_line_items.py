@@ -84,9 +84,14 @@ def extract_session_data(dashboard_file: str, session_date: str):
     # Extract completed tasks
     tasks = extract_tasks_from_text(session_text)
     
-    # Check if line items already exist
+    # Check if line items already exist (real line items, not placeholders)
     line_items_match = re.search(r'\*\*Invoice Line Items:\*\*\s*\n((?:- .+\n)+)', session_text)
-    has_line_items = bool(line_items_match and line_items_match.group(1).strip())
+    has_line_items = False
+    if line_items_match:
+        line_items_text = line_items_match.group(1).strip()
+        # Check if it's a real line item (has date and hours) not a placeholder
+        if re.search(r'\d{2}/\d{2}/\d{4}:.*\([0-9.]+\s*hours?\)', line_items_text):
+            has_line_items = True
     
     return {
         'tasks': tasks,
