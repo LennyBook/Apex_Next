@@ -51,13 +51,31 @@ def generate_session_template(session_date):
     # Parse date
     dt = datetime.strptime(session_date, "%d/%m/%Y")
     day_name = dt.strftime("%A")
+    day_num = dt.strftime("%d")
+    month_abbr = dt.strftime("%b")
+    year = dt.strftime("%Y")
     
-    template = f"""### Session: {day_name} {session_date}
-**Time:** 6:00 AM - xxx = X.XX hours + Remote X.XX hours. Total = X.XX hours  
-**Invoice:** Not Created | Sent: TBA | Paid: TBA
+    template = f"""#### 📆 {day_name} {day_num} {month_abbr} {year}
+**Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
+**Invoice:** Not yet Created
 
-**Completed:**
-- [ ] See [[#📋 Ongoing Tasks|Ongoing Tasks]]
+**Reminders:**
+- Aim to do a Yoga Session During today's Session
+- Attend to **Bronwyns Tasks Lists 2025**
+- Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
+
+**Session Time:** [<small><span style="color: #FF6B6B; font-weight: bold;">START</span></small>] to [<small><span style="color: #FF6B6B; font-weight: bold;">END</span></small>]  
+**Remote work:** [<small><span style="color: #FF6B6B; font-weight: bold;">HOURS</span></small>] 
+
+**Invoice Line Items:**
+- {session_date}: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
+- {session_date}: Remote Support. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
+
+**Tasks:**
+- [ ] xxx
+- [ ] xxx
+- [ ] xxx
+- [ ] xxx
 
 ---
 """
