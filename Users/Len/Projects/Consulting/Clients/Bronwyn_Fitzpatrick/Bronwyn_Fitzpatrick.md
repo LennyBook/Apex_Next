@@ -170,7 +170,6 @@
 **Invoice:** Created (Combined with 06/10/2025)
 
 **Invoice Line Items:**
-- 06/10/2025: End-user Support. Testing. Training. Systems configuration. (5.25 hours)
 - 08/10/2025: Remote Support. Systems configuration. Security configuration. Data/File Setup. (1.50 hours)
 
 **Tasks:**
@@ -190,7 +189,6 @@
 
 **Invoice Line Items:**
 - 06/10/2025: End-user Support. Testing. Training. Systems configuration. (5.25 hours)
-- 08/10/2025: Remote Support. Systems configuration. Security configuration. Data/File Setup. (1.50 hours)
 
 **Tasks:**
 - [x] Session focussed on re-organising and learning about Primary Tasks File ✅ 2025-10-06
