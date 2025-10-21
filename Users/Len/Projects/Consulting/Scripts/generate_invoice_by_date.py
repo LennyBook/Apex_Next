@@ -108,8 +108,11 @@ def main():
         'invoice_prefix': 'BF'
     }
     
-    # Use target date as invoice date
-    invoice_date = target_date
+    # Use the latest date from line items as invoice date (for combined invoices)
+    from datetime import datetime
+    dates = [datetime.strptime(item['date'], '%d/%m/%Y') for item in line_items]
+    latest_date = max(dates)
+    invoice_date = latest_date.strftime('%d/%m/%Y')
     
     # Generate HTML
     html = generator.create_invoice(
@@ -118,15 +121,15 @@ def main():
         invoice_date=invoice_date
     )
     
-    # Save to file
-    output_file = Path(__file__).parent / f'invoice_BF{target_date.replace("/", "")}.html'
+    # Save to file (use invoice date, not target date)
+    output_file = Path(__file__).parent / f'invoice_BF{invoice_date.replace("/", "")}.html'
     with open(output_file, 'w', encoding='utf-8') as f:
         f.write(html)
     
     print(f"\n✅ Invoice generated: {output_file.name}")
     print(f"\n📊 Invoice details:")
-    print(f"   Invoice #: BF{target_date.replace('/', '')}")
-    print(f"   Date: {target_date}")
+    print(f"   Invoice #: BF{invoice_date.replace('/', '')}")
+    print(f"   Date: {invoice_date}")
     print(f"   Line items: {len(line_items)}")
     print(f"   Total hours: {sum(item['hours'] for item in line_items):.2f}")
     print(f"   Total amount: ${sum(item['hours'] for item in line_items) * 110:,.2f} AUD")
