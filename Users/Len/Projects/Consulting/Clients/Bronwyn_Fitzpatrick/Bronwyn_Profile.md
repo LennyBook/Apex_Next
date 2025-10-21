@@ -13,8 +13,8 @@ Unit 28, 6 Hale Road
 Mosman, NSW, 2088
 
 **Phone:**
-- Home: 9960 3863
-- Mobile: 0409 600 701
+- Home: +61 2 9960 3863
+- Mobile: +61 409 600 701
 
 **Email:**
 - Primary: bronwyn.fitzpatrick@icloud.com

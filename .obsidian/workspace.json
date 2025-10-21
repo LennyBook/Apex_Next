@@ -50,20 +50,6 @@
             }
           },
           {
-            "id": "c801035489480ac5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Users/Len/Projects/Consulting/Clients/Elizabeth_Calnan/Elizabeth_Tasks_2025.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Elizabeth_Tasks_2025"
-            }
-          },
-          {
             "id": "fe6018ea5c37bf73",
             "type": "leaf",
             "state": {
@@ -75,6 +61,20 @@
               },
               "icon": "lucide-file",
               "title": "Bronwyn_Profile"
+            }
+          },
+          {
+            "id": "c801035489480ac5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Users/Len/Projects/Consulting/Clients/Elizabeth_Calnan/Elizabeth_Tasks_2025.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Elizabeth_Tasks_2025"
             }
           }
         ],
@@ -170,12 +170,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Users/Len/Projects/Consulting/Clients/Elizabeth_Calnan/Elizabeth_Tasks_2025.md",
+                "file": "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Profile.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Elizabeth_Tasks_2025"
+              "title": "Outgoing links from Bronwyn_Profile"
             }
           },
           {
@@ -270,10 +270,11 @@
       "obsidian-shellcommands:Shell commands: Custom variables": false
     }
   },
-  "active": "c801035489480ac5",
+  "active": "fe6018ea5c37bf73",
   "lastOpenFiles": [
-    "Users/Len/Projects/Consulting/Scripts/__pycache__/generate_invoice.cpython-313.pyc.4375258736",
     "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md",
+    "Users/Len/Projects/Consulting/Clients/Elizabeth_Calnan/Elizabeth_Tasks_2025.md",
+    "Users/Len/Projects/Consulting/Scripts/__pycache__/generate_invoice.cpython-313.pyc.4375258736",
     "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Profile.md",
     "Users/Len/Projects/Consulting/Scripts/__pycache__/read_client_profile.cpython-313.pyc",
     "Users/Len/Projects/Consulting/Scripts/read_client_profile.py",
@@ -285,7 +286,6 @@
     "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/INVOICE_CATEGORIES.md",
     "Users/Len/Projects/Consulting/Scripts/invoice_BF20102025.html",
     "Users/Len/Projects/Consulting/Scripts/invoice_BF13102025.html",
-    "Users/Len/Projects/Consulting/Scripts/generate_invoice_by_date.py",
     "Users/Len/Projects/Consulting/Consulting_Dashboard.md",
     "Clients/Elizabeth_Calnan/📝 Elizabeth_Tasks_2025.md",
     "Users/Len/Session_History/2025-10-20/Session_Summary_2025-10-20.md",
