@@ -269,6 +269,28 @@ class InvoiceGenerator:
                 width: 21cm;
             }}
             
+            .invoice-header {{
+                padding: 10mm 10mm 0 10mm;
+            }}
+            
+            .logo-container {{
+                gap: 15px;
+            }}
+            
+            .logo {{
+                width: 80px;
+                height: 80px;
+                font-size: 36px;
+            }}
+            
+            h1 {{
+                font-size: 34px;
+            }}
+            
+            .company-tagline {{
+                font-size: 17px;
+            }}
+            
             .email-link {{
                 color: #0066CC;
             }}
