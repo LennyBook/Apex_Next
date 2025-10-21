@@ -1,5 +1,30 @@
 # 2025
-## September/October
+## October
+- [ ] 21/10/2025 Remote 1.25 hours for: System & App updates, testing. 
+- [ ] 21/10/2025 10:36 started the call. We finished the call at 13:14.
+- [ ] 20/10/2025 07:48 Liz emailed: Dear Len,  
+If you are free tonight or tomorrow night or Wednesday night, could we have a quick get together.  
+I last flew on Qantas a long time ago , so am not worried about that security breach, but there may be others buzzing about.  
+Liz
+
+12 :11 My reply: Good evening Liz,  
+  
+Happy to help. How would tomorrow evening work for you - say around 7:00PM?  
+  
+Len.
+
+12:14 Liz reply: Dear Len  
+  
+Tomorrow evening at 7pm would be fine.  Thanks for fitting me in so quickly.    
+Liz
+
+21/10/2025 09:02 My reply: Good evening Liz.
+Just checking if you are about.
+Will getting together in about an hour work for you?  
+Len.
+
+10:02 Liz reply: Yes thks. Liz
+## September
 - [ ] TBA Early October Maintenance and make sure all is well before a short trip away for a few days in October - Check in ahead of her trip away and will need to update things once she returns
 - [ ] 1 hour via remote. 26 September 2025 - Ensure iPhone and iPad are working, go over any final questions Liz has - making sure she can do everything she needs to do
 - [ ] 25 September 2025 3 hours on Facetime. Call post upgrade + Upgrade iPhone, iPad, etc.

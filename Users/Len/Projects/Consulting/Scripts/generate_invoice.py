@@ -108,7 +108,7 @@ class InvoiceGenerator:
             font-size: 19px;
             color: #666;
             margin-top: 4px;
-            font-weight: 400;
+            font-weight: 600;
             font-style: italic;
         }}
         
@@ -255,7 +255,8 @@ class InvoiceGenerator:
             font-style: normal;
             color: #666;
             margin-top: 10px;
-            font-size: 15px;
+            font-size: 19px;
+            font-weight: 600;
         }}
         
         @media print {{
