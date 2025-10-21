@@ -34,117 +34,56 @@
 ## File Links
 📁 **Files:** [[Bronwyn_Profile|👤 Profile]] **·** [[💰 Invoices/2025|💰 Invoices]] **·** [[client_history_complete|📜 Archive]]
 📚 **Guides:** [[Bronwyn_Fitzpatrick|Bronwyn Dashboard]] **·** [[TASKS_AND_HEALTH_ANALYSIS|Health Analysis]]
-📁 **Tasks:** [[#📅 Future Sessions|📅 Future]] **·** [[#📋 Ongoing Tasks|📋 Tasks]] **·** [[#📅 October 2025|📅 October]] **·** [[#📅 November 2025|📅 November]] **·** [[#📜 Older Sessions|📜 Older]]
+📁 **Tasks:** [[#📅 Future Sessions|📅 Future]] **·** [[#📋 Ongoing Tasks|📋 Tasks]] **·** [[#📅 October 2025|📅 October]] **·** [[#📜 Older Sessions|📜 Older]]
 
 ---
 ## 📅 Future Sessions
 <a href="obsidian://shell-commands/?vault=Apex_Next&execute=5sq304aets" title="Add 3 more future session placeholders"><big>📅 Add Future Sessions</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
 
 **Upcoming (Reverse Chronological):**
-- [ ] [[#📆 Monday 08 Dec 2025|Test Session 08-12-2025]] ⏰ 06:00 (16:00 SYD) [[#📆 Monday 08 Dec 2025|→]]
-- [ ] [[#📆 Monday 01 Dec 2025|Test Session 01-12-2025]] ⏰ 06:00 (16:00 SYD) [[#📆 Monday 01 Dec 2025|→]]
-- [ ] [[#📆 Monday 24 Nov 2025|Test Session 24-11-2025]] ⏰ 06:00 (16:00 SYD) [[#📆 Monday 24 Nov 2025|→]]
-
----
-## 📅 December 2025 (TEST DATA - ACTIVE TESTING)
-
-#### 📆 Monday 08 Dec 2025
-**Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
-**Invoice:** Not yet Created
-
-**Reminders:**
-- Aim to do a Yoga Session During today's Session
-- Attend to **Bronwyns Tasks Lists 2025**
-- Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
-
-**Session Time:** [<small><span style="color: #9370DB; font-weight: bold;">START</span></small>] to [<small><span style="color: #9370DB; font-weight: bold;">END</span></small>]  
-**Remote work:** [<small><span style="color: #9370DB; font-weight: bold;">HOURS</span></small>]
-
-**Invoice Line Items:**
-- 08/12/2025: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
-- 08/12/2025: Remote Support. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
-
-**Tasks:**
-- [ ] xxx
-- [ ] xxx
-- [ ] xxx
-- [ ] xxx
-
----
-#### 📆 Monday 01 Dec 2025
-**Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
-**Invoice:** Not yet Created
-
-**Reminders:**
-- Aim to do a Yoga Session During today's Session
-- Attend to **Bronwyns Tasks Lists 2025**
-- Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
-
-**Session Time:** [<small><span style="color: #9370DB; font-weight: bold;">START</span></small>] to [<small><span style="color: #9370DB; font-weight: bold;">END</span></small>]  
-**Remote work:** [<small><span style="color: #9370DB; font-weight: bold;">HOURS</span></small>]
-
-**Invoice Line Items:**
-- 01/12/2025: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
-- 01/12/2025: Remote Support. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
-
-**Tasks:**
-- [ ] xxx
-- [ ] xxx
-- [ ] xxx
-- [ ] xxx
-
----
-
-[[#Bronwyn Dashboard|↑ Top]]
-
----
-## 📋 Ongoing Tasks
-**Note:** Use the ✅ Move Tasks Action to Relocate Completed Tasks to the Associated Session.
-
-**Len To Investigate for Apex/Client Work:**
-- [ ] Find Way to Control iPad Remotely Where We Can Both View It
-- [ ] iPhone Mirroring: Access Control Centre (Try AirPlay?)
-- [ ] Bring SMS/Email Communications Into Session Entries
-- [ ] Test from Len MacBook Air Syncing to MacMini** (For Testing Apex Work When Travelling)
-- [ ] Test from Len iMac Syncing to MacMini** (Separate User Accounts to Test Apex for Each User in Mac Environment)
-
-**For Bronwyn:**
-- [x] From 16/10/2025 Bronwyn is Waiting on an Email for Her MS Teams Meeting With the Dietician - It Should Arrive This Week. She SMS's Me About It as I Think She is Worried About Whether It Will Work or Not. Received an Email With a Link and It Worked.`j ✅ 2025-10-20
-- [ ] Test File Collaboration via Facetime to See if We Can Both Update the Tasks File and see the Changes in Realtime
-- [ ] Organise Health Diary and Linked References
-- [ ] Central Technical Information Storage Management
-- [ ] Hearing Aids Connect to PC for Facetime Calls
-- [ ] Cremorne Medical Centre Health Records - Enter Into Health File
-- [ ] PASSKEYS (Telstra + Possibly Others)
-- [ ] Check Spellchecking in Pages
-- [ ] Check what card Appetite for Change will use when billing
-- [ ] Macquarie Bank Statements - save into tax 2026
-- [ ] Telstra Dividend payment - scan and store Tax 2026
-- [ ] Consolidate health information into one file
-- [ ] Move blood pressure readings from Pages to Numbers as a spreadsheet should make managing this ongoing tasks easier
-- [ ] Subscriptions and payments: New Visa card - add to 1Password and Apple Wallet
-- [ ] ApplePay: Monitor November data payment (card number same, CCV/expiry different)
-- [ ] St George Banking: Close "save" to new 1Password record box if it reappears. Only occurs seldomly.
-- [ ] Plan Partners: Check payments and funds (NDIS in progress)
-- [ ] Next Bus App - install
-- [ ] U3A summit web - test new system
-- [ ] TAX: Colonial First State Annual statement
-- [ ] TAX: iShares annual Tax Statement (ready)
-- [ ] TAX: Check Macquarie bank statement timing (quarterly or 6-monthly from Sept/Oct)
-
-[[#Bronwyn Dashboard|↑ Top]]
+- [ ] [[#📆 Monday 27 Oct 2025|Bronwyn Session 27-10-2025]] ⏰ 06:00 (16:00 SYD) [[#📆 Monday 27 Oct 2025|→]]
 
 ---
 ## 📅 October 2025
 
-#### 📆 Monday 20 Oct 2025
-**Time:** [06:00] to [12:00]  
-**Remote:** [1.0]  
-**Invoice:** Not Created
+#### 📆 Monday 27 Oct 2025
+**Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
+**Invoice:** Not yet Created
+
+**Reminders:**
+- Aim to do a Yoga Session During today's Session
+- Attend to **Bronwyns Tasks Lists 2025**
+- Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
+
+**Session Time:** [<small><span style="color: #9370DB; font-weight: bold;">START</span></small>] to [<small><span style="color: #9370DB; font-weight: bold;">END</span></small>]  
+**Remote work:** [<small><span style="color: #9370DB; font-weight: bold;">HOURS</span></small>]
 
 **Invoice Line Items:**
-- 20/10/2025: End-user Support. Systems configuration. Training. (6.0 hours)
-- 20/10/2025: Remote Support. Software updates. Systems configuration. (1.0 hours)
+- 27/10/2025: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
+- 27/10/2025: Remote Support. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
+
+**Tasks:**
+- [ ] xxx
+- [ ] xxx
+- [ ] xxx
+- [ ] xxx
+
+---
+#### 📆 Monday 20 Oct 2025
+**Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
+**Invoice:** Not Created
+
+**Reminders:**
+- Aim to do a Yoga Session During today's Session
+- Attend to **Bronwyns Tasks Lists 2025**
+- Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
+
+**Session Time:** [06:00] to [12:00]  
+**Remote work:** [1.0]
+
+**Invoice Line Items:**
+- 20/10/2025: End-user Support. Systems configuration. Training. <small>[Auto-generated from tasks]</small> (6.0 hours)
+- 20/10/2025: Remote Support. Software updates. Systems configuration. <small>[Auto-generated from tasks]</small> (1.0 hours)
 
 **Tasks:**
 - [x] Phone Appetite for Change - verify appointment in system (20 Oct 8:30am) ✅ 2025-10-20
@@ -163,13 +102,20 @@
 
 ---
 #### 📆 Monday 13 Oct 2025
-**Time:** [07:00] to [13:15]  
-**Remote:** [1.0]  
+**Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
 **Invoice:** Not Created
 
+**Reminders:**
+- Aim to do a Yoga Session During today's Session
+- Attend to **Bronwyns Tasks Lists 2025**
+- Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
+
+**Session Time:** [07:00] to [13:15]  
+**Remote work:** [1.0]
+
 **Invoice Line Items:**
-- 13/10/2025: End-user Support. Training. Systems configuration. Data/File Setup. (5.75 hours)
-- 13/10/2025: Remote Support. Systems configuration. Data/File Setup. (1.0 hours)
+- 13/10/2025: End-user Support. Training. Systems configuration. Data/File Setup. <small>[Auto-generated from tasks]</small> (5.75 hours)
+- 13/10/2025: Remote Support. Systems configuration. Data/File Setup. <small>[Auto-generated from tasks]</small> (1.0 hours)
 
 **Tasks:**
 - [x] Not happy with how contacts are working - gave lesson on usage ✅ 2025-10-13
