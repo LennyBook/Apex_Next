@@ -12,7 +12,7 @@
 **Client:** `Australia/Sydney` · **Your Time:** `Europe/Bratislava` · **Session Start:** `06:00` Slovakia · **Day:** Monday  
 **Current:** 15:00 Sydney (9-hour difference) · **After Oct 26:** 16:00 Sydney (10-hour difference)  
 **Next Session:** Monday 27 Oct 2025 at 06:00 Slovakia / 16:00 Sydney  
-**Last Session:** 20 Oct 2025 (today)  
+**Last Session:** 20 Oct 2025  
 **Details:** [[../../Daylight_Saving_Schedule|DST Schedule]]
 
 **DST Reminders (Sync to Apple Calendar):**
@@ -53,8 +53,8 @@
 - [ ] Test from Len iMac Syncing to MacMini** (Separate User Accounts to Test Apex for Each User in Mac Environment)
 
 **For Bronwyn:**
-- [ ] From 16/10/2025 Bronwyn is Waiting on an Email for Her MS Teams Meeting With the Dietician - It Should Arrive This Week. She SMS's Me About It as I Think She is Worried About Whether It Will Work or Not. Received an Email With a Link and It Worked.`j 
-- [ ] Test Collaboration via Facetime to See if We Can Both Update the Tasks File
+- [x] From 16/10/2025 Bronwyn is Waiting on an Email for Her MS Teams Meeting With the Dietician - It Should Arrive This Week. She SMS's Me About It as I Think She is Worried About Whether It Will Work or Not. Received an Email With a Link and It Worked.`j ✅ 2025-10-20
+- [ ] Test File Collaboration via Facetime to See if We Can Both Update the Tasks File and see the Changes in Realtime
 - [ ] Organise Health Diary and Linked References
 - [ ] Central Technical Information Storage Management
 - [ ] Hearing Aids Connect to PC for Facetime Calls
@@ -87,8 +87,7 @@
 **Invoice:** Not Created
 
 **Invoice Line Items:**
-- 03/11/2025: Facetime session - [describe work done] (X.X hours)
-- 03/11/2025: Remote - [describe remote work] (X.X hours)
+- 03/11/2025: End-user Support. Training. Systems configuration. [Add other categories as needed] (X.X hours)
 
 **Tasks:**
 - [ ] Aim to do a Yoga Session During today's Session
@@ -107,8 +106,7 @@
 **Invoice:** Not Created
 
 **Invoice Line Items:**
-- 27/10/2025: Facetime session - [describe work done] (X.X hours)
-- 27/10/2025: Remote - [describe remote work] (X.X hours)
+- 27/10/2025: End-user Support. Training. Systems configuration. [Add other categories as needed] (X.X hours)
 
 **Tasks:**
 - [ ] Aim to do a Yoga Session During today's Session
@@ -162,6 +160,43 @@
 - [x] Setup contact for DR GABRIELLA HEREC ✅ 2025-10-13
 - [x] Check email from Movement 101 ✅ 2025-10-13
 - [x] Discussed Calendar vs Diary usage ✅ 2025-10-13
+
+---
+#### 📆 Monday 06 Oct 2025
+**Time:** [07:00] to [12:00]
+**Remote:** [1.5]
+**Invoice:** Created (Combined with 08/10/2025)
+
+**Invoice Line Items:**
+- 06/10/2025 & 08/10/2025: End-user Support. Training. Systems configuration. File management. (6.5 hours)
+
+**Tasks:**
+- [x] Session focussed on re-organising and learning about Primary Tasks File ✅ 2025-10-06
+- [x] Apple payment for data went through as normal ✅ 2025-10-06
+- [x] Discussed Apple Watch BP tracking - keeping things simple ✅ 2025-10-06
+- [x] SMS'd Bronwyn about Task List progress ✅ 2025-10-08
+- [x] Updated Tasks List and Blood Pressure files ✅ 2025-10-08
+- [x] Setup better remote access via iCloud ✅ 2025-10-08
+
+**Notes:**
+- Need to bring in SMS/Email communications records into this file
+- Perhaps full text for SMS and subject of emails for future reference
+
+---
+#### 📆 Thursday 03 Oct 2025
+**Time:** [07:05] to [12:35]
+**Remote:** [1.25]
+**Invoice:** Created
+
+**Invoice Line Items:**
+- 03/10/2025: End-user Support. Testing. Training. Systems configuration. (6.75 hours)
+
+**Tasks:**
+- [x] Bank Login/Payment issue - resolved ✅ 2025-10-03
+- [x] QR Code for Home Wifi - check 1Password iPad ✅ 2025-10-03
+- [x] Reset WiFi to Fitzpatrick with combo 2.4 and 5G ✅ 2025-10-03
+- [x] Tasks file input issues - Fixed via Remote ✅ 2025-10-03
+- [x] Prepped blood pressure reading for the weekend ✅ 2025-10-03
 
 ---
 [[#Bronwyn Dashboard|↑ Top]]

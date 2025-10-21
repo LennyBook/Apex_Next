@@ -124,8 +124,7 @@ $FUTURE_REMINDERS"
 **Invoice:** Not Created
 
 **Invoice Line Items:**
-- $NEXT_DATE_DISPLAY: Facetime session - [describe work done] (X.X hours)
-- $NEXT_DATE_DISPLAY: Remote - [describe remote work] (X.X hours)
+- $NEXT_DATE_DISPLAY: End-user Support. Training. Systems configuration. [Add other categories as needed] (X.X hours)
 
 **Tasks:**
 - [ ] Aim to do a Yoga Session During Today's Session
