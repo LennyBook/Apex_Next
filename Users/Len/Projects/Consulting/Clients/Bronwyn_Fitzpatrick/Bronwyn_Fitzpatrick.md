@@ -62,7 +62,7 @@
 - 24/11/2025: End-user Support. Training. Systems configuration. [Categories will be generated from completed tasks below] (X.X hours)
 - 24/11/2025: Remote Support. Systems configuration. [Categories will be generated from completed tasks below] (X.X hours)
 
-**Tasks:**
+#### Tasks:
 - [ ] xxx
 - [ ] xxx
 - [ ] xxx
