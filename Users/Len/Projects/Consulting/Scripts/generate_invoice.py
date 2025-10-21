@@ -96,7 +96,7 @@ class InvoiceGenerator:
         }}
         
         h1 {{
-            font-size: 28px;
+            font-size: 32px;
             font-weight: 600;
             margin: 0;
             padding: 0;
@@ -105,10 +105,11 @@ class InvoiceGenerator:
         }}
         
         .company-tagline {{
-            font-size: 13px;
+            font-size: 15px;
             color: #666;
-            margin-top: 2px;
+            margin-top: 3px;
             font-weight: 400;
+            font-style: italic;
         }}
         
         .header-boxes {{
@@ -254,7 +255,7 @@ class InvoiceGenerator:
             font-style: normal;
             color: #666;
             margin-top: 10px;
-            font-size: 13px;
+            font-size: 15px;
         }}
         
         @media print {{
