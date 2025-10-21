@@ -78,11 +78,11 @@ def extract_session_data(dashboard_file: str, session_date: str):
                 pass
     
     # Look for Remote work: [HOURS] (new format)
-    remote_line_match = re.search(r'\*\*Remote work:\*\*.*?\n', session_text)
+    remote_line_match = re.search(r'\*\*Remote work:\*\*\s*\[(.*?)\]', session_text)
     if remote_line_match:
-        remote_line = remote_line_match.group(0)
-        # Find decimal number pattern
-        remote_num = re.search(r'(\d+\.?\d*)', remote_line)
+        remote_content = remote_line_match.group(1)
+        # Find decimal number pattern within the brackets
+        remote_num = re.search(r'(\d+\.?\d*)', remote_content)
         if remote_num:
             try:
                 remote_hours = float(remote_num.group(1))
