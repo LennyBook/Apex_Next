@@ -28,6 +28,10 @@ def main():
     # Ask if combining with other dates
     combine = input("\n🔗 Combine with other session dates? (y/n): ").strip().lower()
     
+    # Default to 'n' if empty
+    if not combine:
+        combine = 'n'
+    
     additional_dates = []
     if combine == 'y':
         print("\n📝 Enter additional dates (one per line, empty line to finish):")

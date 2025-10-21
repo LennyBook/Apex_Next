@@ -123,8 +123,8 @@
 **Invoice:** Not Created
 
 **Invoice Line Items:**
-- 20/10/2025: Facetime session - Appetite for Change appointment verification, banking updates (Westpac, St George), iPhone app configuration, email organization, blood pressure tracking setup (6.0 hours)
-- 20/10/2025: Remote - Chrome updates, system maintenance check (1.0 hours)
+- 20/10/2025: End-user Support. Systems configuration. Training. (6.0 hours)
+- 20/10/2025: Remote Support. Software updates. Systems configuration. (1.0 hours)
 
 **Tasks:**
 - [x] Phone Appetite for Change - verify appointment in system (20 Oct 8:30am) ✅ 2025-10-20
@@ -148,8 +148,8 @@
 **Invoice:** Not Created
 
 **Invoice Line Items:**
-- 13/10/2025: Facetime session - Contacts management training, Microsoft Teams setup for dietician appointments, MyGov access, file organization (Andy Kean receipt), blood pressure document updates, calendar vs diary discussion (5.75 hours)
-- 13/10/2025: Remote - System configuration and file updates (1.0 hours)
+- 13/10/2025: End-user Support. Training. Systems configuration. Data/File Setup. (5.75 hours)
+- 13/10/2025: Remote Support. Systems configuration. Data/File Setup. (1.0 hours)
 
 **Tasks:**
 - [x] Not happy with how contacts are working - gave lesson on usage ✅ 2025-10-13
