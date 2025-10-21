@@ -118,6 +118,12 @@ def main():
         subprocess.Popen(['open', str(output_file)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         print(f"\n🌐 Opening in browser...")
         
+        # Bring Terminal back to focus after brief delay
+        import time
+        time.sleep(0.5)
+        subprocess.run(['osascript', '-e', 'tell application "Terminal" to activate'], 
+                      stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        
         # Ask to continue
         next_action = input("\n📋 (N)ew invoice or (C)lose? ").strip().lower()
         if next_action == 'c' or next_action == 'q':

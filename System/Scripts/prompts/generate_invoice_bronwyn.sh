@@ -18,5 +18,5 @@ USER_PROJECTS="$USER_WORKSPACE/Projects"
 # Open in Terminal for interactive input
 osascript -e "tell application \"Terminal\"
     activate
-    do script \"cd '$USER_PROJECTS/Consulting/Scripts' && echo '' && echo '=== 💰 GENERATING INVOICE FOR BRONWYN ===' && echo '' && python3 generate_invoice_interactive.py && echo '' && echo 'Press any key to close...' && read -n 1\"
+    do script \"cd '$USER_PROJECTS/Consulting/Scripts' && echo '' && echo '=== 💰 GENERATING INVOICE FOR BRONWYN ===' && echo '' && python3 generate_invoice_interactive.py\"
 end tell"
