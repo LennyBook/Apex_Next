@@ -123,6 +123,10 @@ $FUTURE_REMINDERS"
 **Remote:** [HOURS]  
 **Invoice:** Not Created
 
+**Invoice Line Items:**
+- $NEXT_DATE_DISPLAY: Facetime session - [describe work done] (X.X hours)
+- $NEXT_DATE_DISPLAY: Remote - [describe remote work] (X.X hours)
+
 **Tasks:**
 - [ ] Aim to do a Yoga Session During Today's Session
 - [ ] Attend to Bronwyns Tasks Lists 2025

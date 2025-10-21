@@ -86,6 +86,10 @@
 **Remote:** [HOURS]  
 **Invoice:** Not Created
 
+**Invoice Line Items:**
+- 03/11/2025: Facetime session - [describe work done] (X.X hours)
+- 03/11/2025: Remote - [describe remote work] (X.X hours)
+
 **Tasks:**
 - [ ] Aim to do a Yoga Session During today's Session
 - [ ] Attend to **Bronwyns Tasks Lists 2025**
@@ -101,6 +105,10 @@
 **Time:** [06:00] to [END]  
 **Remote:** [HOURS]  
 **Invoice:** Not Created
+
+**Invoice Line Items:**
+- 27/10/2025: Facetime session - [describe work done] (X.X hours)
+- 27/10/2025: Remote - [describe remote work] (X.X hours)
 
 **Tasks:**
 - [ ] Aim to do a Yoga Session During today's Session
