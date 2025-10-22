@@ -56,8 +56,9 @@ def generate_session_template(session_date):
     year = dt.strftime("%Y")
     
     template = f"""#### 📆 {day_name} {day_num} {month_abbr} {year}
-**Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
-**Invoice:** Not yet Created
+**Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=PLACEHOLDER" title="Move uncompleted tasks and mark session complete"><big>✅ Complete Session</big></a>
+**Invoice:** Not Created
+**Session:** Open
 
 **Reminders:**
 - Aim to do a Yoga Session During today's Session
@@ -76,6 +77,8 @@ def generate_session_template(session_date):
 - [ ] xxx
 - [ ] xxx
 - [ ] xxx
+
+**Notes:**
 
 ---
 """

@@ -37,26 +37,35 @@
 📁 **Tasks:** [[#📅 Future Sessions|📅 Future]] **·** [[#📋 Ongoing Tasks|📋 Tasks]] **·** [[#📅 October 2025|📅 October]] **·** [[#📜 Older Sessions|📜 Older]]
 
 ---
+## 📋 Apex Tasks
+**Temporary:** Dashboard development and system testing. Will be moved/removed when complete.
+
+- [ ] Test invoice generation with combined sessions (13/10 + 20/10)
+- [ ] Verify complete_session.py moves uncompleted tasks correctly
+- [ ] Test move_completed_tasks.py with new session format
+- [ ] Finalize session template and ensure consistency
+- [ ] Document dashboard workflow for other clients
+
+[[#Bronwyn Dashboard|↑ Top]]
+
+---
 ## 📋 Ongoing Tasks
-**Note:** Use the ✅ Move Tasks Action to Relocate Completed Tasks to the Associated Session.
+**Note:** Uncompleted tasks from sessions and general ongoing work. Use ✅ Move Tasks to relocate completed tasks to their session.
 
-**Len To Investigate for Apex/Client Work:**
-- [ ] Find Way to Control iPad Remotely Where We Can Both View It
-- [ ] iPhone Mirroring: Access Control Centre (Try AirPlay?)
-- [ ] Bring SMS/Email Communications Into Session Entries
-- [ ] Test from Len MacBook Air Syncing to MacMini** (For Testing Apex Work When Travelling)
-- [ ] Test from Len iMac Syncing to MacMini** (Separate User Accounts to Test Apex for Each User in Mac Environment)
-
-**For Bronwyn:**
 - [ ] Test File Collaboration via Facetime to See if We Can Both Update the Tasks File and see the Changes in Realtime
 - [ ] Organise Health Diary and Linked References
 - [ ] Central Technical Information Storage Management
+- [ ] Find Way to Control iPad Remotely Where We Can Both View It
+- [ ] iPhone Mirroring: Access Control Centre (Try AirPlay?)
+- [ ] Bring SMS/Email Communications Into Session Entries
 - [ ] Hearing Aids Connect to PC for Facetime Calls
 - [ ] Cremorne Medical Centre Health Records - Enter Into Health File
 - [ ] PASSKEYS (Telstra + Possibly Others)
-- [ ] Check Spellchecking in Pages
+- [ ] Check Spellchecking in Pages (from 20/10/2025)
 - [ ] Check what card Appetite for Change will use when billing
 - [ ] Macquarie Bank Statements - save into tax 2026
+- [ ] Test from Len MacBook Air Syncing to MacMini (For Testing Apex Work When Travelling)
+- [ ] Test from Len iMac Syncing to MacMini (Separate User Accounts to Test Apex for Each User in Mac Environment)
 
 [[#Bronwyn Dashboard|↑ Top]]
 
@@ -71,8 +80,9 @@
 ## 📅 October 2025
 
 #### 📆 Monday 27 Oct 2025
-**Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
-**Invoice:** Not yet created
+**Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=PLACEHOLDER" title="Move uncompleted tasks and mark session complete"><big>✅ Complete Session</big></a>
+**Invoice:** Not Created
+**Session:** Open
 
 **Reminders:**
 - Aim to do a Yoga Session During today's Session
@@ -90,6 +100,8 @@
 - [ ] xxx
 - [ ] xxx
 - [ ] xxx
+
+**Notes:**
 
 ---
 #### 📆 Monday 20 Oct 2025

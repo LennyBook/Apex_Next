@@ -119,8 +119,9 @@ $FUTURE_REMINDERS"
     TEMPLATE="
 ---
 #### 📆 $NEXT_DATE_FULL
-**Actions:** <a href=\"obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068\" title=\"Generate invoice from unbilled sessions\"><big>💰 Generate Invoice</big></a>
-**Invoice:** Not yet Created
+**Actions:** <a href=\"obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068\" title=\"Generate invoice from unbilled sessions\"><big>💰 Generate Invoice</big></a> **·** <a href=\"obsidian://shell-commands?vault=Apex_Next&execute=PLACEHOLDER\" title=\"Move uncompleted tasks and mark session complete\"><big>✅ Complete Session</big></a>
+**Invoice:** Not Created
+**Session:** Open
 
 **Reminders:**
 - Aim to do a Yoga Session During today's Session
@@ -139,6 +140,8 @@ $FUTURE_REMINDERS"
 - [ ] xxx
 - [ ] xxx
 - [ ] xxx
+
+**Notes:**
 "
     MONTH_TEMPLATES="${MONTH_TEMPLATES}${TEMPLATE}"
     
@@ -190,8 +193,9 @@ for i in $(seq 1 $NUM_SESSIONS); do
     # Build session template for this specific session
     # Use full format for headers: Monday 20 Oct 2025
     SESSION_TEMPLATE="#### 📆 $NEXT_DATE_FULL
-**Actions:** <a href=\"obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068\" title=\"Generate invoice from unbilled sessions\"><big>💰 Generate Invoice</big></a>
-**Invoice:** Not yet Created
+**Actions:** <a href=\"obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068\" title=\"Generate invoice from unbilled sessions\"><big>💰 Generate Invoice</big></a> **·** <a href=\"obsidian://shell-commands?vault=Apex_Next&execute=PLACEHOLDER\" title=\"Move uncompleted tasks and mark session complete\"><big>✅ Complete Session</big></a>
+**Invoice:** Not Created
+**Session:** Open
 
 **Reminders:**
 - Aim to do a Yoga Session During today's Session
@@ -210,6 +214,8 @@ for i in $(seq 1 $NUM_SESSIONS); do
 - [ ] xxx
 - [ ] xxx
 - [ ] xxx
+
+**Notes:**
 
 ---"
     
