@@ -117,8 +117,8 @@
 
 ---
 #### 📆 Tuesday 08 Oct 2025
-**Time:** Remote Only
-**Remote:** [1.50]
+**Session Time:** Remote Only
+**Remote work:** [1.50]
 **Invoice:** Created (Combined with 06/10/2025)
 
 **Invoice Line Items:**
@@ -135,8 +135,8 @@
 
 ---
 #### 📆 Monday 06 Oct 2025
-**Time:** [07:00] to [12:00]
-**Remote:** [0.25]
+**Session Time:** [07:00] to [12:00]
+**Remote work:** [0.25]
 **Invoice:** Created (Combined with 08/10/2025)
 
 **Invoice Line Items:**
@@ -153,8 +153,8 @@
 
 ---
 #### 📆 Thursday 03 Oct 2025
-**Time:** [07:05] to [12:35]
-**Remote:** [1.25]
+**Session Time:** [07:05] to [12:35]
+**Remote work:** [1.25]
 **Invoice:** Created
 
 **Invoice Line Items:**
