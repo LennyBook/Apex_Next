@@ -218,19 +218,29 @@ def main():
     dashboard_file = Path(__file__).parent.parent / 'Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md'
     
     while True:
-        # Ask for primary date
-        primary_date = input("\n📅 Enter invoice date (DD/MM/YYYY or DD/MM) or 'q' to quit: ").strip()
+        # Ask for first date
+        primary_date = input("\n📅 Enter session date (DD/MM/YYYY or DD/MM or D/MM) or 'q' to quit: ").strip()
         
         # Check for quit
         if primary_date.lower() in ['q', 'quit', 'c', 'close', 'exit']:
             print("\n👋 Cancelled")
             sys.exit(0)
         
-        # Add current year if only DD/MM provided
+        # Normalize date format (handle D/MM or DD/MM)
         if len(primary_date.split('/')) == 2:
             current_year = datetime.now().year
-            primary_date = f"{primary_date}/{current_year}"
+            parts = primary_date.split('/')
+            day = parts[0].zfill(2)  # Pad day with leading zero if needed
+            month = parts[1].zfill(2)  # Pad month with leading zero if needed
+            primary_date = f"{day}/{month}/{current_year}"
             print(f"   → Using: {primary_date}")
+        elif len(primary_date.split('/')) == 3:
+            # Ensure DD/MM/YYYY format
+            parts = primary_date.split('/')
+            day = parts[0].zfill(2)
+            month = parts[1].zfill(2)
+            year = parts[2]
+            primary_date = f"{day}/{month}/{year}"
         
         # Validate date format
         try:
@@ -244,7 +254,7 @@ def main():
         additional_dates = []
         
         while True:
-            date = input("   Date (DD/MM/YYYY or DD/MM) or Enter to finish: ").strip()
+            date = input("   Date (DD/MM/YYYY or DD/MM or D/MM) or Enter to finish: ").strip()
             if not date:
                 break
             
@@ -253,10 +263,19 @@ def main():
                 print("\n👋 Cancelled")
                 sys.exit(0)
             
-            # Add current year if only DD/MM provided
+            # Normalize date format
             if len(date.split('/')) == 2:
                 current_year = datetime.now().year
-                date = f"{date}/{current_year}"
+                parts = date.split('/')
+                day = parts[0].zfill(2)
+                month = parts[1].zfill(2)
+                date = f"{day}/{month}/{current_year}"
+            elif len(date.split('/')) == 3:
+                parts = date.split('/')
+                day = parts[0].zfill(2)
+                month = parts[1].zfill(2)
+                year = parts[2]
+                date = f"{day}/{month}/{year}"
             
             try:
                 datetime.strptime(date, '%d/%m/%Y')
@@ -351,8 +370,10 @@ def main():
         generator = InvoiceGenerator()
         client_info = get_bronwyn_profile()
         
-        # Use the primary date (user's first input) as invoice date
-        invoice_date = primary_date
+        # Use the latest (most recent) date as invoice date
+        dates = [datetime.strptime(item['date'], '%d/%m/%Y') for item in all_line_items]
+        latest_date = max(dates)
+        invoice_date = latest_date.strftime('%d/%m/%Y')
         
         # Generate HTML
         html = generator.create_invoice(
