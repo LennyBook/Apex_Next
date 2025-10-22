@@ -1,8 +1,3 @@
-CHUNK
-
-CHUNK
-
-CHUNK
 Those are just numbers in the HTML, not dates. Let me search for actual date timestamps:
 
 ~/Apex_Next$ grep -E "(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) [0-9]{1,2}, 2025" ~/imessage_export_latest/jana.gillespie@icloud.com.html | tail -20
@@ -12426,7 +12421,6 @@ Then copy/paste the block into Cascade.
 
 All systems verified and ready! ✅
 
-CHUNK
 This chat has been going for a couple of days but I only see you mentioning the tasks we worked on today. Can you check the Session_History folder to confirm what ongoing tasks there are from other sessions. We were working on setting up clients in the Consulting project but in previous sessions we were working primarily on Apex System with crossover tasks that would relate to onboarding client data, old invoices and other tasks that you don't mention in this summary.
 
 Understood! Let me check the Session_History folder to see all previous sessions and their work:
