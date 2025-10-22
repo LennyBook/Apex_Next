@@ -265,14 +265,17 @@ def main():
             except ValueError:
                 print("   ⚠️  Invalid format, try again or press Enter to finish")
         
-        # Process all dates
+        # Process all dates (sort chronologically for processing)
         all_dates = [primary_date] + additional_dates
+        # Sort dates chronologically (oldest first)
+        all_dates_sorted = sorted(all_dates, key=lambda d: datetime.strptime(d, '%d/%m/%Y'))
         all_session_data = []
         all_line_items = []
         
         print(f"\n🔍 Processing sessions...")
         
-        for date in all_dates:
+        # Process sessions in chronological order
+        for date in all_dates_sorted:
             session_data = extract_session_data(str(dashboard_file), date)
             
             if not session_data:
@@ -325,6 +328,9 @@ def main():
             print("\n❌ No invoice line items available")
             continue
         
+        # Sort line items by date (oldest to newest)
+        all_line_items.sort(key=lambda x: datetime.strptime(x['date'], '%d/%m/%Y'))
+        
         # Show invoice summary
         total_hours = sum(item['hours'] for item in all_line_items)
         print(f"\n📊 Invoice Summary:")
@@ -345,10 +351,8 @@ def main():
         generator = InvoiceGenerator()
         client_info = get_bronwyn_profile()
         
-        # Use the latest date as invoice date
-        dates = [datetime.strptime(item['date'], '%d/%m/%Y') for item in all_line_items]
-        latest_date = max(dates)
-        invoice_date = latest_date.strftime('%d/%m/%Y')
+        # Use the primary date (user's first input) as invoice date
+        invoice_date = primary_date
         
         # Generate HTML
         html = generator.create_invoice(
