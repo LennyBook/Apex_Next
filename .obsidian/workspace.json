@@ -386,6 +386,7 @@
   },
   "active": "3cf9451fc3f3b711",
   "lastOpenFiles": [
+    "extracted_chats/WS-Chat-05.md",
     "extracted_chats/WS-Chat-04.md~",
     "extracted_chats/WS-Chat-04.md",
     "extracted_chats/template",
@@ -407,7 +408,6 @@
     "System/Documentation/Windsurf_Hostile_Design_Patterns.md",
     "System/Scripts/paste_extraction_helper.py",
     "System/Scripts/manual_extraction_helper.py",
-    "System/Scripts/keyboard_click_test.py",
     "System/Documentation/Windsurf_Chunked_Extraction_Strategy.md",
     "System/Documentation/Windsurf_Chat_Extraction_Automation.md",
     "System/Documentation/Windsurf_Data_Extraction_Guide.md",
