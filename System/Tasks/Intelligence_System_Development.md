@@ -521,6 +521,56 @@ System/Context/Bundles/
 - [ ] Windows Platform Support
 - [ ] Plugin Management System
 - [ ] Documentation Overhaul
+- [ ] **Task Management Enhancement** (see below)
+
+---
+
+## Task Management Enhancement (Added 2025-10-22)
+
+### Vision: Checkbox System with Date-Based Movement
+
+**Core Insight:**
+The checkbox system combined with date-based task movement is simple yet powerful for record-keeping and searchable history.
+
+**Current Implementation (Bronwyn Dashboard):**
+- Tasks in sessions with completion tracking
+- `move_completed_tasks.py` - Moves completed tasks from Ongoing → Session (by completion date)
+- `complete_session.py` - Moves uncompleted tasks from Session → Ongoing (with origin date reference)
+- Date references: "(from DD/MM/YYYY)" for traceability
+
+**Key Features:**
+1. **Checkbox Format** - `- [ ]` and `- [x]` with completion dates `✅ YYYY-MM-DD`
+2. **Date-Based Movement** - Tasks can be moved based on completion dates or origin dates
+3. **Consistent Format** - Makes searching and tracking across projects easy
+4. **Obsidian Integration** - Leverage Obsidian's search and linking capabilities
+
+**Proposed Enhancement for Apex:**
+- Extend this system across ALL projects
+- Cross-project task tracking with consistent format
+- Searchable task history across entire Apex system
+- Date-based task movement and organization
+- Project-specific task sections with shared format
+
+**Benefits:**
+✅ Simple and powerful
+✅ Searchable history
+✅ Consistent format across projects
+✅ Date-based traceability
+✅ Easy to move tasks between contexts
+✅ Leverages Obsidian's capabilities
+
+**Integration with Context Bundles:**
+- Task tracking could be part of context bundles
+- Each bundle could include task history
+- Tasks could reference context bundles
+- Cross-project task intelligence
+
+**Status:** Future enhancement - implement after dashboard is production-ready
+
+**Related Files:**
+- `/Users/len/Apex_Next/Users/Len/Projects/Consulting/Scripts/move_completed_tasks.py`
+- `/Users/len/Apex_Next/Users/Len/Projects/Consulting/Scripts/complete_session.py`
+- `/Users/len/Apex_Next/Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md`
 
 ---
 
