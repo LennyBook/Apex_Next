@@ -64,8 +64,8 @@ def generate_session_template(session_date):
 - Attend to **Bronwyns Tasks Lists 2025**
 - Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
 
-**Client Time:** [<small><span style="color: #9370DB; font-weight: bold;">START</span></small>] to [<small><span style="color: #9370DB; font-weight: bold;">END</span></small>]  
-**Remote Time:** [<small><span style="color: #9370DB; font-weight: bold;">HOURS</span></small>]
+**Facetime:** [<small><span style="color: #9370DB; font-weight: bold;">START</span></small>] to [<small><span style="color: #9370DB; font-weight: bold;">END</span></small>]  
+**Remote:** [<small><span style="color: #9370DB; font-weight: bold;">HOURS</span></small>]
 
 **Invoice Line Items:**
 - {session_date}: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
