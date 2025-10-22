@@ -37,6 +37,30 @@
 📁 **Tasks:** [[#📅 Future Sessions|📅 Future]] **·** [[#📋 Ongoing Tasks|📋 Tasks]] **·** [[#📅 October 2025|📅 October]] **·** [[#📜 Older Sessions|📜 Older]]
 
 ---
+## 📋 Ongoing Tasks
+**Note:** Use the ✅ Move Tasks Action to Relocate Completed Tasks to the Associated Session.
+
+**Len To Investigate for Apex/Client Work:**
+- [ ] Find Way to Control iPad Remotely Where We Can Both View It
+- [ ] iPhone Mirroring: Access Control Centre (Try AirPlay?)
+- [ ] Bring SMS/Email Communications Into Session Entries
+- [ ] Test from Len MacBook Air Syncing to MacMini** (For Testing Apex Work When Travelling)
+- [ ] Test from Len iMac Syncing to MacMini** (Separate User Accounts to Test Apex for Each User in Mac Environment)
+
+**For Bronwyn:**
+- [ ] Test File Collaboration via Facetime to See if We Can Both Update the Tasks File and see the Changes in Realtime
+- [ ] Organise Health Diary and Linked References
+- [ ] Central Technical Information Storage Management
+- [ ] Hearing Aids Connect to PC for Facetime Calls
+- [ ] Cremorne Medical Centre Health Records - Enter Into Health File
+- [ ] PASSKEYS (Telstra + Possibly Others)
+- [ ] Check Spellchecking in Pages
+- [ ] Check what card Appetite for Change will use when billing
+- [ ] Macquarie Bank Statements - save into tax 2026
+
+[[#Bronwyn Dashboard|↑ Top]]
+
+---
 ## 📅 Future Sessions
 <a href="obsidian://shell-commands/?vault=Apex_Next&execute=5sq304aets" title="Add 3 more future session placeholders"><big>📅 Add Future Sessions</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
 
