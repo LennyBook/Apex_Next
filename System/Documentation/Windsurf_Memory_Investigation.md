@@ -156,6 +156,45 @@ sqlite3 "/path/to/state.vscdb" "SELECT value FROM ItemTable WHERE key = 'some.ke
 - No export functionality
 - Vendor lock-in
 
+### Data Harvesting Concerns: ⚠️ High
+
+**From Official Documentation:**
+
+Windsurf states that Cascade:
+- "Automatically generates and stores memories if it encounters **context that it believes is useful to remember**"
+- "Will retrieve them when it **believes that they are relevant**"
+- "Creating and using auto-generated memories do **NOT consume credits**"
+
+**Why This Matters:**
+
+1. **"Useful context"** - They're analyzing your conversations
+2. **"Believes relevant"** - They're matching/searching memories
+3. **No credit cost** - Because they're getting value from the data
+4. **Workspace-specific** - Keeps data organized for their analysis
+5. **Not accessible to users** - You can't see or export your own insights
+
+**The Business Model:**
+
+This appears to be a classic data harvesting pattern:
+- ✅ Free/cheap tool captures user behavior
+- ✅ AI analyzes "useful context" from conversations
+- ✅ User insights improve their models
+- ✅ User can't access or export their own data
+- ✅ Company benefits from your knowledge
+- ✅ Platform lock-in
+
+**What They're Likely Collecting:**
+- Key decisions you make
+- Problem-solving approaches
+- Domain-specific knowledge
+- Coding patterns and preferences
+- Project architecture insights
+- "Useful" context from your work
+
+**Your Data → Their Training Data**
+
+**This is why platform-agnostic solutions matter!**
+
 ---
 
 ## Comparison: Windsurf vs Apex Intelligence System
