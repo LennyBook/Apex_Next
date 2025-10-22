@@ -386,6 +386,7 @@
   },
   "active": "3cf9451fc3f3b711",
   "lastOpenFiles": [
+    "extracted_chats/WS-Chat-09.md~",
     "extracted_chats/2",
     "extracted_chats/WS-Chat-17.md",
     "extracted_chats/WS-Chat-16.md",
@@ -420,7 +421,6 @@
     "extracted_chats",
     "System/Scripts/simple_paste_extractor.py",
     "System/Documentation/Windsurf_Hostile_Design_Patterns.md",
-    "System/Scripts/paste_extraction_helper.py",
     "System/Documentation/Windsurf_Chunked_Extraction_Strategy.md",
     "Users/Len/Projects/Consulting_Mobile/Clients/Bronwyn_Fitzpatrick/bronwyn_contact.jpg",
     "Untitled 1.canvas",
