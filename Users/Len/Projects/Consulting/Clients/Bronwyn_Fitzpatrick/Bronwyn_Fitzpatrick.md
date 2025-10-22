@@ -56,7 +56,7 @@
 - Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
 
 **Together:** [<small><span style="color: #9370DB; font-weight: bold;">START</span></small>] to [<small><span style="color: #9370DB; font-weight: bold;">END</span></small>]  
-**Standalone:** [<small><span style="color: #9370DB; font-weight: bold;">HOURS</span></small>]
+**Standalone:** [<small><span style="color: #9370DB; font-weight: bold;">START</span></small>] to [<small><span style="color: #9370DB; font-weight: bold;">END</span></small>]
 
 **Invoice Line Items:**
 - 27/10/2025: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
@@ -71,7 +71,7 @@
 ---
 #### 📆 Monday 20 Oct 2025
 **Together:** [06:00] to [12:00]  
-**Standalone:** [1.0]  
+**Standalone:** [13:00] to [14:00]  
 **Invoice:** Not Created
 
 **Invoice Line Items:**
@@ -96,7 +96,7 @@
 ---
 #### 📆 Monday 13 Oct 2025
 **Together:** [07:00] to [12:45]  
-**Standalone:** [1.0]  
+**Standalone:** [13:45] to [14:45]  
 **Invoice:** Not Created
 
 **Invoice Line Items:**

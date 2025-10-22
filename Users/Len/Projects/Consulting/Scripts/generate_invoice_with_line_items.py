@@ -76,17 +76,34 @@ def extract_session_data(dashboard_file: str, session_date: str):
             except:
                 pass
     
-    # Look for Standalone: [HOURS] (or old variations)
-    remote_line_match = re.search(r'\*\*(Standalone|Remote|Remote Time|Remote work):\*\*\s*\[(.*?)\]', session_text)
+    # Look for Standalone: [START] to [END] or [HOURS] (or old variations)
+    remote_line_match = re.search(r'\*\*(Standalone|Remote|Remote Time|Remote work):\*\*.*?\n', session_text)
     if remote_line_match:
-        remote_content = remote_line_match.group(2)
-        # Find decimal number pattern within the brackets
-        remote_num = re.search(r'(\d+\.?\d*)', remote_content)
-        if remote_num:
+        remote_line = remote_line_match.group(0)
+        # Check if it's a time range format [HH:MM] to [HH:MM]
+        times = re.findall(r'(\d{1,2}:\d{2})', remote_line)
+        if len(times) >= 2:
+            # Time range format - calculate hours
+            start_time = times[0]
+            end_time = times[1]
             try:
-                remote_hours = float(remote_num.group(1))
+                start_h, start_m = map(int, start_time.split(':'))
+                end_h, end_m = map(int, end_time.split(':'))
+                remote_hours = (end_h * 60 + end_m - start_h * 60 - start_m) / 60
             except:
                 pass
+        else:
+            # Old format - just hours in brackets [X.X]
+            remote_num = re.search(r'\[(.*?)\]', remote_line)
+            if remote_num:
+                remote_content = remote_num.group(1)
+                # Find decimal number pattern
+                hours_match = re.search(r'(\d+\.?\d*)', remote_content)
+                if hours_match:
+                    try:
+                        remote_hours = float(hours_match.group(1))
+                    except:
+                        pass
     
     # Extract completed tasks
     tasks = extract_tasks_from_text(session_text)

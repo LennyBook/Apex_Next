@@ -128,7 +128,7 @@ $FUTURE_REMINDERS"
 - Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
 
 **Together:** [<small><span style=\"color: #9370DB; font-weight: bold;\">START</span></small>] to [<small><span style=\"color: #9370DB; font-weight: bold;\">END</span></small>]  
-**Standalone:** [<small><span style=\"color: #9370DB; font-weight: bold;\">HOURS</span></small>]
+**Standalone:** [<small><span style=\"color: #9370DB; font-weight: bold;\">START</span></small>] to [<small><span style=\"color: #9370DB; font-weight: bold;\">END</span></small>]
 
 **Invoice Line Items:**
 - $NEXT_DATE: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
@@ -199,7 +199,7 @@ for i in $(seq 1 $NUM_SESSIONS); do
 - Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
 
 **Together:** [<small><span style=\"color: #9370DB; font-weight: bold;\">START</span></small>] to [<small><span style=\"color: #9370DB; font-weight: bold;\">END</span></small>]  
-**Standalone:** [<small><span style=\"color: #9370DB; font-weight: bold;\">HOURS</span></small>]
+**Standalone:** [<small><span style=\"color: #9370DB; font-weight: bold;\">START</span></small>] to [<small><span style=\"color: #9370DB; font-weight: bold;\">END</span></small>]
 
 **Invoice Line Items:**
 - $NEXT_DATE: End-user Support. Training. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
