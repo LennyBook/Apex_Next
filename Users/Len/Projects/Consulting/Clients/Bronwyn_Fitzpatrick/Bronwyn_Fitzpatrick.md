@@ -48,7 +48,7 @@
 
 #### 📆 Monday 27 Oct 2025
 **Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a>
-**Invoice:** Not yet Created
+**Invoice:** Not yet created
 
 **Reminders:**
 - Aim to do a Yoga Session During today's Session
@@ -63,7 +63,6 @@
 - 27/10/2025: Remote Support. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
 
 **Tasks:**
-- [ ] xxx
 - [ ] xxx
 - [ ] xxx
 - [ ] xxx
