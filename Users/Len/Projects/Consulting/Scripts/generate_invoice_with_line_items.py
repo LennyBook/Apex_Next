@@ -415,7 +415,7 @@ def main():
         print(f"   Invoice #: BF{invoice_date.replace('/', '')}")
         print(f"   Date: {invoice_date}")
         
-        # Generate PDF (cross-platform)
+        # Generate PDF automatically
         pdf_file = output_file.with_suffix('.pdf')
         
         print(f"\n📄 Converting to PDF...")
@@ -424,11 +424,11 @@ def main():
         if pdf_generated:
             print(f"✅ PDF saved: {pdf_file.name}")
             open_file(pdf_file)
-            print(f"🔍 Opening PDF...")
+            print(f"🔍 Opening PDF in Preview...")
         else:
-            # Fallback: open HTML in browser
-            print(f"⚠️  PDF generation failed - opening HTML in browser...")
-            open_file_with_app(output_file, 'Safari')  # Safari on macOS, default browser on others
+            # Fallback: open HTML in Safari
+            print(f"⚠️  PDF generation failed - opening HTML in Safari...")
+            open_file_with_app(output_file, 'Safari')
         
         # Bring Terminal back to focus (macOS only)
         time.sleep(0.5)

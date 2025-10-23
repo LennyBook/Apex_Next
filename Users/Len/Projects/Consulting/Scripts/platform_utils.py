@@ -49,46 +49,45 @@ def open_file_with_app(file_path, app_name):
 
 def html_to_pdf(html_file, pdf_file):
     """
-    Convert HTML to PDF using platform-specific tools.
+    Convert HTML to PDF using Playwright (cross-platform, reliable).
     
     Returns:
         bool: True if successful, False otherwise
     """
     html_file = Path(html_file)
     pdf_file = Path(pdf_file)
-    current_os = get_os()
     
-    if current_os == 'Darwin':
-        try:
-            result = subprocess.run(
-                ['cupsfilter', str(html_file)],
-                stdout=subprocess.PIPE,
-                stderr=subprocess.DEVNULL,
-                timeout=10
+    try:
+        from playwright.sync_api import sync_playwright
+        
+        with sync_playwright() as p:
+            browser = p.chromium.launch(headless=True)
+            page = browser.new_page()
+            
+            # Load HTML file
+            page.goto(f'file://{html_file.absolute()}')
+            
+            # Wait for page to fully load
+            page.wait_for_load_state('networkidle')
+            
+            # Generate PDF with print settings
+            page.pdf(
+                path=str(pdf_file),
+                format='A4',
+                print_background=True,
+                margin={'top': '0mm', 'right': '0mm', 'bottom': '0mm', 'left': '0mm'}
             )
-            if result.returncode == 0 and result.stdout:
-                with open(pdf_file, 'wb') as f:
-                    f.write(result.stdout)
-                return True
-        except Exception:
-            return False
-    
-    elif current_os == 'Windows':
-        try:
-            result = subprocess.run(
-                ['wkhtmltopdf', str(html_file), str(pdf_file)],
-                stdout=subprocess.DEVNULL,
-                stderr=subprocess.DEVNULL,
-                timeout=10
-            )
-            return result.returncode == 0
-        except FileNotFoundError:
-            print("wkhtmltopdf not found. Install from: https://wkhtmltopdf.org/")
-            return False
-        except Exception:
-            return False
-    
-    return False
+            
+            browser.close()
+            
+        return pdf_file.exists() and pdf_file.stat().st_size > 1000
+        
+    except ImportError:
+        print("⚠️  Playwright not installed. Install with: pip install playwright && playwright install chromium")
+        return False
+    except Exception as e:
+        print(f"⚠️  PDF generation error: {e}")
+        return False
 
 
 def focus_terminal():
