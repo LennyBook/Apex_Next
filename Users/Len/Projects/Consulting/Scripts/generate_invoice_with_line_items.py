@@ -35,9 +35,10 @@ def extract_session_data(dashboard_file: str, session_date: str):
     with open(dashboard_file, 'r', encoding='utf-8') as f:
         content = f.read()
     
-    # Find the session section
+    # Find the session section (match date only, ignore day of week)
     dt = datetime.strptime(session_date, '%d/%m/%Y')
-    session_header_pattern = rf'####\s*📆\s*{dt.strftime("%A %d %b %Y")}'
+    # Match: #### 📆 [any day name] DD Mon YYYY
+    session_header_pattern = rf'####\s*📆\s*\w+\s+{dt.strftime("%d %b %Y")}'
     
     session_match = re.search(session_header_pattern, content)
     if not session_match:
@@ -181,9 +182,10 @@ def update_dashboard_line_items(dashboard_file: str, session_date: str, line_ite
     with open(dashboard_file, 'r', encoding='utf-8') as f:
         content = f.read()
     
-    # Find the session
+    # Find the session (match date only, ignore day of week)
     dt = datetime.strptime(session_date, '%d/%m/%Y')
-    session_header_pattern = rf'####\s*📆\s*{dt.strftime("%A %d %b %Y")}'
+    # Match: #### 📆 [any day name] DD Mon YYYY
+    session_header_pattern = rf'####\s*📆\s*\w+\s+{dt.strftime("%d %b %Y")}'
     
     session_match = re.search(session_header_pattern, content)
     if not session_match:

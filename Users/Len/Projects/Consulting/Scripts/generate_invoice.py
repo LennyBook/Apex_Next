@@ -137,6 +137,9 @@ class InvoiceGenerator:
         .header-box:last-child {{
             width: 65%;
             padding-left: 15px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
         }}
         
         .header-box p {{
