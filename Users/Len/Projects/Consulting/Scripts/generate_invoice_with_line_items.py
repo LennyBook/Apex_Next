@@ -18,12 +18,12 @@ import sys
 import re
 from pathlib import Path
 from datetime import datetime
-import subprocess
 import time
 
 from task_to_category_mapping import extract_tasks_from_text, categorize_tasks, format_categories_for_invoice
 from generate_invoice import InvoiceGenerator
 from read_client_profile import get_bronwyn_profile
+from platform_utils import html_to_pdf, open_file, open_file_with_app, focus_terminal
 
 def extract_session_data(dashboard_file: str, session_date: str):
     """
@@ -411,57 +411,28 @@ def main():
         with open(output_file, 'w', encoding='utf-8') as f:
             f.write(html)
         
-        print(f"\n✅ Invoice generated: {output_file.name}")
+        print(f"\n✅ Invoice HTML generated: {output_file.name}")
         print(f"   Invoice #: BF{invoice_date.replace('/', '')}")
         print(f"   Date: {invoice_date}")
         
-        # Generate PDF filename
+        # Generate PDF (cross-platform)
         pdf_file = output_file.with_suffix('.pdf')
         
-        # Open in Safari for preview
-        subprocess.Popen(['open', '-a', 'Safari', str(output_file)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        print(f"\n🌐 Opening in Safari for preview...")
+        print(f"\n📄 Converting to PDF...")
+        pdf_generated = html_to_pdf(output_file, pdf_file)
         
-        # Wait for Safari to load, then print to PDF
-        time.sleep(1.5)
+        if pdf_generated:
+            print(f"✅ PDF saved: {pdf_file.name}")
+            open_file(pdf_file)
+            print(f"🔍 Opening PDF...")
+        else:
+            # Fallback: open HTML in browser
+            print(f"⚠️  PDF generation failed - opening HTML in browser...")
+            open_file_with_app(output_file, 'Safari')  # Safari on macOS, default browser on others
         
-        # AppleScript to print Safari page to PDF
-        applescript = f'''
-        tell application "Safari"
-            activate
-            delay 0.5
-        end tell
-        
-        tell application "System Events"
-            keystroke "p" using command down
-            delay 1
-            keystroke "p" using {{command down, shift down}}
-            delay 0.5
-            keystroke "g" using {{command down, shift down}}
-            delay 0.5
-            keystroke "{pdf_file.parent}"
-            delay 0.3
-            keystroke return
-            delay 0.3
-            keystroke "{pdf_file.name}"
-            delay 0.3
-            keystroke return
-            delay 0.5
-            keystroke return
-        end tell
-        '''
-        
-        try:
-            subprocess.run(['osascript', '-e', applescript], 
-                          stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=10)
-            print(f"📄 PDF saved: {pdf_file.name}")
-        except:
-            print(f"⚠️  Could not auto-generate PDF. Print manually from Safari: Cmd+P")
-        
-        # Bring Terminal back to focus
+        # Bring Terminal back to focus (macOS only)
         time.sleep(0.5)
-        subprocess.run(['osascript', '-e', 'tell application "Terminal" to activate'], 
-                      stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        focus_terminal()
         
         # Ask to continue
         next_action = input("\n📋 (N)ew invoice, (C)lose, or Enter to close? ").strip().lower()

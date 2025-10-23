@@ -10,6 +10,32 @@
             margin: 0;
         }
         
+        @media print {
+            body {
+                width: 21cm;
+                height: 29.7cm;
+            }
+            .invoice-footer {
+                margin-top: 15mm;
+            }
+        }
+        
+        /* Chrome/Chromium-specific fix for print margins */
+        @media print and (-webkit-min-device-pixel-ratio:0) and (min-resolution:.001dpcm) {
+            body {
+                width: 19.5cm;
+            }
+            .invoice-header {
+                padding: 8mm 6mm 0 6mm;
+            }
+            .invoice-content {
+                padding: 0 6mm;
+            }
+            .invoice-footer {
+                padding: 0 6mm 8mm 6mm;
+            }
+        }
+        
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
             line-height: 1.4;
@@ -94,13 +120,12 @@
         
         .header-box:first-child {
             width: 35%;
-            padding-right: 15px;
-            padding-top: 14px;
+            padding: 22px 15px 15px 15px;
         }
         
         .header-box:last-child {
             width: 65%;
-            padding: 18px 12px 12px 15px;
+            padding: 14px 15px 15px 15px;
         }
         
         .header-box p {
@@ -285,24 +310,26 @@
         
         <div class="header-boxes">
         <div class="header-box">
-            <p style="font-size: 22px; font-weight: 700; margin: 0 0 6px 0;">INV: BF08102025</p>
+            <p style="font-size: 28px; font-weight: 700; margin: 0 0 6px 0;">INV: BF08102025</p>
             <p style="white-space: nowrap;"><span class="label">Date:</span> 08/10/2025 &nbsp; <span class="label">Terms:</span> Net 30</p>
             
             <hr style="border: none; border-top: 1px solid #ccc; margin: 12px 0;">
             
-            <p style="margin-top: 12px;"><span class="label">Online Banking:</span> Len Gillespie</p>
+            <p style="margin-top: 12px;">🏦 <span class="label">Online Banking:</span> Len Gillespie</p>
             <p><span class="label">Account:</span> 205460753<br>
             <span class="label">BSB:</span> 774-001</p>
             
-            <p class="spacer-small"><span class="label">Email:</span> <a href="mailto:len.gillespie@me.com" class="email-link">len.gillespie@me.com</a></p>
+            <p class="spacer-small">✉️ <a href="mailto:len.gillespie@me.com" class="email-link">len.gillespie@me.com</a></p>
         </div>
         
         <div class="header-box">
-            <p style="font-size: 30px; font-weight: 700; margin: 0 0 6px 0;">Bronwyn Fitzpatrick</p>
+            <p style="font-size: 34px; font-weight: 700; margin: 0 0 6px 0;">Bronwyn Fitzpatrick</p>
             <p>The Manners of Mosman (Kanangra)<br>U28, 6 Hale Road, Mosman NSW 2088</p>
+            
+            <hr style="border: none; border-top: 1px solid #ccc; margin: 12px 0;">
             <p><span class="label">Home:</span> +61 2 9960 3863</p>
             <p><span class="label">Mobile:</span> +61 409 600 701</p>
-            <p class="spacer-small"><span class="label">Email:</span> <a href="mailto:bronwyn.fitzpatrick@icloud.com" class="email-link">bronwyn.fitzpatrick@icloud.com</a></p>
+            <p class="spacer-small">✉️ <a href="mailto:bronwyn.fitzpatrick@icloud.com" class="email-link">bronwyn.fitzpatrick@icloud.com</a></p>
         </div>
     </div>
     </div>
@@ -320,20 +347,14 @@
             </thead>
             <tbody>
             <tr>
-                <td>5.00</td>
-                <td>06/10/2025 End-user Support. Training. Security configuration. Data/File Setup.</td>
+                <td>5.25</td>
+                <td>06/10/2025 End-user Support. Testing. Training. Systems configuration.</td>
                 <td>$110</td>
-                <td>$550.00</td>
-            </tr>
-            <tr>
-                <td>0.25</td>
-                <td>06/10/2025 Remote Support. Training. Data/File Setup.</td>
-                <td>$110</td>
-                <td>$27.50</td>
+                <td>$577.50</td>
             </tr>
             <tr>
                 <td>1.50</td>
-                <td>08/10/2025 Remote Support. Systems configuration. Data/File Setup.</td>
+                <td>08/10/2025 Remote Support. Systems configuration. Security configuration. Data/File Setup.</td>
                 <td>$110</td>
                 <td>$165.00</td>
             </tr>
