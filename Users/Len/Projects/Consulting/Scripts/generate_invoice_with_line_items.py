@@ -401,8 +401,12 @@ def main():
             invoice_date=invoice_date
         )
         
-        # Save to file in "Outstanding/To Send" folder
-        invoices_dir = Path(__file__).parent.parent / 'Invoices' / 'Outstanding' / 'To Send'
+        # Save to client's invoice folder
+        client_folder_name = client_info['name'].replace(' ', '_')
+        year = datetime.strptime(invoice_date, '%d/%m/%Y').year
+        quarter = f"Q{(datetime.strptime(invoice_date, '%d/%m/%Y').month - 1) // 3 + 1}"
+        
+        invoices_dir = Path(__file__).parent.parent / 'Clients' / client_folder_name / 'Invoices' / str(year) / quarter
         invoices_dir.mkdir(parents=True, exist_ok=True)
         
         # Use client initials + date for filename
