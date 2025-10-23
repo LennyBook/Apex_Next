@@ -12,7 +12,7 @@ from datetime import datetime
 class InvoiceGenerator:
     # Client-specific top padding for vertical centering (based on address/contact depth)
     CLIENT_PADDING = {
-        'Bronwyn Fitzpatrick': 18,
+        'Bronwyn Fitzpatrick': 14,
         'Alison Hickey': 25,
         'Elizabeth Calnan': 20,
         'Jennifer Hole': 22,
@@ -57,6 +57,19 @@ class InvoiceGenerator:
         @page {{
             size: A4;
             margin: 0;
+        }}
+        
+        @media print {{
+            body {{
+                width: 21cm;
+                height: 29.7cm;
+            }}
+            .header-box:last-child p {{
+                white-space: normal;
+            }}
+            .header-box:last-child > p:first-child {{
+                white-space: nowrap;
+            }}
         }}
         
         body {{
@@ -143,7 +156,7 @@ class InvoiceGenerator:
         
         .header-box:first-child {{
             width: 35%;
-            padding: 18px 15px 15px 12px;
+            padding: 22px 15px 15px 15px;
         }}
         
         .header-box:last-child {{
@@ -333,7 +346,7 @@ class InvoiceGenerator:
         
         <div class="header-boxes">
         <div class="header-box">
-            <p style="font-size: 26px; font-weight: 700; margin: 0 0 6px 0;">INV: {invoice_number}</p>
+            <p style="font-size: 28px; font-weight: 700; margin: 0 0 6px 0;">INV: {invoice_number}</p>
             <p style="white-space: nowrap;"><span class="label">Date:</span> {invoice_date} &nbsp; <span class="label">Terms:</span> Net 30</p>
             
             <hr style="border: none; border-top: 1px solid #ccc; margin: 12px 0;">
