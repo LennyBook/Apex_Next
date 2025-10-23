@@ -658,8 +658,15 @@ Level 2: Project Context (specific)
 - How do we evolve bundles over time?
 - How do we validate correct context loaded?
 
+### 6. Chat History Management
+- Where are Continue chats stored?
+- How do we make them searchable for AI?
+- How do we avoid Windsurf's data hostage situation?
+- How do we extract insights from past conversations?
+- See: `CHAT_STORAGE_AND_MANAGEMENT.md` for full details
+
 ---
 
 **This is the research agenda that will shape Apex Next's Intelligence System!** 🚀
 
-**Updated:** 23 October 2025 06:17 - Added critical principles, constraints, and meta-questions
+**Updated:** 23 October 2025 06:26 - Added chat storage management research area
