@@ -50,7 +50,7 @@ class InvoiceGenerator:
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
             line-height: 1.4;
             color: #000;
-            width: 21cm;
+            max-width: 21cm;
             min-height: 29.7cm;
             margin: 0 auto;
             padding: 0;
@@ -60,7 +60,7 @@ class InvoiceGenerator:
         }}
         
         .invoice-header {{
-            padding: 10mm 10mm 0 10mm;
+            padding: 20px 20px 0 20px;
         }}
         
         .invoice-content {{
@@ -138,7 +138,7 @@ class InvoiceGenerator:
         
         .header-box:last-child {{
             width: 65%;
-            padding: 20px 12px 12px 15px;
+            padding: 35px 12px 12px 15px;
         }}
         
         .header-box p {{

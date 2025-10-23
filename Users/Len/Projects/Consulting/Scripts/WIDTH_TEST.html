@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+    width: 21cm;
+    margin: 0 auto;
+    padding: 20px;
+    background: white;
+}
+
+.header-boxes {
+    display: table;
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    background: yellow;
+}
+
+.header-box {
+    display: table-cell;
+    background-color: #F4F9D4;
+    padding: 12px;
+    border: 1px solid #999;
+}
+
+.header-box:first-child {
+    width: 35%;
+}
+
+.header-box:last-child {
+    width: 65%;
+}
+</style>
+</head>
+<body>
+<h1>Width Test - Body 21cm, padding 20px</h1>
+<div class="header-boxes">
+    <div class="header-box">
+        <p style="font-size: 22px; font-weight: 700;">INV: BF08102025</p>
+        <p>Date: 08/10/2025 Terms: Net 30</p>
+        <p>🏦 Online Banking: Len Gillespie</p>
+        <p>Account: 205460753</p>
+        <p>BSB: 774-001</p>
+    </div>
+    <div class="header-box">
+        <p style="font-size: 26px; font-weight: 700;">Bronwyn Fitzpatrick</p>
+        <p>The Manners of Mosman (Kanangra)</p>
+        <p>U28, 6 Hale Road, Mosman NSW 2088</p>
+    </div>
+</div>
+<p style="margin-top: 20px;">Yellow background shows table width. If 'Len Gillespie' wraps, body/padding is wrong.</p>
+</body>
+</html>
