@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md",
+                "file": "Users/Len/Projects/Consulting/Clients/Elizabeth_Calnan/client_history_complete.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Bronwyn_Fitzpatrick"
+              "title": "client_history_complete"
             }
           },
           {
@@ -386,6 +386,9 @@
   },
   "active": "3cf9451fc3f3b711",
   "lastOpenFiles": [
+    "Users/Len/Projects/Consulting/Clients/Elizabeth_Calnan/Elizabeth_Tasks_2025.md",
+    "Users/Len/Projects/Consulting/Clients/Elizabeth_Calnan/client_history_complete.md",
+    "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md",
     "Users/Len/Projects/Consulting/Scripts/invoice_CLIENT_SPECIFIC.html",
     "Users/Len/Projects/Consulting/Scripts/invoice_FINAL.html",
     "Users/Len/Projects/Consulting/Scripts/__pycache__/read_client_profile.cpython-313.pyc",
@@ -396,7 +399,6 @@
     "Users/Len/Projects/Consulting/Scripts/__pycache__/task_to_category_mapping.cpython-313.pyc",
     "Users/Len/Projects/Consulting/Scripts/test_centered_3.html",
     "Users/Len/Projects/Consulting/Scripts/test_centered_2.html",
-    "Users/Len/Projects/Consulting/Scripts/test_centered_1.html",
     "Users/Len/Projects/_Documentation/Analysis/WHY_WINDSURF_BLOCKS_INTELLIGENCE_SYSTEM.md",
     "APEX_MASTER_ORCHESTRATION.md",
     "Users/Len/Projects/_Documentation/Research/KNOWLEDGE_BASE_ARCHITECTURE.md",
@@ -420,8 +422,6 @@
     "extracted_chats/WS-Chat-06.md",
     "extracted_chats/WS-Chat-05.md",
     "extracted_chats/WS-Chat-04.md",
-    "extracted_chats/WS-Chat2.md",
-    "extracted_chats/WS-Chat1.md",
     "Users/Len/Projects/Consulting_Mobile/Clients/Bronwyn_Fitzpatrick/bronwyn_contact.jpg",
     "Untitled 1.canvas",
     "Untitled.canvas",
