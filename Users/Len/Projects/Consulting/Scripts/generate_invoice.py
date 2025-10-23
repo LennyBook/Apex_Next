@@ -117,6 +117,7 @@ class InvoiceGenerator:
             width: 100%;
             margin: 0 0 15px 0;
             border-collapse: collapse;
+            table-layout: fixed;
         }}
         
         .header-box {{
@@ -136,14 +137,19 @@ class InvoiceGenerator:
         
         .header-box:last-child {{
             width: 65%;
-            padding-left: 15px;
+            padding: 12px;
+            padding-left: 27px;
         }}
         
         .client-info-wrapper {{
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            min-height: 100%;
+            display: table;
+            width: 100%;
+            height: 100%;
+        }}
+        
+        .client-info-content {{
+            display: table-cell;
+            vertical-align: middle;
         }}
         
         .header-box p {{
@@ -342,6 +348,7 @@ class InvoiceGenerator:
         
         <div class="header-box">
             <div class="client-info-wrapper">
+                <div class="client-info-content">
                 <p style="font-size: 26px; font-weight: 700; margin: 0 0 6px 0;">{client_info['name']}</p>
                 <p>{address_lines}</p>
 """
@@ -353,7 +360,8 @@ class InvoiceGenerator:
         if client_info['email']:
             html += f'                <p class="spacer-small">📧 <a href="mailto:{client_info["email"]}" class="email-link">{client_info["email"]}</a></p>\n'
         
-        html += """            </div>
+        html += """                </div>
+            </div>
         </div>
     </div>
     </div>

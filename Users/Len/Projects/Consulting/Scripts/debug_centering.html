@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.test-box {
+    display: table-cell;
+    background-color: #F4F9D4;
+    border: 1px solid #999;
+    min-height: 180px;
+    width: 65%;
+    padding: 0;
+}
+
+.client-info-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 180px;
+    padding: 12px 12px 12px 27px;
+    border: 3px solid red;
+}
+
+.client-info-content {
+    border: 3px solid blue;
+}
+
+p {
+    margin: 0 0 6px 0;
+}
+</style>
+</head>
+<body>
+<h1>Debug Test</h1>
+<div style="display: table; width: 100%;">
+<div class="test-box">
+    <div class="client-info-wrapper">
+        <div class="client-info-content">
+            <p style="font-size: 26px; font-weight: 700;">Bronwyn Fitzpatrick</p>
+            <p>Address Line 1</p>
+            <p>Address Line 2</p>
+            <p>Phone</p>
+            <p>Email</p>
+        </div>
+    </div>
+</div>
+</div>
+<p>Red border = wrapper (should be centered in box)<br>Blue border = content (should be compact)</p>
+</body>
+</html>
