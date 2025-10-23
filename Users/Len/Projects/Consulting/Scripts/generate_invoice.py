@@ -10,6 +10,15 @@ import sys
 from datetime import datetime
 
 class InvoiceGenerator:
+    # Client-specific top padding for vertical centering (based on address/contact depth)
+    CLIENT_PADDING = {
+        'Bronwyn Fitzpatrick': 18,
+        'Alison Hickey': 25,
+        'Elizabeth Calnan': 20,
+        'Jennifer Hole': 22,
+        'Tim Boyce': 24,
+    }
+    
     def __init__(self):
         self.rate = 110  # $110 AUD/hr
         
@@ -32,6 +41,10 @@ class InvoiceGenerator:
         
         # Build address string with line breaks
         address_lines = '<br>'.join(client_info['address'])
+        
+        # Get client-specific padding (default to 18px if not in mapping)
+        client_name = client_info['name']
+        top_padding = self.CLIENT_PADDING.get(client_name, 18)
         
         # Build HTML with improved styling
         html = f"""<!DOCTYPE html>
@@ -136,8 +149,7 @@ class InvoiceGenerator:
         
         .header-box:last-child {{
             width: 65%;
-            padding-left: 15px;
-            vertical-align: middle;
+            padding: {top_padding}px 12px 12px 15px;
         }}
         
         .header-box p {{
