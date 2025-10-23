@@ -339,11 +339,11 @@ class InvoiceGenerator:
             
             <hr style="border: none; border-top: 1px solid #ccc; margin: 12px 0;">
             
-            <p style="margin-top: 12px;">🏦 Len Gillespie</p>
+            <p style="margin-top: 12px;"><span style="font-size: 1.2em;">🏦</span> <span class="label">Online Banking:</span> Len Gillespie</p>
             <p><span class="label">Account:</span> 205460753<br>
             <span class="label">BSB:</span> 774-001</p>
             
-            <p class="spacer-small">✉️ <a href="mailto:len.gillespie@me.com" class="email-link">len.gillespie@me.com</a></p>
+            <p class="spacer-small"><span style="font-size: 1.2em;">✉️</span> <a href="mailto:len.gillespie@me.com" class="email-link">len.gillespie@me.com</a></p>
         </div>
         
         <div class="header-box">
@@ -352,11 +352,11 @@ class InvoiceGenerator:
 """
         
         if client_info['phone']:
-            html += f'            <p>📞 <span class="label">Home:</span> {client_info["phone"]}</p>\n'
+            html += f'            <p><span class="label">Home:</span> {client_info["phone"]}</p>\n'
         if client_info['mobile']:
-            html += f'            <p>📞 <span class="label">Mobile:</span> {client_info["mobile"]}</p>\n'
+            html += f'            <p><span class="label">Mobile:</span> {client_info["mobile"]}</p>\n'
         if client_info['email']:
-            html += f'            <p class="spacer-small">✉️ <a href="mailto:{client_info["email"]}" class="email-link">{client_info["email"]}</a></p>\n'
+            html += f'            <p class="spacer-small"><span style="font-size: 1.2em;">✉️</span> <a href="mailto:{client_info["email"]}" class="email-link">{client_info["email"]}</a></p>\n'
         
         html += """        </div>
     </div>
