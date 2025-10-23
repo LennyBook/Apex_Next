@@ -50,28 +50,27 @@ class InvoiceGenerator:
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
             line-height: 1.4;
             color: #000;
-            max-width: 21cm;
-            min-height: 29.7cm;
+            width: 21cm;
+            height: 29.7cm;
             margin: 0 auto;
             padding: 0;
             box-sizing: border-box;
-            position: relative;
-            padding-bottom: 100px;
+            display: flex;
+            flex-direction: column;
         }}
         
         .invoice-header {{
-            padding: 20px 20px 0 20px;
+            padding: 10mm 10mm 0 10mm;
         }}
         
         .invoice-content {{
+            flex: 1;
             padding: 0 10mm;
         }}
         
         .invoice-footer {{
-            position: absolute;
-            bottom: 15mm;
-            left: 10mm;
-            right: 10mm;
+            padding: 0 10mm 15mm 10mm;
+            margin-top: auto;
         }}
         
         .logo-container {{
@@ -118,13 +117,13 @@ class InvoiceGenerator:
             width: 100%;
             margin: 0 0 15px 0;
             border-collapse: collapse;
-            table-layout: fixed;
         }}
         
         .header-box {{
             display: table-cell;
             background-color: #F4F9D4;
             padding: 12px;
+            vertical-align: top;
             border: 1px solid #999;
             min-height: 180px;
         }}
@@ -133,12 +132,12 @@ class InvoiceGenerator:
             width: 35%;
             padding-right: 15px;
             padding-top: 14px;
-            vertical-align: top;
         }}
         
         .header-box:last-child {{
             width: 65%;
-            padding: 35px 12px 12px 15px;
+            padding-left: 15px;
+            padding-top: 20px;
         }}
         
         .header-box p {{
@@ -328,11 +327,11 @@ class InvoiceGenerator:
             
             <hr style="border: none; border-top: 1px solid #ccc; margin: 12px 0;">
             
-            <p style="margin-top: 12px;"><span class="label">🏦 Online Banking:</span> Len Gillespie</p>
+            <p style="margin-top: 12px;"><span class="label">Online Banking:</span> Len Gillespie</p>
             <p><span class="label">Account:</span> 205460753<br>
             <span class="label">BSB:</span> 774-001</p>
             
-            <p class="spacer-small">📧 <a href="mailto:len.gillespie@me.com" class="email-link">len.gillespie@me.com</a></p>
+            <p class="spacer-small"><span class="label">Email:</span> <a href="mailto:len.gillespie@me.com" class="email-link">len.gillespie@me.com</a></p>
         </div>
         
         <div class="header-box">
@@ -341,11 +340,11 @@ class InvoiceGenerator:
 """
         
         if client_info['phone']:
-            html += f'            <p>🏠 {client_info["phone"]}</p>\n'
+            html += f'            <p><span class="label">Home:</span> {client_info["phone"]}</p>\n'
         if client_info['mobile']:
-            html += f'            <p>📱 {client_info["mobile"]}</p>\n'
+            html += f'            <p><span class="label">Mobile:</span> {client_info["mobile"]}</p>\n'
         if client_info['email']:
-            html += f'            <p class="spacer-small">📧 <a href="mailto:{client_info["email"]}" class="email-link">{client_info["email"]}</a></p>\n'
+            html += f'            <p class="spacer-small"><span class="label">Email:</span> <a href="mailto:{client_info["email"]}" class="email-link">{client_info["email"]}</a></p>\n'
         
         html += """        </div>
     </div>
