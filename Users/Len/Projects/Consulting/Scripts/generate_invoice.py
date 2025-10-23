@@ -143,13 +143,12 @@ class InvoiceGenerator:
         
         .header-box:first-child {{
             width: 35%;
-            padding-right: 15px;
-            padding-top: 14px;
+            padding: 18px 15px 15px 12px;
         }}
         
         .header-box:last-child {{
             width: 65%;
-            padding: {top_padding}px 12px 12px 15px;
+            padding: {top_padding}px 15px 15px 15px;
         }}
         
         .header-box p {{
@@ -339,16 +338,18 @@ class InvoiceGenerator:
             
             <hr style="border: none; border-top: 1px solid #ccc; margin: 12px 0;">
             
-            <p style="margin-top: 12px;"><span style="font-size: 1.2em;">🏦</span> <span class="label">Online Banking:</span> Len Gillespie</p>
+            <p style="margin-top: 12px;">🏦 <span class="label">Online Banking:</span> Len Gillespie</p>
             <p><span class="label">Account:</span> 205460753<br>
             <span class="label">BSB:</span> 774-001</p>
             
-            <p class="spacer-small"><span style="font-size: 1.2em;">✉️</span> <a href="mailto:len.gillespie@me.com" class="email-link">len.gillespie@me.com</a></p>
+            <p class="spacer-small">✉️ <a href="mailto:len.gillespie@me.com" class="email-link">len.gillespie@me.com</a></p>
         </div>
         
         <div class="header-box">
-            <p style="font-size: 30px; font-weight: 700; margin: 0 0 6px 0;">{client_info['name']}</p>
+            <p style="font-size: 34px; font-weight: 700; margin: 0 0 6px 0;">{client_info['name']}</p>
             <p>{address_lines}</p>
+            
+            <hr style="border: none; border-top: 1px solid #ccc; margin: 12px 0;">
 """
         
         if client_info['phone']:
@@ -356,7 +357,7 @@ class InvoiceGenerator:
         if client_info['mobile']:
             html += f'            <p><span class="label">Mobile:</span> {client_info["mobile"]}</p>\n'
         if client_info['email']:
-            html += f'            <p class="spacer-small"><span style="font-size: 1.2em;">✉️</span> <a href="mailto:{client_info["email"]}" class="email-link">{client_info["email"]}</a></p>\n'
+            html += f'            <p class="spacer-small">✉️ <a href="mailto:{client_info["email"]}" class="email-link">{client_info["email"]}</a></p>\n'
         
         html += """        </div>
     </div>
