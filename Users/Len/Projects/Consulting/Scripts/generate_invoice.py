@@ -64,11 +64,15 @@ class InvoiceGenerator:
                 width: 21cm;
                 height: 29.7cm;
             }}
-            .header-box:last-child p {{
-                white-space: normal;
+            .invoice-header {{
+                padding: 8mm 8mm 0 8mm;
             }}
-            .header-box:last-child > p:first-child {{
-                white-space: nowrap;
+            .invoice-content {{
+                padding: 0 8mm;
+            }}
+            .invoice-footer {{
+                padding: 0 8mm 8mm 8mm;
+                margin-top: 15mm;
             }}
         }}
         
