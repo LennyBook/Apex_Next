@@ -51,26 +51,28 @@ class InvoiceGenerator:
             line-height: 1.4;
             color: #000;
             width: 21cm;
-            height: 29.7cm;
+            min-height: 29.7cm;
             margin: 0 auto;
             padding: 0;
             box-sizing: border-box;
-            display: flex;
-            flex-direction: column;
+            position: relative;
         }}
         
         .invoice-header {{
-            padding: 10mm 10mm 0 10mm;
+            padding: 20px 20px 0 20px;
         }}
         
         .invoice-content {{
-            flex: 1;
             padding: 0 10mm;
+            min-height: 400px;
         }}
         
         .invoice-footer {{
             padding: 0 10mm 15mm 10mm;
-            margin-top: auto;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
         }}
         
         .logo-container {{
@@ -137,19 +139,10 @@ class InvoiceGenerator:
         
         .header-box:last-child {{
             width: 65%;
-            padding: 12px;
-            padding-left: 27px;
-        }}
-        
-        .client-info-wrapper {{
-            display: table;
-            width: 100%;
-            height: 100%;
-        }}
-        
-        .client-info-content {{
-            display: table-cell;
-            vertical-align: middle;
+            padding: 12px 12px 12px 27px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
         }}
         
         .header-box p {{
@@ -347,22 +340,18 @@ class InvoiceGenerator:
         </div>
         
         <div class="header-box">
-            <div class="client-info-wrapper">
-                <div class="client-info-content">
-                <p style="font-size: 26px; font-weight: 700; margin: 0 0 6px 0;">{client_info['name']}</p>
-                <p>{address_lines}</p>
+            <p style="font-size: 26px; font-weight: 700; margin: 0 0 6px 0;">{client_info['name']}</p>
+            <p>{address_lines}</p>
 """
         
         if client_info['phone']:
-            html += f'                <p>🏠 {client_info["phone"]}</p>\n'
+            html += f'            <p>🏠 {client_info["phone"]}</p>\n'
         if client_info['mobile']:
-            html += f'                <p>📱 {client_info["mobile"]}</p>\n'
+            html += f'            <p>📱 {client_info["mobile"]}</p>\n'
         if client_info['email']:
-            html += f'                <p class="spacer-small">📧 <a href="mailto:{client_info["email"]}" class="email-link">{client_info["email"]}</a></p>\n'
+            html += f'            <p class="spacer-small">📧 <a href="mailto:{client_info["email"]}" class="email-link">{client_info["email"]}</a></p>\n'
         
-        html += """                </div>
-            </div>
-        </div>
+        html += """        </div>
     </div>
     </div>
     
