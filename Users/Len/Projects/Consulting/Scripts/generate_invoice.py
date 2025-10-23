@@ -64,15 +64,24 @@ class InvoiceGenerator:
                 width: 21cm;
                 height: 29.7cm;
             }}
+            .invoice-footer {{
+                margin-top: 15mm;
+            }}
+        }}
+        
+        /* Chrome/Chromium-specific fix for print margins */
+        @media print and (-webkit-min-device-pixel-ratio:0) and (min-resolution:.001dpcm) {{
+            body {{
+                width: 19.5cm;
+            }}
             .invoice-header {{
-                padding: 8mm 8mm 0 8mm;
+                padding: 8mm 6mm 0 6mm;
             }}
             .invoice-content {{
-                padding: 0 8mm;
+                padding: 0 6mm;
             }}
             .invoice-footer {{
-                padding: 0 8mm 8mm 8mm;
-                margin-top: 15mm;
+                padding: 0 6mm 8mm 6mm;
             }}
         }}
         
