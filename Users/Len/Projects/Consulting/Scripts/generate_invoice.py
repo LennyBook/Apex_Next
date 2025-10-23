@@ -123,7 +123,6 @@ class InvoiceGenerator:
             display: table-cell;
             background-color: #F4F9D4;
             padding: 12px;
-            vertical-align: top;
             border: 1px solid #999;
             min-height: 180px;
         }}
@@ -132,14 +131,19 @@ class InvoiceGenerator:
             width: 35%;
             padding-right: 15px;
             padding-top: 14px;
+            vertical-align: top;
         }}
         
         .header-box:last-child {{
             width: 65%;
             padding-left: 15px;
+        }}
+        
+        .client-info-wrapper {{
             display: flex;
             flex-direction: column;
             justify-content: center;
+            min-height: 100%;
         }}
         
         .header-box p {{
@@ -337,18 +341,20 @@ class InvoiceGenerator:
         </div>
         
         <div class="header-box">
-            <p style="font-size: 26px; font-weight: 700; margin: 0 0 6px 0;">{client_info['name']}</p>
-            <p>{address_lines}</p>
+            <div class="client-info-wrapper">
+                <p style="font-size: 26px; font-weight: 700; margin: 0 0 6px 0;">{client_info['name']}</p>
+                <p>{address_lines}</p>
 """
         
         if client_info['phone']:
-            html += f'            <p>🏠 {client_info["phone"]}</p>\n'
+            html += f'                <p>🏠 {client_info["phone"]}</p>\n'
         if client_info['mobile']:
-            html += f'            <p>📱 {client_info["mobile"]}</p>\n'
+            html += f'                <p>📱 {client_info["mobile"]}</p>\n'
         if client_info['email']:
-            html += f'            <p class="spacer-small">📧 <a href="mailto:{client_info["email"]}" class="email-link">{client_info["email"]}</a></p>\n'
+            html += f'                <p class="spacer-small">📧 <a href="mailto:{client_info["email"]}" class="email-link">{client_info["email"]}</a></p>\n'
         
-        html += """        </div>
+        html += """            </div>
+        </div>
     </div>
     </div>
     

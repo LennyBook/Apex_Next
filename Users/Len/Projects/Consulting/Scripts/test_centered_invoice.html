@@ -87,7 +87,6 @@
             display: table-cell;
             background-color: #F4F9D4;
             padding: 12px;
-            vertical-align: top;
             border: 1px solid #999;
             min-height: 180px;
         }
@@ -96,14 +95,19 @@
             width: 35%;
             padding-right: 15px;
             padding-top: 14px;
+            vertical-align: top;
         }
         
         .header-box:last-child {
             width: 65%;
             padding-left: 15px;
+        }
+        
+        .client-info-wrapper {
             display: flex;
             flex-direction: column;
             justify-content: center;
+            height: 100%;
         }
         
         .header-box p {
@@ -301,11 +305,13 @@
         </div>
         
         <div class="header-box">
-            <p style="font-size: 26px; font-weight: 700; margin: 0 0 6px 0;">Bronwyn Fitzpatrick</p>
-            <p>The Manners of Mosman (Kanangra)<br>U28, 6 Hale Road, Mosman NSW 2088</p>
-            <p>🏠 +61 2 9960 3863</p>
-            <p>📱 +61 409 600 701</p>
-            <p class="spacer-small">📧 <a href="mailto:bronwyn.fitzpatrick@icloud.com" class="email-link">bronwyn.fitzpatrick@icloud.com</a></p>
+            <div class="client-info-wrapper">
+                <p style="font-size: 26px; font-weight: 700; margin: 0 0 6px 0;">Bronwyn Fitzpatrick</p>
+                <p>The Manners of Mosman (Kanangra)<br>U28, 6 Hale Road, Mosman NSW 2088</p>
+                <p>🏠 +61 2 9960 3863</p>
+                <p>📱 +61 409 600 701</p>
+                <p class="spacer-small">📧 <a href="mailto:bronwyn.fitzpatrick@icloud.com" class="email-link">bronwyn.fitzpatrick@icloud.com</a></p>
+            </div>
         </div>
     </div>
     </div>

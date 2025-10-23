@@ -378,9 +378,13 @@ def main():
         print(f"   Total amount: ${total_hours * 110:,.2f} AUD")
         
         # Confirm invoice generation
-        confirm = input("\n✅ Generate invoice? (y/n): ").strip().lower()
-        if confirm != 'y':
+        confirm = input("\n✅ Generate invoice? (y/Enter or n/c to cancel): ").strip().lower()
+        if confirm in ['n', 'c', 'cancel', 'no']:
             print("❌ Cancelled")
+            continue
+        # Accept 'y' or empty string (Enter) as yes
+        if confirm not in ['y', '']:
+            print("❌ Invalid input, cancelled")
             continue
         
         # Generate invoice
@@ -420,8 +424,8 @@ def main():
                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         
         # Ask to continue
-        next_action = input("\n📋 (N)ew invoice or (C)lose? ").strip().lower()
-        if next_action == 'c' or next_action == 'q':
+        next_action = input("\n📋 (N)ew invoice, (C)lose, or Enter to close? ").strip().lower()
+        if next_action in ['c', 'q', 'close', 'quit', '']:
             print("\n👋 Done!")
             sys.exit(0)
 

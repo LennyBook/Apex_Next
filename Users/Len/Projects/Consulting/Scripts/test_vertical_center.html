@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vertical Center Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        
+        .test-container {
+            display: table;
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+        
+        .test-box {
+            display: table-cell;
+            background-color: #F4F9D4;
+            padding: 12px;
+            border: 1px solid #999;
+            min-height: 180px;
+        }
+        
+        .left-box {
+            width: 35%;
+            vertical-align: top;
+        }
+        
+        .right-box {
+            width: 65%;
+        }
+        
+        .centered-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 100%;
+            background-color: rgba(255, 0, 0, 0.1); /* Red tint to see the wrapper */
+        }
+        
+        h3 {
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Vertical Centering Test</h1>
+    
+    <h2>Test 1: Without Centering (Current Behavior)</h2>
+    <div class="test-container">
+        <div class="test-box left-box">
+            <p><strong>Left Box Content</strong></p>
+            <p>Line 1</p>
+            <p>Line 2</p>
+            <p>Line 3</p>
+            <p>Line 4</p>
+            <p>Line 5</p>
+        </div>
+        <div class="test-box right-box">
+            <p><strong>Bronwyn Fitzpatrick</strong></p>
+            <p>Address Line 1</p>
+            <p>Address Line 2</p>
+            <p>Phone</p>
+            <p>Email</p>
+        </div>
+    </div>
+    
+    <h2>Test 2: With Centering Wrapper (Should be centered)</h2>
+    <div class="test-container">
+        <div class="test-box left-box">
+            <p><strong>Left Box Content</strong></p>
+            <p>Line 1</p>
+            <p>Line 2</p>
+            <p>Line 3</p>
+            <p>Line 4</p>
+            <p>Line 5</p>
+        </div>
+        <div class="test-box right-box">
+            <div class="centered-content">
+                <p><strong>Bronwyn Fitzpatrick</strong></p>
+                <p>Address Line 1</p>
+                <p>Address Line 2</p>
+                <p>Phone</p>
+                <p>Email</p>
+            </div>
+        </div>
+    </div>
+    
+    <h2>Test 3: Short Content (Should still be centered)</h2>
+    <div class="test-container">
+        <div class="test-box left-box">
+            <p><strong>Left Box Content</strong></p>
+            <p>Line 1</p>
+            <p>Line 2</p>
+            <p>Line 3</p>
+            <p>Line 4</p>
+            <p>Line 5</p>
+        </div>
+        <div class="test-box right-box">
+            <div class="centered-content">
+                <p><strong>Short Name</strong></p>
+                <p>123 Main St</p>
+                <p>Email</p>
+            </div>
+        </div>
+    </div>
+    
+    <p><strong>Expected:</strong> In Tests 2 and 3, the right box content should have equal space above and below (red tinted area shows the wrapper).</p>
+</body>
+</html>
