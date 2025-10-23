@@ -137,7 +137,7 @@ class InvoiceGenerator:
         .header-box:last-child {{
             width: 65%;
             padding-left: 15px;
-            padding-top: 20px;
+            vertical-align: middle;
         }}
         
         .header-box p {{
@@ -335,7 +335,7 @@ class InvoiceGenerator:
         </div>
         
         <div class="header-box">
-            <p style="font-size: 26px; font-weight: 700; margin: 0 0 6px 0;">{client_info['name']}</p>
+            <p style="font-size: 30px; font-weight: 700; margin: 0 0 6px 0;">{client_info['name']}</p>
             <p>{address_lines}</p>
 """
         
