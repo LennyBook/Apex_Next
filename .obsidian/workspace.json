@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Users/Len/Projects/Consulting/Clients/Elizabeth_Calnan/client_history_complete.md",
+                "file": "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Profile.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "client_history_complete"
+              "title": "Bronwyn_Profile"
             }
           },
           {
@@ -247,7 +247,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 309.5
+    "width": 559.5
   },
   "right": {
     "id": "3ee1dc62fb144e1e",
@@ -386,8 +386,9 @@
   },
   "active": "3cf9451fc3f3b711",
   "lastOpenFiles": [
-    "Users/Len/Projects/Consulting/Clients/Elizabeth_Calnan/Elizabeth_Tasks_2025.md",
+    "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/client_history_complete.md",
     "Users/Len/Projects/Consulting/Clients/Elizabeth_Calnan/client_history_complete.md",
+    "Users/Len/Projects/Consulting/Clients/Elizabeth_Calnan/Elizabeth_Tasks_2025.md",
     "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md",
     "Users/Len/Projects/Consulting/Scripts/invoice_CLIENT_SPECIFIC.html",
     "Users/Len/Projects/Consulting/Scripts/invoice_FINAL.html",
@@ -421,7 +422,6 @@
     "extracted_chats/WS-Chat-07.md",
     "extracted_chats/WS-Chat-06.md",
     "extracted_chats/WS-Chat-05.md",
-    "extracted_chats/WS-Chat-04.md",
     "Users/Len/Projects/Consulting_Mobile/Clients/Bronwyn_Fitzpatrick/bronwyn_contact.jpg",
     "Untitled 1.canvas",
     "Untitled.canvas",
