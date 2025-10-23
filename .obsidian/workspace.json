@@ -176,7 +176,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -370,25 +370,24 @@
       "obsidian-shellcommands:Shell commands: Custom variables": false
     }
   },
-  "active": "c801035489480ac5",
+  "active": "2c424d38880bb7d4",
   "lastOpenFiles": [
+    "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md",
+    "Users/Len/Projects/Consulting/Clients/Elizabeth_Calnan/Elizabeth_Tasks_2025.md",
+    "Users/Len/Projects/Consulting/Invoices/Outstanding Invoices/To Send/Bronwyn_Fitzpatrick_20102025.html",
+    "Users/Len/Projects/Consulting/Invoices/Outstanding Invoices/To Send/Bronwyn_Fitzpatrick_08102025.html",
+    "Users/Len/Projects/Consulting/Invoices/Paid Invoices/2026 - Oct - Dec",
+    "Users/Len/Projects/Consulting/Invoices/Paid Invoices/2026 - Jul - Sep",
+    "Users/Len/Projects/Consulting/Invoices/Paid Invoices/2026 - Apr - June",
+    "Users/Len/Projects/Consulting/Invoices/Paid Invoices/2026 - Jan - March",
     "Users/Len/Projects/Consulting/Invoices/Outstanding Invoices/Sent/Tim Boyce 10102025 Paid into Wise.pdf",
     "Users/Len/Projects/Consulting/Invoices/Outstanding Invoices/Sent/Bronwyn Fitzpatrick 03102025 Paid into Wise.pdf",
     "Users/Len/Projects/Consulting/Invoices/Outstanding Invoices/Sent/Alison Hickey 10102025 Paid into Wise.pdf",
     "Users/Len/Projects/Consulting/Invoices/Outstanding Invoices/Sent",
-    "Users/Len/Projects/Consulting/Invoices/Outstanding Invoices/To Send/Bronwyn Fitzpatrick 08102025.pdf",
-    "Users/Len/Projects/Consulting/Invoices/Outstanding Invoices/To Send",
-    "Users/Len/Projects/Consulting/Invoices/Outstanding Invoices/READY TO BE SENT.zip",
-    "Users/Len/Projects/Consulting/Scripts/__pycache__/generate_invoice_with_line_items.cpython-313.pyc",
-    "Users/Len/Projects/Consulting/Scripts/__pycache__/task_to_category_mapping.cpython-313.pyc",
     "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/client_history_complete.md",
-    "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md",
     "Users/Len/Projects/Consulting/Clients/Elizabeth_Calnan/client_history_complete.md",
     "Users/Len/Projects/Consulting/Clients/Jennifer_Hole/Jennifer_Tasks_2025.md",
-    "Users/Len/Projects/Consulting/Clients/Elizabeth_Calnan/Elizabeth_Tasks_2025.md",
-    "Users/Len/Projects/Consulting/Invoices alias",
     "Users/Len/Projects/Consulting/Invoices/INVOICE_CATEGORIES.md",
-    "Users/Len/Projects/Consulting/Invoices/Paid Invoices/2025 - Jan - December/3rd Quarter - July - September 2025/Tim Boyce 25072025 Paid into Wise.pdf",
     "Users/Len/Projects/Consulting/Invoices/Paid Invoices/Previous Years/2001/2nd Quarter - Oct - Dec 2001/invoice for Diedre Manning.jpg",
     "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Profile.md",
     "Users/Len/Projects/Consulting/Consulting_Dashboard.md",

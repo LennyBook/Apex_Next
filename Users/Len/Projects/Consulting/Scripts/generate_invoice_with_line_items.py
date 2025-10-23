@@ -401,8 +401,13 @@ def main():
             invoice_date=invoice_date
         )
         
-        # Save to file
-        output_file = Path(__file__).parent / f'invoice_BF{invoice_date.replace("/", "")}.html'
+        # Save to file in "To Send" folder
+        invoices_dir = Path(__file__).parent.parent / 'Invoices' / 'Outstanding Invoices' / 'To Send'
+        invoices_dir.mkdir(parents=True, exist_ok=True)
+        
+        # Use client name in filename
+        client_name = client_info['name'].replace(' ', '_')
+        output_file = invoices_dir / f'{client_name}_{invoice_date.replace("/", "")}.html'
         with open(output_file, 'w', encoding='utf-8') as f:
             f.write(html)
         
