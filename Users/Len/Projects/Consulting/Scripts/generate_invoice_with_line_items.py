@@ -401,18 +401,19 @@ def main():
             invoice_date=invoice_date
         )
         
-        # Save to file in "To Send" folder
-        invoices_dir = Path(__file__).parent.parent / 'Invoices' / 'Outstanding Invoices' / 'To Send'
+        # Save to file in "Outstanding/To Send" folder
+        invoices_dir = Path(__file__).parent.parent / 'Invoices' / 'Outstanding' / 'To Send'
         invoices_dir.mkdir(parents=True, exist_ok=True)
         
-        # Use client name in filename
-        client_name = client_info['name'].replace(' ', '_')
-        output_file = invoices_dir / f'{client_name}_{invoice_date.replace("/", "")}.html'
+        # Use client initials + date for filename
+        client_initials = ''.join([word[0] for word in client_info['name'].split()])
+        invoice_number = f"{client_initials}{invoice_date.replace('/', '')}"
+        output_file = invoices_dir / f'{invoice_number}.html'
         with open(output_file, 'w', encoding='utf-8') as f:
             f.write(html)
         
         print(f"\n✅ Invoice HTML generated: {output_file.name}")
-        print(f"   Invoice #: BF{invoice_date.replace('/', '')}")
+        print(f"   Invoice #: {invoice_number}")
         print(f"   Date: {invoice_date}")
         
         # Generate PDF automatically
