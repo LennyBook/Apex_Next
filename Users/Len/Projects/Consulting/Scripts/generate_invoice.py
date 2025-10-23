@@ -51,28 +51,26 @@ class InvoiceGenerator:
             line-height: 1.4;
             color: #000;
             width: 21cm;
-            min-height: 29.7cm;
+            height: 29.7cm;
             margin: 0 auto;
             padding: 0;
             box-sizing: border-box;
-            position: relative;
+            display: flex;
+            flex-direction: column;
         }}
         
         .invoice-header {{
-            padding: 20px 20px 0 20px;
+            padding: 10mm 10mm 0 10mm;
         }}
         
         .invoice-content {{
+            flex: 1;
             padding: 0 10mm;
-            min-height: 400px;
         }}
         
         .invoice-footer {{
             padding: 0 10mm 15mm 10mm;
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            right: 0;
+            margin-top: auto;
         }}
         
         .logo-container {{
@@ -120,6 +118,7 @@ class InvoiceGenerator:
             margin: 0 0 15px 0;
             border-collapse: collapse;
             table-layout: fixed;
+            flex-shrink: 0;
         }}
         
         .header-box {{
@@ -139,10 +138,7 @@ class InvoiceGenerator:
         
         .header-box:last-child {{
             width: 65%;
-            padding: 12px 12px 12px 27px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
+            padding-left: 15px;
         }}
         
         .header-box p {{

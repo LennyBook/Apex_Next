@@ -378,13 +378,9 @@ def main():
         print(f"   Total amount: ${total_hours * 110:,.2f} AUD")
         
         # Confirm invoice generation
-        confirm = input("\n✅ Generate invoice? (y/Enter or n/c to cancel): ").strip().lower()
-        if confirm in ['n', 'c', 'cancel', 'no']:
+        confirm = input("\n✅ Generate invoice? (Enter to continue, c to cancel): ").strip().lower()
+        if confirm in ['c', 'cancel', 'n', 'no', 'q', 'quit']:
             print("❌ Cancelled")
-            continue
-        # Accept 'y' or empty string (Enter) as yes
-        if confirm not in ['y', '']:
-            print("❌ Invalid input, cancelled")
             continue
         
         # Generate invoice
