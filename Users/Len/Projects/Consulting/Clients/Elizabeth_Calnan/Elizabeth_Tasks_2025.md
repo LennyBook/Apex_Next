@@ -1,7 +1,7 @@
 # 2025
 ## October
 - [ ] 21/10/2025 Remote 1.25 hours for: System & App updates, testing. 
-- [ ] 21/10/2025 10:36 started the call. We finished the call at 13:14.
+- [ ] 21/10/2025 10:36 started the call. We finished the call at 13:14. Discussed security, 1Password, Watchtower. Setup Passkeys. Update MyGov services. General online help.
 - [ ] 20/10/2025 07:48 Liz emailed: Dear Len,  
 If you are free tonight or tomorrow night or Wednesday night, could we have a quick get together.  
 I last flew on Qantas a long time ago , so am not worried about that security breach, but there may be others buzzing about.  
