@@ -415,9 +415,48 @@ def main():
         print(f"   Invoice #: BF{invoice_date.replace('/', '')}")
         print(f"   Date: {invoice_date}")
         
-        # Open in browser (background, keep Terminal focus)
-        subprocess.Popen(['open', str(output_file)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        print(f"\n🌐 Opening in browser...")
+        # Generate PDF filename
+        pdf_file = output_file.with_suffix('.pdf')
+        
+        # Open in Safari for preview
+        subprocess.Popen(['open', '-a', 'Safari', str(output_file)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        print(f"\n🌐 Opening in Safari for preview...")
+        
+        # Wait for Safari to load, then print to PDF
+        time.sleep(1.5)
+        
+        # AppleScript to print Safari page to PDF
+        applescript = f'''
+        tell application "Safari"
+            activate
+            delay 0.5
+        end tell
+        
+        tell application "System Events"
+            keystroke "p" using command down
+            delay 1
+            keystroke "p" using {{command down, shift down}}
+            delay 0.5
+            keystroke "g" using {{command down, shift down}}
+            delay 0.5
+            keystroke "{pdf_file.parent}"
+            delay 0.3
+            keystroke return
+            delay 0.3
+            keystroke "{pdf_file.name}"
+            delay 0.3
+            keystroke return
+            delay 0.5
+            keystroke return
+        end tell
+        '''
+        
+        try:
+            subprocess.run(['osascript', '-e', applescript], 
+                          stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=10)
+            print(f"📄 PDF saved: {pdf_file.name}")
+        except:
+            print(f"⚠️  Could not auto-generate PDF. Print manually from Safari: Cmd+P")
         
         # Bring Terminal back to focus
         time.sleep(0.5)
