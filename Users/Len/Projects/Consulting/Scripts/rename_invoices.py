@@ -84,7 +84,7 @@ def generate_new_filename(client_name, date_str, extension, year):
         if len(date_str) == 6:
             # DDMMYY -> DDMMYYYY
             date_str = date_str[:4] + '20' + date_str[4:]
-        return f"{initials}{date_str}.{extension}"
+        return f"{initials}_{date_str}.{extension}"
     else:
         # Keep original client name, just remove "Paid into Wise" suffix
         return f"{client_name} {date_str}.{extension}"

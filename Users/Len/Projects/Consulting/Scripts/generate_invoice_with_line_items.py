@@ -405,9 +405,10 @@ def main():
         invoices_dir = Path(__file__).parent.parent / 'Invoices' / 'Outstanding' / 'To Send'
         invoices_dir.mkdir(parents=True, exist_ok=True)
         
-        # Use client initials + date for filename (standardized format)
+        # Use client initials + date for filename (standardized format: BF_17022025)
         client_initials = ''.join([word[0] for word in client_info['name'].split()])
-        invoice_number = f"{client_initials}{invoice_date.replace('/', '')}"
+        date_part = invoice_date.replace('/', '')
+        invoice_number = f"{client_initials}_{date_part}"
         output_file = invoices_dir / f'{invoice_number}.html'
         with open(output_file, 'w', encoding='utf-8') as f:
             f.write(html)
