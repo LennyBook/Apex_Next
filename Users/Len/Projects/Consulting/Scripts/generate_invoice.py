@@ -339,11 +339,11 @@ class InvoiceGenerator:
             
             <hr style="border: none; border-top: 1px solid #ccc; margin: 12px 0;">
             
-            <p style="margin-top: 12px;"><span class="label">Online Banking:</span> Len Gillespie</p>
+            <p style="margin-top: 12px;">🏦 <span class="label">Online Banking:</span> Len Gillespie</p>
             <p><span class="label">Account:</span> 205460753<br>
             <span class="label">BSB:</span> 774-001</p>
             
-            <p class="spacer-small"><span class="label">Email:</span> <a href="mailto:len.gillespie@me.com" class="email-link">len.gillespie@me.com</a></p>
+            <p class="spacer-small">✉️ <span class="label">Email:</span> <a href="mailto:len.gillespie@me.com" class="email-link">len.gillespie@me.com</a></p>
         </div>
         
         <div class="header-box">
