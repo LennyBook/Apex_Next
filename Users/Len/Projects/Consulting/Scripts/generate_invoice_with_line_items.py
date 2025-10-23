@@ -430,9 +430,8 @@ def main():
             print(f"⚠️  PDF generation failed - opening HTML in Safari...")
             open_file_with_app(output_file, 'Safari')
         
-        # Bring Terminal back to focus (macOS only)
-        time.sleep(0.5)
-        focus_terminal()
+        # Wait a moment for PDF to open, then prompt (don't steal focus)
+        time.sleep(1.0)
         
         # Ask to continue
         next_action = input("\n📋 (N)ew invoice, (C)lose, or Enter to close? ").strip().lower()
