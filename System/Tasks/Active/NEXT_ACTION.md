@@ -75,16 +75,29 @@ status: active
 ## What To Do Next
 
 **FIRST SESSION IN VS CODE:**
-1. Open VS Code with Apex_Next workspace
-2. Test Continue with: `@WINDSURF_TO_NEW_IDE_TRANSITION.md` - Load context and confirm understanding
-3. Verify all systems operational (git, scripts, file access)
-4. **Review Intelligence System Research Topics** - `@INTELLIGENCE_SYSTEM_RESEARCH_TOPICS.md`
-5. Decide research priorities and begin work
 
-**Key Research Document Created:**
-- `/Users/Len/Projects/_Documentation/Research/INTELLIGENCE_SYSTEM_RESEARCH_TOPICS.md`
-- Covers: Token optimization, model selection, documentation architecture, MCP integration
-- Foundation for Intelligence System Phase 1
+**Continue will auto-load `.continuerules` - this gives you context automatically!**
+
+1. Open VS Code with Apex_Next workspace
+2. Continue loads `.continuerules` (automatic context loading)
+3. Test by saying: "Load master orchestration and confirm understanding"
+4. Verify all systems operational (git, scripts, file access)
+5. **Review master orchestration** - `@APEX_MASTER_ORCHESTRATION.md`
+6. **Review research topics** - `@INTELLIGENCE_SYSTEM_RESEARCH_TOPICS.md`
+7. Decide priorities and begin work
+
+**Key Documents Created:**
+- **APEX_MASTER_ORCHESTRATION.md** - Master index and entry point (ALWAYS START HERE)
+- **.continuerules** - Auto-loaded by Continue every session
+- **INTELLIGENCE_SYSTEM_RESEARCH_TOPICS.md** - Research agenda
+- **KNOWLEDGE_BASE_ARCHITECTURE.md** - Complete system vision
+- **CHAT_STORAGE_AND_MANAGEMENT.md** - Chat archival strategy
+
+**Context Loading Now Automated:**
+- Continue loads `.continuerules` automatically
+- Rules tell AI to load APEX_MASTER_ORCHESTRATION.md first
+- Master orchestration guides to task-specific bundles
+- Minimal, relevant context loaded based on task
 
 ---
 
