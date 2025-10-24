@@ -5,11 +5,11 @@ audience: ai
 status: active
 ---
 
-# Next Action
+# Next Action - Entry Point
 
-**Last Updated:** 22/10/2025 20:36  
-**Current Focus:** VS Code + Continue Setup COMPLETE - Ready to Resume Work  
-**Critical:** Read WINDSURF_TO_NEW_IDE_TRANSITION.md and VS_CODE_SETUP_COMPLETE.md first!
+**Last Updated:** 24/10/2025 18:00
+**Current Focus:** Ready for focused work - Use priority list to pick next task
+**Key File:** See `APEX_PRIORITIES_2025-10-24.md` (this file is now your index)
 
 ---
 
