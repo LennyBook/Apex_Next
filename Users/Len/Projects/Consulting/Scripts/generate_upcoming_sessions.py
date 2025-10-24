@@ -57,15 +57,20 @@ def generate_session_template(session_date):
     
     template = f"""#### 📆 {day_name} {day_num} {month_abbr} {year}
 **Actions:** <a href="obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068" title="Generate invoice from unbilled sessions"><big>💰 Generate Invoice</big></a> **·** <a href="obsidian://shell-commands?vault=Apex_Next&execute=PLACEHOLDER" title="Move uncompleted tasks and mark session complete"><big>✅ Complete Session</big></a>
-**Invoice:** Not Created
-**Session:** Open
+
+**Session Status:** Open
+
+**Invoice Status:**
+- [ ] Created
+- [ ] Sent
+- [ ] Paid
 
 **Reminders:**
 - Aim to do a Yoga Session During today's Session
 - Attend to **Bronwyns Tasks Lists 2025**
 - Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
 
-**Together:** [<small><span style="color: #9370DB; font-weight: bold;">START</span></small>] to [<small><span style="color: #9370DB; font-weight: bold;">END</span></small>]  
+**Together:** [<small><span style="color: #9370DB; font-weight: bold;">START</span></small>] to [<small><span style="color: #9370DB; font-weight: bold;">END</span></small>]
 **Standalone:** [<small><span style="color: #9370DB; font-weight: bold;">START</span></small>] to [<small><span style="color: #9370DB; font-weight: bold;">END</span></small>]
 
 **Invoice Line Items:**
@@ -73,7 +78,6 @@ def generate_session_template(session_date):
 - {session_date}: Remote Support. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
 
 **Tasks:**
-- [ ] xxx
 - [ ] xxx
 - [ ] xxx
 - [ ] xxx

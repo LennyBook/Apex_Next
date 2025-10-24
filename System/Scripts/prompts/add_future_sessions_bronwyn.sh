@@ -120,15 +120,20 @@ $FUTURE_REMINDERS"
 ---
 #### 📆 $NEXT_DATE_FULL
 **Actions:** <a href=\"obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068\" title=\"Generate invoice from unbilled sessions\"><big>💰 Generate Invoice</big></a> **·** <a href=\"obsidian://shell-commands?vault=Apex_Next&execute=PLACEHOLDER\" title=\"Move uncompleted tasks and mark session complete\"><big>✅ Complete Session</big></a>
-**Invoice:** Not Created
-**Session:** Open
+
+**Session Status:** Open
+
+**Invoice Status:**
+- [ ] Created
+- [ ] Sent
+- [ ] Paid
 
 **Reminders:**
 - Aim to do a Yoga Session During today's Session
 - Attend to **Bronwyns Tasks Lists 2025**
 - Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
 
-**Together:** [<small><span style=\"color: #9370DB; font-weight: bold;\">START</span></small>] to [<small><span style=\"color: #9370DB; font-weight: bold;\">END</span></small>]  
+**Together:** [<small><span style=\"color: #9370DB; font-weight: bold;\">START</span></small>] to [<small><span style=\"color: #9370DB; font-weight: bold;\">END</span></small>]
 **Standalone:** [<small><span style=\"color: #9370DB; font-weight: bold;\">START</span></small>] to [<small><span style=\"color: #9370DB; font-weight: bold;\">END</span></small>]
 
 **Invoice Line Items:**
@@ -136,7 +141,6 @@ $FUTURE_REMINDERS"
 - $NEXT_DATE: Remote Support. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
 
 **Tasks:**
-- [ ] xxx
 - [ ] xxx
 - [ ] xxx
 - [ ] xxx
@@ -194,15 +198,20 @@ for i in $(seq 1 $NUM_SESSIONS); do
     # Use full format for headers: Monday 20 Oct 2025
     SESSION_TEMPLATE="#### 📆 $NEXT_DATE_FULL
 **Actions:** <a href=\"obsidian://shell-commands?vault=Apex_Next&execute=fmrd5w5068\" title=\"Generate invoice from unbilled sessions\"><big>💰 Generate Invoice</big></a> **·** <a href=\"obsidian://shell-commands?vault=Apex_Next&execute=PLACEHOLDER\" title=\"Move uncompleted tasks and mark session complete\"><big>✅ Complete Session</big></a>
-**Invoice:** Not Created
-**Session:** Open
+
+**Session Status:** Open
+
+**Invoice Status:**
+- [ ] Created
+- [ ] Sent
+- [ ] Paid
 
 **Reminders:**
 - Aim to do a Yoga Session During today's Session
 - Attend to **Bronwyns Tasks Lists 2025**
 - Check [[#📋 Ongoing Tasks|Ongoing Tasks]] Section for WIP
 
-**Together:** [<small><span style=\"color: #9370DB; font-weight: bold;\">START</span></small>] to [<small><span style=\"color: #9370DB; font-weight: bold;\">END</span></small>]  
+**Together:** [<small><span style=\"color: #9370DB; font-weight: bold;\">START</span></small>] to [<small><span style=\"color: #9370DB; font-weight: bold;\">END</span></small>]
 **Standalone:** [<small><span style=\"color: #9370DB; font-weight: bold;\">START</span></small>] to [<small><span style=\"color: #9370DB; font-weight: bold;\">END</span></small>]
 
 **Invoice Line Items:**
@@ -210,7 +219,6 @@ for i in $(seq 1 $NUM_SESSIONS); do
 - $NEXT_DATE: Remote Support. Systems configuration. <small>[Auto-generated from tasks]</small> (X.X hours)
 
 **Tasks:**
-- [ ] xxx
 - [ ] xxx
 - [ ] xxx
 - [ ] xxx
