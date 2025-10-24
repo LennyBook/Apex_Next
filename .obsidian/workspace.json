@@ -233,7 +233,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 559.5
+    "width": 505.5
   },
   "right": {
     "id": "3ee1dc62fb144e1e",
@@ -372,6 +372,7 @@
   },
   "active": "3cf9451fc3f3b711",
   "lastOpenFiles": [
+    "Users/Len/Projects/Consulting/Invoices/Outstanding/To Send/BF_08102025.html",
     "System/Documentation/CLAUDE_MODEL_STRATEGY.md",
     "QUICK_INDEX.md",
     "System/Tasks/Active/APEX_PRIORITIES_2025-10-24.md",
@@ -413,7 +414,6 @@
     "Users/Len/Projects/Consulting/Reference/FINAL_INVOICE_STRUCTURE.md",
     "Users/Len/Projects/Consulting/Reference/INVOICE_FILE_ORGANIZATION.md",
     "Users/Len/Projects/Consulting/Reference/INVOICE_WORKFLOW_DESIGN.md",
-    "Users/Len/Projects/Consulting/Consulting_Dashboard.md",
     "Users/Len/Projects/Consulting_Mobile/Clients/Bronwyn_Fitzpatrick/bronwyn_contact.jpg",
     "Untitled 1.canvas",
     "Untitled.canvas",
