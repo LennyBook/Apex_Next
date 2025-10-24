@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice Email</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+
+        .email-container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .greeting {
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+        .main-message {
+            font-size: 15px;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .invoice-details {
+            background-color: #F4F9D4;
+            border: 1px solid #999;
+            border-radius: 4px;
+            padding: 15px;
+            margin: 20px 0;
+            font-size: 14px;
+        }
+
+        .invoice-details p {
+            margin: 6px 0;
+        }
+
+        .invoice-details strong {
+            display: inline-block;
+            min-width: 100px;
+        }
+
+        .closing {
+            font-size: 15px;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+
+        .signature {
+            margin-top: 25px;
+            padding-top: 15px;
+            border-top: 1px solid #ddd;
+        }
+
+        .sig-name {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 2px;
+        }
+
+        .sig-company {
+            font-size: 15px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 2px;
+        }
+
+        .sig-tagline {
+            font-size: 13px;
+            color: #666;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+
+        .sig-contact {
+            font-size: 13px;
+            margin-bottom: 3px;
+        }
+
+        .sig-contact-label {
+            color: #666;
+        }
+
+        .sig-email {
+            color: #0066CC;
+            text-decoration: none;
+        }
+
+        .sig-email:hover {
+            text-decoration: underline;
+        }
+
+        .emoji {
+            margin-right: 4px;
+        }
+
+        .legal-notice {
+            font-size: 11px;
+            color: #999;
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px solid #ddd;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="greeting">
+            Dear {CLIENT_NAME},
+        </div>
+
+        <div class="main-message">
+            Please find attached your invoice for consulting services.
+        </div>
+
+        <div class="invoice-details">
+            <p><strong>Invoice:</strong> {INVOICE_NUMBER}</p>
+            <p><strong>Date:</strong> {INVOICE_DATE}</p>
+            <p><strong>Amount:</strong> ${AMOUNT} AUD</p>
+            <p><strong>Hours:</strong> {HOURS}</p>
+            <p style="margin-top: 8px; color: #666;"><em>Payment terms: Net 30 days</em></p>
+        </div>
+
+        <div class="main-message">
+            If you have any questions, please don't hesitate to reach out.
+        </div>
+
+        <div class="closing">
+            Best regards,
+        </div>
+
+        <div class="signature">
+            <div class="sig-name">Len Gillespie</div>
+            <div class="sig-company">Len Gillespie Consulting Services</div>
+            <div class="sig-tagline">Talk to me about what you need</div>
+
+            <div style="margin-top: 12px;">
+                <div class="sig-contact">
+                    <span class="emoji">📧</span>
+                    <a href="mailto:len.gillespie@me.com" class="sig-email">len.gillespie@me.com</a>
+                </div>
+                <div class="sig-contact">
+                    <span class="emoji">🌍</span>
+                    <span class="sig-contact-label">Slovakia / Australia</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="legal-notice">
+            <strong>NOTICE:</strong> This email and any attachments transmitted with it are confidential. They may contain confidential information, legally privileged information or copyright material and are intended for the sole use of the individual or entity to whom they are addressed. If you are not the addressee, you should not read, copy, print, use or disclose the information. If you have received this email in error, please contact the originator immediately by return email and delete this message. This notice should not be deleted or altered.
+        </div>
+    </div>
+</body>
+</html>
