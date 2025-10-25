@@ -79,31 +79,49 @@ protocol: |
 
 ## NOW: Consulting Workflow + Bronwyn Dashboard Work
 
+### ✅ COMPLETED (Session 6 Continuation - 25/10/2025)
+
+**Bronwyn Invoice Workflow - FULLY OPERATIONAL:**
+- [✅] Fixed broken imports: Moved utility scripts from utils/ back to main Scripts/ folder
+  - platform_utils.py (HTML→PDF conversion via Playwright)
+  - read_client_profile.py (Client email lookup)
+  - generate_line_items.py (Task categorization)
+  - task_to_category_mapping.py (Task extraction)
+- [✅] Verified generate_invoice_with_line_items.py workflow:
+  - Extracts sessions from Bronwyn_Fitzpatrick.md dashboard
+  - Generates HTML invoice template
+  - Converts to PDF automatically (Playwright browser automation)
+  - Opens file in Preview
+- [✅] Tested send_invoice.py workflow:
+  - Opens Mail.app with pre-filled email
+  - Auto-extracts client email from Bronwyn_Profile.md
+  - Moves PDF from Outstanding/To Send → Outstanding/Sent after sending
+- [✅] Generated & sent invoices:
+  - Oct 20 session: 7.0 hours, $770.00 AUD (BF_20102025)
+  - Oct 13 session: 6.75 hours, $742.50 AUD (BF_13102025)
+- [✅] Updated dashboard checkboxes:
+  - Oct 20: Created ✓, Sent ✓, Paid ☐
+  - Oct 13: Created ✓, Sent ✓, Paid ☐
+- [✅] Committed: d1ade60 + 6c2e92e (workflow testing complete)
+
+**Key Discovery - Actual Workflow (Not Assumptions):**
+- generate_invoice_with_line_items.py DOES create both HTML and PDF automatically
+- Uses Playwright (Python browser automation) to convert HTML → PDF
+- No manual print-to-PDF needed - fully automated
+- send_invoice.py opens Mail.app with email pre-filled, user drags PDF manually, sends
+- User controls the send button (intentional - allows review)
+
 ### [ ] **Bronwyn Dashboard: Session Entry Points & Links**
 - [ ] Verify all markdown entry point links work (ACTIVE_TASKS.md, TASKS_DASHBOARD.md, etc.)
 - [ ] Test Obsidian wiki-style links: Consulting_Dashboard, Daylight_Saving_Schedule
-- [ ] Confirm shell command buttons are properly configured
+- [ ] Confirm shell command buttons are properly configured (currently trigger command IDs that don't exist)
 - [ ] Document link structure for future client replication
-
-### [ ] **Invoice Workflow: Complete Testing & Validation**
-- [ ] Test generate_invoice.py with Bronwyn sessions
-  - Generate from work_log_2025.md entries
-  - Create HTML invoice
-  - Verify PDF generation via browser print
-- [ ] Test send_invoice.py with Mail.app integration
-  - Verify email opens with pre-filled template
-  - Confirm PDF attachment works
-  - Check recipient, subject, body substitution
-- [ ] Test invoice tracking system
-  - Verify checkbox status (Created/Sent/Paid) updates
-  - Confirm file movement (To Send → Sent → Paid)
-  - Check dashboard reflects status
-- [ ] End-to-end workflow: Generate → Send → Track → Update Dashboard
 
 ### [ ] **Client Expansion: Prepare for Tim & Elizabeth**
 - [ ] Create Tim_Boyce dashboard (clone from Bronwyn + customize)
 - [ ] Create Elizabeth_Calnan dashboard (clone from Bronwyn + customize)
 - [ ] Document dashboard cloning process for future clients
+- [ ] Test invoice workflow with both clients (should work generically)
 
 ### [ ] **Configure Development Environment (Setup)**
 - [ ] Configure Mac to open .md files with VS Code by default
