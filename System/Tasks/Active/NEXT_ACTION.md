@@ -18,9 +18,9 @@ protocol: |
 
 # Session 5 - ACTIVE (Started 25/10/2025)
 
-**Last Updated:** 25/10/2025 07:35
+**Last Updated:** 25/10/2025 07:50 (42% context)
 **Current Session:** Haiku model - Claude Code plugin
-**Focus:** Understanding session continuity + invoice workflow
+**Focus:** Design context architecture + rename files
 
 ## Session 5 Tasks (Do These)
 
@@ -28,20 +28,28 @@ protocol: |
 - [✅] Read Auto_Chat_Summary_24102025.txt
 - [✅] Investigated VS Code storage and chat persistence
 - [✅] Understood the context window timing paradox
-- [✅] Designed self-updating NEXT_ACTION.md protocol
+- [✅] Designed self-updating protocol
+- [✅] Designed hierarchical context architecture (summary → detail)
+- [✅] Clarified information architecture principle: show summary + links, never load everything upfront
 
-### [ ] Active Tasks (Continue These)
+### [ ] Active Tasks (In Progress)
+- [ ] Rename NEXT_ACTION.md → ACTIVE_TASKS.md
+- [ ] Create TASKS_DASHBOARD.md (Summary: Consulting 5, Games 2, Writing 1 - with links to granular detail)
+- [ ] Create MASTER_DOCUMENTATION_INDEX.md (One line per file, links to categories)
+- [ ] Add entry point links to top of Bronwyn_Fitzpatrick.md
+- [ ] Test: Open files from Obsidian → VS Code via right-click context menu
+- [ ] Configure Mac to open .md files with VS Code by default
+
+### [ ] Next Session (Continue These)
 - [ ] Test send_invoice.py with Bronwyn - does Mail.app open correctly?
-- [ ] Design PDF attachment strategy:
-  - [ ] Option A: Try attaching PDF via AppleScript
-  - [ ] Option B: Document monitor 2 workflow (open folder while composing on monitor 1)
-- [ ] Create dashboards for Tim, Elizabeth, other clients (use Bronwyn as template)
-- [ ] End-to-end test: Generate → Send → Track → Check checkboxes
+- [ ] Design PDF attachment strategy
+- [ ] Create dashboards for Tim, Elizabeth, other clients
+- [ ] End-to-end invoice test: Generate → Send → Track → Check checkboxes
 
-### [ ] Pending (Not Started)
+### [ ] Pending (Lower Priority)
 - [ ] Mine historical chat data (18 Windsurf + Grok chats)
 - [ ] Setup Obsidian Bases for invoice tracking
-- [ ] Create Full Index of all 34 Apex documentation files
+- [ ] Develop Apex_Dashboard.md and Consulting_Dashboard.md fully
 
 ---
 
