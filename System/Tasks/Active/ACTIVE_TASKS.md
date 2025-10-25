@@ -16,15 +16,43 @@ protocol: |
   This file is your memory - update it continuously, not at the end.
 ---
 
-# Session 5 - ACTIVE (Started 25/10/2025)
+# Session 6 - ACTIVE (Started 25/10/2025 - Resumed)
 
-**Last Updated:** 25/10/2025 07:50 (42% context)
+**Last Updated:** 25/10/2025 (Continuation)
 **Current Session:** Haiku model - Claude Code plugin
-**Focus:** Design context architecture + rename files
+**Focus:** Consolidate task files + restore active future work
 
-## Session 5 Tasks (Do These)
+## Session 6 Completion (Just Now)
 
-### ✅ Completed This Session
+### ✅ Completed This Session (Consolidation + Restoration)
+
+**Consolidation - Created Unified Project Structure:**
+- [✅] Created System/TASKS.md - Master template for system-level foundation tasks
+- [✅] Created Projects/Consulting/TASKS.md - All consulting workflow tasks
+- [✅] Created Projects/Games/TASKS.md - Both game projects (DSNNW + Futures Present Past)
+- [✅] Created Projects/Writing/TASKS.md - All writing categories (Books, Articles, Social Media)
+- [✅] Updated TASKS_DASHBOARD.md to link to new project TASKS.md files
+- [✅] Created System/Tasks/.archive/ and moved 10 consolidated files
+- [✅] Updated pre-commit hook to reference ACTIVE_TASKS.md (not NEXT_ACTION.md)
+- [✅] Committed consolidation: 9b51905 (17 files changed, 1483 insertions)
+
+**Restoration - Fixed Over-Aggressive Archival:**
+- [✅] Restored portable_setup_plan.md to Planned/ (cross-platform setup scripts)
+- [✅] Restored Chat_Archive_System.md to Planned/ (chat mining/knowledge management)
+- [✅] Restored Intelligence_System_Design.md to Planned/ (system validation/metrics)
+- [✅] Restored website_tasks.md to Planned/ (website development)
+- [✅] Restored writing_workflow_tasks.md to Planned/ (writing workflow)
+- [✅] Committed restoration: 959fa9a
+
+**Key Learning:**
+- Archive only truly obsolete or fully-consolidated files
+- Keep Planned/ for all active future work (not in current Active/ phase)
+- Reviewed all archived files - 5 had active future tasks, properly restored
+- Remaining 5 in archive are either fully consolidated or documentation
+
+## Session 5 Tasks (Previous)
+
+### ✅ Completed Previous Session
 - [✅] Read Auto_Chat_Summary_24102025.txt
 - [✅] Investigated VS Code storage and chat persistence
 - [✅] Understood the context window timing paradox

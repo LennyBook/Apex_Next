@@ -193,7 +193,7 @@ class ApexValidator:
         required_files = [
             'System/Context/AI_Instructions.md',
             'System/Context/Session_Protocol.md',
-            'System/Tasks/Active/NEXT_ACTION.md',
+            'System/Tasks/Active/ACTIVE_TASKS.md',
             'Users/Len/Len_Quick_Context.md'
         ]
         
