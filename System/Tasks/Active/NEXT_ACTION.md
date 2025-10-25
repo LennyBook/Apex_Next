@@ -7,13 +7,42 @@ status: active
 
 # Next Action - Entry Point
 
-**Last Updated:** 24/10/2025 18:00
-**Current Focus:** Ready for focused work - Use priority list to pick next task
-**Key File:** See `APEX_PRIORITIES_2025-10-24.md` (this file is now your index)
+**Last Updated:** 25/10/2025 07:30 (Haiku model - Claude Code plugin)
+**Current Focus:** Invoice workflow system - update dashboards, then test end-to-end
+**Key Files:**
+- `QUICK_INDEX.md` - 10 priorities (quick entry point)
+- `APEX_PRIORITIES_2025-10-24.md` - Detailed task breakdown
+- `Auto_Chat_Summary_24102025.txt` - Full context from yesterday's session
 
 ---
 
 ## What We Just Did
+
+### Session 4 (24 Oct 2025 - Haiku + Claude Code) - INVOICE WORKFLOW & CONTEXT SYSTEM:
+
+**Part 1: VS Code Setup & Context Reset**
+- ✅ Reset VS Code layout (`rm -rf workspaceStorage/`) to fix UI chaos
+- ✅ VS Code chat history cleared but git/files intact (confirmed no data loss)
+- ✅ Verified settings.json with optimized Haiku/Sonnet/Opus configuration
+- ✅ Confirmed: `claude.autoSendContext: false` prevents context explosion
+- ⏳ Discovered: Claude Code does NOT store full chat history in accessible files
+
+**Part 2: Context & Priority System Setup**
+- ✅ Created QUICK_INDEX.md (10 priorities with links)
+- ✅ Created APEX_PRIORITIES_2025-10-24.md (detailed task breakdown)
+- ✅ Created CLAUDE_MODEL_STRATEGY.md (model selection guide)
+- ✅ Clarified: Files + git are the real archive (not AI memory)
+- ✅ Understanding: Session summaries persist (mechanism still unclear)
+
+**Part 3: Invoice Workflow System Complete**
+- ✅ Created invoice_email_template.html (modern styling, signature, emoji)
+- ✅ Created send_invoice.py (Mail.app integration, client-agnostic)
+- ✅ Created INVOICE_WORKFLOW.md (complete end-to-end documentation)
+- ✅ Updated Bronwyn dashboard: Monday 27 Oct has new invoice status checkboxes
+- ✅ Updated generate_upcoming_sessions.py with new invoice status fields
+- ✅ Updated add_future_sessions_bronwyn.sh with new invoice status fields
+
+**Key Insight:** Summary generated at context limit, but mechanism for next-chat access is opaque
 
 ### Session 3 (22 Oct 2025) - COMPLETE IDE MIGRATION:
 
@@ -72,32 +101,38 @@ status: active
 - ✅ Discussed chat archive extraction (Grok, Windsurf)
 - ✅ 33 commits in one session (flow state!)
 
-## What To Do Next
+## What To Do Next (Session 5+)
 
-**FIRST SESSION IN VS CODE:**
+### IMMEDIATE (Pick ONE to start with)
 
-**Continue will auto-load `.continuerules` - this gives you context automatically!**
+**Priority 1: Invoice Workflow - PDF & Generalization**
+1. Test send_invoice.py with Bronwyn - does Mail.app open correctly?
+2. Design PDF attachment strategy:
+   - Option A: Try attaching PDF via AppleScript (technical challenge)
+   - Option B: Document monitor 2 workflow (open folder while composing on monitor 1)
+3. Create dashboards for Tim, Elizabeth, other clients (use Bronwyn as template)
+4. Do end-to-end test: Generate invoice → Send → Track → Check checkboxes
 
-1. Open VS Code with Apex_Next workspace
-2. Continue loads `.continuerules` (automatic context loading)
-3. Test by saying: "Load master orchestration and confirm understanding"
-4. Verify all systems operational (git, scripts, file access)
-5. **Review master orchestration** - `@APEX_MASTER_ORCHESTRATION.md`
-6. **Review research topics** - `@INTELLIGENCE_SYSTEM_RESEARCH_TOPICS.md`
-7. Decide priorities and begin work
+**Priority 2: Session Continuity - Formalize NEXT_ACTION.md Process**
+1. This chat should END by updating NEXT_ACTION.md
+2. This file should be the ONLY handoff needed (not summary files)
+3. Verify: Next chat reads NEXT_ACTION.md first, then proceeds
+4. Document the process in NEXT_ACTION.md itself
 
-**Key Documents Created:**
-- **APEX_MASTER_ORCHESTRATION.md** - Master index and entry point (ALWAYS START HERE)
-- **.continuerules** - Auto-loaded by Continue every session
-- **INTELLIGENCE_SYSTEM_RESEARCH_TOPICS.md** - Research agenda
-- **KNOWLEDGE_BASE_ARCHITECTURE.md** - Complete system vision
-- **CHAT_STORAGE_AND_MANAGEMENT.md** - Chat archival strategy
+**Priority 3: Context Window Mystery - Test with Claude Sonnet**
+1. Open new VS Code window
+2. Start fresh chat with Claude Sonnet
+3. Ask about session context persistence
+4. Compare with what Haiku is doing
+5. Document findings here
 
-**Context Loading Now Automated:**
-- Continue loads `.continuerules` automatically
-- Rules tell AI to load APEX_MASTER_ORCHESTRATION.md first
-- Master orchestration guides to task-specific bundles
-- Minimal, relevant context loaded based on task
+### PENDING (Lower priority)
+
+- [ ] Mine historical chat data (18 Windsurf + Grok chats)
+- [ ] Setup Obsidian Bases for invoice tracking
+- [ ] Create Full Index of all 34 Apex documentation files
+- [ ] Test complete invoice workflow end-to-end with Bronwyn
+- [ ] Build client dashboards for all active clients
 
 ---
 
