@@ -16,13 +16,49 @@ protocol: |
   This file is your memory - update it continuously, not at the end.
 ---
 
-# Session 6 - ACTIVE (Started 25/10/2025 - Resumed)
+# Session 6 - ACTIVE (Started 25/10/2025 - Resumed - Git Cleanup Complete)
 
-**Last Updated:** 25/10/2025 (Continuation)
+**Last Updated:** 25/10/2025 (Post Git Cleanup)
 **Current Session:** Haiku model - Claude Code plugin
-**Focus:** Consolidate task files + restore active future work
+**Focus:** Invoice workflow complete → Git cleanup → Now ready for invoicing discussion
 
-## Session 6 Completion (Just Now)
+## Session 6 Completion - Git Infrastructure Cleanup
+
+### ✅ COMPLETED (25/10/2025 - Git Cleanup Phase)
+
+**Critical Git Fix - 14,138 Staged Files Reset:**
+- [✅] Investigated missing Invoice folders (PDF, RTF, TO_CONVERT, CONVERTED)
+  - Found: Not deleted by us, never tracked by git, backed up by Time Machine
+  - Root cause: Windsurf/Continue auto-staged files without permission
+- [✅] Reset 14,138 staged files to working directory
+  - Files remain on disk, Time Machine has complete backup
+  - Git index now clean (only 101 legitimate changes left)
+- [✅] Updated .gitignore with comprehensive patterns
+  - Added: Binary media (jpg, png, mp4, heic, etc.)
+  - Added: Game assets (DSNNW, Futures_Present_Past)
+  - Added: Personal/Financial sensitive files
+  - Added: SMS HTML exports, TEMP folders
+- [✅] Applied git safety configuration
+  - core.safecrlf=warn, core.autocrlf=false
+  - core.ignorestat=true, status.aheadBehind=false
+- [✅] Created WINDSURF_POLICY.md
+  - Windsurf restricted to code editing only
+  - NO git access allowed
+  - Only Obsidian git plugin auto-commits (10 min intervals)
+  - Claude chats handle manual commits
+- [✅] Verified Continue plugin completely removed
+  - No remnants found in VS Code or config
+  - Windsurf has no git automation hooks
+- [✅] Committed git cleanup: d0ba32f
+
+**Architecture Clarified:**
+- Time Machine = Complete backup (everything, every hour)
+- Git = Version control for active work files only
+- Obsidian git plugin = Single auto-committer (10 min)
+- Claude chats = Manual commits + recovery operations
+- Windsurf = Code editing only, NO git access
+
+## Session 6 Earlier Completion (Invoice Workflow)
 
 ### ✅ Completed This Session (Consolidation + Restoration)
 
