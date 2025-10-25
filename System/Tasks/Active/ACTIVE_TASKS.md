@@ -31,14 +31,16 @@ protocol: |
 - [✅] Designed self-updating protocol
 - [✅] Designed hierarchical context architecture (summary → detail)
 - [✅] Clarified information architecture principle: show summary + links, never load everything upfront
+- [✅] Renamed NEXT_ACTION.md → ACTIVE_TASKS.md
+- [✅] Created TASKS_DASHBOARD.md (Summary: Consulting 5, Games 2, Writing 1 - with links)
+- [✅] Created MASTER_DOCUMENTATION_INDEX.md in System/Documentation/ (Anti-duplication weapon)
+- [✅] Added entry point links to top of Bronwyn_Fitzpatrick.md dashboard
+- [✅] Committed hierarchical context architecture to git (a225b49)
 
-### [ ] Active Tasks (In Progress)
-- [ ] Rename NEXT_ACTION.md → ACTIVE_TASKS.md
-- [ ] Create TASKS_DASHBOARD.md (Summary: Consulting 5, Games 2, Writing 1 - with links to granular detail)
-- [ ] Create MASTER_DOCUMENTATION_INDEX.md (One line per file, links to categories)
-- [ ] Add entry point links to top of Bronwyn_Fitzpatrick.md
-- [ ] Test: Open files from Obsidian → VS Code via right-click context menu
+### [ ] Active Tasks (Continue Next Session)
 - [ ] Configure Mac to open .md files with VS Code by default
+- [ ] Test: Open ACTIVE_TASKS.md from Obsidian → VS Code via right-click context menu
+- [ ] Update pre-commit hook to reference ACTIVE_TASKS.md instead of NEXT_ACTION.md
 
 ### [ ] Next Session (Continue These)
 - [ ] Test send_invoice.py with Bronwyn - does Mail.app open correctly?
