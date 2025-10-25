@@ -65,16 +65,50 @@ protocol: |
 - [✅] Added entry point links to top of Bronwyn_Fitzpatrick.md dashboard
 - [✅] Committed hierarchical context architecture to git (a225b49)
 
-### [ ] Active Tasks (Continue Next Session)
-- [ ] Configure Mac to open .md files with VS Code by default
-- [ ] Test: Open ACTIVE_TASKS.md from Obsidian → VS Code via right-click context menu
-- [ ] Update pre-commit hook to reference ACTIVE_TASKS.md instead of NEXT_ACTION.md
+### 🔬 FUTURE SESSION: Deep Documentation Analysis
+- [ ] **Analyze all scattered documentation files** (may require Sonnet model)
+  - Consolidate understanding of structural ideas and planning
+  - Map task dependencies across projects
+  - Identify conflicts between documented intent and current reality
+  - Produce comprehensive assessment for ACTIVE_TASKS.md updates
+  - Files to analyze: All in System/ root, System/Context/, System/Archive/, projects/
+  - **Approach:** Move all docs to System/Documentation with type-based subfolders first, then deep analysis
+  - **Responsible party:** Both of us (conversation required, not just AI)
 
-### [ ] Next Session (Continue These)
-- [ ] Test send_invoice.py with Bronwyn - does Mail.app open correctly?
-- [ ] Design PDF attachment strategy
-- [ ] Create dashboards for Tim, Elizabeth, other clients
-- [ ] End-to-end invoice test: Generate → Send → Track → Check checkboxes
+---
+
+## NOW: Consulting Workflow + Bronwyn Dashboard Work
+
+### [ ] **Bronwyn Dashboard: Session Entry Points & Links**
+- [ ] Verify all markdown entry point links work (ACTIVE_TASKS.md, TASKS_DASHBOARD.md, etc.)
+- [ ] Test Obsidian wiki-style links: Consulting_Dashboard, Daylight_Saving_Schedule
+- [ ] Confirm shell command buttons are properly configured
+- [ ] Document link structure for future client replication
+
+### [ ] **Invoice Workflow: Complete Testing & Validation**
+- [ ] Test generate_invoice.py with Bronwyn sessions
+  - Generate from work_log_2025.md entries
+  - Create HTML invoice
+  - Verify PDF generation via browser print
+- [ ] Test send_invoice.py with Mail.app integration
+  - Verify email opens with pre-filled template
+  - Confirm PDF attachment works
+  - Check recipient, subject, body substitution
+- [ ] Test invoice tracking system
+  - Verify checkbox status (Created/Sent/Paid) updates
+  - Confirm file movement (To Send → Sent → Paid)
+  - Check dashboard reflects status
+- [ ] End-to-end workflow: Generate → Send → Track → Update Dashboard
+
+### [ ] **Client Expansion: Prepare for Tim & Elizabeth**
+- [ ] Create Tim_Boyce dashboard (clone from Bronwyn + customize)
+- [ ] Create Elizabeth_Calnan dashboard (clone from Bronwyn + customize)
+- [ ] Document dashboard cloning process for future clients
+
+### [ ] **Configure Development Environment (Setup)**
+- [ ] Configure Mac to open .md files with VS Code by default
+- [ ] Test: Open ACTIVE_TASKS.md from Obsidian → VS Code via right-click
+- [ ] Verify all scripts are executable and discoverable
 
 ### [ ] Pending (Lower Priority)
 - [ ] Mine historical chat data (18 Windsurf + Grok chats)
