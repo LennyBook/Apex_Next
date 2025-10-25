@@ -1,4 +1,16 @@
 # Bronwyn Dashboard
+
+## 🔴 Session Entry Points
+
+**For AI: Open one of these in VS Code to see current context:**
+
+- 🎯 [ACTIVE_TASKS.md](../../../../System/Tasks/Active/ACTIVE_TASKS.md) - Current session tasks (START HERE)
+- 📊 [TASKS_DASHBOARD.md](../../../../System/Tasks/Active/TASKS_DASHBOARD.md) - All Apex tasks summary
+- 📚 [MASTER_DOCUMENTATION_INDEX.md](../../../../System/Documentation/MASTER_DOCUMENTATION_INDEX.md) - All files by category (check before creating new files)
+- 🏠 [APEX_NEXT_DASHBOARD.md](../../Apex_Dashboard.md) - Main hub
+
+---
+
 [[../../Consulting_Dashboard|← Consulting Dashboard]] **/** Bronwyn Fitzpatrick **·** Last Updated: 19/10/2025
 ## 💬 Notes for Bronwyn
 **Key Principles:**

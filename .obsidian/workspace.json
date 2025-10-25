@@ -218,7 +218,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -412,8 +412,13 @@
       "obsidian-shellcommands:Shell commands: Custom variables": false
     }
   },
-  "active": "dbd55d17320326ca",
+  "active": "3cf9451fc3f3b711",
   "lastOpenFiles": [
+    "System/Documentation/MASTER_DOCUMENTATION_INDEX.md",
+    "Users/Len/Projects/Apex_Dashboard.md",
+    "MASTER_DOCUMENTATION_INDEX.md",
+    "System/Tasks/Active/TASKS_DASHBOARD.md",
+    "System/Tasks/Active/ACTIVE_TASKS.md",
     "Quick_Context.md",
     "Auto_Chat_Summary_24102025.txt",
     "QUICK_INDEX.md",
@@ -449,13 +454,8 @@
     "Users/Len/Projects/Consulting/Invoices/Queries/All Invoices.md",
     "Users/Len/Projects/Consulting/Invoices/Paid/2001/invoice for Diedre Manning.jpg",
     "Users/Len/Projects/Consulting/Invoices/Paid/Previous Years/2001/invoice for Diedre Manning.jpg",
-    "Users/Len/Projects/Consulting/Invoices copy/invoice_tracker.md",
-    "Users/Len/Projects/Consulting/Invoices copy/README.md",
-    "Users/Len/Projects/Consulting/Invoices copy/bases_setup_guide.md",
     "Users/Len/Projects/Consulting/Invoices copy/Paid/Previous Years/2001/2nd Quarter - Oct - Dec 2001/invoice for Diedre Manning.jpg",
-    "Users/Len/Projects/Consulting/Invoices copy/INVOICE_CATEGORIES.md",
     "Users/Len/Projects/Consulting/Invoices/Paid Invoices/Previous Years/2001/2nd Quarter - Oct - Dec 2001/invoice for Diedre Manning.jpg",
-    "Users/Len/Projects/Consulting/Reference/INVOICE_MIGRATION_PLAN.md",
     "Users/Len/Projects/Consulting_Mobile/Clients/Bronwyn_Fitzpatrick/bronwyn_contact.jpg",
     "Untitled 1.canvas",
     "Untitled.canvas",
