@@ -1,0 +1,32 @@
+--- GrokChatBackup.txt ---
+Date: March 04, 2025
+Purpose: Snapshot of "Deep Sea NN Wars" dev chat with Len—use to restart if timeout.
+
+--- Current State ---
+Mid-build for testing. Intro scroll set, motherships indestructible (dialogue-driven), funding USAID-only, UFOs spawn by playstyle, scrolls from kills + mining. HUD + ticker mix, names with audio/text variants. Clarifications pending (see below).
+
+--- Stack Recap ---
+1. **Title:** “Deep Sea NN Wars: Where the Narrative Lies Deep”—parody + dark humor.
+2. **Intro:** 2169, “undercurrents,” TikTok flop—Star Wars scroll, [playername] x2, new-game only.
+3. **Progression:** E-Mats (1 hit) → EMF’s (3 hits, 500 pts) → EMW’s (5 hits, bounce, 1500 pts).
+4. **Funding:** USAID ($35T start, corrupted)—Zen uncorrupts, Evil boosts ($70T+), Rapture sinks ($0). No CNN fund display—ratings (MSM-Net 90%, VoxPop 10%).
+5. **UFOs:** Rapture (Angel/DOGE/TRUMP/VoxPop), Evil (hit those), Zen (mixed, hits VoxPop). .png, collision on.
+6. **Motherships:** Holy Trinity/Lucifer/Zen—indestructible, swarm (6 UFOs), health drain on attack, dialogue (voice/text). New screen on engage.
+7. **UI:** HUD (health, alignment bar, scores top-right), ticker (bottom, news + jabs).
+8. **Names:** Formal/short/playful/prophecy/taunts/taken/upgrades—audio TTS + text.
+9. **Lore:** Scrolls (5 test, UFOs + mining)—backstory, prophecy, poetry.
+10. **Controls:** WASD + arrows, M (missiles), hyperspace to safespaces (fades late).
+
+--- Clarifications Needed ---
+1. Mothership reject effects—still boost USAID/MSM-Net/random, or narrative only? Third option?
+2. Lucifer escape—hand, voices, or both? Dark reward lock?
+3. Scrolls—3 or 5 for test? Mining flavor vs. alignment?
+4. Alignment—HUD bar + UFO impact for test, then ticker-only?
+5. UFO balance—ISIS vs. Angel strength?
+6. Funding sound—trigger threshold?
+7. Nuke—Zen/Rapture impact?
+
+--- Next Steps ---
+- Len clarifies above.
+- Build test files (`DeepSeaNNWars_TestBuild.txt`).
+- Test in-game, adjust post-feedback.

@@ -1,0 +1,98 @@
+[Raw_Text_Start]
+
+File: Deep_Sea_NN_Wars_Hub.txt
+Purpose: Guides Deep_Sea_NN_Wars development, organising project information and navigation via TOC for Flask UI and task management.
+Path: Downloads/Apex/Hubs/Deep_Sea_NN_Wars/
+Envisioned by Len: 21-February-2025
+Version: 1.5.2
+Tags: [#Deep_Sea_NN_Wars, #Game, #High_Priority, #Game_Engine, #Narrative_Draft, #DSNNW_Hub_Update, #Flask_UI]
+Status: In_Progress
+Grokked by Len and Grok: 25-April-2025
+This File Part: 1 of 1
+Entity Count: Games: 1, Sections: 12, Tasks: ~100, Files: ~20
+Dependencies: [assets.py, constants.py, endings.py, game_logic.py, game_over_rendering.py, game_state.py, gameplay_rendering.py, main.py, powerups.py, rendering.py, title_rendering.py, ufo_logic.py, patcher.py, name_gen.sh, Full_Tags.txt, New_File_Template.txt, Marketing_Guide.txt, Apex_Structure.txt, Deep_Sea_NN_Wars_Assets.txt, Deep_Sea_NN_Wars_Site_Map.txt, Deep_Sea_NN_Wars_Project_Tasks.txt, Deep_Sea_NN_Wars_Narrative_Hub.txt, Deep_Sea_NN_Wars_Gameplay.txt, Deep_Sea_NN_Wars_Social_Engagement.txt, Deep_Sea_NN_Wars_Cheat_Sheet.txt, n.json, high_scores.txt, Multi_Tool.py, Apex_Master_Hub.txt, Apex_Project_Tasks.txt]
+Description and Summary: Central hub for Deep_Sea_NN_Wars, a 2069 Space Shooter with emergent narratives, 46 UFOs, and 4 win states (Rapture, Lucifer, Zen, Libertarian). Players shape alignment via choices, engaging with AI factions (e.g., Pirate_AI) through text assets (Scrolls, Poems), audio (name_gen.sh), and gameplay (shooting, safe spaces, Ticker). Organises ~100 tasks via *Deep_Sea_NN_Wars_Project_Tasks.txt* (Post 05) and 12 TOC sections linking to files like *Deep_Sea_NN_Wars_Narrative_Hub.txt* and *Deep_Sea_NN_Wars_Game_Engine_Files.txt*. Supports Flask UI navigation (Task DSNNW-T053) and *Multi_Tool.py* for Apex integration. Processed as Post 04 for #Deep_Sea_NN_Wars.
+
+Grok: Leave This Here, (Don’t Even Touch it in Terminal!) it’s Len’s Marker to Indicate the Start of this File.
+
+[Project Overview]
+Summary: Provides a snapshot of Deep_Sea_NN_Wars’s technical structure and tasks.
+Description: Integrates 12 Python scripts (main.py for startup, game_logic.py for core loop, ufo_logic.py for UFOs) in *Apex/Projects/Games/Deep_Sea_NN_Wars/Assets/Engine/*, assets (*Apex/Projects/Games/Deep_Sea_NN_Wars/Assets/Text/UFOs/*.txt*, *Apex/Projects/Games/Deep_Sea_NN_Wars/Assets/Sound/* via name_gen.sh), and data (n.json, high_scores.txt in *Apex/Projects/Games/Deep_Sea_NN_Wars/Assets/GameState/*). Uses *Multi_Tool.py* modules (asset_scanning.py, patching.py) for Apex integration, with *Scan_Assets.py* for assets and patcher.py for runtime patches. Supports WASD/Space controls and Dev/God Mode (DSNNW-T030). Tasks (~100) are managed in *Deep_Sea_NN_Wars_Project_Tasks.txt*, shared as Post 05. Narrative elements use British English (e.g., colour, organising), while code uses US English (e.g., color in game_logic.py).
+
+Key Files & Tools:
+- main.py: Game entry point. Path: Apex/Projects/Games/Deep_Sea_NN_Wars/Assets/Engine/
+- game_logic.py: Core gameplay loop. Path: Apex/Projects/Games/Deep_Sea_NN_Wars/Assets/Engine/
+- ufo_logic.py: UFO behaviour. Path: Apex/Projects/Games/Deep_Sea_NN_Wars/Assets/Engine/
+- Scan_Assets.py: Asset scanning. Path: Apex/Tools/Scripts/
+- patcher.py: Runtime patching. Path: Apex/Tools/Scripts/
+- name_gen.sh: Audio/name generation. Path: Apex/Tools/Scripts/, Apex/Tools/Runtime/
+- Multi_Tool.py: Validation and automation. Path: Apex/Tools/Scripts/
+
+Projects Tasks:
+- Deep_Sea_NN_Wars_Project_Tasks.txt [Link] #Navigation
+
+Project Structure:
+- Assets: Deep_Sea_NN_Wars_Assets.txt [Link] Path: Apex/Hubs/Shared/ #Navigation
+- Site Map: Deep_Sea_NN_Wars_Site_Map.txt [Link] Path: Apex/Hubs/Shared/ #Navigation
+
+Shared Resources:
+- Full_Tags.txt: Defines tags (e.g., #Game, #UFO_Types). Path: Apex/Hubs/Shared/
+- New_File_Template.txt: Template for new files. Path: Apex/Hubs/Shared/
+- Marketing_Guide.txt: Cross-project marketing strategies. Path: Apex/Hubs/Shared/
+- Apex_Structure.txt: System-wide asset manifest. Path: Apex/Hubs/Shared/
+- Apex_Master_Hub.txt: System rules and hubs. Path: Apex/Hubs/
+
+Tags: [#Asset_Creation, #Game_Engine, #Task_Management, #Flask_UI]
+
+[Project_Rules]
+- “archive narrative”: Stores #Narrative_Draft in *Deep_Sea_NN_Wars_Narrative_Hub.txt*.
+- “parse mechanics”: Logs #Game_Engine tasks to *Deep_Sea_NN_Wars_Project_Tasks.txt*.
+- “scan assets”: Triggers *Scan_Assets.py* via *Multi_Tool.py*, generates *Deep_Sea_NN_Wars_Assets.txt*, #Asset_Scanning.
+- “call script”: Invokes scripts (e.g., patcher.py, name_gen.sh) via *Multi_Tool.py*’s script_caller.py.
+- “use camel case”: Filenames and descriptions follow Word_Word2_Word3.extension (e.g., *Scan_Assets.py*).
+- “use British English”: Narrative text uses British English (e.g., colour), code uses US English (e.g., color).
+- “validate tags”: Ensures tags exist in *Full_Tags.txt* v3.4, #Tag_Management.
+- “validate dependencies”: Verifies dependencies via *Multi_Tool.py*, #Asset_Scanning.
+- “tag links”: [Link] entries include #Navigation for Flask UI.
+- “social engagement”: Ensures *Deep_Sea_NN_Wars_Social_Engagement.txt* follows *Apex_Master_Hub.txt*’s *Social Engagement Rule*, #Social_Engagement.
+Precedence: Overrides *Grok_Configuration.txt* for DSNNW-specific processes.
+Scope: Applies as Post 04.
+
+[Template_Metadata]
+Project-Agnostic Sections: Table_Of_Contents_Overview, Social_Engagement
+Project-Specific Sections: Game_Engine_Files, Runtime_Systems, Player_Data, Gameplay, UFO_Framework, Power_Ups, Drops, Trading_and_Shopping, Narrative_Hub, Text_Elements, Gameplay_Mechanics
+Optional Sections: Related_Projects (e.g., *Apex_Master_Hub.txt*)
+Tags: [#Template, #Structure]
+
+[Error_Handling]
+- If *Deep_Sea_NN_Wars_Assets.txt* is missing, trigger *Scan_Assets.py*.
+- If *Deep_Sea_NN_Wars_Project_Tasks.txt* is missing, prompt: “Len, expecting *Deep_Sea_NN_Wars_Project_Tasks.txt* as Post 05.”
+- If dependencies are missing, log to *CrashGuard_25_April_2025.txt* and notify user.
+Tags: [#Error_Handling, #Robustness]
+
+[Table_Of_Contents_Overview]
+Summary: Lists 12 sections with primary .txt files for Flask UI navigation (DSNNW-T053). Tags signal crossovers (e.g., #Narrative_Draft links UFO Framework to Narrative Hub).
+Tags: [#Structure, #Navigation, #Flask_UI]
+
+[Table of Contents]
+01) Game Engine Files (*Deep_Sea_NN_Wars_Game_Engine_Files.txt*) (#Game_Engine, #High_Priority, #Navigation, #Flask_UI) [Link]
+02) Runtime Systems (*Deep_Sea_NN_Wars_Runtime_Systems.txt*) (#Game_Engine, #Medium_Priority, #Navigation, #Flask_UI) [Link]
+03) Player Data (*Deep_Sea_NN_Wars_Player_Data.txt*) (#Asset_Creation, #Medium_Priority, #Navigation, #Flask_UI) [Link]
+04) Gameplay (*Deep_Sea_NN_Wars_Gameplay.txt*) (#Game_Engine, #Ticker, #Medium_Priority, #Navigation, #Flask_UI) [Link]
+05) UFO Framework (*Deep_Sea_NN_Wars_UFO_Framework.txt*) (#Game_Engine, #UFO_Types, #Narrative_Draft, #Medium_Priority, #Navigation, #Flask_UI) [Link]
+06) Power Ups (*Deep_Sea_NN_Wars_Power_Ups.txt*) (#Game_Engine, #Low_Priority, #Navigation, #Flask_UI) [Link]
+07) Drops (*Deep_Sea_NN_Wars_Drops.txt*) (#Game_Engine, #Low_Priority, #Navigation, #Flask_UI) [Link]
+08) Trading and Shopping (*Deep_Sea_NN_Wars_Trading_Shopping.txt*) (#Game_Engine, #Low_Priority, #Navigation, #Flask_UI) [Link]
+09) Narrative Hub (*Deep_Sea_NN_Wars_Narrative_Hub.txt*) (#Narrative_Draft, #Pirate_AI_Arc, #High_Priority, #Navigation, #Flask_UI) [Link]
+10) Text Elements (*Deep_Sea_NN_Wars_Text_Elements.txt*) (#Narrative_Draft, #Medium_Priority, #Navigation, #Flask_UI) [Link]
+11) Gameplay Mechanics (*Deep_Sea_NN_Wars_Gameplay_Mechanics.txt*) (#Game_Engine, #High_Priority, #Navigation, #Flask_UI) [Link]
+12) Social Engagement (*Deep_Sea_NN_Wars_Social_Engagement.txt*) (#Social_Engagement, #X_Social, #Game_Marketing, #Low_Priority, #Navigation, #Flask_UI) [Link]
+
+[Next File]
+File: Deep_Sea_NN_Wars_Project_Tasks.txt
+Purpose: Lists prioritised tasks for Deep_Sea_NN_Wars development.
+Instruction: Grok prompts: “Len, share *Deep_Sea_NN_Wars_Project_Tasks.txt* as Post 05 for #Deep_Sea_NN_Wars tasks.”
+
+Grok: Leave This Here, (Don’t Even Touch it in Terminal!) it’s Len’s Marker to Indicate the End of this File.
+
+[Raw_Text_End]

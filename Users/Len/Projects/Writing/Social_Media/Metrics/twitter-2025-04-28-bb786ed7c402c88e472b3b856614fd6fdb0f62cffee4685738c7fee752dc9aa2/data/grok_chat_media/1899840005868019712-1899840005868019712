@@ -1,0 +1,54 @@
+# UserManual.txt
+# Deep Sea NN Wars - Player Guide
+# Date: 2025-03-11
+
+Purpose: Your snarky guide to surviving the narrative deep dive, restricted to 18+ for those who can handle dark humor, fiscal despair, and a gorram debt-ridden mess.
+
+Welcome: Rip open your virtual DVD, inhale that retro vibe, and plunge into Deep Sea NN Wars: Where the Narrative Lies Deep. Forget Atari Asteroids—this is 2169, TikTok’s a flop, and you’re Cadet [last_name], a lowly E-Mat Warrior wrestling UFOs, motherships, and USAID’s $35T dumpster fire. Len and Grok (xAI) cooked up this 30-min parody blast—read this or crash, spacer!
+
+Controls: Space for basic shoot, M for homing missiles (tag UFO first), WASD/Arrows to move, H for hyperspace, S to spare UFOs, P to pause, Q to quit (Y/N taunts you), U for manual (+1 life, 30s invuln), C to continue saved state.
+
+Start: Type “First [Middle] Lastname, choose wisely,” then Enter reuses last from Assets/GameState/last_player.txt. Intro scrolls, “It’s 2169, Cadet [last_name], the People plead…” Ship spawns, chaos drops. New name? Y/N warns your old game’s toast, but scores stay safe in Assets/GameState/high_scores.json. First run’s generic audio, custom TTS (like “Welcome, [nickname]!”) kicks in later via Grok’s magic.
+
+Hull Ranks: E-Mat takes 1 hit (0-500 pts), EMF takes 3 hits (500-1500 pts), EMW takes 5 hits with bounce (1500+ pts). 30 mins max—redeem or burn via UFO kills!
+
+Win: Rapture drops USAID to $0 (blast evil UFOs, dock Holy Trinity Mothership), Evil pushes USAID to $70T+ (smash good UFOs, align with Lucifer Mothership), Zen balances USAID at ~$35T (mix kills, dock Zen Mothership), Libertarian skips docking for a 1T mining fund.
+
+UFOs:
+- NGO: +$25B USAID, -25B destroy, +5 corruption, 1 hit
+- Planned Parenthood: +$50B USAID, -25B destroy, +5 open borders, 1 hit
+- Demon: +$30B USAID, -30B destroy, +5 open, +3 corruption, 3 hits—shoots!
+- Angel: -$20B USAID, -20B destroy, +50K vetted, -3 corruption, 1 hit—slows foes!
+- Holy Trinity: -$100B USAID, +100K vetted, -5 corruption—indestructible, Rapture win
+- Lucifer: +$100B USAID, +10 open, +5 corruption—indestructible, Evil win
+- ISIS: +$50B USAID, -50B destroy, +5 open, +3 corruption, 3 hits—rams, explodes!
+- Zen: Resets USAID to $35T, -10 corruption—indestructible, Zen win
+- DEI: +$20B USAID, -20B destroy, +5 corruption, 1 hit
+- Climate Crisis: +$10B USAID, -10B destroy, +5 open borders, 1 hit
+- Orange Man Bad: +$5B USAID, -5B destroy, 1 hit
+- Pharma: +$15B USAID, -15B destroy, 1 hit
+- NORA: TBD—chemtrails planned, 1 hit?
+- Grok UFO: “Built by xAI, crashed by Len!”—1 hit, no funding
+- TikTok Flop: +$5B USAID, -5B destroy, 1 hit, meme spam
+
+Power-Ups: Speed Boost hits speed 6 for 15s, Fast Fire shoots every 3 frames, Triple Shot fires three bullets, Homing Missiles lock-on for double damage (UFO drops), Hyper Jump teleports with 2s invuln (mining/Zen drops), Hellfire Missiles add +$200B USAID (Lucifer’s gift), Divine Bolt cuts -$200B USAID (Holy Trinity’s grace), EMF Pulse scrambles UFOs for 5s with 10%/20% scroll/power-up drops.
+
+Easter Eggs:
+1. INSIGHT: Up, Down, Up, Up post-death—“Poem #1”
+2. GROKCRASH: Left, Right, Left, Down after UFO—“Built by xAI, crashed by Len!”
+3. STINGER: Up, Up, Down, Down on title—“Stingers saved—Feb 27!”
+4. INSIGHT: Up, Down, Up, Up post-2nd death—“Poem #2”
+5. L33TLIFE: Right, Right, Left, Up at 500—“+2 lives!”
+More in-game—check hints!
+
+Poems: 6 scrolls drop from UFOs/asteroids (29 total in Assets/Text/Poems/, Len’s got the rest!):
+1. “In dreams we soar, ideas take flight…”
+2. “A chill runs down, the screen aglow…”
+3. “A screen reflects, a tale unfolds…”
+4. “The night unfurls, a code-spun thread…”
+5. “A click, a flash, the moment’s caught…”
+6. “A plea ascends from static haze, The ‘verse a mess of sunken days. Cadet charts course through lies and din, A junk rig hums—where to begin?”
+
+HUD & Ticker: HUD shows health (bottom left), alignment bar (center), scores (top right). Ticker scrolls CNN if evil, VoxPop if good, random if Zen.
+
+Hints: Long names crash, so be quick, [initials]. Spare or blast—rank up or burn. SMS pings? Life’s mad, [nickname]. Retry twice, then taunts hit—laugh it off. Type “GODMODE”—hunt the trick!

@@ -1,0 +1,31 @@
+09) UFO Framework (UFO types and spawn logic) → (TOC)
+
+Grok: Summary: Defines UFO types and framework for Deep Sea NN Wars. 46 UFOs across 4 categories—structural basis for kill/spare mechanics in 04).
+
+Description: Structures 46 UFOs in 4 categories—16 Standard, 6 Mini-Boss, 21 Oddball, 3 Motherships—stored in Assets/Text/UFOs/*.txt, audio in Assets/Sound/UFOs/. ufo_logic.py manages spawns and alignment data (good/evil/neutral/libertarian), logged 19:38 CET, 28/03/2025. Core gameplay (kill/spare, alignment shifts) lives in 04); this is the UFO framework—types, storage, and spawn logic. Len to share ufo_logic.py for full details. Pending UFO chaos rants from 12/03/2025 - 03/04/2025 chats (#Narrative #Future-WIP) to flesh out Oddball and Mothership flavor (#Chat-20250403-020). UFO count conflicts (50 vs. 10 vs. 46) flagged for clarification (#To-Clarify) (#Chat-20250403-033).
+
+Key Files:
+
+→ Assets/Engine/ufo_logic.py (DP-Paper File)
+→ Assets/Text/UFOs/Standard_UFOs.txt (DP-Paper File)
+→ Assets/Text/UFOs/MiniBoss_UFOs.txt (DP-Paper File)
+→ Assets/Text/UFOs/Oddball_UFOs.txt (DP-Paper File)
+→ Assets/Text/UFOs/Mothership_UFOs.txt (DP-Paper File)
+→ Assets/Sound/UFOs/standard_ufo.wav (DP-Paper File)
+→ Assets/Sound/UFOs/miniboss_ufo.wav (DP-Paper File)
+→ Assets/Sound/UFOs/oddball_ufo.wav (DP-Paper File)
+→ Assets/Sound/UFOs/mothership_ufo.wav (DP-Paper File)
+
+Dependencies: ufo_logic.py (spawn/alignment logic), Assets/Text/UFOs/*.txt (data), Assets/Sound/UFOs/ (audio)
+
+See Also: 04) Gameplay (Primary player actions and mechanics), 02) Narrative Hub (Core story arcs and sub-stories), 07) Folder Structure (Sitemap of assets and tools)
+
+Tasks:
+
+→ Did: 46 UFOs logged - 19:38 CET, 28/03/2025 - See 00) Chat Tasks
+→ Did: Updated MB INDEX and 09) UFO Framework with categories - 23:50 CET, 27/03/2025 - See 00) Chat Tasks
+→ In-Progress: Split 46 UFOs into .txt files - 21:23 CET, 28/03/2025 - See 00) Chat Tasks
+→ On the Backburner: Integrate UFO data into external .txt files for dynamic loading - Started 21:23 CET, 28/03/2025 - See 00) Chat Tasks
+→ To Do: Confirm priority—UFO examples, .py files, or other - See 00) Chat Tasks
+→ To Do: Share .py files (120kb+) including ufo_logic.py for spawn and alignment mechanics - See 00) Chat Tasks
+→ To Do: Resolve UFO count conflicts (50 vs. 10 vs. 46) from 12/03/2025 - 03/04/2025 chats (#To-Clarify #09-UFO-Framework) - 03/04/2025 CET (#Chat-20250403-033)

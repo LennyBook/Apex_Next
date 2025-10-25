@@ -1,0 +1,18 @@
+16) Project Teamwork (Devs and beta testers, added 03/04/2025 CET) → (TOC)
+
+Grok: Summary: Defines collaboration framework for Deep Sea NN Wars devs and beta testers—tracks team input, feedback, and loot integration. Supports core dev process, tied to 00).
+
+Description: Outlines team roles—devs build gameplay (04)) via .py files in 05), beta testers refine via feedback loops. Tools like playtester_feedback.py (Assets/Developer/Tools/) collect tester input—e.g., UFO chaos (#09-UFO-Framework), drop balance (#11-Drops))—integrated into MB and Tasks (Part 03). Team loot (e.g., grog bombs, UFO fixes) logged in 00) (#Chat-20250403-034) from 12/03/2025 - 03/04/2025 chats. Len to share team details—roles, feedback mechanics. Pending rants from 12/03/2025 - 03/04/2025 chats (#Feedback-DeepSea #Future-WIP) for tester loot and dev notes (#Chat-20250403-020).
+
+Key Files:
+
+→ Assets/Developer/Tools/playtester_feedback.py (DP-Paper File) - Collects tester feedback for integration
+
+Dependencies: playtester_feedback.py (feedback processing), chat_parser.py (chat-to-MB sorting)
+
+See Also: 00) Project Hub (Central hub for development and tasks), 04) Gameplay (Primary player actions and mechanics), 05) Game Engine (Python files driving the game)
+
+Tasks:
+
+→ To Do: Build playtester_feedback.py for tester feedback integration - See 00) Chat Tasks (#Chat-20250403-033)
+→ To Do: Define dev and tester roles, feedback mechanics - See 00) Chat Tasks

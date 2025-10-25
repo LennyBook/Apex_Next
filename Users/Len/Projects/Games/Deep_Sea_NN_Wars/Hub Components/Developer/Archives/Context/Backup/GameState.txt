@@ -1,0 +1,31 @@
+Game State for Deep Sea NN Wars - v2.5 (March 13, 2025)
+
+--- Implemented ---
+- Player mechanics: E-Mat Warrior, ship upgrades (EMF Radiator -> EMX Overlord), HUD (formal "[lastname]", ticker "[nickname]") - *game_logic.py*.
+- UFOs: 16 types total, 8 coded (CNN, ClimateCrisis, OrangeManBad, Pharma, DEI, ISIS, DOGE, TRUMP) - basic spawn, movement, collision in *ufo_logic.py*.
+- Safe Spaces: Invulnerability zones, meme images, "SAFE"/"SPACE" text border - partial in *gameplay_rendering.py* (from prior design).
+- Poems: 6/29 implemented (#1, #2, #5, #8, #9, #3) in *assets.py* - all 29 now moved to *Developer/Poems/*.
+- SMS: 4/25+ messages in *game_logic.py* - to shift to *Text/SMS/*.
+- Ticker: Basic headlines (CNN, DEI) in *game_logic.py* - to shift to *Text/News/*.
+- Intro: *Text/Story/Intro/Intro.txt* - 2069 scroll, 45s, partial in *title_rendering.py*.
+
+--- Half-Done ---
+- Safe Spaces: `in_safe_space` flag in *game_state.py*, no -5 pts/sec, no DEI antics (recharge/crash) - needs *game_logic.py*, *ufo_logic.py*.
+- Trigger Sensitive: 10-min satire mode planned - not coded, toggle TBD in *game_logic.py*.
+- Motherships: God, Lucifer, Zen planned - no spawn/interaction logic in *ufo_logic.py*.
+- Helper Ships: Military squadrons, F-key, 500c + 5 scrolls - conceptual, not in *game_logic.py*.
+
+--- Issues ---
+- CTD: SyntaxError in *gameplay_rendering.py* (line 1) - import chain (*main.py* -> *rendering.py* -> *gameplay_rendering.py*) broken. Likely shifts post-rebuild.
+
+--- To-Do ---
+- Add 4 story arcs (God, Lucifer, Zen, Liberty) - outlines in *Text/Story/[Arc]/*.
+- Implement 60 scrolls (15/arc) - *Text/Story/Scrolls/[Arc]/*, C-key drop, buffs (lives, damage, calm, credits).
+- Draft 20-30 new poems - *Story/Poems/*, sellable at 50c, arc/UFO parody.
+- Shift SMS (40, 10/type) to *Text/SMS/*, ticker (scrape + parody) to *Text/News/*.
+- Code 8 remaining UFOs (Angel, Demon, NGO, NORA, PlannedParenthood, VoxPop, Hare Krishna, Grok) with full qualities (DEI template applied conceptually) - *ufo_logic.py*.
+- Port Safe Spaces fully: -5 pts/sec, DEI recharge/crash - *game_logic.py*, *ufo_logic.py*.
+- Add Battleships (DEI Dreadnought, Pharma Frigate, VoxPop Vanguard) - conceptual, TBD in *game_logic.py*.
+- Fix CTD: Cap sound channels (3) in *assets.py*, debug imports post-rebuild.
+--- Scope Update (2025-03-14 06:31:21 PST) ---
+Expanded GameState.txt with full mechanics, features, status—guides grokfix.py analysis.

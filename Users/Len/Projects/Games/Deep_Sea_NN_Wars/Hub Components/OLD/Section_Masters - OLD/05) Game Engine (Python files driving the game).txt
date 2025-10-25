@@ -1,0 +1,30 @@
+05) Game Engine (Python files driving the game) → (TOC)
+
+Grok: Summary: Defines how Deep Sea NN Wars runs via Python files in Assets/Engine/. Core loop, UFO spawns, and state tracking power the non-VR, Asteroids-based game.
+
+Description: Python files in Assets/Engine/ drive the game—main.py runs core loop, ufo_logic.py spawns UFOs per 09), game_state.py tracks alignment per 06). Full set includes assets.py, constants.py, endings.py, game_logic.py, game_over_rendering.py, gameplay_rendering.py, powerups.py, rendering.py, title_rendering.py. Len to share full .py files for complete engine view. Pending code context from 12/03/2025 chats (#Features #To-Test) to detail mechanics (#Chat-20250403-020).
+
+Key Files:
+
+→ Assets/Engine/main.py (DP-Paper File)
+→ Assets/Engine/assets.py (DP-Paper File)
+→ Assets/Engine/constants.py (DP-Paper File)
+→ Assets/Engine/endings.py (DP-Paper File)
+→ Assets/Engine/game_logic.py (DP-Paper File)
+→ Assets/Engine/game_over_rendering.py (DP-Paper File)
+→ Assets/Engine/game_state.py (DP-Paper File)
+→ Assets/Engine/gameplay_rendering.py (DP-Paper File)
+→ Assets/Engine/powerups.py (DP-Paper File)
+→ Assets/Engine/rendering.py (DP-Paper File)
+→ Assets/Engine/title_rendering.py (DP-Paper File)
+→ Assets/Engine/ufo_logic.py (DP-Paper File)
+
+Dependencies: ufo_logic.py (UFO spawn mechanics), game_state.py (state tracking)
+
+See Also: 01) Framework & Anatomy, 06) Player Data
+
+Tasks:
+
+→ To Do: Share 12 .py files (120kb+) for 05) Game Engine - See 00) Chat Tasks
+→ To Do: Confirm priority—UFO examples, .py files, or other - See 00) Chat Tasks
+→ To Do: Riff 12 .py files into engine framework (#05-Game-Engine #Next) - 03/04/2025 CET (#Chat-20250403-033)

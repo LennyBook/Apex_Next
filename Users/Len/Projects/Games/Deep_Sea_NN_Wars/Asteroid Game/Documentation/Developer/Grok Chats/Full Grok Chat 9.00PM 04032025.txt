@@ -1,0 +1,25 @@
+--- GrokChatBackup.txt ---
+Date: March 04, 2025
+Purpose: Snapshot of "Deep Sea NN Wars" dev chat with Len—restart if timeout.
+
+--- Current State ---
+Test build ready. Title renamed, motherships indestructible, USAID-only, 5 scrolls (Poems #1–#5), 9 poems full text, eggs hooked. CTD fixed.
+
+--- Stack Recap ---
+1. Title: “Deep Sea NN Wars: Where the Narrative Lies Deep”—parody + dark humor.
+2. Intro: 2169, TikTok flop—Star Wars scroll planned.
+3. Progression: E-Mats (1 hit) → EMF (3 hits, 500 pts) → EMW (5 hits, bounce, 1500 pts).
+4. Funding: USAID ($35T start)—Zen uncorrupts, Evil boosts ($70T+), Rapture sinks ($0).
+5. UFOs: 15 types, playstyle spawns, .png visuals.
+6. Motherships: Holy Trinity/Lucifer/Zen—indestructible, dialogue screen.
+7. UI: HUD (health, alignment, scores top-right), ticker (bottom).
+8. Names: Variants—TTS in `assets.py`.
+9. Lore: 5 scrolls (Poems #1–#5), 9 total poems.
+10. Controls: WASD + arrows, M (missiles), H (hyperspace).
+
+--- Poems ---
+1–9 full text in `game_state.py`, 5 in scrolls, rest queued.
+
+--- Next Steps ---
+- Update .py files with chat changes.
+- Test in-game—adjust post-feedback.

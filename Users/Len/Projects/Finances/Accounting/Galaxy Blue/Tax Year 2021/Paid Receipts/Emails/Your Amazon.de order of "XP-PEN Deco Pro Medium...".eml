@@ -1,0 +1,1402 @@
+Return-path: <20210715152051a2e4f1468e764748ab98019c0ae0p0eu@bounces.amazon.de>
+Original-recipient: rfc822;len.gillespie@me.com
+Received: from mr28p00im-smtpin038.me.com by p101-mailgateway-smtp-7d77867c9-x5rzr (mailgateway 2112B125)
+	with SMTP id a8be6f07-2465-4fe0-9096-98b5416b1701 
+	for <len.gillespie@me.com>; Thu, 15 Jul 2021 15:20:55 GMT
+X-Apple-MoveToFolder: INBOX 
+X-Apple-Action: MOVE_TO_FOLDER/INBOX
+X-Apple-UUID: a8be6f07-2465-4fe0-9096-98b5416b1701
+Received: from a1-33.smtp-out.eu-west-1.amazonses.com (a1-33.smtp-out.eu-west-1.amazonses.com [54.240.1.33])
+	by mr28p00im-smtpin038.me.com (Postfix) with ESMTPS id B06DEE07370
+	for <len.gillespie@me.com>; Thu, 15 Jul 2021 15:20:53 +0000 (UTC)
+X-ICL-SCORE: 3.3330332300
+X-ICL-INFO: GAtbVUseBVFGSVVESgMGUldZCh4MXUMRSFsIVVhDQ19XFwkZHRIWBxFEREVIAgdSQkhTRk0CBldE
+ GFQSTFYHVkNBA0BOBAFWTRgETkAAB1sWSQcSSEAGBwA5BBgNXlUHBlcHGhlKWQxbHQNVWFZSX1cY
+ CxYCX1hMERxEVwtZRl9XTFJZSgQGTERXVURaEF4HGRZbVRkBG1FGVxUaDEAbDQANSBINHUEHBg1L
+ RlZRWwMPFggEHUMYARoURFcIRERfVxhXWksDGBEYDRZaF0VCTBAMSwAdQ0JPRFcHGhlKWQwGHBVZ
+ G19bQFUdAkpaUVsDDxYIWRxVGgMYGBwYFkNTEVsaCRpaEFsLEURES0gBBlBFSFEWGVFVU0xBUkdV
+ VA4DQxwDFBkdDlZESUtDSlMFT0xMUhZVVFNXREkDRBlTVANNVFZHSAAGUjUcE1oPVUUWWEhIFhVR
+ TA0bCgMEVlNZD0tbRgUbDRQOEBdIEBFcWgcGCQ8SOF1TTBYWC1U=
+Authentication-Results: dmarc.icloud.com; dmarc=pass header.from=amazon.de
+x-dmarc-info: pass=pass; dmarc-policy=quarantine; s=r1; d=r1
+x-dmarc-policy: v=DMARC1; p=quarantine; pct=100; rua=mailto:report@dmarc.amazon.com; ruf=mailto:report@dmarc.amazon.com
+Authentication-Results:dkim-verifier.icloud.com;
+	dkim=pass (1024-bit key) header.d=amazon.de header.i=@amazon.de header.b=NmzkpUFv
+Authentication-Results:dkim-verifier.icloud.com;
+	dkim=pass (1024-bit key) header.d=amazonses.com header.i=@amazonses.com header.b=J1uSmDDa
+Authentication-Results: spf.icloud.com; spf=pass (spf.icloud.com: domain of 20210715152051a2e4f1468e764748ab98019c0ae0p0eu@bounces.amazon.de designates 54.240.1.33 as permitted sender) smtp.mailfrom=20210715152051a2e4f1468e764748ab98019c0ae0p0eu@bounces.amazon.de
+Received-SPF: pass (spf.icloud.com: domain of 20210715152051a2e4f1468e764748ab98019c0ae0p0eu@bounces.amazon.de designates 54.240.1.33 as permitted sender) receiver=p00-spfmilter-7dd5d8fc4-rt2cs; client-ip=54.240.1.33; helo=a1-33.smtp-out.eu-west-1.amazonses.com; envelope-from=20210715152051a2e4f1468e764748ab98019c0ae0p0eu@bounces.amazon.de
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=ivrcnh6lde2bibpvjbrvhidms5kjngko; d=amazon.de; t=1626362452;
+	h=From:Reply-To:To:Message-ID:Subject:MIME-Version:Content-Type:Date;
+	bh=xchMdgOkzUF6cPSH853595RAQGFtsEuTnz2yQkenshs=;
+	b=NmzkpUFvenJYuFRbXfVE1kNXRD3TOUGm7h1AkMJBJoyugyQZu29FmdjKNjmtdvfz
+	H1NG2sinxr5LRs00xMoolBcPZAjUO4G1VjP0cBP7AFBDQp08vMHSU/SPwpdiWF8R+Hf
+	BhQsqX2hFhTMsleL54V4Ecs3t8GXw32ZGGOEsonU=
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=uku4taia5b5tsbglxyj6zym32efj7xqv; d=amazonses.com; t=1626362452;
+	h=From:Reply-To:To:Message-ID:Subject:MIME-Version:Content-Type:Date:Feedback-ID;
+	bh=xchMdgOkzUF6cPSH853595RAQGFtsEuTnz2yQkenshs=;
+	b=J1uSmDDaFVRoJfA3f7zoV0Lh6nMxDpm3dyKLATbNgkMOZNpDqQT8W0rZEhVTcBmo
+	YAIE9iykc6Mr5MTtYAo0M2hgk/inkskcClne0d2l3STTUXqn++TQ+yMujO9l7ana5li
+	ZT8XWfuzd/7FJI7ibx42C+k0TtNgl9lCEKCnViu0=
+From: "Amazon.de" <bestellbestaetigung@amazon.de>
+Reply-To: bestellbestaetigung@amazon.de
+To: len.gillespie@me.com
+Message-ID: <0102017aaac19840-d8a6eeca-8410-42c3-954a-de510e3acba8-000000@eu-west-1.amazonses.com>
+Subject: Your Amazon.de order of "XP-PEN Deco Pro Medium..."
+MIME-Version: 1.0
+Content-Type: multipart/alternative; 
+	boundary="----=_Part_200394266_832645965.1626362452023"
+X-AMAZON-MAIL-RELAY-TYPE: notification
+Bounces-to: 20210715152051a2e4f1468e764748ab98019c0ae0p0eu@bounces.amazon.de
+X-AMAZON-METADATA: CA=C1WA8HLMPV5ICC-CU=A3KT3PNHYXSKWL
+X-Original-MessageID: <urn.rtn.msg.20210715152051a2e4f1468e764748ab98019c0ae0p0eu@1626362452024.rtn-svc-eu-back-c42xl1b-0d4d05f2.eu-west-1.amazon.com>
+Date: Thu, 15 Jul 2021 15:20:52 +0000
+Feedback-ID: 1.eu-west-1.UIAUrMfbpGrxavqnRE0yoZrAUBI9C7GRNUx/kUDo6B4=:AmazonSES
+X-SES-Outgoing: 2021.07.15-54.240.1.33
+X-MANTSH: 1TEIXR1gYEloaGkNHB0tNT0ReQ0QZHxsYEQpMQxcbGgQbGxgEEhwEHx8QGx4aHxo
+ RCkxZFxseHhEKWUQXY05pYGFbTHxaHVoRCllNF2RFRE8RCllJFxpxGhAadwYYHnEbGRgeEB0fH
+ 3cGGBoGGxoaEQpZXhdsbHkRCkNOF0Zue257a0BORR9PZFl/cHp+Hx1JH2lDXRljS0Fra0t8EQp
+ YXBcZBBoEHh4HHxNIHB4bHhkFGx0EGxsbBBsfHwQbHxwQGx4aHxoRCl5ZF3NgTEhSEQpNXBceG
+ RIRCkxaF2lgZV5HTREKTU4XaBEKTEYXTWsRCkNaFx8eBBgeGgQbBBkZEQpCXhcbEQpZRRcfEQp
+ FSRcbEQpFZhceEQpCXBcbEQpeThcbEQpCSxdhcmhaR2NdGH4aWREKQkkXYXJoWkdjXRh+GlkRC
+ kJFF2ReaH1wEl9rAQV/EQpCThdhcmhaR2NdGH4aWREKQkwXZVh4TxIZbkR7awURCkJsF2VafBJ
+ SeUNSbhhpEQpCQBdpbHhoTVgbbm1CbBEKQlgXZlwdQ3NGaX1sfUYRCkJ4F2RwcGsbY19kX05sE
+ QpaWBcfEQpwaBdkRU9kSF99exoZQBAaEQpwaBdneFABZ1lnZn9OThAHGxoeEQpwaBdjXlNLAUt
+ jWUZLfBAaEQpwaBdoQhNPSWIfQENdGRAaEQpwaBdoZgF/ZX16eWldXxAHHhoRCnB9F2gbWRlpZ
+ 2JtW1lbEB4SEQpwfRdmWwVuS2QTRHJARRAeEhEKcH0Xa1llaB9BWmhpU14QHhIRCnB9F3plGRN
+ SbUxsYhJQEBoRCnB9F2JrRnpweB1lb1JBEB4SEQpwfRdkQERvG3lGEmJYTRAaEQpwfRd6e39bb
+ GRmTxIdYBAaEQpwfRdkRUZhG3lEZU5bbxAaEQpwfRdlEhgZE3JaaF5CExAaEQpwfRdtbkBabkN
+ kEnxDYBAaEQpwfRdlRX5AH0NcSXIfWhAaEQpwfRdoExpbbHhtfWkaYxAaEQpwfxdgTBJQbF9zY
+ klkQRAbHREKcF8XYwFfGH1aG0daaEwQHRIRCnBfF2VSc3tITlpZcENQEB4SEQpwXxdnUn5BAV9
+ oG0hyehAeEhEKcF8XYk1gYlpyE1tlSXoQGhEKcF8XbwV6TRhDSXsTZVAQGhEKcF8XZWFuGn1vW
+ VxjX00QBxsSEQpwfxdlSxtwZEVpekEYZhAHGxsTEQpwXxd6WnABRkxlHFlmGhAHGxkSEQpwbBd
+ oE08TXHtOe0R/QhAHHQQTEQptfhcaEQpYTRdLEQ==
+X-CLX-Shades: None
+
+------=_Part_200394266_832645965.1626362452023
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Amazon.de Order Confirmation
+Order #304-5706326-3802712
+https://www.amazon.de/ref=3DTE_tex_h
+___________________________________________________________________________=
+__________
+
+Hello,
+
+Thanks for your order. We=E2=80=99ll let you know once your item(s) have di=
+spatched.=20
+Your estimated delivery date is indicated below.=20
+You can view the status of your order or make changes to it by visiting You=
+r Orders on Amazon.de at:
+    https://www.amazon.de/gp/css/your-orders-access?ref_=3DTE_tex_gs
+
+
+     Arriving:
+          Thursday, 22 July
+
+     Your delivery option:
+          Expedited Delivery
+
+     Your order will be sent to:
+          Galaxy
+          Bratislava
+          Slovakia
+
+
+
+
+
+
+Ordered item(s):
+     XP-PEN Deco Pro Medium Grafiktablett 15 x 8 Zoll Pen Tablett 8 Tastenk=
+ombinationen Doppelrad 8192 Druckstufen - Kompatibel mit Windows=E3=80=81Ma=
+c & Android  =20
+     EUR 141,17
+     Condition: New
+     Sold by: Graphic Tablets Store
+     Fulfilled by Amazon
+
+
+     Order Total Including VAT:                      EUR 128,31
+
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D
+Need to make changes to your order? Visit our Help page for more informatio=
+n and video guides at:
+https://www.amazon.de/bestellung-aendern?ref_=3DTE_tex_ss
+
+We hope to see you again soon.
+
+Amazon.de
+www.amazon.de/ref=3DTE_tex_ty
+
+___________________________________________________________________________=
+__________
+
+Fulfilled By Amazon (usually referred to as FBA) items are generally sold b=
+y third-party sellers but stored in an Amazon Fulfilment Centre and sent to=
+ you from there. Items which are sold by Warehouse Deals are also labeled F=
+ulfilled by Amazon. Warehouse Deals is a trading name for Amazon EU Sarl, a=
+nd is part of the Amazon.com group. For more information, visit our "Amazon=
+ Logistics" help page:=20
+https://www.amazon.de/help/en/fba?ref_=3DTE_helpfba
+
+If your item(s) are purchased from Amazon Marketplace, the seller may reque=
+st additional information such as the VAT number or your VAT code, in order=
+ to issue a valid invoice.=20
+
+This e-mail is only an acknowledgement of receipt of your order. Your contr=
+act to purchase these items is not complete until we send you an e-mail not=
+ifying you that the items have been dispatched.
+https://www.amazon.de/gp/help/customer/display.html?nodeId=3D201909000&ref_=
+=3DTE_gtnc
+
+Please note: This e-mail was sent from a notification-only address that can=
+'t accept incoming e-mail. Please do not reply to this message.
+------=_Part_200394266_832645965.1626362452023
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html xmlns=3D"http://www.w3.org/1999/xhtml">
+ <head>=20
+  <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8" =
+/>=20
+  <style type=3D"text/css">
+body {
+    background-color: #ffffff;
+=09margin:0;
+=09font:12px/16px Arial, sans-serif;
+}
+
+a {
+=09text-decoration:none;
+=09color:#006699;
+=09font:12px/16px Arial, sans-serif;
+}
+
+a img {
+=09border:0;
+}
+
+h2 {
+=09font-size:20px;
+=09line-height:24px;
+=09margin:0;
+=09padding:0;
+=09font-weight:normal;
+=09color:#000 !important;
+}
+
+h3 {
+=09font-size: 18px;
+=09color:#cc6600;
+=09margin:15px 0 0 0;
+=09font-weight: normal;
+}
+
+h4 {
+=09font-size:14px;
+=09margin:0;
+=09font-weight:normal;
+}
+
+p {
+=09margin:4px 0 0 0;
+=09font:12px/16px Arial, sans-serif;
+}
+
+table {
+=09border-collapse:collapse;
+}
+
+td {
+=09vertical-align: top;
+=09font-size: 12px;
+=09line-height: 16px;
+=09font-family: Arial, sans-serif;
+}
+
+/* container */
+#container {
+=09width:640px;
+=09color:#333;
+=09margin:0 auto;
+}
+
+#container .frame {
+=09padding:0 20px 20px 20px;
+}
+
+/* content tables */
+#main, #header, #summary, #desiredInformation, #orderDetails, #itemDetails,=
+ #costBreakdown, #costBreakdownNoAsin,
+#selfService, #closing, #marketingContent, #legalCopy {
+=09width:100%;
+}
+
+/* header */
+#header .logo {
+=09width:115px;
+=09padding:18px 0 0 0;
+}
+
+#header .navigation {
+=09text-align:right;
+=09padding:5px 0;
+=09border-bottom:1px solid #ccc;
+=09white-space:nowrap;
+}
+
+#header .navigation a {
+=09border-right:0px solid #CCC;
+=09margin-right:0px;
+=09padding-right:0px;
+}
+
+#header .navigation span {
+=09text-decoration:none;
+=09color:#CCC;
+=09font-size:15px;
+=09font-family:Arial, sans-serif;
+}
+
+#header .navigation a.last {
+=09border:0;
+=09margin:0;
+=09padding:0;
+}
+
+#header .title {
+=09text-align:right;
+=09padding:7px 0 5px 0;
+}
+
+#header .title img {
+=09padding:0 4px 0 0;
+}
+
+/* summary */
+#summary a{
+=09text-decoration:none;
+=09color:#006699;
+}
+
+#summary p {
+=09margin:5px 0 0 0;
+}
+
+/* critical info */
+#criticalInfo {
+=09border-top:3px solid #2d3741;
+=09width: 95%;
+}
+
+#criticalInfo td {
+=09font-size:14px;
+=09padding:11px 18px 18px 18px;
+=09width:50%;
+}
+
+#criticalInfo .detailsContent {
+    background-color:#efefef;
+}
+
+#criticalInfo .label {
+=09color:#666;
+}
+
+#criticalInfo p {
+=09margin:2px 0 9px 0;
+}
+
+#criticalInfo span {
+=09color:#666;
+}
+
+#criticalInfo a {
+=09font-size:11px;
+=09color:#006699;
+=09text-decoration:none;
+}
+
+#cancelOrder p {
+    font: 11px/ 16px Arial, sans-serif;
+    color: rgb(51, 51, 51);
+}
+/* desiredInformation */
+#desiredInformation a {
+=09text-decoration:none;
+=09color:#006699;
+}
+
+/* buttons */
+.button {
+=09text-decoration:none !important;
+=09display:block;
+=09height:26px;
+=09display:inline-block;
+=09margin:0 0 2px 0;
+}
+
+.button.small {
+=09height:20px;
+}
+
+.button .expandable {
+=09float:left;
+=09overflow:hidden;
+}
+
+.button .text {
+=09color:#000f68;
+=09font-size:12px;
+=09position:relative;
+=09z-index:10;
+=09top:-22px;
+=09left:-12px;
+=09text-align:center;
+}
+
+.button.secondary .text {
+=09left:0;
+}
+
+.button.small .text {
+=09top:-20px;
+=09left:0;
+=09font-size:11px;
+}
+
+/* supporting details */
+#supportingDetails {
+=09font-size:11px;
+=09color:#666;
+=09line-height:14px;
+=09margin:10px 20px;
+}
+
+#supportingDetails {
+=09margin:0 18px 0 18px;
+}
+
+/* order details */
+#orderDetails h3 {
+=09border-bottom:1px solid #ccc;
+=09margin:0 0 3px 0;
+=09padding:0 0 3px 0;
+}
+
+#orderDetails .frame {
+=09padding:16px 20px 6px 20px;
+}
+
+#orderDetails .orderDate {
+=09color:#666666;
+=09font-size:12px;
+}
+
+#orderDetails span {
+=09font-size:12px;
+=09color:#666;
+}
+
+#orderDetails p {
+=09margin:2px 0 9px 0;
+}
+
+/* item details */
+#itemDetails {
+=09width: 95%;
+}
+
+#itemDetails .photo {
+=09width:150px;
+=09text-align:center;
+=09padding:16px 0 10px 0;
+}
+
+#itemDetails .photo .play img {
+=09margin:3px 0 0 0;
+}
+
+#itemDetails .name {
+=09color:#666;
+=09padding:10px 0 0 0;
+}
+
+#itemDetails ul {
+=09margin:0;
+=09padding:0;
+}
+
+#itemDetails ul li {
+=09list-style-type:none;
+=09line-height:14px;
+=09padding:0 0 4px 0;
+}
+
+#itemDetails ul li a {
+=09font-size:14px;
+}
+
+#itemDetails .name p {
+=09margin:0;
+=09padding:10px 0 0 0;
+=09font-size:12px;
+=09line-height:14px;
+}
+
+#itemDetails .name p a {
+=09text-decoration:none;
+    color:#006699;
+}
+
+
+#itemDetails .name .share {
+=09margin:3px 0 15px 0;
+}
+
+#itemDetails .name .share a {
+=09margin: 4px 5px 0 0;
+=09font-size:0;
+}
+
+#itemDetails .name .supportingDetails,
+#itemDetails .name .supportingDetails a {
+=09margin:8px 0 0 0;
+=09font-size:12px;
+}
+
+#itemDetails .price {
+=09text-align:right;
+=09font-size:14px;
+=09padding:10px 10px 0 10px;
+=09white-space:nowrap;
+}
+
+#itemDetails .price a {
+=09text-decoration:none;
+    color:#006699;
+}
+
+#itemDetails .divider {
+=09border-top:1px solid #eaeaea;
+=09padding:0 0 16px 0;
+}
+
+#itemDetails .name table {
+border-collapse: separate;
+}
+
+/* cost breakdown */
+#costBreakdow {
+=09width:95%;
+}
+
+#costBreakdown td {
+=09text-align:right;
+=09line-height:18px;
+=09padding:0 10px 0 0;
+}
+
+#costBreakdownNoAsin td {
+    text-align: left !important;
+    line-height: 18px;
+    padding: 0 10px 0 0;
+}
+
+#costBreakdown .divider, #costBreakdownNoAsin .divider {
+=09border-top:1px solid #eaeaea;
+=09padding:0 0 16px 0;
+}
+
+#costBreakdown .end, #costBreakdownNoAsin .end {
+=09padding:0 0 16px 0;
+}
+
+#costBreakdown .start, #costBreakdownNoAsin .start {
+=09padding: 0 0 16px 0;
+}
+
+#costBreakdown .price {
+=09width:150px;
+}
+
+#costBreakdownNoAsin .price {
+=09width: 70%;
+}
+
+#costBreakdown .total, #costBreakdownNoAsin .total {
+=09font-size:14px;
+=09font-weight:bold;
+=09font: 12px/ 16px Arial, sans-serif;
+}
+
+#costBreakdown .disclaimer, #costBreakdownNoAsin .disclaimer {
+=09text-align:right;
+=09font: 12px
+}
+
+.deferred-payments-separator {
+    border: 1px solid #cbcfd4;
+}
+
+/* Critical Information Cost Breakdown */
+#criticalInfo-costBreakdown .total {
+    font-weight:bold;
+    font: 14px/ 16px Arial, sans-serif;
+}
+
+#criticalInfo-costBreakdown .total-value {
+    font-weight:bold;
+    font: 14px/ 16px Arial, sans-serif;
+    text-align: right;
+}
+
+#criticalInfo-costBreakdown .nonTotalInformation {
+    font-size: 12px;
+    font: 12px/ 16px Arial, sans-serif;
+}
+
+#criticalInfo-costBreakdown .nonTotalInformation-value {
+    font-size: 12px;
+    font: 12px/ 16px Arial, sans-serif;
+    text-align: right;
+}
+
+#criticalInfo-costBreakdown td {
+    padding:11px 0px 0px 0px !important;
+}
+
+#criticalInfo-costBreakdown .lowerPriorityInformation {
+    color: #767676;
+}
+
+/* additional shipments */
+#additionalShipments {
+=09font-size:11px;
+}
+
+#additionalShipments h3 {
+=09margin:10px 0 0 0;
+}
+
+#additionalShipments p {
+=09margin:10px 20px 0px 20px;
+}
+
+#additionalShipments .orderDate {
+=09color:#666666;
+=09font-size:12px;
+}
+
+#additionalShipments .details {
+=09padding:10px 20px 10px 20px;
+}
+
+#additionalShipments .details .label {
+=09color:#666666;
+=09font-weight:bold;
+}
+
+#additionalShipments .details .edd, #additionalShipments .details .quantity=
+ {
+=09font-weight:bold;
+}
+
+/* self service */
+#selfService .divider {
+=09border-top:1px solid #ccc;
+=09padding:0 0 16px 0;
+}
+
+#selfService a{
+=09text-decoration:none;
+=09color:#006699;
+}
+
+/* closing */
+#closing {
+=09padding:0 0 0 0;
+=09border-collapse:collapse;
+}
+
+#closing p {
+=09padding:0 0 20px 0;
+=09border-bottom:1px solid #eaeaea;
+=09margin:10px 0 0 0;
+}
+
+#closing .signature {
+=09font-size:16px;
+=09font-weight:bold;
+}
+
+#closing a{
+=09text-decoration:none;
+=09color:#006699;
+}
+
+/* marketing content */
+#marketingContent {
+=09border-bottom:1px solid #eaeaea;
+=09border-collapse:collapse;
+=09padding:0;
+}
+
+#marketingContent td.recs {
+=09padding:10px 0;
+}
+
+#marketingContent td.right {
+=09padding:10px 15px 10px 0;
+}
+
+#marketingContent td.left {
+=09padding:10px 0 10px 15px;
+}
+
+#middleCenterMC {
+=09text-align:center;
+}
+
+#middleCenterMC img {
+=09width:85%;
+}
+
+/* legal copy */
+#legalCopy td {
+=09padding:20px 0 0 0;
+}
+
+#legalCopy p {
+=09font-size:11px;
+=09color:#666;
+=09line-height:16px;
+=09margin:0 0 10px 0;
+        font:11px;
+}
+
+#legalCopy a {
+=09font:11px/16px Arial, sans-serif;
+=09text-decoration:none;
+=09color:#006699;
+}
+
+#legalExceptionsList li{
+=09padding-left: 10px;
+}
+
+#extendedLegalInfoBlock {
+=09font-size:11px;
+=09color:#666;
+=09line-height:16px;
+=09margin:0 0 10px 0;
+}
+
+/* reg fee */
+#regFee td {
+=09colspan: "2";
+=09border-top:1px solid #ccc;
+}
+
+/* html button */
+
+.link {
+    color: rgb(17, 17, 17) !important;
+    text-decoration: none !important;
+    font: 16px/ 18px Arial, sans-serif !important;
+    padding: 10px 12px;
+    line-height: 1.5;
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #000000;
+    border-width: 1px;
+    background: #F0C14B linear-gradient(#F7DFA5, #F0C14B) repeat scroll 0% =
+0%;
+    background-color: #F0C14B;
+    white-space: nowrap;
+}
+
+.a-icon-info, .a-icon-small {
+    background-position: -166px -130px;
+    height: 13px;
+    width: 14px;
+}
+
+.a-icon {
+    background-image: url(https://m.media-amazon.com/images/G/01/AUIClients=
+/AmazonUIBaseCSS-sprite_1x-28bd59af93d9b1c745bb0aca4de58763b54df7cf._V2_.pn=
+g);
+    -webkit-background-size: 400px 670px;
+    display: inline-block;
+}
+
+.a-text-italic {
+    font-style: italic !important;
+}
+
+.a-size-small {
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+}
+.inline-block{
+    display: inline-block;
+}
+
+/* Styling for Top Amabot Banner */
+#topAmabotBannerTextArea #topAmabotBannerHeaderText {
+    font: bold 14px Arial, sans-serif;
+    color: #333;
+}
+
+#topAmabotBannerTextArea #topAmabotBannerHeaderTextClickable {
+    font: bold 14px Arial, sans-serif;
+    color: #069;
+}
+
+#topAmabotBannerTextArea #topAmabotBannerBodyPrefix {
+    font: 14px Arial, sans-serif;
+    color: #333;
+}
+
+#topAmabotBannerTextArea #topAmabotBannerBodyPrefixClickable {
+    font: bold 14px Arial, sans-serif;
+    color: #069;
+}
+
+#topAmabotBannerTextArea #topAmabotBannerBody {
+    font: 14px Georgia, serif;
+    line-height: 1.2;
+    color: #333;
+}
+
+#topAmabotBannerTextArea #topAmabotBannerBodyEmphasized {
+    font: 14px Georgia, serif;
+    line-height: 1.2;
+    font-style: italic;
+    color: #333;
+}
+
+#postOrderSummaryAmabotSlot #dykSlotWrapper {
+    margin-top: 0px;
+}
+
+#dykSlotWrapper td {
+    vertical-align: middle;
+}
+
+#dykSlotTextContainer {
+    padding: 0px;
+}
+
+/* To fix the blue href links in gmail clients */
+.noColorAndTextDecoration a {
+    color:#000 !important;
+    text-decoration:none !important;
+}
+
+    .buttonComponent {
+    border-collapse: separate;
+    text-decoration: none !important;
+    line-height: 47px;
+    border-radius: 3px;
+    border-style: solid;
+    border-color: #CBA957;
+    border-width: 1px;
+    background: #F0C354 linear-gradient(#F7DEA2, #F0C354) repeat scroll 0% =
+0%;
+    background-color: #ffa723;
+    white-space: nowrap;
+    min-width: 222px;
+    min-height: 45px;
+    }
+
+    .buttonComponentLink {
+    color: rgb(27, 27, 27) !important;
+    font: 16px/ 18px Arial, sans-serif !important;
+    display: table-cell;
+    margin: auto 0;
+    vertical-align: middle;
+    text-decoration: none !important;
+
+    min-width: 222px;
+    height: 45px;
+    }
+
+
+</style>=20
+  <title>
+Your Amazon.de order of &quot;XP-PEN Deco Pro Medium...&quot;  </title>=20
+ </head>=20
+ <body style=3D"background-color: rgb(255, 255, 255); margin: 0; font: 12px=
+/ 16px Arial, sans-serif"><img width=3D"1" height=3D"1" src=3D"https://www.=
+amazon.de/gp/r.html?C=3D2RK6CF370NWNJ&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:202=
+10715152051a2e4f1468e764748ab98019c0ae0p0eu&R=3D2CFJYEC2BPOSP&T=3DO&U=3Dhtt=
+ps%3A%2F%2Fimages-eu.ssl-images-amazon.com%2Fimages%2FG%2F01%2Fnav%2Ftransp=
+.gif&H=3DTKWHVABJCDXFAPMPXFKA1HVFVIQA&ref_=3Dpe_27091401_487024491_opens" /=
+>=20
+  <table id=3D"container" dir=3D"ltr" style=3D"width: 640px; color: rgb(51,=
+ 51, 51); margin: 0 auto; border-collapse: collapse">=20
+   <tbody>
+    <tr>=20
+     <td class=3D"frame" style=3D"padding: 0 20px 20px 20px; vertical-align=
+: top; font-size: 12px; line-height: 16px; font-family: Arial, sans-serif">=
+=20
+      <table id=3D"main" style=3D"width: 100%; border-collapse: collapse">=
+=20
+       <tbody>
+        <tr>=20
+         <td style=3D"vertical-align: top; font-size: 12px; line-height: 16=
+px; font-family: Arial, sans-serif">=20
+          <table id=3D"header" style=3D"width: 100%; border-collapse: colla=
+pse">=20
+           <tbody>
+            <tr>=20
+             <td rowspan=3D"2" class=3D"logo" style=3D"width: 115px; paddin=
+g: 18px 0 0 0; vertical-align: top; font-size: 12px; line-height: 16px; fon=
+t-family: Arial, sans-serif"> <a href=3D"https://www.amazon.de/gp/r.html?C=
+=3D2RK6CF370NWNJ&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:20210715152051a2e4f1468e=
+764748ab98019c0ae0p0eu&R=3DJT62H2XR817O&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.=
+de%2Fref%3Dpe_27091401_487024491_TE_logo&H=3DL1NBSAEEX2AU77SXORPDHOMJVLUA&r=
+ef_=3Dpe_27091401_487024491_TE_logo" title=3D"Visit Amazon.de" style=3D"tex=
+t-decoration: none; color: rgb(0, 102, 153); font: 12px/ 16px Arial, sans-s=
+erif"> <img alt=3D"Amazon.de" src=3D"http://g-ec2.images-amazon.com/images/=
+G/03/x-locale/common/amazon-logo.gif" style=3D"border: 0; width: 115px" /> =
+</a> </td>=20
+             <td class=3D"navigation" style=3D"text-align: right; padding: =
+5px 0; border-bottom: 1px solid rgb(204, 204, 204); white-space: nowrap; ve=
+rtical-align: top; font-size: 12px; line-height: 16px; font-family: Arial, =
+sans-serif"> </td>
+             <td style=3D"width: 100%; padding: 7px 5px 0; text-align: righ=
+t; border-bottom: 1px solid rgb(204, 204, 204); white-space: nowrap; vertic=
+al-align: top; font-size: 12px; line-height: 16px; font-family: Arial, sans=
+-serif" class=3D"navigation"> <a href=3D"https://www.amazon.de/gp/r.html?C=
+=3D2RK6CF370NWNJ&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:20210715152051a2e4f1468e=
+764748ab98019c0ae0p0eu&R=3D39YGFASGTIDIM&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon=
+.de%2Fgp%2Fcss%2Fyour-orders-access%3Fref_%3Dpe_27091401_487024491_TE_yo&H=
+=3D8AGY8TP0KYSOZM9TFF1HOGTQT2GA&ref_=3Dpe_27091401_487024491_TE_yo" style=
+=3D"border-right: 0px solid rgb(204, 204, 204); margin-right: 0px; padding-=
+right: 0px; text-decoration: none; color: rgb(0, 102, 153); font: 12px/ 16p=
+x Arial, sans-serif">Your Orders</a> </td>=20
+             <td class=3D"navigation" style=3D"text-align: right; padding: =
+5px 0; border-bottom: 1px solid rgb(204, 204, 204); white-space: nowrap; ve=
+rtical-align: top; font-size: 12px; line-height: 16px; font-family: Arial, =
+sans-serif"> <span style=3D"text-decoration: none; color: rgb(204, 204, 204=
+); font-size: 15px; font-family: Arial, sans-serif">&nbsp;|&nbsp;</span> <a=
+ href=3D"https://www.amazon.de/gp/r.html?C=3D2RK6CF370NWNJ&K=3D2R9M8HG025BE=
+0&M=3Durn:rtn:msg:20210715152051a2e4f1468e764748ab98019c0ae0p0eu&R=3D3BT61M=
+AY2DOJ3&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fcss%2Fyour-account-acc=
+ess%3Fref_%3Dpe_27091401_487024491_TE_ya&H=3DYYI81EZHDD8J342I8GEJVRBSB4CA&r=
+ef_=3Dpe_27091401_487024491_TE_ya" style=3D"border-right: 0px solid rgb(204=
+, 204, 204); margin-right: 0px; padding-right: 0px; text-decoration: none; =
+color: rgb(0, 102, 153); font: 12px/ 16px Arial, sans-serif">Your Account</=
+a> <span style=3D"text-decoration: none; color: rgb(204, 204, 204); font-si=
+ze: 15px; font-family: Arial, sans-serif">&nbsp;|&nbsp;</span> <a href=3D"h=
+ttps://www.amazon.de/gp/r.html?C=3D2RK6CF370NWNJ&K=3D2R9M8HG025BE0&M=3Durn:=
+rtn:msg:20210715152051a2e4f1468e764748ab98019c0ae0p0eu&R=3DFEYYV0WLUGDD&T=
+=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fref%3Dpe_27091401_487024491_TE_cn&H=
+=3DHGCD8XWB7QXU2ZVIFBTQKIQT9BEA&ref_=3Dpe_27091401_487024491_TE_cn" style=
+=3D"border-right: 0px solid rgb(204, 204, 204); margin-right: 0px; padding-=
+right: 0px; text-decoration: none; color: rgb(0, 102, 153); font: 12px/ 16p=
+x Arial, sans-serif">Amazon.de</a> </td> =20
+            </tr>=20
+            <tr>=20
+             <td colspan=3D"3" class=3D"title" style=3D"text-align: right; =
+padding: 7px 0 5px 0; vertical-align: top; font-size: 12px; line-height: 16=
+px; font-family: Arial, sans-serif"> <h2 style=3D"font-size: 20px; line-hei=
+ght: 24px; margin: 0; padding: 0; font-weight: normal; color: rgb(0, 0, 0) =
+!important"> Order Confirmation </h2> Order # <a href=3D"https://www.amazon=
+.de/gp/r.html?C=3D2RK6CF370NWNJ&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:202107151=
+52051a2e4f1468e764748ab98019c0ae0p0eu&R=3D4FJ1ZDZPEV6T&T=3DC&U=3Dhttps%3A%2=
+F%2Fwww.amazon.de%2Fgp%2Fcss%2Fsummary%2Fedit.html%3Fie%3DUTF8%26orderID%3D=
+304-5706326-3802712%26ref_%3Dpe_27091401_487024491_TE_order&H=3D8OAB3IPHARJ=
+PVWVR6LUEAS0DNY0A&ref_=3Dpe_27091401_487024491_TE_order" class=3D"inline-bl=
+ock" style=3D"display: inline-block; text-decoration: none; color: rgb(0, 1=
+02, 153); font: 12px/ 16px Arial, sans-serif">304-5706326-3802712 </a> <br =
+/> </td>=20
+            </tr>=20
+           </tbody>
+          </table> </td>=20
+        </tr>=20
+        <tr>=20
+         <td style=3D"vertical-align: top; font-size: 12px; line-height: 16=
+px; font-family: Arial, sans-serif">=20
+          <table id=3D"summary" style=3D"width: 100%; border-collapse: coll=
+apse">=20
+           <tbody>
+            <tr>=20
+             <td style=3D"vertical-align: top; font-size: 12px; line-height=
+: 16px; font-family: Arial, sans-serif"> <h3 style=3D"font-size: 18px; colo=
+r: rgb(204, 102, 0); margin: 15px 0 0 0; font-weight: normal"> Hello, </h3>=
+ <p style=3D"margin: 5px 0 0 0; font: 12px/ 16px Arial, sans-serif"> Thanks=
+ for your order. We=E2=80=99ll let you know once your item(s) have dispatch=
+ed. Your estimated delivery date is indicated below. You can view the statu=
+s of your order or make changes to it by visiting <a href=3D"https://www.am=
+azon.de/gp/r.html?C=3D2RK6CF370NWNJ&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:20210=
+715152051a2e4f1468e764748ab98019c0ae0p0eu&R=3D3Q7ROKJVEQY69&T=3DC&U=3Dhttps=
+%3A%2F%2Fwww.amazon.de%2Fgp%2Fcss%2Fyour-orders-access%3Fref_%3Dpe_27091401=
+_487024491_TE_gs&H=3DPFDR2IXVI1AQE6JTNUYUJYLA8ISA&ref_=3Dpe_27091401_487024=
+491_TE_gs" style=3D"text-decoration: none; color: rgb(0, 102, 153); font: 1=
+2px/ 16px Arial, sans-serif">Your Orders</a> on Amazon.de. </p> </td>=20
+            </tr>=20
+            <tr>=20
+             <td style=3D"vertical-align: top; font-size: 12px; line-height=
+: 16px; font-family: Arial, sans-serif"> </td>=20
+            </tr>=20
+           </tbody>
+          </table> </td>=20
+        </tr>=20
+        <tr>=20
+         <td style=3D"vertical-align: top; font-size: 12px; line-height: 16=
+px; font-family: Arial, sans-serif">=20
+          <table id=3D"desiredInformation" style=3D"width: 100%; border-col=
+lapse: collapse">=20
+          </table> </td>=20
+        </tr>=20
+        <tr>=20
+         <td style=3D"vertical-align: top; font-size: 12px; line-height: 16=
+px; font-family: Arial, sans-serif">=20
+          <table style=3D"width: 100%; border-top: 3px solid rgb(45, 55, 65=
+); border-collapse: collapse" id=3D"criticalInfo">=20
+           <tbody>
+            <tr class=3D"detailsContent" style=3D"background-color: rgb(239=
+, 239, 239)">=20
+             <td style=3D"font-size: 14px; padding: 11px 18px 18px 18px; wi=
+dth: 50%; vertical-align: top; line-height: 16px; font-family: Arial, sans-=
+serif"> <p style=3D"margin: 2px 0 9px 0; font: 12px/ 16px Arial, sans-serif=
+"> <span style=3D"color: rgb(102, 102, 102)">Arriving:</span> <br /> <b sty=
+le=3D"color:#009900;"> Thursday, 22 July </b> </p> <p style=3D"margin: 2px =
+0 9px 0; font: 12px/ 16px Arial, sans-serif"> <span style=3D"color: rgb(102=
+, 102, 102)">Your delivery option:</span> <br /> <b> Expedited Delivery </b=
+> </p> <br />=20
+              <table class=3D"buttonComponent" bgcolor=3D"#ffa723" width=3D=
+"222" style=3D"border-collapse: separate; text-decoration: none !important;=
+ line-height: 47px; border-radius: 3px; border-style: solid; border-color: =
+rgb(203, 169, 87); border-width: 1px; background: rgb(240, 195, 84) linear-=
+gradient(rgb(247,222,162),rgb(240,195,84)) repeat scroll 0% 0%; background-=
+color: rgb(255, 167, 35); white-space: nowrap; min-width: 222px; min-height=
+: 45px">=20
+               <tbody>
+                <tr>=20
+                 <td style=3D"width: 100%; vertical-align: middle; padding:=
+ 0px; font-size: 14px; line-height: 16px; font-family: Arial, sans-serif" a=
+lign=3D"center" valign=3D"middle" width=3D"100%" height=3D"45"> <a class=3D=
+"buttonComponentLink" href=3D"https://www.amazon.de/gp/r.html?C=3D2RK6CF370=
+NWNJ&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:20210715152051a2e4f1468e764748ab9801=
+9c0ae0p0eu&R=3D2ALTJW1U3WP13&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fc=
+ss%2Fsummary%2Fedit.html%3Fie%3DUTF8%26orderID%3D304-5706326-3802712%26ref_=
+%3Dpe_27091401_487024491_TE_on_sh&H=3DJIDIAA8YHTDA30EYFA4YJKS7ODEA&ref_=3Dp=
+e_27091401_487024491_TE_on_sh" style=3D"font-size: 11px; color: rgb(27, 27,=
+ 27) !important; text-decoration: none !important; font: 16px/ 18px Arial, =
+sans-serif !important; display: table-cell; margin: auto 0; vertical-align:=
+ middle; min-width: 222px; height: 45px">View order details</a> </td>=20
+                </tr>=20
+               </tbody>
+              </table> </td>=20
+             <td style=3D"font-size: 14px; padding: 11px 18px 18px 18px; wi=
+dth: 50%; vertical-align: top; line-height: 16px; font-family: Arial, sans-=
+serif"> <p style=3D"margin: 2px 0 9px 0; font: 12px/ 16px Arial, sans-serif=
+"> <span style=3D"color: rgb(102, 102, 102)">Your order will be sent to:</s=
+pan> <br /> <b> Galaxy <br /> Bratislava <br /> Slovakia </b> </p>=20
+              <table id=3D"criticalInfo-costBreakdown" style=3D"border-coll=
+apse: collapse">=20
+               <tbody>
+                <tr>=20
+                 <td class=3D"total" style=3D"font-weight: bold; font: 14px=
+/ 16px Arial, sans-serif; font-size: 14px; padding: 11px 0px 0px 0px !impor=
+tant; width: 50%; vertical-align: top; line-height: 16px; font-family: Aria=
+l, sans-serif"> <strong> Order Total Including VAT: </strong> </td>=20
+                 <td class=3D"total-value" style=3D"font-weight: bold; font=
+: 14px/ 16px Arial, sans-serif; text-align: right; font-size: 14px; padding=
+: 11px 0px 0px 0px !important; width: 50%; vertical-align: top; line-height=
+: 16px; font-family: Arial, sans-serif"> <strong>EUR 128,31</strong> </td>=
+=20
+                </tr>=20
+                <tr>=20
+                 <td rowspan=3D"2" class=3D"nonTotalInformation" style=3D"f=
+ont-size: 12px; font: 12px/ 16px Arial, sans-serif; padding: 11px 0px 0px 0=
+px !important; width: 50%; vertical-align: top; line-height: 16px; font-fam=
+ily: Arial, sans-serif"> Selected Payment Method: </td>=20
+                 <td class=3D"price nonTotalInformation-value" style=3D"fon=
+t-size: 12px; font: 12px/ 16px Arial, sans-serif; text-align: right; paddin=
+g: 11px 0px 0px 0px !important; width: 50%; vertical-align: top; line-heigh=
+t: 16px; font-family: Arial, sans-serif"> Visa </td>=20
+                </tr>=20
+                <tr></tr>=20
+                <tr>=20
+                 <td colspan=3D"2" class=3D"end" style=3D"font-size: 14px; =
+padding: 11px 0px 0px 0px !important; width: 50%; vertical-align: top; line=
+-height: 16px; font-family: Arial, sans-serif"></td>=20
+                </tr>=20
+                <tr>=20
+                 <td colspan=3D"2" class=3D"divider" style=3D"font-size: 14=
+px; padding: 11px 0px 0px 0px !important; width: 50%; vertical-align: top; =
+line-height: 16px; font-family: Arial, sans-serif"></td>=20
+                </tr>=20
+               </tbody>
+              </table> </td>
+            </tr>=20
+           </tbody>
+          </table> </td>=20
+        </tr>=20
+        <tr>=20
+         <td style=3D"padding-left: 32px; vertical-align: top; font-size: 1=
+2px; line-height: 16px; font-family: Arial, sans-serif">=20
+          <table style=3D"width: 95%; border-collapse: collapse" id=3D"item=
+Details">=20
+           <tbody>
+            <tr>=20
+             <td class=3D"photo" style=3D"width: 150px; text-align: center;=
+ padding: 16px 0 10px 0; vertical-align: top; font-size: 12px; line-height:=
+ 16px; font-family: Arial, sans-serif"> <a href=3D"https://www.amazon.de/gp=
+/r.html?C=3D2RK6CF370NWNJ&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:20210715152051a=
+2e4f1468e764748ab98019c0ae0p0eu&R=3D2KW7ZHSNB58A4&T=3DC&U=3Dhttps%3A%2F%2Fw=
+ww.amazon.de%2Fdp%2FB07TQ2GSBX%2Fref%3Dpe_27091401_487024491_TE_item_image&=
+H=3DEWI3Q23WQKA4NETDLNO4MF0PEVKA&ref_=3Dpe_27091401_487024491_TE_item_image=
+" style=3D"text-decoration: none; color: rgb(0, 102, 153); font: 12px/ 16px=
+ Arial, sans-serif"> <img id=3D"asin" src=3D"https://m.media-amazon.com/ima=
+ges/I/31ZdxVHwiQL._SY115_SX115_.jpg" style=3D"border: 0" /> </a> </td>=20
+             <td class=3D"name" style=3D"color: rgb(102, 102, 102); padding=
+: 10px 0 0 0; vertical-align: top; font-size: 12px; line-height: 16px; font=
+-family: Arial, sans-serif"> <a href=3D"https://www.amazon.de/gp/r.html?C=
+=3D2RK6CF370NWNJ&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:20210715152051a2e4f1468e=
+764748ab98019c0ae0p0eu&R=3DBMOZYVBBYKRG&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.=
+de%2Fdp%2FB07TQ2GSBX%2Fref%3Dpe_27091401_487024491_TE_item&H=3DMNYITPLW9CYQ=
+QZNANBCUT1FVPNYA&ref_=3Dpe_27091401_487024491_TE_item" style=3D"text-decora=
+tion: none; color: rgb(0, 102, 153); font: 12px/ 16px Arial, sans-serif"> X=
+P-PEN Deco Pro Medium Grafiktablett 15 x 8 Zoll Pen Tablett 8 Tastenkombina=
+tionen Doppelrad 8192 Druckstufen - Kompatibel mit Windows=E3=80=81Mac &amp=
+; Android </a> <br /> Condition: New <br /> Sold by: <a href=3D"https://www=
+.amazon.de/gp/f.html?C=3D2RK6CF370NWNJ&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:20=
+210715152051a2e4f1468e764748ab98019c0ae0p0eu&R=3D2R7J8V1M2289M&T=3DC&U=3Dht=
+tps%3A%2F%2Fwww.amazon.de%2Fgp%2Fhelp%2Fseller%2Fhome.html%3Fref_%3Dpe_2709=
+1401_487024491_TE_seller%26ie%3DUTF8%26seller%3DA5BSFI3NYB79I&H=3DQ02NEOCT5=
+8OY57QXII5BFJMDOEKA&ref_=3Dpe_27091401_487024491_TE_seller" style=3D"text-d=
+ecoration: none; color: rgb(0, 102, 153); font: 12px/ 16px Arial, sans-seri=
+f">Graphic Tablets Store</a> <br /> <a href=3D"https://www.amazon.de/gp/f.h=
+tml?C=3D2RK6CF370NWNJ&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:20210715152051a2e4f=
+1468e764748ab98019c0ae0p0eu&R=3DCOAVOEG10NRI&T=3DC&U=3Dhttps%3A%2F%2Fwww.am=
+azon.de%2Fhelp%2Fen%2Ffba%3Fref_%3Dpe_27091401_487024491_TE_fbaen&H=3D8ZY4G=
+ILVVRXWXZ6XWGHPRGKYIQQA&ref_=3Dpe_27091401_487024491_TE_fbaen" style=3D"tex=
+t-decoration: none; color: rgb(0, 102, 153); font: 12px/ 16px Arial, sans-s=
+erif">Fulfilled by Amazon</a> </td>=20
+             <td class=3D"price" style=3D"text-align: right; font-size: 14p=
+x; padding: 10px 10px 0 10px; white-space: nowrap; vertical-align: top; lin=
+e-height: 16px; font-family: Arial, sans-serif"> <strong>EUR 141,17</strong=
+> <br /> </td>=20
+            </tr>=20
+           </tbody>
+          </table> </td>=20
+        </tr>=20
+        <tr>=20
+         <td style=3D"vertical-align: top; font-size: 12px; line-height: 16=
+px; font-family: Arial, sans-serif"> </td>=20
+        </tr>=20
+        <tr>=20
+         <td style=3D"vertical-align: top; font-size: 12px; line-height: 16=
+px; font-family: Arial, sans-serif">=20
+          <table id=3D"selfService" style=3D"width: 100%; border-collapse: =
+collapse">=20
+           <tbody>
+            <tr>=20
+             <td style=3D"vertical-align: top; font-size: 12px; line-height=
+: 16px; font-family: Arial, sans-serif"> <p style=3D"margin: 4px 0 0 0; fon=
+t: 12px/ 16px Arial, sans-serif"> If you have a mobile device, you can use =
+the free <a href=3D"https://www.amazon.de/gp/r.html?C=3D2RK6CF370NWNJ&K=3D2=
+R9M8HG025BE0&M=3Durn:rtn:msg:20210715152051a2e4f1468e764748ab98019c0ae0p0eu=
+&R=3DR3VQTVOPBBIU&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fb%3Fnode%3D495133=
+0031%26ref%3DTE_%26ref_%3Dpe_27091401_487024491&H=3DXY2HKV77STXDKFBSMRHAVCN=
+XJSGA&ref_=3Dpe_27091401_487024491" style=3D"text-decoration: none; color: =
+rgb(0, 102, 153); font: 12px/ 16px Arial, sans-serif">Amazon Mobile App</a>=
+ to receive delivery notifications and track your parcel on the go. </p> </=
+td>=20
+            </tr>=20
+           </tbody>
+          </table> </td>=20
+        </tr>=20
+        <tr>=20
+         <td style=3D"vertical-align: top; font-size: 12px; line-height: 16=
+px; font-family: Arial, sans-serif">=20
+          <table id=3D"closing" style=3D"width: 100%; padding: 0 0 0 0; bor=
+der-collapse: collapse">=20
+           <tbody>
+            <tr>=20
+             <td style=3D"vertical-align: top; font-size: 12px; line-height=
+: 16px; font-family: Arial, sans-serif"> <p style=3D"padding: 0 0 20px 0; b=
+order-bottom: 1px solid rgb(234, 234, 234); margin: 10px 0 0 0; font: 12px/=
+ 16px Arial, sans-serif"> We hope to see you again soon. <br /> <span class=
+=3D"signature" style=3D"font-size: 16px; font-weight: bold"> <strong>Amazon=
+.de</strong> </span> </p> </td>=20
+            </tr>=20
+           </tbody>
+          </table> </td>=20
+        </tr>=20
+        <tr>=20
+         <td style=3D"vertical-align: top; font-size: 12px; line-height: 16=
+px; font-family: Arial, sans-serif">=20
+          <table id=3D"marketingContent" style=3D"width: 100%; border-botto=
+m: 1px solid rgb(234, 234, 234); border-collapse: collapse; padding: 0">=20
+           <tbody>
+            <tr>=20
+             <td class=3D"recs" style=3D"padding: 10px 0; vertical-align: t=
+op; font-size: 12px; line-height: 16px; font-family: Arial, sans-serif">
+              <table width=3D"640" cellspacing=3D"0" cellpadding=3D"0" bord=
+er=3D"0" align=3D"left" class=3D"deviceWidth" style=3D"vertical-align: cent=
+ral; background: white; border-collapse: collapse">
+               <tbody>
+                <tr>
+                 <td style=3D"vertical-align: top; font-size: 12px; line-he=
+ight: 16px; font-family: Arial, sans-serif">=20
+                  <table width=3D"640" class=3D"devicewidth" cellspacing=3D=
+"0" cellpadding=3D"0" align=3D"inherit" bgcolor=3D"#FFFFFF" style=3D"border=
+-collapse: collapse">=20
+                   <tbody>
+                    <tr>=20
+                     <td style=3D"font: 18px Arial, sans-serif; text-decora=
+tion: none; color: rgb(204, 102, 0); text-align: left; padding: 6px 0 5px 0=
+; vertical-align: top; font-size: 12px; line-height: 16px; font-family: Ari=
+al, sans-serif"> Buy it again </td>=20
+                    </tr>=20
+                   </tbody>
+                  </table> </td>
+                </tr>
+                <tr>
+                 <td style=3D"vertical-align: top; font-size: 12px; line-he=
+ight: 16px; font-family: Arial, sans-serif">=20
+                  <table width=3D"640" cellspacing=3D"0" cellpadding=3D"0" =
+border=3D"0" align=3D"left" class=3D"deviceWidth p13n-te-widget-recs" style=
+=3D"vertical-align: central; background: white; border-collapse: collapse">=
+=20
+                   <tbody>
+                    <tr>=20
+                     <td width=3D"30%" bgcolor=3D"#ffffff" align=3D"left" c=
+lass=3D"asin_3col" style=3D"font: 13px Arial, sans-serif; text-decoration: =
+none; vertical-align: top; padding: 6px 16px 0 6px; line-height: 18px; font=
+-size: 12px; font-family: Arial, sans-serif">=20
+                      <table width=3D"100%" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" bgcolor=3D"#ffffff" style=3D"border-collapse: collapse"=
+>=20
+                       <tbody>
+                        <tr>=20
+                         <td valign=3D"bottom" align=3D"left" style=3D"vert=
+ical-align: left; padding: 4px 6px 4px 6px; font-size: 12px; line-height: 1=
+6px; font-family: Arial, sans-serif" class=3D"p13n-te-asin-image"> <a href=
+=3D"https://www.amazon.de/gp/r.html?C=3D2RK6CF370NWNJ&K=3D2R9M8HG025BE0&M=
+=3Durn:rtn:msg:20210715152051a2e4f1468e764748ab98019c0ae0p0eu&R=3D3KP0J14LE=
+R70T&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fproduct%2FB07QGGBNMN%2Fre=
+f%3Dpe_27091401_487024491_pd_te_o_rp_im%3F_encoding%3DUTF8%26pd_rd_i%3DB07Q=
+GGBNMN%26pd_rd_r%3DTEVM7CTF3541Z05VK82J%26pd_rd_w%3DLn9Io%26pd_rd_wg%3DGJg9=
+v%26pf_rd_p%3D707fcf49-b7ef-4fb6-afa8-8d8ab2deff91&H=3DZ7F6ATAKHIYSYLWEDFKC=
+HTUJGM4A&ref_=3Dpe_27091401_487024491_pd_te_o_rp_im" style=3D"text-decorati=
+on: none; color: rgb(0, 102, 153); font: 12px/ 16px Arial, sans-serif"> <im=
+g src=3D"https://images-eu.ssl-images-amazon.com/images/I/51VGm8EQkSL._AC_S=
+R115,115_.jpg" width=3D"115" height=3D"115" class=3D"pr_image_115 pr_image_=
+desktop" alt=3D"R&oslash;de Microphones GO Wireless Microphone" border=3D"0=
+" style=3D"border: 0" /> </a> </td>=20
+                        </tr>=20
+                        <tr align=3D"left" style=3D"padding:0; display:bloc=
+k; line-height:16px">=20
+                         <td align=3D"left" style=3D"vertical-align: top; f=
+ont-size: 12px; line-height: 16px; font-family: Arial, sans-serif"> <span s=
+tyle=3D"font:13px Arial,sans-serif; text-decoration:none; color: #868686;" =
+class=3D"p13n-te-asin-title"> <a href=3D"https://www.amazon.de/gp/r.html?C=
+=3D2RK6CF370NWNJ&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:20210715152051a2e4f1468e=
+764748ab98019c0ae0p0eu&R=3D2WQZYVOPMHVUC&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon=
+.de%2Fgp%2Fproduct%2FB07QGGBNMN%2Fref%3Dpe_27091401_487024491_pd_te_o_rp_ti=
+%3F_encoding%3DUTF8%26pd_rd_i%3DB07QGGBNMN%26pd_rd_r%3DTEVM7CTF3541Z05VK82J=
+%26pd_rd_w%3DLn9Io%26pd_rd_wg%3DGJg9v%26pf_rd_p%3D707fcf49-b7ef-4fb6-afa8-8=
+d8ab2deff91&H=3DYSA2QCOTWXA6IAWPLX1QNXXQOVMA&ref_=3Dpe_27091401_487024491_p=
+d_te_o_rp_ti" style=3D"font: 13px Arial, sans-serif; text-decoration: none;=
+ color: rgb(134, 134, 134)">R&oslash;de Microphones GO Wireless Microphone<=
+/a> </span> </td>=20
+                        </tr>=20
+                        <tr align=3D"left" style=3D"padding:0; display:bloc=
+k; line-height:16px" class=3D"pr_title">=20
+                         <td valign=3D"middle" align=3D"left" style=3D"vert=
+ical-align: top; font-size: 12px; line-height: 16px; font-family: Arial, sa=
+ns-serif"> <span style=3D"font:13px Arial,sans-serif; text-decoration:none;=
+ color: #868686; vertical-align:3px"> EUR 173,00 </span> <span style=3D"ver=
+tical-align:0px"></span> </td>=20
+                        </tr>=20
+                       </tbody>
+                      </table> </td>=20
+                     <td width=3D"30%" bgcolor=3D"#ffffff" align=3D"left" c=
+lass=3D"asin_3col" style=3D"font: 13px Arial, sans-serif; text-decoration: =
+none; vertical-align: top; padding: 6px 16px 0 6px; line-height: 18px; font=
+-size: 12px; font-family: Arial, sans-serif">=20
+                      <table width=3D"100%" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" bgcolor=3D"#ffffff" style=3D"border-collapse: collapse"=
+>=20
+                       <tbody>
+                        <tr>=20
+                         <td valign=3D"bottom" align=3D"left" style=3D"vert=
+ical-align: left; padding: 4px 6px 4px 6px; font-size: 12px; line-height: 1=
+6px; font-family: Arial, sans-serif" class=3D"p13n-te-asin-image"> <a href=
+=3D"https://www.amazon.de/gp/r.html?C=3D2RK6CF370NWNJ&K=3D2R9M8HG025BE0&M=
+=3Durn:rtn:msg:20210715152051a2e4f1468e764748ab98019c0ae0p0eu&R=3D27Z2YFE4H=
+C1OZ&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fproduct%2FB06X3WSXHR%2Fre=
+f%3Dpe_27091401_487024491_pd_te_o_rp_im%3F_encoding%3DUTF8%26pd_rd_i%3DB06X=
+3WSXHR%26pd_rd_r%3DTEVM7CTF3541Z05VK82J%26pd_rd_w%3DLn9Io%26pd_rd_wg%3DGJg9=
+v%26pf_rd_p%3D707fcf49-b7ef-4fb6-afa8-8d8ab2deff91&H=3D9VEABKACWQXUBFYZ0UG2=
+NK5RXLSA&ref_=3Dpe_27091401_487024491_pd_te_o_rp_im" style=3D"text-decorati=
+on: none; color: rgb(0, 102, 153); font: 12px/ 16px Arial, sans-serif"> <im=
+g src=3D"https://images-eu.ssl-images-amazon.com/images/I/61lpK7R40eL._AC_S=
+R115,115_.jpg" width=3D"115" height=3D"115" class=3D"pr_image_115 pr_image_=
+desktop" alt=3D"Grundig UC 5620 ultrasonic cleaner." border=3D"0" style=3D"=
+border: 0" /> </a> </td>=20
+                        </tr>=20
+                        <tr align=3D"left" style=3D"padding:0; display:bloc=
+k; line-height:16px">=20
+                         <td align=3D"left" style=3D"vertical-align: top; f=
+ont-size: 12px; line-height: 16px; font-family: Arial, sans-serif"> <span s=
+tyle=3D"font:13px Arial,sans-serif; text-decoration:none; color: #868686;" =
+class=3D"p13n-te-asin-title"> <a href=3D"https://www.amazon.de/gp/r.html?C=
+=3D2RK6CF370NWNJ&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:20210715152051a2e4f1468e=
+764748ab98019c0ae0p0eu&R=3DTFT6RLA1CCZT&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.=
+de%2Fgp%2Fproduct%2FB06X3WSXHR%2Fref%3Dpe_27091401_487024491_pd_te_o_rp_ti%=
+3F_encoding%3DUTF8%26pd_rd_i%3DB06X3WSXHR%26pd_rd_r%3DTEVM7CTF3541Z05VK82J%=
+26pd_rd_w%3DLn9Io%26pd_rd_wg%3DGJg9v%26pf_rd_p%3D707fcf49-b7ef-4fb6-afa8-8d=
+8ab2deff91&H=3D6TXCLB3JTA3KRA1IQTNHMHGTDUEA&ref_=3Dpe_27091401_487024491_pd=
+_te_o_rp_ti" style=3D"font: 13px Arial, sans-serif; text-decoration: none; =
+color: rgb(134, 134, 134)">Grundig UC 5620 ultrasonic cleaner.</a> </span> =
+</td>=20
+                        </tr>=20
+                        <tr align=3D"left" style=3D"padding:0; display:bloc=
+k; line-height:16px" class=3D"pr_title">=20
+                         <td valign=3D"middle" align=3D"left" style=3D"vert=
+ical-align: top; font-size: 12px; line-height: 16px; font-family: Arial, sa=
+ns-serif"> <span style=3D"font:13px Arial,sans-serif; text-decoration:none;=
+ color: #868686; vertical-align:3px"> </span> <span style=3D"vertical-align=
+:0px"></span> </td>=20
+                        </tr>=20
+                       </tbody>
+                      </table> </td>=20
+                     <td width=3D"30%" bgcolor=3D"#ffffff" align=3D"left" c=
+lass=3D"asin_3col" style=3D"font: 13px Arial, sans-serif; text-decoration: =
+none; vertical-align: top; padding: 6px 16px 0 6px; line-height: 18px; font=
+-size: 12px; font-family: Arial, sans-serif">=20
+                      <table width=3D"100%" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" bgcolor=3D"#ffffff" style=3D"border-collapse: collapse"=
+>=20
+                       <tbody>
+                        <tr>=20
+                         <td valign=3D"bottom" align=3D"left" style=3D"vert=
+ical-align: left; padding: 4px 6px 4px 6px; font-size: 12px; line-height: 1=
+6px; font-family: Arial, sans-serif" class=3D"p13n-te-asin-image"> <a href=
+=3D"https://www.amazon.de/gp/r.html?C=3D2RK6CF370NWNJ&K=3D2R9M8HG025BE0&M=
+=3Durn:rtn:msg:20210715152051a2e4f1468e764748ab98019c0ae0p0eu&R=3D17E46G0NH=
+AGQY&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fproduct%2FB00FXIFYPK%2Fre=
+f%3Dpe_27091401_487024491_pd_te_o_rp_im%3F_encoding%3DUTF8%26pd_rd_i%3DB00F=
+XIFYPK%26pd_rd_r%3DTEVM7CTF3541Z05VK82J%26pd_rd_w%3DLn9Io%26pd_rd_wg%3DGJg9=
+v%26pf_rd_p%3D707fcf49-b7ef-4fb6-afa8-8d8ab2deff91&H=3DQEZOEBHAQCOQA8IHQTXM=
+KQTYZIAA&ref_=3Dpe_27091401_487024491_pd_te_o_rp_im" style=3D"text-decorati=
+on: none; color: rgb(0, 102, 153); font: 12px/ 16px Arial, sans-serif"> <im=
+g src=3D"https://images-eu.ssl-images-amazon.com/images/I/71cQRjwvjCL._AC_S=
+R115,115_.jpg" width=3D"115" height=3D"115" class=3D"pr_image_115 pr_image_=
+desktop" alt=3D"SONGMICS Schmuckkasten, Schmuckk&auml;stchen mit 2 Schublad=
+en, abschlie&szlig;barer Schmuck-Organizer mit Spiegel, herausnehmbare Reis=
+e-Box, f&uuml;r Ringe, Armb&auml;nder, Ohrringe, Samtfutter, schwarz JBC121=
+B" border=3D"0" style=3D"border: 0" /> </a> </td>=20
+                        </tr>=20
+                        <tr align=3D"left" style=3D"padding:0; display:bloc=
+k; line-height:16px">=20
+                         <td align=3D"left" style=3D"vertical-align: top; f=
+ont-size: 12px; line-height: 16px; font-family: Arial, sans-serif"> <span s=
+tyle=3D"font:13px Arial,sans-serif; text-decoration:none; color: #868686;" =
+class=3D"p13n-te-asin-title"> <a href=3D"https://www.amazon.de/gp/r.html?C=
+=3D2RK6CF370NWNJ&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:20210715152051a2e4f1468e=
+764748ab98019c0ae0p0eu&R=3D14GQF00109W0&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.=
+de%2Fgp%2Fproduct%2FB00FXIFYPK%2Fref%3Dpe_27091401_487024491_pd_te_o_rp_ti%=
+3F_encoding%3DUTF8%26pd_rd_i%3DB00FXIFYPK%26pd_rd_r%3DTEVM7CTF3541Z05VK82J%=
+26pd_rd_w%3DLn9Io%26pd_rd_wg%3DGJg9v%26pf_rd_p%3D707fcf49-b7ef-4fb6-afa8-8d=
+8ab2deff91&H=3DO1QHPZQ9PAT88HTLTTGG9WWHXMQA&ref_=3Dpe_27091401_487024491_pd=
+_te_o_rp_ti" style=3D"font: 13px Arial, sans-serif; text-decoration: none; =
+color: rgb(134, 134, 134)">SONGMICS Schmuckkasten, Schmuckk&auml;stchen mit=
+ 2...</a> </span> </td>=20
+                        </tr>=20
+                        <tr align=3D"left" style=3D"padding:0; display:bloc=
+k; line-height:16px" class=3D"pr_title">=20
+                         <td valign=3D"middle" align=3D"left" style=3D"vert=
+ical-align: top; font-size: 12px; line-height: 16px; font-family: Arial, sa=
+ns-serif"> <span style=3D"font:13px Arial,sans-serif; text-decoration:none;=
+ color: #868686; vertical-align:3px"> EUR 42,99 </span> <span style=3D"vert=
+ical-align:0px"></span> </td>=20
+                        </tr>=20
+                       </tbody>
+                      </table> </td>=20
+                    </tr>=20
+                   </tbody>
+                  </table> </td>
+                </tr>
+               </tbody>
+              </table></td>=20
+            </tr>=20
+           </tbody>
+          </table> </td>=20
+        </tr>=20
+        <tr>=20
+         <td style=3D"vertical-align: top; font-size: 12px; line-height: 16=
+px; font-family: Arial, sans-serif">=20
+          <table id=3D"legalCopy" style=3D"width: 100%; border-collapse: co=
+llapse">=20
+           <tbody>
+            <tr>=20
+             <td style=3D"padding: 20px 0 0 0; vertical-align: top; font-si=
+ze: 12px; line-height: 16px; font-family: Arial, sans-serif"> <p style=3D"f=
+ont-size: 11px; color: rgb(102, 102, 102); line-height: 16px; margin: 0 0 1=
+0px 0; font: 11px"> <a href=3D"https://www.amazon.de/gp/f.html?C=3D2RK6CF37=
+0NWNJ&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:20210715152051a2e4f1468e764748ab980=
+19c0ae0p0eu&R=3DECBS3UQFLJ83&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fhelp%2=
+Fen%2Ffba%3Fref_%3Dpe_27091401_487024491_TE_helpfba&H=3DHPSOPIARQUXHGJXUBWI=
+VUQLBGZYA&ref_=3Dpe_27091401_487024491_TE_helpfba" style=3D"font: 11px/ 16p=
+x Arial, sans-serif; text-decoration: none; color: rgb(0, 102, 153)">Fulfil=
+led By Amazon</a> (usually referred to as FBA) items are generally sold by =
+third-party sellers but stored in an Amazon Fulfilment Centre and sent to y=
+ou from there. Items which are sold by Warehouse Deals are also labeled Ful=
+filled by Amazon. Warehouse Deals is a trading name for Amazon EU Sarl, and=
+ is part of the Amazon.com group. </p> <p style=3D"font-size: 11px; color: =
+rgb(102, 102, 102); line-height: 16px; margin: 0 0 10px 0; font: 11px">If y=
+our item(s) are purchased from <a href=3D"https://www.amazon.de/gp/f.html?C=
+=3D2RK6CF370NWNJ&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:20210715152051a2e4f1468e=
+764748ab98019c0ae0p0eu&R=3D1U7HWK67O2AWN&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon=
+.de%2Fhelp%2Fen%2Fmarketplace%3Fref_%3Dpe_27091401_487024491_TE_mpen&H=3D1W=
+EVZHURPC9HLQNAIKNTKRWB3JAA&ref_=3Dpe_27091401_487024491_TE_mpen" style=3D"f=
+ont: 11px/ 16px Arial, sans-serif; text-decoration: none; color: rgb(0, 102=
+, 153)">Amazon Marketplace</a>, the seller may request additional informati=
+on such as the VAT number or your VAT code, in order to issue a valid invoi=
+ce.</p> </td>=20
+            </tr>=20
+            <tr>=20
+             <td style=3D"padding: 0; vertical-align: top; font-size: 12px;=
+ line-height: 16px; font-family: Arial, sans-serif"> <p style=3D"font-size:=
+ 11px; color: rgb(102, 102, 102); line-height: 16px; margin: 0 0 10px 0; fo=
+nt: 11px">This e-mail is only an acknowledgement of receipt of your order. =
+Your contract to purchase these items is not complete until we send you an =
+e-mail notifying you that the items have been dispatched.</p> <p style=3D"f=
+ont-size: 11px; color: rgb(102, 102, 102); line-height: 16px; margin: 0 0 1=
+0px 0; font: 11px">Please note: This e-mail was sent from a notification-on=
+ly address that can't accept incoming e-mail. Please do not reply to this m=
+essage.</p> </td>=20
+            </tr>=20
+           </tbody>
+          </table> </td>=20
+        </tr>=20
+       </tbody>
+      </table> </td>=20
+    </tr>=20
+   </tbody>
+  </table> =20
+ <img width=3D"1" height=3D"1" src=3D"https://www.amazon.de/gp/r.html?C=3D2=
+RK6CF370NWNJ&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:20210715152051a2e4f1468e7647=
+48ab98019c0ae0p0eu&R=3D2QJBS5U0G5FYF&T=3DE&U=3Dhttps%3A%2F%2Fimages-eu.ssl-=
+images-amazon.com%2Fimages%2FG%2F01%2Fnav%2Ftransp.gif&H=3DFYBC2GIZ71QBUAV2=
+0PHD94YBA8UA&ref_=3Dpe_27091401_487024491_open" /></body>
+</html>
+------=_Part_200394266_832645965.1626362452023--

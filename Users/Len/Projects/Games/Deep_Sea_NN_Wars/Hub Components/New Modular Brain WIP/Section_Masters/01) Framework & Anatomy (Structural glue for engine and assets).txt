@@ -1,0 +1,40 @@
+01) Framework & Anatomy (Structural glue for engine and assets) → (TOC)
+
+Grok: Summary: Defines the structural glue linking game engine, player data, and runtime systems for Deep Sea NN Wars. Outlines how Python files drive the game loop and asset pulls, plus UI access.
+
+Description: Ties together core .py files in Assets/Engine/ (e.g., main.py, game_state.py) with state tracking in Assets/GameState/ and tools in Assets/Developer/Tools/. Documents the game’s backbone—engine, data, UI, and runtime interactions. Pending structural notes from 12/03/2025 - 03/04/2025 chats (#Structure #To-Test) to refine engine-asset sync (#Chat-20250403-020).
+
+Key Files
+
+→ Assets/Engine/main.py (DP-Paper File)
+→ Assets/Engine/assets.py (DP-Paper File)
+→ Assets/Engine/constants.py (DP-Paper File)
+→ Assets/Engine/endings.py (DP-Paper File)
+→ Assets/Engine/game_logic.py (DP-Paper File)
+→ Assets/Engine/game_over_rendering.py (DP-Paper File)
+→ Assets/Engine/game_state.py (DP-Paper File)
+→ Assets/Engine/gameplay_rendering.py (DP-Paper File)
+→ Assets/Engine/powerups.py (DP-Paper File)
+→ Assets/Engine/rendering.py (DP-Paper File)
+→ Assets/Engine/title_rendering.py (DP-Paper File)
+→ Assets/Engine/ufo_logic.py (DP-Paper File)
+
+Dependencies
+
+Assets/GameState/ (state files), Assets/Sound/ (audio), Assets/Text/ (text), Assets/Text/UFOs/*.txt (UFO data), Assets/Sound/Special/PlayerName/ (nameGen.sh output)
+See Also: 05) Game Engine, 06) Player Data, 07) Folder Structure
+Game Engine: Core .py files (Assets/Engine/)—drives gameplay loop, rendering, and mechanics (e.g., main.py, ufo_logic.py).
+Player Data: Saves and state (Assets/GameState/—n.json, high_scores.txt, last_player.txt), tracks alignments and scores via game_state.py.
+Folder Structure: Master dir layout—Assets/, Assets/Developer/Tools/, scanned by scan_assets_dirs.py—see 07).
+
+Runtime Systems
+
+Background tasks—ticker text (gameplay_rendering.py), PlayerName audio (nameGen.sh), dynamic Assets/ pulls—see 08).
+UFOs: Mechanics—spawns, alignments, kill/spare ambiguity via ufo_logic.py, tracked in n.json—see 09).
+Controls/UI: WASD moves, Space shoots, per game_logic.py—functional enablers for core gameplay in 04).
+Dev/God Mode: Menu to spawn things/scenes for playtesting, WIP in game_logic.py (preferred over main.py for clarity)—see Tasks.
+Tasks:
+→ To Do: Flesh out dev/god mode menu in game_logic.py - See 00) Chat Tasks
+→ To Do: Merge 00) + 01) into 01) Tasks as structural tweak (#MB-Goal #Structure) - Discussed 31/03/2025 CET (#Chat-20250403-014)
+→ To Do: Riff 12 .py files into engine framework (#05-Game-Engine #Next) - 03/04/2025 CET (#Chat-20250403-033)
+Grok: Tags: #Did #In-Progress #Next #Notes #MB-Goal #Folders #Features #Issues #To-Test #Implemented-Mechanics #Half-Done-Mechanics #Pending-Mechanics #Context #Completed #To-Do-Gameplay-Discussion #Bug-Fixed #Narrative-Themes #Chat-Process #Past-Source #Present-Update #Future-WIP #Narrative #Gameplay #Structure

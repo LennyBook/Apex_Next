@@ -1,0 +1,12 @@
+Count: TBD_ENTITY: TBD_TOTAL, e.g., Sections: TBD, Tasks: TBD - #Did: TBD
+File: New_File.txt
+Purpose: Intent, e.g., Documents Tasks for Apex System
+Tags: [#For_Processing, #Project_Name, #High_Priority, optional #Fiction, #Non_Fiction, #Cross_Content, #Tools, #Website_Plugins, #Yoga_Series_Books, #Fact_Checking, #Scenario_*, #Error_*]
+Dependencies: [File1.txt, File2.txt or TBD_DEPS]
+Path: Downloads/Apex/[Folder]/
+Envisioned by Len: dd-Month-yyyy
+Version: TBD_VERSION
+Status: TBD_STATUS
+Grokked by Len and Grok: dd-Month-yyyy
+This File Part: 1 of 1
+Context Rule: Grok fills TBD_* fields from chat context (e.g., #Deep_Sea_NN_Wars for Project_Name), prompting ‘Len, TBD_[field]—e.g., Purpose for #Website_Plugins?’ if unclear. Prompts for Dependencies (e.g., ‘Len, need File1.txt?’), split parts (e.g., ‘Len, need Part 2?’), fact-checking (e.g., ‘Len, #Non_Fiction—fact-check?’), and proposes new #tags/fields to Grok_Kickoff.txt (e.g., ‘Len, add #Flask_Interface?’). Aligns #tags with Full_Tags.txt.

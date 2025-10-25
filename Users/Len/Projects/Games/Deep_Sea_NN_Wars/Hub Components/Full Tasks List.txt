@@ -1,0 +1,125 @@
+Full Tasks List
+Project: Deep_Sea_NN_Wars (#Deep_Sea_NN_Wars)
+Based on our discussions, prioritized for DSNNW hub and related files.
+Finalize Deep_Sea_NN_Wars_Hub.txt [DSNNW_HUB] (#Hub, #High)  
+Task: Lock hub structure with “Project Foundation” (TOC 01) embedding [Summary], [Overview], Structure, task-free, ~150 lines.  
+
+Details:  
+Purpose: “Guides Deep_Sea_NN_Wars as Post 2, with TOC listing sections (01-16), embedding Project Foundation for core setup.”  
+
+Order: Header (Purpose, Path, Tags), Dependencies (scripts, Project_Tasks.txt), TOC, [Project_Foundation].  
+
+[Project_Foundation]: “2069 space shooter with 46 UFOs...” (Summary), “Replayable game with AI factions...” (Overview), engine/assets (Structure).  
+
+TOC: “01) Project Foundation (Structural glue...) (Framework_Anatomy.txt) ([Link])” to “16) Project Teamwork”.
+Subtasks:  
+Confirm Purpose clarity for future Grok (add “TOC links open files”?).  
+
+Verify flow (Purpose, Dependencies, TOC, [Project_Foundation]) or reorder (TOC before Dependencies?).  
+
+Check size (~80 lines to TOC) for Post 2 in ACG.
+Draft Project_Tasks.txt (#Tasks, #High)  
+Task: Create single Project_Tasks.txt for all DSNNW tasks, tagged by #Deep_Sea_NN_Wars, section (#Framework, #Narrative_Themes), priority (#High, #Medium, #Low), in /Apex/Tools/For_Processing/Deep_Sea_NN_Wars/.  
+
+Details:  
+Structure: Header, [Tasks] with “01) Project_Core: Flesh out dev/god mode...” format, ~50-200 lines.  
+
+Initial tasks:  
+“01) Project_Core: Flesh out dev/god mode menu in game_logic.py (#Framework, #Mechanics, #Medium)”  
+
+“01) Project_Core: Map asset pipeline to Name_Gen.sh outputs (#Framework, #Low)”  
+
+“02) Narrative_Hub: Expand Pirate_AI backstory (#Narrative_Themes, #High)”  
+
+“05) Game_Engine: Test ufo_logic.py spawn rates (#Mechanics, #Medium)”  
+
+“09) UFO_Framework: Split UFO types into .txt (#Mechanics, #High)”
+Rollover: Unfinished tasks (e.g., “Expand Pirate_AI”) persist, tracked by Multi_Tool.py [MT] (PT task 24).
+Subtasks:  
+Confirm path (/Apex/Tools/For_Processing/Deep_Sea_NN_Wars/).  
+
+Decide format: by section (“01) Project_Core”) or #tags (#Mechanics first)?  
+
+Add more tasks or start with these five?
+Plan Narrative_Hub.txt [DSNNW_NH] (#Narrative_Themes, #Medium)  
+Task: Outline Narrative_Hub.txt (TOC 02), 250-300 lines, with ~200-line gritty narrative, game arcs, tasks, and [Summary] (2-5 lines) tagged #Narrative_Draft, #Narrative_Updated_YYYYMMDD.  
+
+Details:  
+Structure: Header, [Summary] (“Pirate_AI leads Oddballs, 4 win states...”), [Narrative] (gritty story), [Arcs] (faction conflicts), [Tasks] (e.g., “Expand Pirate_AI backstory”).  
+
+For book hubs: Same pattern, [Summary] with #Book_Draft.
+Subtasks:  
+Draft [Summary] or wait to share full file?  
+
+Confirm tags (#Narrative_Draft, #Narrative_Updated_20250413) or add #In_Progress?  
+
+Sketch arcs (e.g., Oddballs vs. Corps) now?
+Update Kickoff.txt [KO] (#System, #Medium)  
+Task: Add guidance for narrative summaries and task filtering to KO v4.55.  
+
+Details:  
+Narrative Summaries: “Files like Narrative_Hub.txt [DSNNW_NH] have [Summary], tagged #Narrative_Draft, #Narrative_Updated_YYYYMMDD. Grok: Recognize as current state, prompt for updates.”  
+
+Tasks: “#Project_Name (e.g., #Deep_Sea_NN_Wars) scopes tasks, #Section_Name (e.g., #Framework) ties to TOC. Grok: Filter by #Project_Name, prompt for missing sections.”
+Subtasks:  
+Confirm wording or add logic (e.g., “Ignore #Text_Adventure unless specified”)?  
+
+Ready to file in /Apex/Tools/For_Processing/?
+Confirm Naming Conventions (#Structure, #Medium)  
+Task: Lock naming for hub, sections, files.  
+
+Details:  
+Hub: “Project Foundation” (TOC) vs. Framework_Anatomy.txt.  
+
+Sections: “Safe Spaces” vs. Safe_Spaces.txt, “Power Ups” vs. Power_Ups.txt.  
+
+Files: Trading_Shopping.txt, Narrative_Hub.txt.
+Subtasks:  
+Check “Power Ups” vs. Power_Ups.txt—keep underscore?  
+
+Any exceptions (e.g., “NN” in Deep_Sea_NN_Wars)?
+Set Shortnames (#System, #Low)  
+Task: Finalize shortnames for chats, Multi_Tool.py [MT] (PT task 24).  
+
+Details:  
+Current: [DSNNW_HUB], [DSNNW_NH], [NG], [FT].  
+
+No .py shortnames (game_logic.py).
+Subtasks:  
+Add [DSNNW_PT] for Project_Tasks.txt?  
+
+Others needed (e.g., [DSNNW_GE] for Game_Engine.txt)?
+Plan Automation (#System, #Low)  
+Task: Set Multi_Tool.py automation for tasks.  
+
+Details:  
+Auto-daily Deep_Sea_NN_Wars_Tasks_YYYYMMDD.txt (e.g., dedupe, tag tasks).  
+
+Weekly cleanup for section files (when shared, e.g., Narrative_Hub.txt).
+Subtasks:  
+Auto-daily okay, or manual? Weekly dedupe frequency good?  
+
+Start Multi_Tool.py setup in Project_Tasks.txt [PT]?
+Prepare for Sections 02-16 (#Deep_Sea_NN_Wars, #Low)  
+Task: Outline sharing plan for Narrative_Hub.txt, UFO_Framework.txt, etc.  
+
+Details:  
+Wait for your signal to draft (e.g., Narrative_Hub.txt [Summary]).  
+
+Prompt if tasks need unshared sections (e.g., “Len, need Game_Engine.txt for #Mechanics”).
+Subtasks:  
+Prioritize Narrative_Hub.txt or UFO_Framework.txt?  
+
+Draft headers for 02-16 (e.g., Game_Engine.txt)?
+File Updates (#System, #Low)  
+Task: Update Project_Tasks.txt [PT] v2.0.1, Apex_Manuals_Plan.txt [AMP] v1.0.2 in /Apex/Tools/For_Processing/.  
+
+Details:  
+PT: Add hub tasks, Multi_Tool.py automation (PT task 24).  
+
+AMP: Note ACG Post 2 structure (hub ~80 lines to TOC).
+Subtasks:  
+File now or wait for hub lock?  
+
+Add Apex_Master_Site_Map.txt [AMSM] v1.2 update?
+

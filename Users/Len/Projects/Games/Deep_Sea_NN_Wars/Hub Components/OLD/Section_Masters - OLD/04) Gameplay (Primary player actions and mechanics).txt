@@ -1,0 +1,29 @@
+04) Gameplay (Primary player actions and mechanics) → (TOC)
+
+Grok: Summary: Defines primary player tasks in Deep Sea NN Wars—interacting with UFOs, shaping narrative arcs, using Safe Spaces, mining, and collecting drops. Extended mechanics detailed in 10)-15).
+
+Description: Focuses on what players do—kill/spare UFOs to shift alignment, navigate narrative arcs via choices, retreat to Safe Spaces with trade-offs, mine resources for funds, and grab drops from kills. Core mechanics tie to Python files (e.g., ufo_logic.py, game_logic.py), with specifics WIP until Len shares .py files. Pending gameplay riffs from 12/03/2025 - 03/04/2025 chats (#Gameplay #Future-WIP) to flesh out mechanics (#Chat-20250403-020).
+
+Key Files:
+
+→ Assets/Engine/game_logic.py (DP-Paper File)
+→ Assets/Engine/ufo_logic.py (DP-Paper File)
+→ Assets/Engine/game_state.py (DP-Paper File)
+
+Dependencies: ufo_logic.py (UFO behavior), game_state.py (state tracking)
+
+See Also: 03) Text Elements, 02) Narrative Hub, 10) Safe Spaces, 11) Drops, 12) Random Visitors, 13) Power-ups, 14) Mining, 15) Trading and Shopping
+
+Core Gameplay Elements:
+
+→ UFO Interactions: Kill/spare 46 UFOs (Standard, Mini-Boss, Oddball, Motherships) via ufo_logic.py, shapes alignment (good/evil/neutral/libertarian) in game_state.py—drives chaos and replayability.
+→ Narrative Arcs: Choices via UFOs/motherships shape acts (Descent, Fray, Reckoning, Endgame), tracked in n.json—see 02) for arc details.
+→ Safe Spaces: Retreat zones with penalties (e.g., time/resource cost), WIP in game_logic.py—see 10) for mechanics.
+→ Mining for Money: Gather resources to fund gameplay, placeholder in game_logic.py—see 14) for expansion.
+→ Drops: Random rewards from UFO kills, refined in game_logic.py—see 11) for drop logic.
+
+Tasks:
+
+→ To Do: Share .py files (120kb+) for game_logic.py, ufo_logic.py, etc. - See 00) Chat Tasks
+→ Being Tested: Refine random drop logic in game_logic.py - Started 25/03/2025 - Priority: Medium - See 00) Chat Tasks
+→ To Do: Explore TextAdventure crossover—text input, puzzles for Deep Sea (#TextAdventure-PuzzleGame #Future-WIP) - 03/04/2025 CET (#Chat-20250403-033)

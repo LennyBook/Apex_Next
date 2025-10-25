@@ -1,0 +1,17 @@
+10) Safe Spaces (Retreat zones with penalties) → (TOC)
+
+Grok: Summary: Defines retreat zones in Deep Sea NN Wars where players can pause and recover, with strategic penalties. A core gameplay mechanic detailed here, summarized in 04).
+
+Description: Safe Spaces are designated zones where players retreat to heal, rest, or strategize—accessed during core gameplay (see 04)). Offer safety (e.g., no UFO attacks) but come with penalties (e.g., time loss, resource cost, alignment shift)—WIP mechanics in game_logic.py. Balances risk/reward in UFO interactions and narrative arcs; Len to share .py files for specifics like heal rates or penalty triggers. Pending gameplay riffs from 12/03/2025 - 03/04/2025 chats (#Gameplay #Future-WIP) to refine retreat triggers and penalty details (#Chat-20250403-020).
+
+Key Files:
+
+→ Assets/Engine/game_logic.py (DP-Paper File)
+
+Dependencies: game_logic.py (Safe Space mechanics)
+
+See Also: 04) Gameplay (Primary player actions and mechanics), 05) Game Engine (Python files driving the game), 06) Player Data (State tracking for alignment and progress)
+
+Tasks:
+
+→ To Do: Share .py files (120kb+) including game_logic.py for Safe Space mechanics (heal rates, penalties) - See 00) Chat Tasks

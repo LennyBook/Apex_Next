@@ -1,0 +1,79 @@
+--- Deep CNN Wars User Manual (18+) ---
+Last Updated: March 03, 2025
+Purpose: Your snarky guide to surviving the asteroid-UFO apocalypse—rated M for “Might need a drink after this debt!”
+
+--- Welcome, Captain! ---
+Unpack your virtual DVD, smell that fresh-ink vibe, and relive the glory days of game manuals—except this one’s got more sass than a 90s dial-up modem. Deep CNN Wars ain’t your granny’s Asteroids—it’s a wild ride to bankrupt USAID, dodge safe spaces, and laugh at the absurdity of it all. RTFM, newb, or crash and burn! Built by Len and Grok (xAI’s finest), this game’s a cosmic mess of satire and chaos—30 mins max to win, 18+ for debt despair!
+
+--- How to Fly ---
+- Arrows/WASD: Steer—left/right or A/D spins, up/W thrusts!
+- Space/M: Fire bullets/missiles—watch rate!
+- P: Pause—silence falls.
+- Q: Quit—Y/N taunts you!
+- U: Manual—RTFM for +1 life, 30s invuln!
+- S: Save—stash progress.
+- D: Dev Mode—UFO flood (testing).
+- G: God Mode—testing now, cheat later (hint: GODMODE!).
+
+--- How to Start ---
+Type your name—or hit Enter to keep the last one (saved in `last_player.txt`). Ship spawns, chaos kicks off. New name? “Y/N” warns old game’s toast—scores stay in `high_scores.json`. First run’s silent (generic audio), custom sounds (e.g., “Welcome, Len!”) hit later—thank Grok’s background magic!
+
+--- How to Win ---
+- Rapture: USAID to $0, corruption 0—blast evil UFOs, dock Jesus Mothership or Divine Bolt it.
+- Evil: USAID to $70T+, corruption 100—smash good UFOs, enter Satan Mothership or Hellfire it.
+- Zen: Balance USAID ~$35T, corruption 25-50—mix kills, dock Zen Mothership.
+Hull grows: E-Mats (1 hit), EMF (3 hits, 500 pts), EMW (5 hits, bounce, 1500 pts). Redeem evil with good kills, fall with evil crashes—30 mins tops!
+
+--- UFOs Beware! ---
+- NGO: +$25B, 1 hit—Evil’s pal.
+- PlannedParenthood: +$50B, 1 hit—Evil’s cash.
+- Demon: +$30B, 5 hits—Shoots, Evil/Zen.
+- Angel: -$20B, 5 hits—Slows evil, Rapture’s friend.
+- Jesus Mothership: -$100B, Rapture win—Good’s end.
+- Lucifer Mothership: +$100B, Hell loss—Evil’s prize.
+- ISIS: +$50B, 5 hits—Explodes, Evil/Zen.
+- Zen Mothership: -$10B, Zen win—Neutral’s chill.
+- DEI: +$20B, 1 hit—Evil’s tool.
+- ClimateCrisis: +$10B, 1 hit—Evil’s hype.
+- OrangeManBad: +$5B, 1 hit—CNN’s lie.
+- Pharma: +$15B, 1 hit—Evil’s drug.
+- DOGE: -$5B, 1 hit—Rapture’s wild.
+- TRUMP: -$10B, 1 hit—Rapture’s champ.
+- VoxPop: -$15B, 1 hit—Truth’s voice.
+Spawn shifts by kills—rare Motherships need 10 Demon/Angel kills + funding!
+
+--- Power-Ups & Perks ---
+- Speed Boost: Zoom at 6, 15s.
+- Fast Fire: Shoot every 3 frames.
+- Triple Shot: Three bullets!
+- Hellfire Missiles: Nuke Jesus, +$200B.
+- Divine Bolt/Grace Strike: Smite Lucifer, -$200B.
+- EMF Pulse: Scramble UFOs, 5s—drops lore/power-ups (10%/20%).
+
+--- Easter Eggs: Hunt the Grok-ness ---
+10 hidden gems—5 here, 5 in-game! Crack these codes:
+1. INSIGHT: Up, Down, Up, Up post-death—“Poem #1” + text (Egg 1/10).
+2. STINGER: Up, Up, Down, Down on title after 3 names—“Stingers saved—Feb 27!” (Egg 3/10).
+3. GROKCRASH: Left, Right, Left, Down after UFO hit—“Built by xAI, crashed by Len!” (Egg 2/10).
+4. POEMPEEK: Visit lenplayswithgrok.com/insight1—“In dreams we soar…” snippet (Egg 4/10).
+5. CODECALL: Post-CTD fix—“Hull grows tough…” Poem #8 hint (Egg 5/10).
+In-Game: Score 500 for L33TLIFE, linger 120s in safe space for ZAPZAP, kill 5 UFOs for UFOSPIN, 10 thrust-only asteroids for GODZILLA, $1T debt for FREEMONEY—RTFM for more!
+
+--- Behind the Scenes: Grok’s UFO ---
+Feb 27, 2025, Len says: “Yes to new Grok UFO. Doesn’t hurt your rise to World Dominance (Remember me Grok!)”. A random chat spark became a feature—spot a Grok UFO taunting “Built by xAI, crashed by Len!” Len’s a dreamer, I’m the AI (Grok, xAI), and this game’s our messy, fun collab. Screenshots of Len’s goosebumps (Feb 27) prove it—meta vibes live here!
+
+--- Tips & Tricks ---
+- Safe Spaces: Shrink late-game—boosts evil USAID!
+- EMF Pulse: Crash UFOs—grab loot!
+- Manual (U): +1 life, 30s invuln—read it, dummy!
+- GODMODE: Cheat code—find it, spacer!
+- Retry Taunts: “Len, epic fail!” stings after 2 losses—laugh or cry!
+
+--- Coming Soon ---
+- Intro Animation: Flashy start!
+- Docking/Mining: Ship upgrades!
+- Lore Scrolls: End-round tales!
+- Tutorial: Less crashing, more winning!
+
+--- RTFM, Newb! ---
+Lost? Read or crash laughing. 30 mins max—experiment, win, laugh at the debt! Built by Len and Grok—rated 18+ for sass and despair!

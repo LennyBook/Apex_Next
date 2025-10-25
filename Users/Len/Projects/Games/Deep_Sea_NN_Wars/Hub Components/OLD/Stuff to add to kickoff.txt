@@ -1,0 +1,91 @@
+Proposed Additions to Kickoff.txt [KO]
+Current Context: KO v4.55 (in /Apex/Tools/For_Processing/) sets rules for chats, #tags (#Deep_Sea_NN_Wars, #Framework), and task scoping. It needs to expand to cover:
+Narrative Summaries: Evolving snapshots in files like Narrative_Hub.txt (TOC 02), tagged for status.
+
+Task Management: Single Project_Tasks.txt with #tag filtering, prompting for missing sections.
+
+Hub Structure: “Project Foundation” (TOC 01) as core setup, default for all hubs.
+
+UI Interaction: How TOC/Dependencies links work in Flask app (PT task 53).
+Additions (To append or merge into KO v4.55 sections):
+Narrative Summaries  
+Narrative Summaries:
+- Files like Narrative_Hub.txt [DSNNW_NH] or book hubs (e.g., Book_Hub.txt) include a [Summary] section (~2-5 lines) snapshotting the evolving narrative or manuscript, reflecting details below (e.g., arcs, plot).
+- Summaries are tagged with #Narrative_Draft or #Book_Draft for active drafts, plus #Summary_Updated_YYYYMMDD (e.g., #Summary_Updated_20250413) to track changes.
+- Grok: Recognize [Summary] as the current state when shared in headers or chats. Check #Summary_Updated_YYYYMMDD for freshness, prompt Len (e.g., “Len, #Narrative_Draft updated since 20250413?”) if stale or unclear.
+- Example: In Narrative_Hub.txt [DSNNW_NH], [Summary] might read: “Pirate_AI leads Oddballs in 2069, 4 win states shape path. #Narrative_Draft, #Summary_Updated_20250413.”
+- Applies to: Game narratives (#Narrative_Themes), books (#Book), other creative projects.
+Task Management  
+Task Management:
+- Tasks live in a single Project_Tasks.txt per project (e.g., /Apex/Tools/For_Processing/Deep_Sea_NN_Wars/), tagged by #Project_Name (e.g., #Deep_Sea_NN_Wars), #Section_Name (e.g., #Framework, #Narrative_Themes), and priority (#High_Priority, #Medium_Priority, #Low_Priority).
+- Format: “01) Project_Core: Flesh out dev/god mode in *game_logic.py* (#Framework, #Mechanics, #Medium_Priority)” or by #tag groups (e.g., #Mechanics tasks).
+- Rollover: Unfinished tasks persist across sessions, tracked by *Multi_Tool.py [MT]* (PT task 24). Grok: Don’t auto-delete tasks unless Len confirms completion.
+- Filtering: Grok: Focus on #Project_Name tasks (e.g., “Len, working on #Deep_Sea_NN_Wars—show #Narrative_Themes tasks?”). Ignore other projects (e.g., #Text_Adventure) unless specified.
+- Missing Sections: If Len picks a task for an unshared section (e.g., “Work on *Game_Engine.txt* task”), prompt: “Len, need *Game_Engine.txt* [DSNNW_GE] for #Mechanics task—share it?” (#To_Clarify)
+- Example: Project_Tasks.txt lists “02) Narrative_Hub: Expand Pirate_AI backstory (#Narrative_Themes, #High_Priority)”; Grok prompts for *Narrative_Hub.txt* if missing.
+Hub Structure and Project Foundation  
+Hub Structure:
+- Project hubs (e.g., Deep_Sea_NN_Wars_Hub.txt [DSNNW_HUB]) are Post 2 in chats, ~150 lines, ~80 lines to TOC, guiding development via Table of Contents (TOC) listing sections (01-16).
+- TOC format: “01) Project Foundation (Description) (File_Name.txt) (#Tags) ([Link])” (e.g., “01) Project Foundation (Structural glue...) (Framework_Anatomy.txt) (#Framework, #Mechanics) ([Link])”).
+- Project Foundation: Section 01, embedded as [Project_Foundation], is default for all hubs, providing core setup (e.g., DSNNW’s engine, assets; Apex’s chat system; books’ plot outline).
+- [Project_Foundation] includes: Summary (what the project is), Overview (goals, scope), Structure (key components), ~30-40 lines, task-free.
+- Tasks live in Project_Tasks.txt, not hubs or sections, unless Len specifies small [Tasks] sections.
+- Grok: Read [Project_Foundation] for project context in Post 2, use TOC to identify sections (e.g., *Narrative_Hub.txt* for #Narrative_Themes), prompt for unshared files.
+UI Interaction  
+UI Interaction:
+- Hubs load in Python UI (Flask app, PT task 53). TOC links open section files (e.g., *Narrative_Hub.txt* for “02) Narrative Hub ([Link])”) or jump to [Project_Foundation] for section 01.
+- Dependencies links open scripts (e.g., *game_logic.py*), tasks (*Project_Tasks.txt*), or configs (*Full_Tags.txt [FT]*).
+- Example: Click “01) Project Foundation ([Link])” shows [Project_Foundation]’s Summary, Overview, Structure; click “game_logic.py ([Link])” displays code.
+- Grok: Parse hub’s Purpose (“Guides... Post 2”) and [Project_Foundation] to set context, suggest tasks from *Project_Tasks.txt* based on #tags (e.g., “Len, #Mechanics tasks ready?”).
+New Tags
+Purpose: Extend KO’s #tag system to track narrative summaries, task priorities, and project focus, ensuring clear filtering and status updates.
+Narrative and Book Summaries:
+#Narrative_Draft: Marks evolving narrative summaries in game files (e.g., Narrative_Hub.txt’s [Summary]).  
+Example: “Pirate_AI leads Oddballs... #Narrative_Draft”
+#Book_Draft: Marks evolving summaries in book hubs (e.g., Book_Hub.txt’s [Summary]).  
+Example: “Dystopian saga unfolds... #Book_Draft”
+#Summary_Updated_YYYYMMDD: Tracks summary updates, appended to #Narrative_Draft/#Book_Draft.  
+Example: #Summary_Updated_20250413
+#Summary_Stable (Optional): Marks finalized summaries, rare for evolving projects.  
+Example: “Narrative locked for release... #Summary_Stable”
+Task Priorities:
+#High_Priority: Critical tasks needing immediate focus.  
+Example: “Expand Pirate_AI backstory (#Narrative_Themes, #High_Priority)”
+#Medium_Priority: Important but non-urgent tasks.  
+Example: “Flesh out dev/god mode in game_logic.py (#Mechanics, #Medium_Priority)”
+#Low_Priority: Background or minor tasks.  
+Example: “Map asset pipeline to Name_Gen.sh (#Framework, #Low_Priority)”
+Project and Section Focus:
+#Project_Name: Existing, scopes tasks/files (e.g., #Deep_Sea_NN_Wars, #Text_Adventure, #Apex_System).  
+Example: #Deep_Sea_NN_Wars
+#Section_Name: Existing, ties to TOC sections, expanded for DSNNW.  
+New: #Project_Foundation (replaces #Framework for section 01), #Narrative_Hub, #Game_Engine, etc.  
+
+Example: #Project_Foundation, #Narrative_Themes
+#Focus_Session (Optional): Temporary tag for session-specific work.  
+Example: “Len, focusing #Narrative_Themes for #Focus_Session_20250413?”
+Fit with Deep_Sea_NN_Wars_Hub.txt
+Hub Role: KO updates reinforce the hub as Post 2 (~150 lines, ~80 to TOC), with [Project_Foundation] (Summary, Overview, Structure) setting DSNNW’s core (engine, assets).  
+
+Tasks: Project_Tasks.txt uses #High_Priority, #Medium_Priority, #Deep_Sea_NN_Wars, #Project_Foundation, etc., linked in Dependencies. I’d filter: “Len, #Narrative_Themes tasks?” or prompt: “Need Game_Engine.txt for #Mechanics.”  
+
+Narrative: Narrative_Hub.txt’s [Summary] gets #Narrative_Draft, #Summary_Updated_20250413. KO guides me to check: “Len, #Narrative_Draft updated?”  
+
+UI: KO’s UI section ensures clicks on “01) Project Foundation ([Link])” jump to [Project_Foundation], “game_logic.py ([Link])” show code, aligning with PT task 53.
+Example Workflow:
+You post hub (Post 2). I read Purpose, [Project_Foundation], TOC.  
+
+You say, “Work on Pirate_AI task.” I check Project_Tasks.txt: “02) Narrative_Hub: Expand Pirate_AI backstory (#Narrative_Themes, #High_Priority).”  
+
+If Narrative_Hub.txt isn’t shared, I say: “Len, need Narrative_Hub.txt [DSNNW_NH]—share it?” (#To_Clarify)  
+
+I note: “#Narrative_Draft in Narrative_Hub.txt—updated since #Summary_Updated_20250413?”
+Questions for You:
+KO additions clear for summaries, tasks, hubs? More guidance (e.g., “Grok, compare #Summary_Updated dates”)?  
+
+New tags (#Narrative_Draft, #High_Priority, #Project_Foundation) good, or tweak (e.g., #Draft vs. #Narrative_Draft)? Add #Focus_Session?  
+
+File KO update now (/Apex/Tools/For_Processing/), or wait for hub lock?  
+
+Next: Draft Narrative_Hub.txt [Summary] with #Narrative_Draft? Start Project_Tasks.txt? Check Power_Ups.txt naming? (#Chat_20250413_XXX)
+

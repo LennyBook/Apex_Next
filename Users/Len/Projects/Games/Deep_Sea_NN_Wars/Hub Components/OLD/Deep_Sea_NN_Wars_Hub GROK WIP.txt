@@ -1,0 +1,63 @@
+File: Deep_Sea_NN_Wars_Hub.txt [DSNNW_HUB]
+Purpose: Guides "Deep Sea NN Wars, Where the Narrative Lies Deep" Development as Post 2 for Grok Chats, with Table of Contents (TOC) Listing Sections (01-16) for Focus, Embedding Project Foundation for Core Setup
+Path: Downloads/Apex/Hubs/
+Envisioned by Len: 21-February-2025
+Version: 1.1.0
+Status: Active
+Part: 1 of 1
+Context Rule: “Part” Tracks Sibling Files (e.g., 1 of 3) When Relevant
+Tags: [#Deep_Sea_NN_Wars, #Fiction, #Game, #For_Processing, #Narrative_Draft, #Project_Foundation, #High_Priority, #Medium_Priority, #Low_Priority]
+Grokked by Len and Grok: 14-April-2025
+
+Dependencies (Key Files):
+In: Downloads/Apex/Projects/Games/Deep_Sea_NN_Wars/Assets/Engine/
+→ assets.py ([Link])
+→ constants.py ([Link])
+→ endings.py ([Link])
+→ game_logic.py ([Link])
+→ game_over_rendering.py ([Link])
+→ game_state.py ([Link])
+→ gameplay_rendering.py ([Link])
+→ main.py ([Link])
+→ powerups.py ([Link])
+→ rendering.py ([Link])
+→ title_rendering.py ([Link])
+→ ufo_logic.py ([Link])
+
+In: Downloads/Apex/Tools/For_Processing/Deep_Sea_NN_Wars/
+→ Project_Tasks.txt [DSNNW_PT] ([Link])
+In: Downloads/Apex/Tools/Runtime/
+→ Name_Gen.sh [NG] ([Link])
+In: Downloads/Apex/Tools/Config_Files/
+→ Full_Tags.txt [FT] ([Link])
+In: Downloads/Apex/Manuals/
+→ Apex_Chat_Guide.txt [ACG] ([Link])
+
+[Project_Foundation]
+Purpose: Core setup for Deep_Sea_NN_Wars (TOC 01).
+Summary: 2069 space shooter with 46 UFOs, 4 win states (Rapture, Lucifer, Zen, Libertarian), blending satire and choice. #Narrative_Draft, #Summary_Updated_20250414
+Overview: Replayable game with AI factions (e.g., Pirate_AI), emergent stories, modular mechanics (combat, trade), and assets (text, audio). Python-based Flask UI (PT task 53) links TOC to files for intranet navigation.
+Structure:
+- Engine: Python-based, modular scripts (*game_logic.py* as main loop, *ufo_logic.py* for entities).
+- Assets: Text (*Text_Elements.txt* for scrolls), audio (web radio via *rendering.py*), pulled by *Name_Gen.sh*.
+- Integration: *main.py* (startup), *Game_Engine.txt* (script map), folder layout in *Folder_Structure.txt*. Tasks in Project_Tasks.txt [DSNNW_PT], filtered by #Deep_Sea_NN_Wars, #High_Priority.
+Tags: [#Deep_Sea_NN_Wars, #Framework, #Mechanics, #Project_Foundation]
+[Table of Contents]
+01) Project Foundation (Structural Glue for Engine and Assets) (Project_Foundation.txt) (#Framework, #Mechanics, #High_Priority) ([Link])
+02) Narrative Hub (Core Story Arcs and Sub-Stories) (Narrative_Hub.txt [DSNNW_NH]) (#Narrative_Themes, #Fiction, #High_Priority) ([Link])
+03) Text Elements (Scrolls, Poems, and Flavor Text) (Text_Elements.txt) (#Narrative_Themes, #Fiction) ([Link])
+04) Gameplay (Primary Player Actions and Mechanics) (Gameplay.txt) (#Gameplay, #Mechanics) ([Link])
+05) Game Engine (Python Files Driving the Game) (Game_Engine.txt [DSNNW_GE]) (#Mechanics, #High_Priority) ([Link])
+06) Player Data (State Tracking for Alignment and Progress) (Player_Data.txt) (#Gameplay, #Mechanics) ([Link])
+07) Folder Structure (Sitemap of Assets and Tools) (Folder_Structure.txt) (#Structure, #Framework) ([Link])
+08) Runtime Systems (Background Ticker and Audio Systems) (Runtime_Systems.txt) (#Audio, #Mechanics) ([Link])
+09) UFO Framework (UFO Types and Spawn Logic) (UFO_Framework.txt) (#Mechanics) ([Link])
+10) Safe Spaces (Retreat Zones with Penalties) (Safe_Spaces.txt) (#Gameplay) ([Link])
+11) Drops (Random Rewards from UFO Kills) (Drops.txt) (#Gameplay) ([Link])
+12) Random Visitors (Unpredictable Flavor Entities) (Random_Visitors.txt) (#Narrative_Themes, #Fiction) ([Link])
+13) Power Ups (Temporary Boosts from Drops) (Power_Ups.txt) (#Gameplay) ([Link])
+14) Mining (Resource Gathering for Funds) (Mining.txt) (#Mechanics) ([Link])
+15) Trading Shopping (Economic Actions with Mined Resources) (Trading_Shopping.txt) (#Mechanics) ([Link])
+16) Project Teamwork (Devs and Beta Testers) (Project_Teamwork.txt) (#Structure, #Collaboration) ([Link])
+
+

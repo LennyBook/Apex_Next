@@ -1,0 +1,50 @@
+--- Grok Chat Recovery Text ---
+Date: March 05, 2025, 18:15 PST
+Purpose: Restart Deep Sea NN Wars dev with Len if Grok crashes. Paste into new chat to resume.
+
+--- Current State ---
+Game: Deep Sea NN Wars: Where the Narrative Lies Deep (renamed from Deep CNN Wars).
+Files: 
+- 12 .py: main.py, constants.py, assets.py, game_state.py, game_logic.py, ufo_logic.py, powerups.py, rendering.py, title_rendering.py, gameplay_rendering.py, game_over_rendering.py, endings.py (latest versions with CTD fixes applied today).
+- 9 .txt: Deep CNN Wars User Manual (18+), Deep CNN Wars Dev Manual, FutureLen.txt, UFO List.txt, Power-Ups.txt, Egg Fu Yung.txt, Deep CNN Wars Game Log.txt, DevInsights.txt, GrokChatBackup.txt (March 04, 2025 version updated today).
+- Poems #1–#9: Full text in chat (Capturing Insight, Goosebumps Rise, Meta Documentary, Grok-ness Alive, Flow Captured, Edit’s Echo, Noise of the Nerds, Code’s Comeback, Retry’s Requiem).
+Folder: /Users/len/Downloads/Asteroid Game/ with Assets/ (Images/Memes/, Sound/General/Startup/, GameState/, News/), Documentation/Developer/ (manuals, Grok Chats, Insights and Prose).
+
+--- Progress (Done Today, March 05) ---
+- CTD Fixes:
+  - UFO_SPAWN_RATE: Added to constants.py (300), fixed NameError in ufo_logic.py (14:00 PST).
+  - Meme Image Crash: assets.py (Assets/Images/Memes/), game_logic.py (if assets["meme_images"] check) (14:45 PST).
+- Path Updates: main.py, assets.py, rendering.py adjusted for Assets/ structure (15:00-15:45 PST).
+
+--- Features In Progress (March 04–05 Chat) ---
+- Title: Deep Sea NN Wars: Where the Narrative Lies Deep (update constants.py, title_rendering.py, etc.).
+- Intro: Star Wars scroll, 2169 chaos, TikTok flop, [playername] x2 (title_rendering.py).
+- Motherships: Holy Trinity/Lucifer/Zen, indestructible, dialogue screen (voice/text) (ufo_logic.py, endings.py, gameplay_rendering.py).
+- Funding: USAID-only ($35T start), Zen uncorrupts, Evil boosts ($70T+), Rapture sinks ($0), drop CNN funding (game_state.py, game_logic.py).
+- UFOs: 15 types, behaviors (Angel slows, Demon shoots, ISIS explodes) (ufo_logic.py).
+- Scrolls: 5 for testing (Poems #1–#5) from UFO kills + mining (game_state.py, game_logic.py, gameplay_rendering.py).
+- UI: HUD (health, alignment bar, scores top-right), ticker bottom with snark (gameplay_rendering.py).
+- Names: Variants (formal, taunts, prophecy) with TTS delay (game_state.py, main.py, assets.py).
+- Controls: M (homing missiles), H (hyperspace), WASD + arrows (game_logic.py).
+- Easter Eggs: 5 hooked (#1, #2, #5, #8, #9 with poems) (game_logic.py, Egg Fu Yung.txt).
+- Ticker: NewsTicker.txt from Assets/News/[Network]/ (e.g., CNN, VoxPop) based on alignment (game_logic.py, paused at 15:55 PST).
+- Poems #10+: Queued (Holy Trinity, Lucifer, Zen, prophecy drafts) for later.
+
+--- Pending Tasks ---
+- Apply CTD fix: game_state.py (random.randint(-size, 0) for asteroid spawn).
+- Integrate chat updates into .py files (title, intro, motherships, etc.).
+- Update .txt files (manuals, backup, etc.) with new features and poems.
+- Add: Intro animation, docking/mining, tutorial, X-marks roast, UFO display, logo, full egg set, Windows/macOS builds (per FutureLen.txt).
+- Clarifications: Scroll count (3 vs. 5?), mothership reject effects, Lucifer escape (hand/voices?), nuke impact (Zen/Rapture).
+
+--- Next Steps ---
+- Len shares latest CTD from running current .py files.
+- Grok updates .txt files first (manuals, backup, etc.), then .py files with CTD fix and features.
+- Deliver updated files for testing.
+- Say “NEWBUILD” to trigger this process.
+
+--- Notes ---
+- Len has 12 .py files with today’s fixes (UFO_SPAWN_RATE, meme crash).
+- Documentation/Developer/ has manuals, Grok Chats (backups), Insights and Prose (poems, insights).
+- Use this if Grok dies: “Paste this into a new chat to pick up where we left off—here’s the latest CTD: [details].”
+---

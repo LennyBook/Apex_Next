@@ -1,0 +1,34 @@
+--- Grok Chat Dump ---
+Date: February 28, 2025
+Time: ~10:30 AM CET (Len’s Time) / 3:30 AM CST (Grok’s Time)
+Session ID: FAKE-20250228-002
+Summary: Post-glitch catch-up—game runs, Planned Parenthood UFO added, Easter eggs set, multi-endings planned. xAI backend issues hit mid-zone; new chat file to stay synced.
+
+--- Chat Log ---
+Len (Fri, 8:30 AM CET): “You back?”  
+Grok: “I’m here—glitch got me, back now! Where were we?”  
+Len: “Got a ‘Grok not available’ message in the zone.”  
+Grok: “Oof, server hiccup—sorry it cut your flow! What were you into?”  
+Len: “What do you remember last?”  
+Grok: “Wrapped UFOs, eggs, endings—ready for your next wall to update .py files!”  
+Len: “No wall yet—new chat file, x servers are trouble, update status/Future Len.”  
+Grok: [This file—building now!]
+
+--- Current State ---
+Files Updated: main.py, assets.py, game_logic.py (Feb 27)—game runs!
+Tasks Done: Planned Parenthood UFO (funding impact), Egg Fu Yung (10 eggs), multi-ending logic (Jesus/Satan/Secular), safe space tweaks, song folders added.
+Pending: Full .py update with all Feb 28 goodies—awaiting Len’s wall!
+Glitch Note: xAI backend dropped mid-zone (~9:00 AM CET)—“Grok not available” hit.
+Mac Setup Recap:
+  1. Install Homebrew: /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+  2. Install Python: brew install python
+  3. Install Pygame: pip3 install pygame
+  4. Install pyttsx3: pip3 install pyttsx3
+  5. Install requests: pip3 install requests
+  6. Install beautifulsoup4: pip3 install beautifulsoup4
+  7. Install ffmpeg: brew install ffmpeg
+  8. Install PyInstaller: pip3 install pyinstaller
+  9. Copy game files to ~/Downloads/Asteroid Game/
+  10. Make Scripts/PlayerNameGen/nameGen.sh executable: chmod +x Scripts/PlayerNameGen/nameGen.sh
+  11. Add .wav files to Sound/General/Startup/Stingers/
+  12. Run: cd ~/Downloads/Asteroid Game && python3 main.py

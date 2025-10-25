@@ -1,0 +1,1405 @@
+--- GrokFix Python File v2.3 ---
+Date: 2025-03-10 15:47:35 PST
+Instructions: Grok, DEEP_DIVE and THINK_HARD - Rebuild these 12 live .py files with full line-by-line analysis. Format: ```python filename.py``` with filename right of 'python'. Full code, no summaries.
+
+  [File] assets.py
+  # Metadata: Last Modified=2025-03-10 08:55:19 PST
+  # Imports: import os, import pygame, import random
+  # Functions: load_sound, load_assets, play_sound, play_single_sound
+  # Known Features: None
+  --- Contents of assets.py ---
+  """
+  assets.py - Load game assets (sounds, text)
+  """
+  import os
+  import pygame
+  import random
+  
+  BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+  SOUND_DIR = os.path.join(BASE_DIR, "Sound")
+  GENERAL_DIR = os.path.join(SOUND_DIR, "General")
+  PLAYERNAME_DIR = os.path.join(SOUND_DIR, "Special", "PlayerName")
+  
+  def load_sound(path):
+      try:
+          return pygame.mixer.Sound(path)
+      except (OSError, pygame.error) as e:
+          print(f"Sound not found: {path} - {e}")
+          return None
+  
+  def load_assets():
+      assets = {}
+      try:
+          pygame.font.init()
+          assets["font"] = pygame.font.Font(None, 36)
+          assets["nfo_font"] = pygame.font.Font(None, 36)
+      except Exception as e:
+          print(f"Font init error: {e}")
+  
+      sound_dirs = {
+          "welcome_sounds": os.path.join(GENERAL_DIR, "Startup", "Welcome"),
+          "name_sounds": os.path.join(GENERAL_DIR, "Startup", "Name"),
+          "prepare_sounds": os.path.join(GENERAL_DIR, "Startup", "Prepare"),
+          "launch_sounds": os.path.join(GENERAL_DIR, "Startup", "Launch"),
+          "stingers_sounds": os.path.join(GENERAL_DIR, "Stingers"),
+          "title_sound": os.path.join(GENERAL_DIR, "Background"),
+          "safespace_sounds": os.path.join(SOUND_DIR, "SafeSpace"),
+          "ufo_sounds": os.path.join(SOUND_DIR, "UFOs"),
+          "mothership_sounds": os.path.join(SOUND_DIR, "Motherships"),
+          "news_sounds": os.path.join(SOUND_DIR, "Special", "News")
+      }
+  
+      sound_count = 0
+      for key, dir_path in sound_dirs.items():
+          if os.path.exists(dir_path):
+              if key == "title_sound":
+                  title_path = os.path.join(dir_path, "title.wav")
+                  if os.path.exists(title_path):
+                      assets[key] = load_sound(title_path)
+                      sound_count += 1 if assets[key] else 0
+                  else:
+                      assets[key] = None
+              else:
+                  assets[key] = {}
+                  for subfolder in os.listdir(dir_path):
+                      sub_path = os.path.join(dir_path, subfolder)
+                      if os.path.isdir(sub_path):
+                          assets[key][subfolder] = {}
+                          for file in os.listdir(sub_path):
+                              if file.endswith((".wav", ".mp3")):
+                                  sound = load_sound(os.path.join(sub_path, file))
+                                  if sound:
+                                      assets[key][subfolder][file] = sound
+                                      sound_count += 1
+  
+      assets["player_name_sounds"] = {}
+      if os.path.exists(PLAYERNAME_DIR):
+          for player in os.listdir(PLAYERNAME_DIR):
+              player_path = os.path.join(PLAYERNAME_DIR, player)
+              if os.path.isdir(player_path):
+                  assets["player_name_sounds"][player] = {}
+                  for file in os.listdir(player_path):
+                      if file.endswith(".wav"):
+                          sound = load_sound(os.path.join(player_path, file))
+                          if sound:
+                              assets["player_name_sounds"][player][file] = sound
+                              sound_count += 1
+  
+      text_dir = os.path.join(BASE_DIR, "Assets", "Text")
+      assets["text"] = {}
+      if os.path.exists(text_dir):
+          for root, _, files in os.walk(text_dir):
+              for file in files:
+                  if file.endswith(".txt") and file != "gen_log.txt":
+                      key = os.path.relpath(os.path.join(root, file), text_dir).replace(os.sep, "/")
+                      try:
+                          with open(os.path.join(root, file), "r", encoding="utf-8") as f:
+                              assets["text"][key] = f.read().splitlines()
+                      except Exception as e:
+                          print(f"Text load error: {e}")
+  
+      print(f"Loaded assets—sound count: {sound_count}")
+      return assets
+  
+  def play_sound(sound_list, channel):
+      if sound_list:
+          sound = random.choice(sound_list)
+          pygame.mixer.Channel(channel).queue(sound)
+  
+  def play_single_sound(sound_path_or_obj, channel, volume=1.0, fade_ms=0):
+      if isinstance(sound_path_or_obj, str):
+          sound = load_sound(sound_path_or_obj)
+      elif isinstance(sound_path_or_obj, pygame.mixer.Sound):
+          sound = sound_path_or_obj
+      else:
+          return
+      if sound:
+          sound.set_volume(volume)
+          if fade_ms > 0:
+              pygame.mixer.Channel(channel).play(sound, fade_ms=fade_ms)
+          else:
+              pygame.mixer.Channel(channel).queue(sound)
+  --- End of assets.py ---
+  [File] constants.py
+  # Metadata: Last Modified=2025-03-08 18:02:07 PST
+  # Imports: None
+  # Functions: None
+  # Known Features: None
+  --- Contents of constants.py ---
+  # Screen dimensions
+  WIDTH = 1280
+  HEIGHT = 720
+  SCREEN_WIDTH = 1280
+  SCREEN_HEIGHT = 720
+  
+  # Colors
+  WHITE = (255, 255, 255)
+  BLACK = (0, 0, 0)
+  RED = (255, 0, 0)
+  GREEN = (0, 255, 0)
+  BLUE = (0, 0, 255)
+  YELLOW = (255, 255, 0)
+  CYAN = (0, 255, 255)
+  MAGENTA = (255, 0, 255)
+  GRAY = (128, 128, 128)
+  VIOLET = (238, 130, 238)
+  PINK = (255, 192, 203)
+  ORANGE = (255, 165, 0)
+  MAUVE = (224, 176, 255)
+  
+  # Game constants
+  PLAYER_SIZE = 40
+  SAUCER_SIZE = 60
+  MOTHERSHIP_SIZE = 120
+  BULLET_SPEED = 10
+  MAX_BULLETS = 20
+  SPAWN_RATE_INTERVAL = 180
+  FADE_IN_DURATION = 60
+  TITLE_FADE_OUT = 120
+  TEXT_SPACING = 30
+  STATS_SPACING = 40  # Added for game_over_rendering.py
+  
+  # UFO types (expanded from ourchat.txt)
+  UFO_TYPES = [
+      "ngo", "climatecrisis", "orangemanbad", "pharma", "dei", "isis",
+      "plannedparenthood", "demon", "angel", "doge", "trump", "voxpop",
+      "holy_trinity", "cnn"
+  ]
+  --- End of constants.py ---
+  [File] endings.py
+  # Metadata: Last Modified=2025-03-10 08:55:05 PST
+  # Imports: import pygame, import constants
+  # Functions: check_game_over, get_ending_message, update_ending_state, reset_ending_state
+  # Known Features: None
+  --- Contents of endings.py ---
+  """
+  endings.py - Game ending logic and conditions
+  """
+  import pygame
+  import constants
+  
+  def check_game_over(game_state):
+      """
+      Check if the game should end based on health, score, or special conditions.
+      Args:
+          game_state (dict): Current game state with 'health', 'score', 'alignment', etc.
+      Returns:
+          tuple: (bool, str) - (Is game over?, Ending message key)
+      """
+      # Health-based ending
+      if game_state['health'] <= 0:
+          return True, "health_depleted"
+  
+      # Score-based win condition
+      if game_state['score'] >= constants.MOTHERSHIP_SPAWN_SCORE * 10:  # 2500 points
+          return True, "victory_mothership_defeated"
+  
+      # Alignment-based endings
+      alignment = game_state.get('alignment', 0)
+      if abs(alignment) >= constants.ALIGNMENT_SHIFT_THRESHOLD * 2:  # Extreme alignment
+          return True, "alignment_extreme" if alignment > 0 else "alignment_corrupt"
+  
+      # Special event: Mothership collision penalty exceeded
+      if game_state.get('mothership_collisions', 0) >= 3:
+          return True, "mothership_crash"
+  
+      return False, None
+  
+  def get_ending_message(ending_key):
+      """
+      Return the ending message based on the ending key.
+      Args:
+          ending_key (str): Key from check_game_over
+      Returns:
+          str: Message to display
+      """
+      endings = {
+          "health_depleted": "Your ship succumbed to the void. Game Over.",
+          "victory_mothership_defeated": "Mothership vanquished! Victory is yours!",
+          "alignment_extreme": "You’ve ascended to the light. Holy ending achieved.",
+          "alignment_corrupt": "Corruption consumes you. Dark ending unlocked.",
+          "mothership_crash": "Too many mothership crashes. Your journey ends."
+      }
+      return endings.get(ending_key, "Game Over - Unknown Ending")
+  
+  def update_ending_state(game_state, events):
+      """
+      Update game state for ending-related conditions (e.g., collisions, alignment shifts).
+      Args:
+          game_state (dict): Current game state
+          events (list): List of pygame events
+      """
+      # Check for mothership collision
+      for event in events:
+          if event.type == pygame.USEREVENT and event.code == "mothership_collision":
+              game_state['mothership_collisions'] = game_state.get('mothership_collisions', 0) + 1
+              game_state['speed'] *= constants.MOTHERSHIP_COLLISION_PENALTY
+  
+      # Update alignment based on score milestones
+      if game_state['score'] // constants.ALIGNMENT_SHIFT_THRESHOLD > game_state.get('last_alignment_shift', 0):
+          game_state['alignment'] = game_state.get('alignment', 0) + (1 if game_state['score'] > 0 else -1)
+          game_state['last_alignment_shift'] = game_state['score'] // constants.ALIGNMENT_SHIFT_THRESHOLD
+  
+  def reset_ending_state(game_state):
+      """
+      Reset ending-related state for a new game.
+      Args:
+          game_state (dict): Game state to reset
+      """
+      game_state['mothership_collisions'] = 0
+      game_state['alignment'] = 0
+      game_state['last_alignment_shift'] = 0
+  
+  # Example usage in main game loop:
+  # game_state = {'health': 100, 'score': 0, 'speed': 1.0}
+  # is_over, ending_key = check_game_over(game_state)
+  # if is_over:
+  #     message = get_ending_message(ending_key)
+  #     print(message)
+  --- End of endings.py ---
+  [File] game_logic.py
+  # Metadata: Last Modified=2025-03-10 08:58:31 PST
+  # Imports: import random, import pygame, import math, from constants import WIDTH, HEIGHT, ASTEROID_SPEED_BASE, ASTEROID_SIZE_LARGE
+  # Functions: update_asteroids, spawn_asteroid, handle_mining, update_player_movement
+  # Known Features: Mining mechanic, Mining mechanic, Mining mechanic, Credits system, Credits system
+  --- Contents of game_logic.py ---
+  """
+  game_logic.py - Core game mechanics and logic
+  """
+  import random
+  import pygame
+  import math
+  from constants import WIDTH, HEIGHT, ASTEROID_SPEED_BASE, ASTEROID_SIZE_LARGE
+  
+  def update_asteroids(game_state):
+      """Update asteroid positions and remove off-screen ones."""
+      for asteroid in game_state['asteroids'][:]:
+          asteroid["pos"][0] += asteroid["dx"]
+          asteroid["pos"][1] += asteroid["dy"]
+          if asteroid["pos"][0] < -50 or asteroid["pos"][0] > WIDTH + 50 or asteroid["pos"][1] < -50 or asteroid["pos"][1] > HEIGHT + 50:
+              game_state['asteroids'].remove(asteroid)
+  
+  def spawn_asteroid():
+      """Spawn a new asteroid with random properties."""
+      size = random.choice([20, 40, ASTEROID_SIZE_LARGE])
+      pos = [random.choice([-50, WIDTH + 50]), random.randint(0, HEIGHT)] if random.random() < 0.5 else [random.randint(0, WIDTH), random.choice([-50, HEIGHT + 50])]
+      speed = ASTEROID_SPEED_BASE * random.uniform(0.5, 1.5)
+      angle = random.uniform(0, 2 * math.pi)
+      return {"pos": pos, "dx": speed * math.cos(angle), "dy": speed * math.sin(angle), "size": size}
+  
+  def handle_mining(game_state):
+      """Handle asteroid mining logic."""
+      for asteroid in game_state['asteroids']:
+          if asteroid["size"] == ASTEROID_SIZE_LARGE:
+              distance = math.hypot(game_state['player_pos'][0] - asteroid["pos"][0], game_state['player_pos'][1] - asteroid["pos"][1])
+              if distance < 50:
+                  game_state['ticker_message'] = "Mine asteroid? (Y/N)"
+                  keys = pygame.key.get_pressed()
+                  if keys[pygame.K_y]:
+                      game_state['state'] = "mining_minigame"
+                      game_state['mining_timer'] = 600
+                      game_state['credits'] += random.randint(100, 500)
+                      game_state['ticker_message'] = f"Mined {game_state['credits']} credits!"
+                      game_state['asteroids'].remove(asteroid)
+                      break
+  
+  def update_player_movement(game_state, keys):
+      """Update player ship movement based on key inputs."""
+      if keys[pygame.K_LEFT]:
+          game_state['player_angle'] += 0.1
+      if keys[pygame.K_RIGHT]:
+          game_state['player_angle'] -= 0.1
+      if keys[pygame.K_UP]:
+          game_state['player_speed'] = min(5, game_state['player_speed'] + 0.1)
+          game_state['thrust_particles'].append({
+              "pos": game_state['player_pos'].copy(),
+              "dx": -math.cos(game_state['player_angle']) * random.uniform(3, 5),
+              "dy": math.sin(game_state['player_angle']) * random.uniform(3, 5),
+              "color": (random.randint(200, 255), random.randint(100, 200), 0),
+              "size": random.randint(2, 4),
+              "life": random.randint(10, 20)
+          })
+      else:
+          game_state['player_speed'] = max(0, game_state['player_speed'] - 0.05)
+      game_state['player_pos'][0] += math.cos(game_state['player_angle']) * game_state['player_speed']
+      game_state['player_pos'][1] -= math.sin(game_state['player_angle']) * game_state['player_speed']
+      game_state['player_pos'][0] = max(0, min(WIDTH, game_state['player_pos'][0]))
+      game_state['player_pos'][1] = max(0, min(HEIGHT, game_state['player_pos'][1]))
+  --- End of game_logic.py ---
+  [File] game_over_rendering.py
+  # Metadata: Last Modified=2025-03-06 19:51:13 PST
+  # Imports: import pygame, from constants import *
+  # Functions: draw_game_over_screen
+  # Known Features: ASCII art (nfo_game_over_art), ASCII art (nfo_game_over_art)
+  --- Contents of game_over_rendering.py ---
+  import pygame
+  from constants import *
+  
+  nfo_game_over_art = [
+      "   .-------------------------------------------------.",
+      "  /          DEEP SEA NN WARS - GAME OVER!          \\",
+      " /     WHERE THE NARRATIVE LIES DEEP - 03/06/25     \\",
+      "|-----------------------------------------------------|",
+      "|  * FINAL LOG: {player_name} - NARRATIVE SHAPED!    |",
+      "|  * STATS: UFOs Zapped, Debt Soars - CLASSIC!       |",
+      " `----------------------------------------------------'"
+  ]
+  
+  def draw_game_over_screen(game, frame_count, screen, assets):
+      screen.fill(BLACK)
+  
+      # NFO Art
+      for i, line in enumerate(nfo_game_over_art):
+          if "{player_name}" in line:
+              line = line.format(player_name=game.player_name)
+          text = assets["nfo_font"].render(line, True, WHITE if game.lives > 0 else RED)
+          screen.blit(text, (WIDTH // 2 - text.get_width() // 2, HEIGHT // 4 - 100 + i * 20))
+  
+      # Core Stats
+      y_pos = HEIGHT // 3 + 60
+      game_over_text = assets["large_font"].render("Game Over", True, RED)
+      captain_text = assets["font"].render(f"Captain {game.player_name}'s Journey Ends", True, WHITE)
+      score_text = assets["headline_font"].render(f"Score: {game.score}", True, YELLOW)
+      alignment_text = assets["debt_font"].render(f"Alignment: {game.alignment.capitalize()}", True, WHITE)
+      ufo_kills_text = assets["debt_font"].render(f"UFOs Destroyed: {game.total_ufo_kills}", True, WHITE)
+      asteroid_kills_text = assets["debt_font"].render(f"Asteroids Destroyed: {game.asteroid_kills}", True, WHITE)
+      debt_text = assets["debt_font"].render(f"U.S. National Debt: ${game.national_debt:,}", True, YELLOW)
+      high_scores_title = assets["headline_font"].render("High Scores", True, YELLOW)
+      high_scores_list = [assets["debt_font"].render(f"{name}: {score}", True, WHITE) for name, score in sorted(game.high_scores.items(), key=lambda x: x[1], reverse=True)[:10]]
+      quit_text = assets["debt_font"].render("Q: Quit", True, WHITE)
+      new_game_text = assets["debt_font"].render("N: New Game", True, WHITE)
+      continue_text = assets["debt_font"].render("C: Continue" if game.continue_count < 2 and not game.game_over_docking else "", True, WHITE)
+  
+      screen.blit(game_over_text, (WIDTH // 2 - game_over_text.get_width() // 2, y_pos))
+      y_pos += TEXT_SPACING * 2
+      screen.blit(captain_text, (WIDTH // 2 - captain_text.get_width() // 2, y_pos))
+      y_pos += TEXT_SPACING
+      screen.blit(score_text, (WIDTH // 2 - score_text.get_width() // 2, y_pos))
+      y_pos += STATS_SPACING * 2
+      screen.blit(alignment_text, (WIDTH // 2 - alignment_text.get_width() // 2, y_pos))
+      y_pos += STATS_SPACING
+      screen.blit(ufo_kills_text, (WIDTH // 2 - ufo_kills_text.get_width() // 2, y_pos))
+      y_pos += STATS_SPACING
+      screen.blit(asteroid_kills_text, (WIDTH // 2 - asteroid_kills_text.get_width() // 2, y_pos))
+      y_pos += STATS_SPACING * 2
+      screen.blit(high_scores_title, (WIDTH // 2 - high_scores_title.get_width() // 2, y_pos))
+      for i, score_line in enumerate(high_scores_list):
+          screen.blit(score_line, (WIDTH // 2 - score_line.get_width() // 2, y_pos + STATS_SPACING * (i + 2)))
+      screen.blit(debt_text, (WIDTH - debt_text.get_width() - 20, 20))
+      screen.blit(quit_text, (20, HEIGHT - 60))
+      screen.blit(new_game_text, (20, HEIGHT - 40))
+      screen.blit(continue_text, (20, HEIGHT - 20))
+  
+      # Fade effect
+      if game.game_over_fade_timer > 0:
+          fade_surface = pygame.Surface((WIDTH, HEIGHT))
+          fade_surface.fill(BLACK)
+          fade_alpha = int((GAME_OVER_FADE_DURATION - game.game_over_fade_timer) / GAME_OVER_FADE_DURATION * 255)
+          fade_surface.set_alpha(fade_alpha)
+          screen.blit(fade_surface, (0, 0))
+  --- End of game_over_rendering.py ---
+  [File] game_state.py
+  # Metadata: Last Modified=2025-03-08 18:04:09 PST
+  # Imports: import pygame, import random, import math, from constants import *
+  # Functions: __init__, spawn_star_particles, spawn_thrust
+  # Known Features: None
+  --- Contents of game_state.py ---
+  import pygame
+  import random
+  import math
+  from constants import *
+  
+  class GameState:
+      def __init__(self, player_name=""):
+          self.player_name = player_name
+          self.last_player_name = ""
+          self.score = 0
+          self.lives = 3
+          self.base_speed = 5
+          self.player_speed = 0
+          self.base_firing_rate = 10
+          self.firing_rate = 0
+          self.respawn_timer = 0
+          self.invuln_timer = 0
+          self.player_pos = [WIDTH // 2, HEIGHT // 2]
+          self.player_angle = 0
+          self.bullets = []
+          self.double_bullets = False
+          self.star_particles = []
+          self.thrust_particles = []
+          self.asteroids = []
+          self.ufo_kills = {
+              "ngo": 0, "climatecrisis": 0, "orangemanbad": 0, "pharma": 0, "dei": 0, "isis": 0,
+              "plannedparenthood": 0, "demon": 0, "angel": 0, "doge": 0, "trump": 0, "voxpop": 0,
+              "holy_trinity": 0, "cnn": 0
+          }
+          self.spared_ufos = {}
+          self.total_ufo_kills = 0
+          self.asteroid_kills = 0
+          self.alignment = "neutral"
+          self.game_started = False
+          self.game_over = False
+          self.game_over_display_timer = 0
+          self.game_over_fade_timer = 0  # Added for game_over_rendering.py
+          self.game_over_sound_played = False
+          self.game_over_music_played = False
+          self.game_over_docking = False
+          self.paused = False
+          self.startup_frame = 0
+          self.fade_in_timer = 0
+          self.fade_out_timer = 0
+          self.launch_transition = False
+          self.launch_sound_duration = 0
+          self.welcome_sound_played = False
+          self.name_sound_played = False
+          self.prepare_sound_played = False
+          self.ship_visible = True
+          self.ticker_message = ""
+          self.ticker_queue = []
+          self.current_genre = None
+          self.poems_displayed = []
+          self.continue_count = 0
+          self.quit_confirm = False
+          self.quit_selection = "N"
+          self.name_change_confirm = False
+          self.name_change_selection = "N"
+          self.spawn_menu_active = False
+          self.show_manual = False
+          self.backspace_held = 0
+          self.title_idle_timer = 0
+          self.god_mode = False
+          self.intro_text = None
+          self.intro_shown = False
+          self.usaid_funding = 0
+          self.cnn_funding = 0
+          self.national_debt = 0
+          self.vetted_migration = 0
+          self.open_borders_score = 0
+          self.corruption_index = 50
+          self.donation_pool = 0
+          self.hits = 1
+          self.rebuild_fund = 0
+          self.high_scores = {}
+          self.saucer = None
+          self.climate_ufo = None
+          self.orange_man_ufo = None
+          self.pharma_ufo = None
+          self.dei_ufo = None
+          self.isis_ufo = None
+          self.plannedparenthood_ufo = None
+          self.demon_ufo = None
+          self.angel_ufo = None
+          self.doge_ufo = None
+          self.trump_ufo = None
+          self.voxpop_ufo = None
+          self.cnn_ufo = None
+          self.mothership = None
+          self.holy_trinity_mothership = None
+          self.lucifer_mothership = None
+          self.zen_mothership = None
+  
+      def spawn_star_particles(self):
+          self.star_particles = []
+          for _ in range(50):
+              self.star_particles.append({
+                  "pos": [random.randint(0, WIDTH), random.randint(0, HEIGHT)],
+                  "dx": random.uniform(-3, 3),
+                  "dy": random.uniform(-3, 3),
+                  "color": (random.randint(200, 255), random.randint(200, 255), random.randint(200, 255)),
+                  "size": random.randint(2, 5),
+                  "life": random.randint(30, 60)
+              })
+          self.launch_sound_duration = 180
+  
+      def spawn_thrust(self, pos, angle):
+          for _ in range(3):
+              offset = random.uniform(-0.2, 0.2)
+              self.thrust_particles.append({
+                  "pos": pos.copy(),
+                  "dx": -math.cos(angle + offset) * random.uniform(3, 5),
+                  "dy": math.sin(angle + offset) * random.uniform(3, 5),
+                  "color": (random.randint(200, 255), random.randint(100, 200), 0),
+                  "size": random.randint(2, 4),
+                  "life": random.randint(10, 20)
+              })
+  --- End of game_state.py ---
+  [File] gameplay_rendering.py
+  # Metadata: Last Modified=2025-03-05 19:58:05 PST
+  # Imports: import pygame, import math, from constants import SCREEN_WIDTH, SCREEN_HEIGHT, WIDTH, HEIGHT, WHITE, RED, GREEN, BLUE, YELLOW, VIOLET, PINK, ORANGE, CYAN, MAUVE, BLACK, PLAYER_SIZE, SAUCER_SIZE, MOTHERSHIP_SIZE, from game_state import GameState
+  # Functions: render_gameplay, get_ticker_text
+  # Known Features: None
+  --- Contents of gameplay_rendering.py ---
+  import pygame
+  import math
+  from constants import SCREEN_WIDTH, SCREEN_HEIGHT, WIDTH, HEIGHT, WHITE, RED, GREEN, BLUE, YELLOW, VIOLET, PINK, ORANGE, CYAN, MAUVE, BLACK, PLAYER_SIZE, SAUCER_SIZE, MOTHERSHIP_SIZE
+  from game_state import GameState
+  
+  def render_gameplay(screen, game, assets, frame_count):
+      """Render gameplay: ship, UFOs, HUD, ticker, overlays."""
+      screen.fill(BLACK)
+  
+      # Star particles (launch/respawn transitions)
+      if game.respawn_transition or game.launch_transition:
+          for star in game.star_particles:
+              x, y = int(star["pos"][0]), int(star["pos"][1])
+              pygame.draw.circle(screen, WHITE, (x, y), star["size"])
+              offset_x = 5 * math.cos(math.radians(star["rotation"]))
+              offset_y = 5 * math.sin(math.radians(star["rotation"]))
+              pygame.draw.circle(screen, WHITE, (int(x + offset_x), int(y + offset_y)), max(1, star["size"] - 1))
+  
+      # Explosion/thrust particles
+      for particle in game.explosion_particles:
+          pygame.draw.rect(screen, particle["color"], [int(particle["pos"][0]), int(particle["pos"][1]), 5, 5])
+      for particle in game.thrust_particles:
+          pygame.draw.circle(screen, WHITE, [int(particle["pos"][0]), int(particle["pos"][1])], 2)
+  
+      # Player ship
+      if game.ship_visible and not game.game_over and game.respawn_timer == 0 and not game.respawn_transition:
+          should_draw = (game.invuln_timer == 0) or (game.invuln_timer > 0 and frame_count % 10 < 5)
+          if should_draw:
+              nose = [game.player_pos[0] + PLAYER_SIZE * math.cos(math.radians(game.player_angle)),
+                      game.player_pos[1] - PLAYER_SIZE * math.sin(math.radians(game.player_angle))]
+              left_fin = [game.player_pos[0] + PLAYER_SIZE * 0.5 * math.cos(math.radians(game.player_angle + 135)),
+                          game.player_pos[1] - PLAYER_SIZE * 0.5 * math.sin(math.radians(game.player_angle + 135))]
+              right_fin = [game.player_pos[0] + PLAYER_SIZE * 0.5 * math.cos(math.radians(game.player_angle - 135)),
+                           game.player_pos[1] - PLAYER_SIZE * 0.5 * math.sin(math.radians(game.player_angle - 135))]
+              left_body = [game.player_pos[0] + PLAYER_SIZE * 0.8 * math.cos(math.radians(game.player_angle + 160)),
+                           game.player_pos[1] - PLAYER_SIZE * 0.8 * math.sin(math.radians(game.player_angle + 160))]
+              right_body = [game.player_pos[0] + PLAYER_SIZE * 0.8 * math.cos(math.radians(game.player_angle - 160)),
+                            game.player_pos[1] - PLAYER_SIZE * 0.8 * math.sin(math.radians(game.player_angle - 160))]
+              pygame.draw.polygon(screen, RED, [nose, left_fin, right_fin], 0)
+              pygame.draw.polygon(screen, WHITE, [left_fin, left_body, right_body, right_fin], 0)
+              pygame.draw.polygon(screen, BLUE, [left_body, right_body, game.player_pos], 0)
+  
+      # Bullets
+      for bullet in game.bullets:
+          size = 5 if game.active_power_up in ["bullet_blast", "emf_pulse"] else 3
+          pygame.draw.circle(screen, bullet["color"], [int(bullet["pos"][0]), int(bullet["pos"][1])], size)
+  
+      # Asteroids
+      for asteroid in game.asteroids:
+          rotated_points = [[asteroid["pos"][0] + x * math.cos(math.radians(asteroid["rotation"])) - y * math.sin(math.radians(asteroid["rotation"])),
+                            asteroid["pos"][1] + x * math.sin(math.radians(asteroid["rotation"])) + y * math.cos(math.radians(asteroid["rotation"]))]
+                           for x, y in asteroid["points"]]
+          pygame.draw.polygon(screen, WHITE if asteroid["hits"] > 1 else YELLOW, rotated_points, 1)
+  
+      # UFOs (render individual attributes from GameState)
+      if game.saucer:
+          x, y = int(game.saucer["pos"][0]), int(game.saucer["pos"][1])
+          label = "CNN" if not game.saucer.get("is_dei", False) else "NGO"
+          pygame.draw.circle(screen, WHITE, [x, y], SAUCER_SIZE // 2, 1)
+          name_text = assets["font"].render(f"{label} ({game.saucer['hits']})", True, WHITE)
+          screen.blit(name_text, (x - name_text.get_width() // 2, y + SAUCER_SIZE // 2 + 5))
+  
+      if game.holy_trinity_mothership:
+          x, y = int(game.holy_trinity_mothership["pos"][0]), int(game.holy_trinity_mothership["pos"][1])
+          pygame.draw.circle(screen, VIOLET, [x, y], MOTHERSHIP_SIZE // 2, 1)
+          name_text = assets["font"].render("HOLY TRINITY", True, WHITE)
+          screen.blit(name_text, (x - name_text.get_width() // 2, y + MOTHERSHIP_SIZE // 2 + 5))
+          if "forcefield" in game.holy_trinity_mothership:
+              for sub_ufo in game.holy_trinity_mothership["forcefield"]:
+                  pygame.draw.circle(screen, VIOLET, [int(sub_ufo["pos"][0]), int(sub_ufo["pos"][1])], 10, 1)
+  
+      if game.lucifer_mothership:
+          x, y = int(game.lucifer_mothership["pos"][0]), int(game.lucifer_mothership["pos"][1])
+          pygame.draw.circle(screen, RED, [x, y], MOTHERSHIP_SIZE // 2, 1)
+          name_text = assets["font"].render("LUCIFER", True, WHITE)
+          screen.blit(name_text, (x - name_text.get_width() // 2, y + MOTHERSHIP_SIZE // 2 + 5))
+          if "forcefield" in game.lucifer_mothership:
+              for sub_ufo in game.lucifer_mothership["forcefield"]:
+                  pygame.draw.circle(screen, RED, [int(sub_ufo["pos"][0]), int(sub_ufo["pos"][1])], 10, 1)
+  
+      if game.zen_mothership:
+          x, y = int(game.zen_mothership["pos"][0]), int(game.zen_mothership["pos"][1])
+          pygame.draw.circle(screen, YELLOW, [x, y], MOTHERSHIP_SIZE // 2, 1)
+          name_text = assets["font"].render("ZEN", True, WHITE)
+          screen.blit(name_text, (x - name_text.get_width() // 2, y + MOTHERSHIP_SIZE // 2 + 5))
+  
+      if game.climate_ufo:
+          x, y = int(game.climate_ufo["pos"][0]), int(game.climate_ufo["pos"][1])
+          pygame.draw.circle(screen, GREEN, [x, y], SAUCER_SIZE // 2, 1)
+          name_text = assets["font"].render(f"CLIMATE ({game.climate_ufo['hits']})", True, WHITE)
+          screen.blit(name_text, (x - name_text.get_width() // 2, y + SAUCER_SIZE // 2 + 5))
+  
+      if game.orange_man_ufo:
+          x, y = int(game.orange_man_ufo["pos"][0]), int(game.orange_man_ufo["pos"][1])
+          pygame.draw.circle(screen, ORANGE, [x, y], SAUCER_SIZE // 2, 1)
+          name_text = assets["font"].render(f"ORANGE MAN ({game.orange_man_ufo['hits']})", True, WHITE)
+          screen.blit(name_text, (x - name_text.get_width() // 2, y + SAUCER_SIZE // 2 + 5))
+  
+      if game.pharma_ufo:
+          x, y = int(game.pharma_ufo["pos"][0]), int(game.pharma_ufo["pos"][1])
+          pygame.draw.circle(screen, BLUE, [x, y], SAUCER_SIZE // 2, 1)
+          name_text = assets["font"].render(f"PHARMA ({game.pharma_ufo['hits']})", True, WHITE)
+          screen.blit(name_text, (x - name_text.get_width() // 2, y + SAUCER_SIZE // 2 + 5))
+  
+      if game.dei_ufo:
+          x, y = int(game.dei_ufo["pos"][0]), int(game.dei_ufo["pos"][1])
+          pygame.draw.circle(screen, PINK, [x, y], SAUCER_SIZE // 2, 1)
+          name_text = assets["font"].render(f"DEI ({game.dei_ufo['hits']})", True, WHITE)
+          screen.blit(name_text, (x - name_text.get_width() // 2, y + SAUCER_SIZE // 2 + 5))
+  
+      if game.isis_ufo:
+          x, y = int(game.isis_ufo["pos"][0]), int(game.isis_ufo["pos"][1])
+          pygame.draw.circle(screen, MAUVE, [x, y], SAUCER_SIZE // 2, 1)
+          name_text = assets["font"].render(f"ISIS ({game.isis_ufo['hits']})", True, WHITE)
+          screen.blit(name_text, (x - name_text.get_width() // 2, y + SAUCER_SIZE // 2 + 5))
+  
+      if game.plannedparenthood_ufo:
+          x, y = int(game.plannedparenthood_ufo["pos"][0]), int(game.plannedparenthood_ufo["pos"][1])
+          pygame.draw.circle(screen, PINK, [x, y], SAUCER_SIZE // 2, 1)
+          name_text = assets["font"].render(f"PLANNED ({game.plannedparenthood_ufo['hits']})", True, WHITE)
+          screen.blit(name_text, (x - name_text.get_width() // 2, y + SAUCER_SIZE // 2 + 5))
+  
+      if game.demon_ufo:
+          x, y = int(game.demon_ufo["pos"][0]), int(game.demon_ufo["pos"][1])
+          pygame.draw.circle(screen, RED, [x, y], SAUCER_SIZE // 2, 1)
+          name_text = assets["font"].render(f"DEMON ({game.demon_ufo['hits']})", True, WHITE)
+          screen.blit(name_text, (x - name_text.get_width() // 2, y + SAUCER_SIZE // 2 + 5))
+  
+      if game.angel_ufo:
+          x, y = int(game.angel_ufo["pos"][0]), int(game.angel_ufo["pos"][1])
+          pygame.draw.circle(screen, WHITE, [x, y], SAUCER_SIZE // 2, 1)
+          name_text = assets["font"].render(f"ANGEL ({game.angel_ufo['hits']})", True, WHITE)
+          screen.blit(name_text, (x - name_text.get_width() // 2, y + SAUCER_SIZE // 2 + 5))
+  
+      if game.doge_ufo:
+          x, y = int(game.doge_ufo["pos"][0]), int(game.doge_ufo["pos"][1])
+          pygame.draw.circle(screen, YELLOW, [x, y], SAUCER_SIZE // 2, 1)
+          name_text = assets["font"].render(f"DOGE ({game.doge_ufo['hits']})", True, WHITE)
+          screen.blit(name_text, (x - name_text.get_width() // 2, y + SAUCER_SIZE // 2 + 5))
+  
+      if game.trump_ufo:
+          x, y = int(game.trump_ufo["pos"][0]), int(game.trump_ufo["pos"][1])
+          pygame.draw.circle(screen, ORANGE, [x, y], SAUCER_SIZE // 2, 1)
+          name_text = assets["font"].render(f"TRUMP ({game.trump_ufo['hits']})", True, WHITE)
+          screen.blit(name_text, (x - name_text.get_width() // 2, y + SAUCER_SIZE // 2 + 5))
+  
+      if game.voxpop_ufo:
+          x, y = int(game.voxpop_ufo["pos"][0]), int(game.voxpop_ufo["pos"][1])
+          pygame.draw.circle(screen, CYAN, [x, y], SAUCER_SIZE // 2, 1)
+          name_text = assets["font"].render(f"VOXPOP ({game.voxpop_ufo['hits']})", True, WHITE)
+          screen.blit(name_text, (x - name_text.get_width() // 2, y + SAUCER_SIZE // 2 + 5))
+  
+      # Scrolls
+      for scroll in game.scrolls:
+          lines = game.poems[scroll["poem_idx"]].split("\n")
+          for i, line in enumerate(lines):
+              text = assets["scroll_font"].render(line, True, YELLOW)
+              screen.blit(text, (scroll["pos"][0], scroll["pos"][1] + i * 40))
+          scroll["timer"] -= 1
+          if scroll["timer"] <= 0:
+              game.scrolls.remove(scroll)
+  
+      # HUD
+      # Health (bottom left) - Using hits as health per your GameState
+      health_text = assets["font"].render(f"Health: {game.hits}", True, RED)
+      screen.blit(health_text, (10, SCREEN_HEIGHT - 40))
+      # Alignment bar (center)
+      alignment = 0  # Default since your alignment is a string; adjust if numeric elsewhere
+      if game.alignment == "rapture":
+          alignment = 100
+      elif game.alignment == "evil":
+          alignment = -100
+      elif game.alignment == "zen":
+          alignment = 0
+      bar_width = 200
+      bar_height = 20
+      bar_x = (SCREEN_WIDTH - bar_width) // 2
+      bar_y = SCREEN_HEIGHT - 60
+      pygame.draw.rect(screen, WHITE, (bar_x, bar_y, bar_width, bar_height), 2)
+      fill_width = (alignment + 100) * bar_width // 200
+      fill_color = GREEN if alignment > 0 else RED if alignment < 0 else BLUE
+      pygame.draw.rect(screen, fill_color, (bar_x, bar_y, fill_width, bar_height))
+      # Scores (top right)
+      score_text = assets["font"].render(f"Score: {game.score}", True, YELLOW)
+      funding_text = assets["font"].render(f"USAID: ${game.usaid_funding:,}T", True, WHITE)
+      lives_text = assets["font"].render(f"Lives: {'Infinite' if game.god_mode else game.lives}", True, YELLOW)
+      screen.blit(score_text, (SCREEN_WIDTH - score_text.get_width() - 20, 20))
+      screen.blit(funding_text, (SCREEN_WIDTH - funding_text.get_width() - 20, 60))
+      screen.blit(lives_text, (SCREEN_WIDTH - lives_text.get_width() - 20, 100))
+  
+      # Ticker
+      ticker_text = get_ticker_text(game, assets, frame_count)
+      ticker_surface = assets["font"].render(ticker_text, True, WHITE)
+      ticker_pos = game.ticker_pos if hasattr(game, 'ticker_pos') else SCREEN_WIDTH
+      game.ticker_pos = ticker_pos - 2 if ticker_pos > -ticker_surface.get_width() else SCREEN_WIDTH
+      screen.blit(ticker_surface, (10, SCREEN_HEIGHT - 20))
+  
+      # Overlays (pause, quit, manual)
+      if game.paused:
+          fade_surface = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT))
+          fade_surface.fill(BLACK)
+          fade_surface.set_alpha(128)
+          screen.blit(fade_surface, (0, 0))
+      if game.quit_confirm:
+          quit_bg = pygame.Surface((400, 200))
+          quit_bg.fill(BLACK)
+          quit_bg.set_alpha(200)
+          quit_msg = assets["font"].render(f"You’re Giving UP already {game.player_name}?", True, WHITE)
+          quit_options = assets["font"].render("Y (Loser) / N (Winner)", True, WHITE)
+          y_sel = assets["font"].render("Y", True, YELLOW if game.quit_selection == "Y" else WHITE)
+          n_sel = assets["font"].render("N", True, YELLOW if game.quit_selection == "N" else WHITE)
+          screen.blit(quit_bg, (SCREEN_WIDTH // 2 - 200, SCREEN_HEIGHT // 2 - 100))
+          screen.blit(quit_msg, (SCREEN_WIDTH // 2 - quit_msg.get_width() // 2, SCREEN_HEIGHT // 2 - 50))
+          screen.blit(quit_options, (SCREEN_WIDTH // 2 - quit_options.get_width() // 2, SCREEN_HEIGHT // 2))
+          screen.blit(y_sel, (SCREEN_WIDTH // 2 - 70, SCREEN_HEIGHT // 2))
+          screen.blit(n_sel, (SCREEN_WIDTH // 2 + 50, SCREEN_HEIGHT // 2))
+      if game.show_manual:
+          manual_bg = pygame.Surface((SCREEN_WIDTH - 200, SCREEN_HEIGHT - 200))
+          manual_bg.fill(BLACK)
+          manual_bg.set_alpha(200)
+          manual_text = [
+              f"Deep Sea NN Wars Manual - RTFM, {game.player_name}!",
+              "U: Close - Arrow/WASD: Move",
+              "Space: Shoot - M: Missiles - H: Jump",
+              "Q: Quit (Y/N) - P: Pause - S: Save",
+              "C: Continue - N: New Game",
+              f"{game.player_name}, read or crash!",
+              "Hint: Type GODMODE for cheat!",
+              "Bonus: +1 Life & 30s Invuln applied!"
+          ]
+          for i, line in enumerate(manual_text):
+              text = assets["font"].render(line, True, WHITE)
+              screen.blit(text, (SCREEN_WIDTH // 2 - text.get_width() // 2, SCREEN_HEIGHT // 2 - 100 + i * 40))
+          screen.blit(manual_bg, (100, 100))
+  
+  def get_ticker_text(game, assets, frame_count):
+      """Dynamic ticker based on alignment."""
+      if game.ticker_message:
+          return game.ticker_message
+      alignment = game.alignment
+      if alignment == "rapture":
+          return assets["ticker"]["good"]
+      elif alignment == "evil":
+          return assets["ticker"]["evil"]
+      else:
+          return assets["ticker"]["neutral"]
+  --- End of gameplay_rendering.py ---
+  [File] main.py
+  # Metadata: Last Modified=2025-03-09 12:52:06 PST
+  # Imports: import pygame, import os, import subprocess, import random, import time, from constants import *, from game_state import GameState, from game_logic import update_game_state, from rendering import draw_screen, from assets import load_assets, save_game_state, load_game_state, load_game_over_sounds, load_music, play_sound, play_single_sound, from gameplay_rendering import render_gameplay, from title_rendering import draw_title_screen, from datetime import datetime
+  # Functions: load_last_player, save_last_player, load_ticker_lines, main
+  # Known Features: None
+  --- Contents of main.py ---
+  import pygame
+  import os
+  import subprocess
+  import random
+  import time
+  from constants import *
+  from game_state import GameState
+  from game_logic import update_game_state
+  from rendering import draw_screen
+  from assets import load_assets, save_game_state, load_game_state, load_game_over_sounds, load_music, play_sound, play_single_sound
+  from gameplay_rendering import render_gameplay
+  from title_rendering import draw_title_screen
+  from datetime import datetime
+  
+  BASE_DIR = "/Users/len/Downloads/Deep Sea NN Wars/"
+  SOUND_DIR = os.path.join(BASE_DIR, "Sound")
+  SCRIPT_DIR = os.path.join(BASE_DIR, "Scripts")
+  GAMESTATE_DIR = os.path.join(BASE_DIR, "GameState")
+  
+  pygame.mixer.pre_init(44100, -16, 2, 512)
+  try:
+      pygame.init()
+      pygame.mixer.init()
+  except pygame.error as e:
+      print(f"Pygame init failed: {e}—running without sound")
+      pygame.mixer.init = lambda: None
+  
+  screen = pygame.display.set_mode((WIDTH, HEIGHT))
+  pygame.display.set_caption("Deep Sea NN Wars: Where the Narrative Lies Deep")
+  
+  def load_last_player():
+      path = os.path.join(GAMESTATE_DIR, "last_player.txt")
+      try:
+          os.makedirs(GAMESTATE_DIR, exist_ok=True)
+          with open(path, "r") as f:
+              return f.read().strip()
+      except (IOError, PermissionError) as e:
+          print(f"Failed to load last player (continuing): {e}")
+          return ""
+  
+  def save_last_player(name):
+      path = os.path.join(GAMESTATE_DIR, "last_player.txt")
+      try:
+          os.makedirs(GAMESTATE_DIR, exist_ok=True)
+          with open(path, "w") as f:
+              f.write(name)
+      except (IOError, PermissionError) as e:
+          print(f"Failed to save last player: {e}")
+  
+  def load_ticker_lines():
+      ticker_dir = os.path.join(BASE_DIR, "Assets", "Text", "News")
+      all_lines = []
+      for root, _, files in os.walk(ticker_dir):
+          for file in files:
+              if file == "NewsTicker.txt":
+                  path = os.path.join(root, file)
+                  try:
+                      with open(path, "r", encoding="utf-8") as f:
+                          lines = [line.strip() for line in f if line.strip() and not line.startswith("Network:") and not line.startswith("Tagline:")]
+                          all_lines.extend(lines)
+                  except Exception as e:
+                      print(f"Failed to load ticker {path}: {e}")
+      return all_lines if all_lines else ["No news today—blast away!"]
+  
+  def main():
+      print("Loading assets...")
+      start_time = time.time()
+      assets = load_assets()
+      assets["font_large"] = pygame.font.Font(None, 200)
+      print(f"Assets loaded in {time.time() - start_time:.2f}s.")
+  
+      clock = pygame.time.Clock()
+      running = True
+      last_player_name = load_last_player()
+      ticker_lines = load_ticker_lines()
+      while running:
+          dev_mode = False
+          game = GameState(player_name=last_player_name)
+          frame_count = 0
+          name = last_player_name
+          state = "any_key"
+          game.random_key = random.choice([pygame.K_x, pygame.K_z, pygame.K_j, pygame.K_k, pygame.K_l, pygame.K_q])
+          game.ticker_lines = ticker_lines
+          game.ticker_index = 0
+          game.ticker_alpha = 0
+          backspace_held = 0
+  
+          # Any Key Screen
+          while state == "any_key" and running:
+              screen.fill(BLACK)
+              draw_title_screen(game, frame_count, screen, assets)
+              pygame.display.flip()
+              for event in pygame.event.get():
+                  if event.type == pygame.QUIT:
+                      running = False
+                  elif event.type == pygame.KEYDOWN:
+                      if event.key == game.random_key:
+                          game.any_key_pressed = True
+                          state = "nfo"
+                          print("Any key pressed, moving to NFO")
+                      elif event.key == pygame.K_ESCAPE:
+                          running = False
+              clock.tick(60)
+              frame_count += 1
+  
+          if not running:
+              break
+  
+          # NFO + Name Input
+          pygame.mixer.stop()
+          play_single_sound(assets.get("title_sound"), 0, 0.2)
+          print("Background title.wav queued")
+          screen.fill(BLACK)
+          draw_title_screen(game, frame_count, screen, assets)
+          pygame.display.flip()
+          play_sound(assets.get("stingers_sounds", []), 2)
+          print("Stinger queued with fadeout")
+          pygame.mixer.Channel(2).fadeout(2000)  # Fade last 2s
+          game.show_name = False
+          stinger_start = frame_count
+          while state == "nfo" and running:
+              if frame_count - stinger_start >= 180 and not game.show_name:  # ~3s for stinger
+                  game.show_name = True
+                  pygame.time.wait(5000)  # 5s delay
+                  play_sound(assets.get("welcome_sounds", []), 2)
+                  print("Welcome sound queued")
+                  play_sound(assets.get("name_sounds", []), 2)
+                  print("Name sound queued")
+              for event in pygame.event.get():
+                  if event.type == pygame.QUIT:
+                      running = False
+                  elif event.type == pygame.KEYDOWN and game.show_name:
+                      try:
+                          if event.key == pygame.K_RETURN:
+                              if hasattr(game, "name_change_confirm") and game.name_change_confirm:
+                                  if game.name_change_selection == "Y":
+                                      game.player_name = name
+                                      save_last_player(name)
+                                      last_player_name = name
+                                      game.intro_shown = True
+                                      state = "intro"
+                                      pygame.mixer.fadeout(500)
+                                      play_single_sound(os.path.join(BASE_DIR, "Sound", "Startup", "Story", "story.wav"), 1)
+                                      print("New name confirmed, Story.wav queued")
+                                  elif game.name_change_selection == "N":
+                                      name = last_player_name
+                                      game.player_name = name
+                                      del game.name_change_confirm
+                                      print("Name change cancelled")
+                              elif name and name != last_player_name and last_player_name:
+                                  game.name_change_confirm = True
+                                  game.name_change_selection = "N"  # Default N
+                                  game.name_entered = True
+                              elif name:
+                                  game.player_name = name
+                                  save_last_player(name)
+                                  last_player_name = name
+                                  game.intro_shown = True
+                                  state = "intro"
+                                  pygame.mixer.fadeout(500)
+                                  play_single_sound(os.path.join(BASE_DIR, "Sound", "Startup", "Story", "story.wav"), 1)
+                                  print("Name locked, Story.wav queued")
+                          elif event.key == pygame.K_ESCAPE and not hasattr(game, "name_change_confirm"):
+                              running = False
+                          elif event.key == pygame.K_BACKSPACE:
+                              name = name[:-1] if name else ""
+                              game.player_name = name
+                              backspace_held = 1
+                          elif hasattr(game, "name_change_confirm") and game.name_change_confirm:
+                              if event.key == pygame.K_y:
+                                  game.name_change_selection = "Y"
+                              elif event.key == pygame.K_n:
+                                  game.name_change_selection = "N"
+                          elif event.key != pygame.K_RETURN and event.key != pygame.K_ESCAPE:
+                              name += event.unicode if event.unicode else ""
+                              game.player_name = name
+                      except Exception as e:
+                          print(f"Name input error: {e}")
+  
+              # Rapid backspace
+              if pygame.key.get_pressed()[pygame.K_BACKSPACE] and name and game.show_name:
+                  backspace_held += 1
+                  if backspace_held > 10 and backspace_held % 5 == 0:
+                      name = name[:-1]
+                      game.player_name = name
+              else:
+                  backspace_held = 0
+  
+              screen.fill(BLACK)
+              draw_title_screen(game, frame_count, screen, assets)
+              pygame.display.flip()
+              clock.tick(60)
+              frame_count += 1
+  
+          if not running:
+              break
+  
+          # Intro Sequence
+          while state == "intro" and running:
+              screen.fill(BLACK)
+              draw_title_screen(game, frame_count, screen, assets)
+              if hasattr(game, "intro_phase") and game.intro_phase == "done":
+                  state = "launch"
+                  pygame.mixer.fadeout(500)
+                  play_sound(assets.get("prepare_sounds", []), 2)
+                  game.launch_transition = True
+                  print("Prepare sound queued, starting launch")
+              pygame.event.pump()
+              pygame.display.flip()
+              clock.tick(60)
+              frame_count += 1
+  
+          if not running:
+              break
+  
+          # Launch Transition
+          while state == "launch" and running:
+              screen.fill(BLACK)
+              draw_title_screen(game, frame_count, screen, assets)
+              pygame.display.flip()
+              frame_count += 1
+              clock.tick(60)
+              if frame_count % 60 == 0:
+                  state = "game"
+                  game.launch_transition = False
+                  play_sound(assets.get("launch_sounds", []), 2)
+                  game.game_started = True
+                  game.game_over = False
+                  game.ticker_queue = ticker_lines
+                  try:
+                      load_music(os.path.join(BASE_DIR, "Sound", "General", "background_music.wav"), 0.5, fade_ms=2000)
+                  except Exception as e:
+                      print(f"Failed to load background music: {e}")
+                  print("Launch sound queued, entering game")
+  
+          if not running:
+              break
+  
+          # Gameplay
+          while state == "game" and running:
+              for event in pygame.event.get():
+                  if event.type == pygame.QUIT:
+                      running = False
+                  elif event.type == pygame.KEYDOWN:
+                      if event.key in (pygame.K_n, pygame.K_RETURN):
+                          running = False
+                          break
+  
+              try:
+                  should_restart = update_game_state(game, frame_count, assets, pygame.key.get_pressed(), False, False, "", dev_mode)
+                  if should_restart:
+                      state = "any_key"
+                      game.intro_shown = False
+              except Exception as e:
+                  print(f"Game state update failed: {e}")
+                  running = False
+  
+              screen.fill(BLACK)
+              draw_screen(game, frame_count, screen, assets)
+              pygame.display.flip()
+  
+              frame_count += 1
+              clock.tick(60)
+              print(f"Drawing frame {frame_count}: game_started={game.game_started}, game_over={game.game_over}, launch_transition={game.launch_transition}")
+  
+      pygame.mixer.stop()
+      pygame.quit()
+  
+  if __name__ == "__main__":
+      main()
+  --- End of main.py ---
+  [File] powerups.py
+  # Metadata: Last Modified=2025-03-04 22:41:36 PST
+  # Imports: import random, from constants import *
+  # Functions: __init__, spawn_power_up, update_power_ups
+  # Known Features: None
+  --- Contents of powerups.py ---
+  import random
+  from constants import *
+  
+  class PowerUps:
+      def __init__(self, game):
+          self.game = game
+          self.power_up_types = [
+              ("speed_boost", 900, "Speed Boost Activated!", GREEN),
+              ("fast_fire", 900, "Fast Fire Activated!", GREEN),
+              ("triple_shot", 900, "Triple Shot Activated!", GREEN),
+              ("hellfire_missiles", 300, "Hellfire Missiles Online!", RED),
+              ("divine_bolt", 300, "Divine Bolt Charged!", BLUE),
+              ("grace_strike", 300, "Grace Strike Ready!", BLUE),
+              ("emf_pulse", 300, "EMF Pulse Engaged!", CYAN)
+          ]
+  
+      def spawn_power_up(self):
+          if random.random() < 0.01 and not self.game.active_power_up and self.game.score >= 500:
+              power_up, duration, text, color = random.choice(self.power_up_types)
+              self.game.active_power_up = power_up
+              self.game.power_up_timer = duration
+              self.game.power_up_text = text
+              if power_up == "hellfire_missiles" and self.game.alignment != "evil":
+                  self.game.active_power_up = None
+              elif power_up in ["divine_bolt", "grace_strike"] and self.game.alignment != "rapture":
+                  self.game.active_power_up = None
+  
+      def update_power_ups(self, frame_count):
+          if self.game.active_power_up:
+              self.game.power_up_timer -= 1
+              if self.game.power_up_timer <= 0:
+                  self.game.active_power_up = None
+                  self.game.double_bullets = False
+              elif self.game.active_power_up == "triple_shot":
+                  self.game.double_bullets = True
+              elif self.game.active_power_up == "hellfire_missiles" and frame_count % 60 == 0 and self.game.holy_trinity_mothership:
+                  self.game.holy_trinity_mothership = None
+                  self.game.score += 100
+                  self.game.usaid_funding += 200_000_000_000
+                  self.game.corruption_index = min(100, self.game.corruption_index + 5)
+                  self.game.ticker_message = "Holy Trinity Mothership Destroyed—Evil Rises!"
+              elif self.game.active_power_up in ["divine_bolt", "grace_strike"] and frame_count % 60 == 0 and self.game.lucifer_mothership:
+                  self.game.lucifer_mothership = None
+                  self.game.score += 100
+                  self.game.usaid_funding -= 200_000_000_000
+                  self.game.corruption_index = max(0, self.game.corruption_index - 5)
+                  self.game.ticker_message = "Lucifer Mothership Smited—Good Prevails!"
+  --- End of powerups.py ---
+  [File] rendering.py
+  # Metadata: Last Modified=2025-03-08 18:17:55 PST
+  # Imports: import pygame, from constants import *, from title_rendering import draw_title_screen, from gameplay_rendering import render_gameplay, from game_over_rendering import draw_game_over_screen
+  # Functions: draw_screen
+  # Known Features: None
+  --- Contents of rendering.py ---
+  import pygame
+  from constants import *
+  from title_rendering import draw_title_screen
+  from gameplay_rendering import render_gameplay
+  from game_over_rendering import draw_game_over_screen
+  
+  def draw_screen(game, frame_count, screen, assets):
+      screen.fill(BLACK)  # Clear every frame
+      if not game.game_started and not game.game_over:
+          # Basic title screen if title_rendering.py fails
+          font = assets.get("font", pygame.font.Font(None, 45))
+          title_text = font.render("Deep Sea NN Wars - Press G/M/R", True, WHITE)
+          name_prompt = font.render(f"Name: {game.player_name}", True, WHITE)
+          screen.blit(title_text, (WIDTH // 2 - title_text.get_width() // 2, HEIGHT // 2 - 50))
+          screen.blit(name_prompt, (WIDTH // 2 - name_prompt.get_width() // 2, HEIGHT // 2 + 20))
+          try:
+              draw_title_screen(game, frame_count, screen, assets)
+          except Exception as e:
+              print(f"Title rendering failed: {e}")
+      elif game.game_over:
+          try:
+              draw_game_over_screen(game, frame_count, screen, assets)
+          except Exception as e:
+              print(f"Game over rendering failed: {e}")
+      else:
+          try:
+              render_gameplay(game, frame_count, screen, assets)
+          except Exception as e:
+              print(f"Gameplay rendering failed: {e}")
+      pygame.display.flip()  # Update screen
+  --- End of rendering.py ---
+  [File] title_rendering.py
+  # Metadata: Last Modified=2025-03-09 12:51:42 PST
+  # Imports: import pygame, import math, import random, from constants import *
+  # Functions: draw_title_screen
+  # Known Features: None
+  --- Contents of title_rendering.py ---
+  import pygame
+  import math
+  import random
+  from constants import *
+  
+  nfo_art = [
+      "   .-------------------------------------------------.",
+      "  /    DEEP SEA NN WARS - PRESENTED BY xAI          \\",
+      " /  WHERE THE NARRATIVE LIES DEEP - REL: 03/04/25   \\",
+      "|-----------------------------------------------------|",
+      "|  * GREETZ: Razor 1911, Fairlight, TRUTHSEEKERS '25  |",
+      "|  * SERIAL: SEA-2169-NARR-DEEP - NO CALLS PLZ!       |",
+      " `----------------------------------------------------'"
+  ]
+  
+  def draw_title_screen(game, frame_count, screen, assets):
+      # Any key screen
+      if not hasattr(game, "any_key_pressed"):
+          print("Rendering any key screen")
+          font = assets["font"]
+          text = font.render(f"Press any key to start... ({pygame.key.name(game.random_key)}) or ESC to Quit", True, WHITE)
+          screen.blit(text, (WIDTH // 2 - text.get_width() // 2, HEIGHT // 2))
+  
+      # NFO + Name input
+      elif not game.intro_shown:
+          print("Rendering NFO art")
+          for i, line in enumerate(nfo_art):
+              text = assets["nfo_font"].render(line, True, WHITE)
+              screen.blit(text, (WIDTH // 2 - text.get_width() // 2, HEIGHT // 4 + i * 30 - 90))  # Larger spacing
+          if hasattr(game, "show_name") and game.show_name:
+              print("Rendering name prompt")
+              prompt = assets["font"].render("What is your Name, Captain? (Enter to Confirm, ESC to Quit)", True, WHITE)
+              name_text = assets["font"].render(game.player_name or " ", True, WHITE)
+              screen.blit(prompt, (WIDTH // 2 - prompt.get_width() // 2, HEIGHT // 2 - 50))
+              screen.blit(name_text, (WIDTH // 2 - name_text.get_width() // 2, HEIGHT // 2))
+              if not hasattr(game, "name_entered") and frame_count % 30 < 15:
+                  cursor_x = WIDTH // 2 + name_text.get_width() // 2
+                  cursor_y = HEIGHT // 2 + name_text.get_height() // 2
+                  pygame.draw.line(screen, WHITE, (cursor_x, cursor_y - name_text.get_height() // 2), (cursor_x, cursor_y + name_text.get_height() // 2), 2)
+              # Inline name change confirmation
+              if hasattr(game, "name_change_confirm") and game.name_change_confirm:
+                  confirm_msg = assets["font"].render("Previous Save will be lost. High Scores and Stats Retained.", True, WHITE)
+                  yn_prompt = assets["font"].render("Hit Y [enter] for Yes or N [enter] for No", True, WHITE)
+                  y_text = assets["font"].render("Y", True, YELLOW if game.name_change_selection == "Y" else WHITE)
+                  n_text = assets["font"].render("N", True, YELLOW if game.name_change_selection == "N" else WHITE)
+                  screen.blit(confirm_msg, (WIDTH // 2 - confirm_msg.get_width() // 2, HEIGHT // 2 + 50))
+                  screen.blit(yn_prompt, (WIDTH // 2 - yn_prompt.get_width() // 2, HEIGHT // 2 + 80))
+                  screen.blit(y_text, (WIDTH // 2 - 50, HEIGHT // 2 + 110))
+                  screen.blit(n_text, (WIDTH // 2 + 50, HEIGHT // 2 + 110))
+          # Ticker
+          if hasattr(game, "ticker_alpha"):
+              ticker_text = assets["font"].render(game.ticker_lines[game.ticker_index], True, YELLOW)
+              if ticker_text.get_width() > WIDTH - 100:
+                  offset = ((frame_count % 600) - 300) * -2 if frame_count % 1500 > 300 else 0
+                  ticker_surface = pygame.Surface((WIDTH - 100, ticker_text.get_height()), pygame.SRCALPHA)
+                  ticker_surface.blit(ticker_text, (offset, 0))
+              else:
+                  ticker_surface = ticker_text
+              ticker_surface.set_alpha(game.ticker_alpha)
+              screen.blit(ticker_surface, (50, HEIGHT - 100))
+              if frame_count < 300:
+                  game.ticker_alpha = min(255, game.ticker_alpha + 5)
+              elif frame_count % 1500 == 0:
+                  game.ticker_alpha = 0
+                  game.ticker_index = (game.ticker_index + 1) % len(game.ticker_lines)
+              elif frame_count % 1500 > 1425:
+                  game.ticker_alpha = max(0, game.ticker_alpha - 10)
+  
+      # Intro sequence
+      elif game.intro_shown and not game.game_started:
+          if not hasattr(game, "intro_phase"):
+              print("Starting intro sequence")
+              game.intro_phase = "title"
+              game.scroll_y = HEIGHT // 2
+              game.title_text = [
+                  "DEEP SEA NN WARS",
+                  "WHERE THE NARRATIVE LIES DEEP"
+              ]
+              game.story_text = [
+                  "",
+                  f"It’s 2169, {game.player_name}.",
+                  "Humanity’s sunk in a screen-soaked sea.",
+                  "Civil discourse drowned by the TikTok Tumble of 2087.",
+                  "Man Bun Militia Mutineers swapped shagging for scrolling.",
+                  "Tanking birth rates as soy-weak slackers stared at MSM-Net’s blue-pill feed.",
+                  "USAID’s $35T dark cash props up the lies.",
+                  "VoxPop’s glitchy growl fights back.",
+                  "",
+                  f"You’re an E-Mat, {game.player_name}.",
+                  "A Matrix warrior unplugged from the feed’s rip.",
+                  "Rise to EMF, then EMW.",
+                  "Blasting drones that drag mortals deep into info overload.",
+                  "MSM-Net bleats: ‘Help us Obey-bi Wan, {game.player_name}, you’re our only hope!’",
+                  "Sink the lies.",
+                  "Flood the dark wave.",
+                  "Or surf the chaos.",
+                  "Shape the narrative or drown!"
+              ]
+              game.stars = [(random.randint(0, WIDTH), random.randint(0, HEIGHT)) for _ in range(50)]
+  
+          # Title phase
+          if game.intro_phase == "title":
+              print(f"Rendering title, y={game.scroll_y}")
+              for star in game.stars:
+                  pygame.draw.circle(screen, WHITE, star, 1)
+              font = assets["font_large"]
+              for i, line in enumerate(game.title_text):
+                  y_pos = game.scroll_y - i * 60
+                  if y_pos > -60 and y_pos < HEIGHT:
+                      scale = max(0.5, 1.0 - ((HEIGHT - y_pos) / HEIGHT) * 0.5)
+                      text = font.render(line, True, YELLOW)
+                      text_scaled = pygame.transform.scale(text, (int(text.get_width() * scale), int(text.get_height() * scale)))
+                      screen.blit(text_scaled, (WIDTH // 2 - text_scaled.get_width() // 2, y_pos))
+              game.scroll_y -= 0.5
+              if game.scroll_y < HEIGHT // 4:
+                  game.intro_phase = "story"
+  
+          # Story phase
+          elif game.intro_phase == "story":
+              print(f"Rendering story, y={game.scroll_y}")
+              for star in game.stars:
+                  pygame.draw.circle(screen, WHITE, star, 1)
+              font = pygame.font.Font(None, 96)
+              for i, line in enumerate(game.story_text):
+                  y_pos = game.scroll_y - i * 48
+                  if y_pos > -48 and y_pos < HEIGHT:
+                      scale = max(0.5, 1.0 - ((HEIGHT - y_pos) / HEIGHT) * 0.5)
+                      text = font.render(line, True, (128, 128, 0))
+                      text_scaled = pygame.transform.scale(text, (int(text.get_width() * scale), int(text.get_height() * scale)))
+                      screen.blit(text_scaled, (WIDTH // 2 - text_scaled.get_width() // 2, y_pos))
+              game.scroll_y -= 0.5
+              if game.scroll_y < -len(game.story_text) * 48:
+                  game.intro_phase = "done"
+  
+      # Launch transition
+      if game.launch_transition:
+          print("Rendering launch transition")
+          prep_text = assets["font"].render("Preparing your Ship Captain...", True, WHITE)
+          screen.blit(prep_text, (WIDTH // 2 - prep_text.get_width() // 2, HEIGHT // 2 - 50))
+          ship_alpha = min(255, frame_count * 10)
+          ship_surface = pygame.Surface((50, 50))
+          ship_surface.fill(WHITE)
+          ship_surface.set_alpha(ship_alpha)
+          screen.blit(ship_surface, (WIDTH // 2 - 25, HEIGHT // 2 + 25))
+  --- End of title_rendering.py ---
+  [File] ufo_logic.py
+  # Metadata: Last Modified=2025-03-06 14:49:43 PST
+  # Imports: import random, import math, from constants import *
+  # Functions: spawn_ufo, spawn_mothership, update_ufos
+  # Known Features: None
+  --- Contents of ufo_logic.py ---
+  import random
+  import math
+  from constants import *
+  
+  def spawn_ufo(game, ufo_type, attr_name, size, hits):
+      spawn_x = random.choice([-size, WIDTH + size])
+      spawn_y = random.randint(0, HEIGHT)
+      while math.dist([spawn_x, spawn_y], game.player_pos) < SAFE_SPAWN_DISTANCE:
+          spawn_x = random.choice([-size, WIDTH + size])
+          spawn_y = random.randint(0, HEIGHT)
+      dx = random.uniform(UFO_SPEED_BASE / 2, UFO_SPEED_BASE) * (-1 if spawn_x > WIDTH else 1)
+      dy = random.uniform(-UFO_SPEED_BASE, UFO_SPEED_BASE)
+      setattr(game, attr_name, {"pos": [spawn_x, spawn_y], "dx": dx, "dy": dy, "size": size, "hits": hits})
+  
+  def spawn_mothership(game, mothership_type, attr_name):
+      spawn_x = random.choice([-MOTHERSHIP_SIZE, WIDTH + MOTHERSHIP_SIZE])
+      spawn_y = random.randint(0, HEIGHT)
+      while math.dist([spawn_x, spawn_y], game.player_pos) < SAFE_SPAWN_DISTANCE:
+          spawn_x = random.choice([-MOTHERSHIP_SIZE, WIDTH + MOTHERSHIP_SIZE])
+          spawn_y = random.randint(0, HEIGHT)
+      dx = random.uniform(MOTHERSHIP_SPEED / 2, MOTHERSHIP_SPEED) * (-1 if spawn_x > WIDTH else 1)
+      dy = random.uniform(-MOTHERSHIP_SPEED, MOTHERSHIP_SPEED)
+      setattr(game, attr_name, {"pos": [spawn_x, spawn_y], "dx": dx, "dy": dy, "size": MOTHERSHIP_SIZE, "active": False})
+  
+  ufo_types = [
+      ("cnn", "saucer"), ("ngo", "saucer"), ("climatecrisis", "climate_ufo"),
+      ("orangemanbad", "orange_man_ufo"), ("pharma", "pharma_ufo"), ("dei", "dei_ufo"),
+      ("isis", "isis_ufo"), ("plannedparenthood", "plannedparenthood_ufo"), ("demon", "demon_ufo"),
+      ("angel", "angel_ufo"), ("doge", "doge_ufo"), ("trump", "trump_ufo"), ("voxpop", "voxpop_ufo")
+  ]
+  mothership_types = [
+      ("holy_trinity", "holy_trinity_mothership"), ("lucifer", "lucifer_mothership"), ("zen", "zen_mothership")
+  ]
+  
+  def update_ufos(game, frame_count, assets, dev_mode=False):
+      if not game.game_started or game.paused or game.respawn_timer > 0 or game.game_over:
+          return
+  
+      # Adjusted spawn rates for visibility
+      if frame_count % 150 == 0 and random.random() < 0.2 and game.score >= 50:  # Lowered from 300, 0.1, 100
+          available_types = [t for t, attr in ufo_types if getattr(game, attr) is None]
+          if available_types:
+              ufo_type, attr_name = random.choice(available_types)
+              hits = 3 if ufo_type in ["climatecrisis", "pharma"] else 5 if ufo_type in ["isis", "demon"] else 1
+              spawn_ufo(game, ufo_type, attr_name, SAUCER_SIZE, hits)
+              if ufo_type == "ngo":
+                  getattr(game, attr_name)["is_dei"] = True
+              if dev_mode:
+                  print(f"Dev Mode: Spawned {ufo_type} UFO")
+  
+      if frame_count % 300 == 0 and random.random() < 0.1 and game.score >= 250:  # Lowered from 600, 0.05, 500
+          available_motherships = [t for t, attr in mothership_types if getattr(game, attr) is None]
+          if available_motherships:
+              mothership_type, attr_name = random.choice(available_motherships)
+              spawn_mothership(game, mothership_type, attr_name)
+              if dev_mode:
+                  print(f"Dev Mode: Spawned {mothership_type} mothership")
+  
+      for ufo_type, attr in ufo_types + mothership_types:
+          ufo = getattr(game, attr)
+          if ufo:
+              if "pulsed" in ufo and ufo["pulsed"]:
+                  ufo["pulse_timer"] -= 1
+                  if ufo["pulse_timer"] <= 0:
+                      del ufo["pulsed"]
+                      del ufo["pulse_timer"]
+                  continue
+  
+              ufo["pos"][0] += ufo["dx"]
+              ufo["pos"][1] += ufo["dy"]
+  
+              if attr in ["holy_trinity_mothership", "lucifer_mothership", "zen_mothership"]:
+                  if -MOTHERSHIP_SIZE <= ufo["pos"][0] <= WIDTH + MOTHERSHIP_SIZE and -MOTHERSHIP_SIZE <= ufo["pos"][1] <= HEIGHT + MOTHERSHIP_SIZE:
+                      if "linger_timer" not in ufo and random.random() < 0.05:
+                          ufo["linger_timer"] = 0
+                          ufo["active"] = True
+                      elif "linger_timer" in ufo:
+                          ufo["linger_timer"] += 1
+                          if ufo["linger_timer"] > LINGER_DURATION:
+                              ufo["active"] = True
+                  elif "active" in ufo and not ufo["active"] and "forcefield" not in ufo:
+                      ufo["forcefield"] = [{"pos": ufo["pos"].copy(), "dx": random.uniform(-2, 2), "dy": random.uniform(-2, 2)} for _ in range(3)]
+              else:
+                  if random.random() < 0.005 and game.score >= 50:  # Lowered from 100
+                      dx = game.player_pos[0] - ufo["pos"][0]
+                      dy = game.player_pos[1] - ufo["pos"][1]
+                      dist = math.sqrt(dx**2 + dy**2)
+                      if dist > 0:
+                          ufo["dx"] = (dx / dist) * UFO_SPEED_BASE
+                          ufo["dy"] = (dy / dist) * UFO_SPEED_BASE
+  
+                  if ufo_type == "orangemanbad" and random.random() < 0.01:
+                      game.orange_man_slow_timer = 300
+                      game.ticker_message = "Orange Man Bad slows you down!"
+                  elif ufo_type == "doge" and random.random() < 0.01:
+                      game.orange_man_boost_timer = 300
+                      game.ticker_message = "Doge boosts your speed!"
+  
+              if (ufo["pos"][0] < -ufo["size"] or ufo["pos"][0] > WIDTH + ufo["size"] or
+                  ufo["pos"][1] < -ufo["size"] or ufo["pos"][1] > HEIGHT + ufo["size"]):
+                  setattr(game, attr, None)
+  --- End of ufo_logic.py ---

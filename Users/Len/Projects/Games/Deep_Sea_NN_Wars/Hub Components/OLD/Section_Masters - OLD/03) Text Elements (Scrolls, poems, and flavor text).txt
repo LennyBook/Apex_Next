@@ -1,0 +1,70 @@
+03) Text Elements (Scrolls, poems, and flavor text) → (TOC)
+
+Grok: Summary: Flavour and hint system for Deep Sea NN Wars—scrolls (Lore, Fate, Echoes), poems, SMS, tickers—moved from old 03) to unlock sub-stories in 02).
+
+Description: Enhances narrative—scrolls (15 Lore, 15 Fate, 15 Echoes) drop in 04), 5-10 unlock 02)’s sub-stories (e.g., `Pirates_Voyage.txt`)—flavour hints (#Narrative) sourced from 02)’s `Len’s_Narrative_Rants.txt` (e.g., 08:38-12:23 CET, 16:42-18:25 CET Pirate-Zen, AI grey, TGDR process). Drop mechanics (#Gameplay) via 04)’s game_logic.py; file layout (#Structure) ties to 07). Poems (40+ Dev, themed snapshots), SMS (25+ random triggers), tickers (parody headlines) add chaos—player interprets via 02)’s rants. Synced to Dropbox. Pending additional rants from 12/03/2025 - 03/04/2025 chats via chat_parser.py (#Narrative #Future-WIP) for scroll, poem, SMS, and ticker flavor (#Chat-20250403-020).
+
+Key Files:
+
+→ Assets/Text/Story/Game Over/God/Outro_God.txt (DP-Paper File)
+→ Assets/Text/Story/Game Over/Lucifer/Outro_Lucifer.txt (DP-Paper File)
+→ Assets/Text/Story/Game Over/Zen/Outro_Zen.txt (DP-Paper File)
+→ Assets/Text/Story/Lore/lore_pirates.txt (DP-Paper File)
+→ Assets/Text/Story/Lore/lore_settlers.txt (DP-Paper File)
+→ Assets/Text/Story/Fate/fate_pilgrims.txt (DP-Paper File)
+→ Assets/Text/Story/Echoes/echoes_ai.txt (DP-Paper File)
+→ Assets/Text/Poems/Dev/dev_poems.txt (DP-Paper File)
+→ Assets/Text/Poems/Pilgrims/pilgrim_poems.txt (DP-Paper File)
+→ Assets/Text/Poems/Pirates/pirate_poems.txt (DP-Paper File)
+→ Assets/Text/Poems/AI/ai_poems.txt (DP-Paper File)
+→ Assets/Text/Poems/Settlers/settler_poems.txt (DP-Paper File)
+→ Assets/Text/SMS/Mom/sms_mom.txt (DP-Paper File)
+→ Assets/Text/SMS/Work/sms_work.txt (DP-Paper File)
+→ Assets/Text/SMS/Mates/sms_mates_male.txt (DP-Paper File)
+→ Assets/Text/SMS/Mates/sms_mates_female.txt (DP-Paper File)
+→ Assets/Text/SMS/Mates/sms_strange.txt (DP-Paper File)
+→ Assets/Text/News/CNN/newsticker_cnn.txt (DP-Paper File)
+→ Assets/Text/News/VoxPop/newsticker_voxpop.txt (DP-Paper File)
+→ Assets/Text/News/InfoWars/newsticker_infowars.txt (DP-Paper File)
+→ Assets/Text/News/Technology/newsticker_technology.txt (DP-Paper File)
+→ Assets/Text/News/Xpose/newsticker_xpose.txt (DP-Paper File)
+→ Assets/Text/News/Parody/newsticker_parody.txt (DP-Paper File)
+→ Assets/Text/News/Advertisers/newsticker_advertisers.txt (DP-Paper File)
+→ Assets/Text/Story/Speeches/speech.txt (DP-Paper File)
+
+Dependencies: game_logic.py (04) drops/triggers #Gameplay), gameplay_rendering.py (tickers #Gameplay), 02) sub-stories (unlocks #Narrative), 07) folder structure (#Structure)
+
+See Also: 02) Narrative Hub, 04) Gameplay, 07) Folder Structure
+
+Text Elements Enhancing Flavour:
+
+→ Scrolls—Lore, Fate, Echoes (15 each, 45 total, alignment-shifting #Narrative):
+- Lore Scrolls: e.g., lore_pirates.txt (pirate origins), lore_settlers.txt (settler hope). Pending chaos-themed lore from 12/03/2025 - 03/04/2025 chats (#Narrative #To-Test) (#Chat-20250403-020).
+- Fate Scrolls: e.g., fate_pilgrims.txt (pilgrim shifts).
+- Echoes Scrolls: e.g., echoes_ai.txt (AI grey).
+→ Poems—Dev-written (40+) and narrative-themed snapshots (#Narrative):
+- Dev Poems: dev_poems.txt—developer flair.
+- Pilgrim Poems: pilgrim_poems.txt—prophetic snapshots.
+- Pirate Poems: pirate_poems.txt—rude-to-cuck decline.
+- AI Poems: ai_poems.txt—tech warnings.
+- Settler Poems: settler_poems.txt—grounded hope. Pending dark humor snapshots from 12/03/2025 - 03/04/2025 chats (#Narrative #Future-WIP) (#Chat-20250403-020).
+→ SMS—Random messages (25+ proposed #Narrative):
+- Mom SMS: sms_mom.txt—nagging or care.
+- Work SMS: sms_work.txt—job noise.
+- Mates Male SMS: sms_mates_male.txt—bro chatter.
+- Mates Female SMS: sms_mates_female.txt—friend quips.
+- Strange SMS: sms_strange.txt—weird spam (e.g., furry-con invites). Pending weird rants from 12/03/2025 - 03/04/2025 chats—e.g., culture war spam (#Narrative #To-Test) (#Chat-20250403-020).
+→ News Tickers—Parody headlines (random/specific #Narrative):
+- CNN Ticker: newsticker_cnn.txt—CNN parody.
+- VoxPop Ticker: newsticker_voxpop.txt—VoxPop satire.
+- Info Wars Ticker: newsticker_infowars.txt—InfoWars riffs.
+- Technology Ticker: newsticker_technology.txt—tech jabs.
+- Xpose Ticker: newsticker_xpose.txt—Xpose mocks.
+- Parody Ticker: newsticker_parody.txt—covfefe, Trump UFO ties. Pending culture war jabs from 12/03/2025 - 03/04/2025 chats (#Narrative #Future-WIP) (#Chat-20250403-020).
+- Advertisers Ticker: newsticker_advertisers.txt—ad spoofs.
+→ Cutscenes—Scripted moments: speech.txt—arc beats (#Narrative).
+→ Jokes & Funnies—Humour bits: e.g., covfefe in newsticker_parody.txt, triggers with Trump UFOs (#Narrative).
+
+Tasks:
+
+→ To Do: Share .py files (120kb+) including game_logic.py for scroll/SMS/ticker triggers - See 00) Chat Tasks

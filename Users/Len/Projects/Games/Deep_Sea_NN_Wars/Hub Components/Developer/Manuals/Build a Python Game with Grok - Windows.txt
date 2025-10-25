@@ -1,0 +1,18 @@
+# Build a Python Game with Grok - Windows.txt
+# Updated: 2025-03-20 by Len & Grok
+
+# Purpose
+Setup Deep Sea NN Wars on Windows 11 (Feb 27, 2025).
+
+# Steps
+1. Chocolatey: powershell.exe -Command "iex ...".
+2. Python 3.12.2: choco install python --version=3.12.2.
+3. Deps: pip install pygame==2.5.2, pyttsx3==2.90, requests==2.31.0, beautifulsoup4==4.12.3; choco install ffmpeg --version=6.1.1; pip install pyinstaller==6.4.0.
+4. Files: C:\Users\<YourName>\Downloads\Asteroid Game\ (main.py, etc.).
+5. Script: nameGen.sh needs Windows rewrite or pre-gen .wav.
+6. Audio: mkdir Sound\General\Startup\Stingers, add .wav.
+7. Run: python main.py.
+8. Package: pyinstaller -F --add-data "Sound;Sound" ... main.py.
+
+# Notes
+- Grok checks newer deps—update later.

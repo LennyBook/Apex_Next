@@ -1,0 +1,19 @@
+# Playtester Guide v2.5.txt
+# Deep Sea NN Wars
+# Updated: 2025-03-20 by Len & Grok
+
+# Scenarios
+- Intro: 2069 scroll, name entry, gameplay—test CTD.
+- Gameplay: Shoot 16 UFOs (8 coded?), poems (5%), Safe Spaces (-5 pts/sec).
+- Motherships: C-key to God/Lucifer/Zen—test buffs.
+- Endings: God ($0), Lucifer ($70T+), Zen ($35T), Liberty (1T fund).
+
+# Checklists
+- UFOs: 8 coded (CNN, ClimateCrisis, etc.), prep 16 (Angel, Demon, etc.).
+- Safe Spaces: Meme spawn, -5 pts/sec, DEI recharge/crash.
+- SMS: 4-6/playthrough, 4th-wall.
+- Ticker: Parody news—aligned?
+- CTD: SyntaxError in gameplay_rendering.py—test post-rebuild.
+
+# TO_VERIFY:
+- All scenarios—live status unknown.

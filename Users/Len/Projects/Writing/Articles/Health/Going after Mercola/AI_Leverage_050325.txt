@@ -1,0 +1,21 @@
+File: AI_Leverage_050325.txt
+Purpose: Brainstorm AI use for Len’s health article project
+Path: Downloads/Projects/Articles/Health/Going after Mercola/
+Created: 05-03-2025
+Tags: #Writing-Article, #Health, #Essay-Fuel, #Process-Insight, #Data-Driven
+Status: Active
+
+Len’s Goal (05-03-2025):
+Build a catalogue of truthful, evergreen health articles, informed by everyday people’s opinions, not just mainstream or alternative spin. Leverage AI to amplify value, not churn clickbait.
+
+AI Ideas:
+1. Opinion scraping: Use AI to crawl forums (e.g., Reddit, HealthUnlocked), social media (e.g., X, Facebook groups), and blogs for real-time health discussions. Filter for sentiment (smooth sailing vs. uphill battle), tag topicality (trending vs. hottest), and log raw posts in Project_Tasks.txt—e.g., “Cancer therapy X: ‘My aunt swears by it, no data though’” (#Data-Driven).
+2. Voice synthesis: Feed Len’s rants (e.g., Mercola_Critique_050325.txt) into AI to generate articles in Len’s style. Cross-check with scraped opinions and research (e.g., NCI stats) to blend fact, opinion, and narrative—e.g., “Mercola’s hype vs. 68% survival data” (#Len-Creative, #Data-Driven).
+3. Topic radar: AI tracks health buzz (e.g., suppressed therapies) across platforms, ranking evergreen potential vs. pop culture noise. Suggests focus—e.g., “Cancer myths: 80% forum chatter, low data” (#Process-Insight).
+4. Fact-opinion split: AI parses Len’s input and scraped data, splitting verifiable facts (e.g., studies) from beliefs (e.g., “Big Pharma lies”). Outputs dual files: raw text + annotated version—e.g., “Fact: 2020s survival rates; Opinion: Mercola’s intent” (#Writing-Article).
+5. Reader pulse: AI simulates audience reactions based on opinion data—e.g., “60% distrust Mercola, 30% buy suppression”—to gauge reception before publishing (#Essay-Fuel).
+
+Notes:
+- Keep AI transparent: Log sources, flag Grok’s interpretations (#Grok’s-view).
+- Prioritize Len’s voice: AI enhances, doesn’t rewrite, unless Len says “summarize now.”
+- Evergreen focus: Weight scraped data for lasting relevance—e.g., “chronic illness struggles” over “latest diet fad.”

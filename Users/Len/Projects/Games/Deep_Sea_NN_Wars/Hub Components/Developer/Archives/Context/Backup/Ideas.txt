@@ -1,0 +1,37 @@
+Ideas for Deep Sea NN Wars - v2.5 (March 13, 2025)
+
+--- Story ---
+- God: No-name pilgrims, brimstone - "The flock burneth!"
+- Lucifer: Corruption, "Lord [lastname]" offers - "[firstname], utopia’s a lie!"
+- Zen: "Padawan" spiritual mush - "Karma’s vibes, dude!"
+- Liberty: [firstname] [lastname], grit - "Build it real!"
+
+--- Scrolls ---
+- God: "L. heralds wrath…" (3-5), "A savior riseth…".
+- Lucifer: "Glory tempts…" - no names.
+- Zen: "Padawan finds void…".
+- Liberty: "[lastname] carves freedom…".
+
+--- Poems ---
+- Lucifer: "Oi, [nickname], burn it down!"
+- Zen: "Equity’s zen, [firstname]!"
+- Liberty: "Grit ‘n’ guns, [lastname]!"
+- UFOs: Pharma - "Jab ye, profits!" DEI - "Crash for clout!"
+
+--- UFO Qualities ---
+- DEI: Erratic, 20% shot offer, 50% Safe Space recharge, windmill variant - template for all 16.
+- 16 Total: Angel, CNN, ClimateCrisis, DEI, DOGE, Demon, ISIS, NGO, NORA, OrangeManBad, Pharma, PlannedParenthood, TRUMP, VoxPop, Hare Krishna, Grok.
+
+--- SMS ---
+- Friend: "[firstname], rig’s junk!"
+- Spam: "[lastname], 2069 debt fix!"
+
+--- Ticker ---
+- Scrape: CNN (lies), VoxPop (rebel) - real news?
+- Parody: "CNN: 5G lies!" "VoxPop: Unplug it!"
+
+--- Battleships ---
+- DEI Dreadnought, Pharma Frigate, VoxPop Vanguard - conceptual ally ships.
+
+--- To-Do ---
+- Define 16 UFOs’ full qualities, draft 40 SMS, 20-30 ticker, rebuild .py files.

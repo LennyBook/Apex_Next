@@ -1,0 +1,47 @@
+# Deep Sea NN Wars - Grok Context (03/09/2025)
+- **Project**: Pygame shooter with satirical UFOs, radio streams, dev mode, mining (ourchat.txt).
+- **Root**: /Users/len/Downloads/Deep Sea NN Wars/
+- **Paths**:
+  - Assets/Python/: 12 .py files + patch_game_file.py (main, game_state, game_logic, constants, assets, rendering, title_rendering, gameplay_rendering, game_over_rendering, ufo_logic, powerups, endings)
+  - Assets/Sound/: .wav-only (General/, UFOs/, Songs/, Special/PlayerName/—empty, Startup/Welcome/, Startup/Name/, Startup/Prepare/, Startup/Launch/)
+  - Assets/Text/: News/*/NewsTicker.txt, Poems/Poem #<number>: <Title>.txt, nfo.txt (missing)
+  - GameState/: Empty—game creates last_player.txt, high_scores.txt, {player}.json
+  - Scripts/PlayerNameGen/: nameGen.sh for player audio
+- **Tools**: patch_game_file.py—paste full .py files into temp_patch.txt to update game files.
+- **Status**:
+  - Boots fast (0.44s), NFO art (black) → Name (black, input works) → Startup (Welcome sound, no Prepare) → Intro (black, loops) → C (Launch sound, back to NFO), unrated, name persists.
+  - 61 sounds loaded, RAM ~300MB (capped from 84GB).
+  - Random “any key” + ESC quit, black screen persists—rendering broken.
+- **Expected Flow**:
+  - NFO art (Assets/Text/nfo.txt or fallback) + ticker + “Press any key… (random) or ESC to Quit” + stinger.
+  - Name prompt (visible, last_player_name), Enter → Startup/Prepare sound → Intro (Star Wars scroll, once, large-to-small, C/M clear).
+  - C → Startup/Launch sound → Gameplay (ship spawns, no game-over flash).
+  - M → NFO, name persists.
+- **Issues**:
+  - Black screen: `title_rendering.py` not rendering—NFO, name, intro invisible.
+  - Sounds: Welcome plays early, no Prepare, Launch on C but no gameplay.
+  - Intro: Loops, no perspective—old `title_rendering.py` had it right.
+  - Gameplay: C → instant NFO—`game_over=True` early?
+- **Fixes Applied**:
+  - assets.py: .wav-only, 5-sound cap, added load_music/save_high_scores/save_game_state/load_game_state/load_game_over_sounds.
+  - main.py: NFO w/ stinger + random key + ESC, name persistence, startup sounds, Star Wars intro attempt, game flow—rendering off.
+  - title_rendering.py: NFO art, Star Wars intro w/ perspective, name prompt—black screen persists.
+  - game_logic.py: Keys param, rebuild_fund, UFO cap (10), os import, welcome sound once.
+  - game_state.py: Added rebuild_fund, asteroids, fade_out_timer, motherships, high_scores, game_over_fade_timer.
+  - constants.py: Added TEXT_SPACING, STATS_SPACING, SCREEN_WIDTH/HEIGHT, VIOLET/PINK/ORANGE/MAUVE.
+  - rendering.py: Fallback title text.
+- **Todos**:
+  - Fix black screen (title_rendering.py/main.py rendering).
+  - Sync sounds: Prepare after Enter, Launch on ship spawn.
+  - Restore Star Wars intro (once, perspective, C/M visible).
+  - Prevent early game-over (game_logic.py?).
+  - Add nfo.txt (Assets/Text/).
+  - Add poems to Text/Poems/ (Poem #21-26 ready).
+  - Add “crybaby” mode later (safespace, censored).
+  - Asteroid/mothership logic (game_logic.py/ufo_logic.py).
+  - Real ticker scrape (game_logic.py).
+- **Latest Files**: main.py, game_state.py, game_logic.py, assets.py, constants.py, rendering.py, title_rendering.py rebuilt—others from GrokFix_Python_20250308_161711.txt.
+- **Notes**:
+  - Older `title_rendering.py` had working NFO art + Star Wars intro—current version blacks out.
+  - `main.py` state machine loses visibility—`draw_title_screen` calls not rendering?
+  - Game tracks input (name, C/M) but screen stays black—Pygame display issue?

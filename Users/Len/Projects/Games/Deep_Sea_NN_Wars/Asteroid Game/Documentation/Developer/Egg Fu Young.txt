@@ -1,0 +1,44 @@
+--- Egg Fu Yung.txt ---
+Last Updated: February 28, 2025, 8:XX AM
+Purpose: Cheat sheet for Deep CNN Wars Easter eggs—devs and players welcome!
+
+--- In-Place Eggs ---
+1. Poem #1: Insight’s Dawn  
+   - Unlock: INSIGHT (Up, Down, Up, Up) after first death.  
+   - Display: “Egg 1/10: Poem #1” + text.
+
+2. Grok’s Crash  
+   - Unlock: GROKCRASH (Left, Right, Left, Down) after UFO hit.  
+   - Display: “Egg 2/10: ‘Built by xAI, crashed by Len!’”  
+
+3. Stinger Sting  
+   - Unlock: STINGER (Up, Up, Down, Down) on title after 3 names.  
+   - Display: “Egg 3/10: ‘Stingers saved—Feb 27!’”  
+
+4. Poem #2: Goosebumps Rise  
+   - Unlock: INSIGHT (Up, Down, Up, Up) after second death.  
+   - Display: “Egg 4/10: Poem #2” + text.
+
+5. Life Hack  
+   - Unlock: L33TLIFE (Right, Right, Left, Up) at 500 score.  
+   - Display: “Egg 5/10: ‘Live longer, nerd!’”  
+
+6. Power Surge  
+   - Unlock: ZAPZAP (Down, Up, Down, Up) at safe space 120 sec.  
+   - Display: “Egg 6/10: ‘Zapped up—juice flows!’”  
+
+7. UFO Chaos  
+   - Unlock: UFOSPIN (Left, Up, Right, Down) after 5 UFO kills in life.  
+   - Display: “Egg 7/10: ‘UFOs dance for ya!’”  
+
+8. Infinite Juice  
+   - Unlock: GODZILLA (Up, Down, Left, Right) after 10 thrust-only asteroid kills.  
+   - Display: “Egg 8/10: ‘Infinite ammo, nerd king!’”  
+
+9. Debt Wipe  
+   - Unlock: FREEMONEY (Right, Left, Up, Down) at $1T debt.  
+   - Display: “Egg 9/10: ‘Debt’s gone—spend wild!’”  
+
+10. Retro Flash  
+    - Unlock: 1985 (Down, Down, Up, Up) on game over after 3 losses.  
+    - Display: “Egg 10/10: ‘Retro vibes unlocked!’”

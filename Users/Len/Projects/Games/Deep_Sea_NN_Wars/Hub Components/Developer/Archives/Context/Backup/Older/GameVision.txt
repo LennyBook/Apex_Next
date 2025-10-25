@@ -1,0 +1,34 @@
+Date: 2025-03-13
+Game: Deep Sea NN Wars: Where the Narrative Lies Deep
+Tone: Adult, snarky, Firefly-Matrix mash—2069 rot, retro pixel art, 50s-2069 pop riffs
+Intent: 30-60 min parody shooter—blast UFOs, shape narrative, mock woke, break 4th wall (SMS, taunts)
+
+Core:
+- Length: 30 min base, 60 min full, 2 retries
+- Progression: E-Mat Cad CLEDet (0-500 pts, 1 hit), EMF Radiator (500-1500 pts, 3 hits), EMW Magnetar (1500-3000 pts, 5 hits), EMX Overlord (3000+ pts, 7 hits)
+- Alignment: Rapture ($0 USAID), Evil ($70T+), Zen (~$35T), Libertarian (1T fund) - kills/spares, USAID ±200B
+- Controls: Space (shoot), M (missiles), WASD/Arrows, H (hyperspace), S (spare), C (save), U (reward), F (backup)
+- Credits: Kills (+10), spares (+5), drops (+20), NORA (+50), mining (100-500)
+- UFOs: 15 - ngo, climatecrisis, orangemanbad, pharma, dei, isis, plannedparenthood, demon, angel, doge, trump, voxpop, cnn, NORA, grok
+- Motherships: God, Lucifer, Zen - Enter (end), Reject (skip), Keep Fighting (buff)
+- Trader: 1/18000 frames (faster > 2000c) - Missiles (500c), Chaff (200c)
+- Mining: 1/5000 frames, 80px asteroids, M-key minigame
+- NORA: 1/3000 frames (scales with USAID), cloud drains health/score
+Features:
+- Intro: “2069 sink-or-swim culture war,” 45s - Intro.txt
+- Names: “Fullname First Lastname,” variants (EMF Radiator [lastname], [nickname]) - rude swaps, Bob taunt
+- Scrolls: 15 each (Lore 5%, Echoes 3%, Fate 7%) - Pirate, AI, Pilgrim
+- Poems: 12/29 in-game (#1, #2, #5, #7, #8, #9, #12, #13, #23, #25, #27, #28), 2%, 25c
+- SMS: 25+, 4-6/playthrough, 3-5 min first, 1-2 min after - friend, family, work, spam
+- Ticker: CNN (corrupt), Xpose, Parody, Ads (Finance, Pharma, Shopping, Travel) - *Text/News/* loaded
+- Safe Spaces: 1/5000 frames, invulnerability, -5 pts/sec, DEI antics
+- Trigger Sensitive: 10-min, woke UFOs (Pronoun Patrol, “HowCanI.wav”), Ally Star
+- Helper Ships: 1/10 mins, F key (500c + 5 scrolls)
+- Endings: Rapture, Evil, Zen, Libertarian, God’s Warrior, Chaos Shepherd, Karma Weaver
+Pop Culture:
+- 50s: “Danger, [lastname]!” (Lost in Space)
+- 70s: “Obey-by Wan” (Star Wars)
+- 90s: E-Mat vs. MSM-Net (Matrix)
+- 2069: TikTok Tumble ‘59, Man Bun Marauders
+Humor:
+- Jibes: Woke (“DEI coddles [lastname]!”), fundamentalists (“Tongues ain’t ammo!”), Springer (“Jew-Kluxer brawl!”)

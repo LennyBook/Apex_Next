@@ -1,0 +1,53 @@
+File: Deep_Sea_NN_Wars_Hub.txt
+Purpose: Guides "Deep Sea NN Wars, Where the Narrative Lies Deep" Development as Post 2 for Grok Chats, with Table of Contents (TOC) Listing Sections (01-16) for Focus, Embedding Project Foundation for Core Setup
+Path: Downloads/Apex/Hubs/
+Envisioned by Len: 21-February-2025
+Version: 1.0.0
+Status: Active
+Part: 1 of 1
+Context Rule: Tracks Sibling Files (e.g., 1 of 3) When Relevant. CrashGuard: Updates Logged in Chat_Log_14-April-2025.txt
+Tags: [#Deep_Sea_NN_Wars, #Fiction, #Game, #For_Processing, #Narrative_Draft, #Project_Foundation, #High_Priority, #Medium_Priority, #Low_Priority]
+Grokked by Len and Grok: 14-April-2025
+
+[Project_Foundation]
+Purpose: Defines Core Setup for "Deep Sea NN Wars" as TOC 01
+Summary: 2069 Space Shooter with 46 UFOs, 4 Win States (Rapture, Lucifer, Zen, Libertarian), Blending Satire & Choice. Structural Glue Links Engine, Player Data, UI, & Runtime Systems. #Narrative_Draft, #Summary_Updated_20250414
+Overview: Replayable Game with AI Factions (e.g., Pirate_AI’s Oddballs), Emergent Stories via Text & UFO Interactions, Modular Mechanics (Combat, Trade, & Mining), and Assets (Text, Audio, & UFO Data). Python-Based Flask UI (PT Task 53) Links TOC to Files for Intranet Navigation. Engine Drives Gameplay Loop, Data Tracks Alignments, UI Enables Controls & Testing
+Structure:
+- Engine: Python Scripts (game_logic.py for Core Loop, ufo_logic.py for UFOs, main.py for Startup). Handles Gameplay, Rendering, & Mechanics (WASD, Space Controls). Dev/God Mode Menu (WIP, game_logic.py) for Playtesting
+- Assets: Text (Text_Elements.txt for Scrolls, Poems, & Flavor Text), Audio (Web Radio via rendering.py, PlayerName Audio via name_gen.sh), UFO Data (Assets/Text/UFOs/*.txt). Scanned by scan_assets_dirs.py
+- Data: game_state.py Tracks Alignments, Scores, & State (n.json, high_scores.txt, last_player.txt in GameState/). High Scores & Last Player Persist Across Sessions
+- Runtime: Ticker Text (gameplay_rendering.py for Dynamic Prompts), Audio Triggers (rendering.py), Asset Pulls (name_gen.sh). Ensures Smooth Gameplay & Immersion
+- Integration: Folder_Structure.txt Maps Assets/, GameState/, Sound/, Text/, Developer/Tools/. Tasks in Project_Tasks.txt, Filtered by #Deep_Sea_NN_Wars, #High_Priority. Pending Engine-Asset Sync Notes from 12/03/2025 - 03/04/2025 Chats (#To_Test, #Chat_20250403_020)
+Tags: [#Deep_Sea_NN_Wars, #Framework, #Mechanics, #Project_Foundation, #Narrative_Themes, #Gameplay, #Structure, #Engine, #Assets, #UI, #To_Test]
+
+Dependencies (Key Files):
+In: Downloads/Apex/Projects/Games/Deep_Sea_NN_Wars/Assets/Engine/
+→ assets.py (Manages Game Assets & Textures) ([Link])
+→ constants.py (Defines Game Constants & Parameters) ([Link])
+→ endings.py (Handles Win States & Endgame Logic) ([Link])
+→ game_logic.py (Core Gameplay Loop & Mechanics) ([Link])
+→ game_over_rendering.py (Renders Game Over Sequences) ([Link])
+→ game_state.py (Tracks Player & Game State) ([Link])
+→ gameplay_rendering.py (Renders Gameplay Visuals) ([Link])
+→ main.py (Initializes Game Startup) ([Link])
+→ powerups.py (Manages Power-Up Mechanics) ([Link])
+→ rendering.py (Handles General Rendering & Audio) ([Link])
+→ title_rendering.py (Renders Title Screen) ([Link])
+→ ufo_logic.py (Controls UFO Spawn & Behavior Logic) ([Link])
+In: Downloads/Apex/Tools/For_Processing/Deep_Sea_NN_Wars/
+→ Project_Tasks.txt (Lists Tasks for "Deep Sea NN Wars" Development) ([Link])
+In: Downloads/Apex/Tools/Runtime/
+→ name_gen.sh (Generates Names for Assets & Entities) ([Link])
+In: Downloads/Apex/Tools/Config_Files/
+→ Full_Tags.txt (Defines All Tags for Apex System) ([Link])
+In: Downloads/Apex/Manuals/
+→ Apex_Chat_Guide.txt (Guides Grok Chat Interactions) ([Link])
+In: Downloads/Apex/Projects/Games/Deep_Sea_NN_Wars/Assets/
+→ GameState/ (Saves, n.json, high_scores.txt, last_player.txt for Player Data)
+→ Sound/ (Audio Assets for Gameplay)
+→ Text/ (Text Assets, Scrolls, & Poems)
+→ Text/UFOs/ (UFO Data Files, *.txt)
+→ Sound/Special/PlayerName/ (name_gen.sh Audio Output)
+→ Developer/Tools/ (Scripts like scan_assets_dirs.py for Asset Scans)
+

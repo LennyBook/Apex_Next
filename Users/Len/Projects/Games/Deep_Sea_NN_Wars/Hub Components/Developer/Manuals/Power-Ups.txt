@@ -1,0 +1,20 @@
+# Power-Ups.txt
+# Deep Sea NN Wars: Where the Narrative Lies Deep
+# Updated: 2025-03-20 by Len & Grok
+
+# Current
+- Homing Missiles (M): Locks UFO/asteroid, double damage—Demon/ISIS drops.
+- Hyperspace (H): Teleport, 2s invuln—mining/Zen blessing.
+
+# Planned
+- Alignment Boost: Shifts alignment (+10% Zen, -10% Evil)—motherships.
+- Shield Recharge: 50% health—Angel/mining.
+- Funding Spike: $5T USAID, Evil risk—ISIS/mining.
+- Alignment-Specific: Good (e.g., Divine Bolt?), Evil (e.g., Hellfire?), Zen (e.g., “Sustainable Chaos”?)—chat.
+
+# Notes
+- Tied to UFO kills, mining, motherships—balance TBD.
+- Visuals: assets.py (e.g., orb, missile icon).
+
+# TO_VERIFY:
+- All power-ups—live status unknown.

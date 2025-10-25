@@ -1,0 +1,18 @@
+File: Project_TOC.txt
+Purpose: Hyperlinked Navigation and Index for Deep Sea NN Wars Sections and Subsections
+Path: Downloads/Projects/Deep_Sea_NN_Wars/Developer/Tools/Chats/
+Envisioned by Len: 06-April-2025
+Version: 1.0
+Deps: Apex_Master_Brain.txt, Project_Hub.txt
+Tags: [#DeepSeaNNWars, #Structure]
+Status: Active
+Grokked by Grok and Len: 06-April-2025
+Part: 1 of 1
+Context Rule: “Part” Tracks Sibling Files (e.g., 1 of 3) When Relevant
+
+Apex Reference
+See → Apex_Master_Brain.txt (Core Commands and Tools) Online (Dropbox Mirror)
+
+Project Table of Contents (TOC)
+Summary: Hyperlinked Navigation and Index for the Online MB, Listing Sections and Subsections in Order.
+[Rest of TOC from MB]

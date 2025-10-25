@@ -1,0 +1,49 @@
+Date: 2025-03-13
+
+
+Playtester Guide for Deep Sea NN Wars - v2.5 (March 13, 2025)
+
+--- Scenarios ---
+- Intro: 2069 scroll, name entry, gameplay transition - test CTD.
+- Gameplay: Shoot 16 UFOs (8 coded), collect poems (5%), use Safe Spaces (-5 pts/sec).
+- Motherships: C-key scrolls to God, Lucifer, Zen - test buffs.
+- Endings: Reach God, Lucifer, Zen, or trader (Liberty) - verify.
+
+--- Checklists ---
+- UFOs: Test 8 coded (CNN, ClimateCrisis, OrangeManBad, Pharma, DEI, ISIS, DOGE, TRUMP - DEI: 20% stop, etc.), prep for 16 total (Angel, Demon, NGO, NORA, PlannedParenthood, VoxPop, Hare Krishna, Grok).
+- Safe Spaces: Meme spawn, -5 pts/sec, "SAFE"/"SPACE", DEI recharge/crash.
+- SMS: 4-6/playthrough, 4th-wall-breaking.
+- Ticker: Parody news - snarky, aligned?
+- CTD: SyntaxError in *gameplay_rendering.py* - test post-rebuild.
+
+--- Notes ---
+- Test Trigger Sensitive (10-min) when coded.
+- Verify poem sales (50c) to trader.
+- Check Battleships/Helper Ships once conceptual phase ends.
+
+
+
+Base Game (30 min):
+- Good: Kill Evil UFOs, spare Angels, USAID to $0, enter God mothership
+  - [ ] Reach EMW Magnetar
+  - [ ] Collect 5+ Fate scrolls
+  - [ ] Outro scrolls
+- Evil: Kill all, USAID to $70T+, enter Lucifer
+  - [ ] EMW Magnetar
+  - [ ] 5+ Lore scrolls
+  - [ ] Demons attack if shot
+- Zen: Balance kills/spares, USAID ~$35T, enter Zen
+  - [ ] EMF Radiator
+  - [ ] 5+ Echoes scrolls
+  - [ ] Hare Krishna ambient
+- Libertarian: Reject all, 1T fund, corruption < $10T
+  - [ ] EMX Overlord
+  - [ ] Sell 10 scrolls
+  - [ ] Motherships bow
+Extensions:
+- God’s Warrior: Good → “Keep Fighting,” 1T fund
+  - [ ] Guardian Angel UFO
+  - [ ] Angels salute
+- Speedrun: Fastest Good end
+  - [ ] Time < 15 min
+Check: CTDs, safe space jibes, rank visuals

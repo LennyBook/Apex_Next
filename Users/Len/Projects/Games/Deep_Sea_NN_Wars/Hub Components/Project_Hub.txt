@@ -1,0 +1,20 @@
+File: Project_Hub.txt
+Purpose: Combined Hub Merging Project Overview, Project TOC, and Project Tasks (In That Order) for Deep Sea NN Wars
+Path: Downloads/Projects/Deep_Sea_NN_Wars/Developer/Tools/Chats/
+Envisioned by Len: 06-April-2025
+Version: 1.0
+Deps: Apex_Master_Brain.txt, multitool.py
+Deps: Project_Overview.txt, Project_TOC.txt, Project_Tasks.txt, chat_parser.py, 
+Tags: [#DeepSeaNNWars, #Structure, #Chat-Process]
+Status: Active
+Grokked by Grok and Len: 06-April-2025
+Part: 1 of 1
+Context Rule: “Part” Tracks Sibling Files (e.g., 1 of 3) When Relevant
+
+Apex Reference
+See → Apex_Master_Brain.txt (Core Commands and Tools) Online (Dropbox Mirror)
+
+Project Hub (For Deep Sea NN Wars)
+Description: Central Sync Point for Deep Sea NN Wars Development, Tying Together Project Overview, Project TOC, and Project Tasks (In That Order), Covering Sections (00) to 16)) As They Evolve Through Chats. Merges Below Via multitool.py (Replaces chat_parser.py).
+
+[Content from Project_Overview.txt, Project_TOC.txt, Project_Tasks.txt follows]

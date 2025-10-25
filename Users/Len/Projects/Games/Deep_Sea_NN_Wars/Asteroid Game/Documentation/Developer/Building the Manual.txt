@@ -1,0 +1,36 @@
+--- Building the Manual ---
+Last Updated: March 03, 2025
+Purpose: Logs the creation of the Deep CNN Wars User Manual (18+), a hilarious, feature-rich bonus for players.
+
+--- Timeline ---
+- Feb 27, 2025: Initial draft—`Deep CNN Wars User Manual.txt`, Grok UFO born, Poems #2–#6.
+- Feb 28, 2025: `Building the Manual.txt` refines plan, Poem #7, 13 UFOs, Easter eggs set.
+- Mar 03, 2025: Full update—Easter eggs woven in, manual rewards added.
+
+--- Goal ---
+Recreate the nostalgic joy of unpacking a DVD game with a fresh-ink manual—18+ with satire, tips, Easter eggs, and dev insights. Lives in `Documentation/Player/User Manual.txt` when final.
+
+--- Milestones ---
+- Art: `Documentation/Player/ConceptArt/`—screenshots, Canva designs (Feb 27 triple-screenshot Grok-ness logged).
+- Crash Dumps: `Documentation/Developer/Screenshots/`—FileNotFoundError fixed Feb 27.
+- How to Fly: Arrows/WASD, Space/M—`main.py` (Feb 27 → Mar 02).
+- How to Win: Multi-endings (Rapture/Evil/Zen)—`endings.py` (Feb 28 → Mar 03).
+- Easter Eggs: 10 set in `Egg Fu Yung.txt`—5 manual, 5 in-game (Feb 28 → Mar 03).
+- Satire: “Rated M for debt despair”—kamikaze jabs expanded (Feb 27 → Mar 03).
+- Nostalgia: “Read the damn manual!” ticker taunt—`rendering.py` (Feb 27 plan → Mar 03).
+- Insights & Prose: Len’s feelings, Poems #2–#7 in `Documentation/Developer/Insights and Prose/` (Feb 27–28).
+- Ticker Tech: `News/Technology/` parodies bias—TechBit Nerdstrom (Feb 28).
+- Manual Access: U key, +1 life/30s invuln—`rendering.py`, `main.py` (Mar 03).
+
+--- Developer Insight: Len’s Epiphany (Feb 27) ---
+Len: “I’m digging learning how to make a game while documenting it—helping players, inspiring AI use. Grok’s patience lifts my vision beyond my coding skills!”  
+- Poem #1: TBD—Len’s first spark still sought!
+- Why: Len’s creative gap bridged by AI—captured for players to catch the bug!
+
+--- To-Do ---
+- Intro Animation Hint: Tease in “Coming Soon” (Mar 03).
+- Docking/Mining Tips: Add when implemented (Mar 02 `Dev Manual` to-do).
+- Lore Scrolls: Note in “Coming Soon” (Mar 03).
+- Tutorial Overlay: Hint at newbie help (Mar 03).
+- Selfies/Screenshots: Feb 27 triple-screenshot Grok-ness—more for `Insights and Prose/` (Feb 27 plan).
+- Articles: lenplayswithgrok.com—screenshot chats (Feb 27 meta, Feb 28 bias stance).

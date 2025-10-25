@@ -1,0 +1,91 @@
+# GameVision.txt
+# Deep Sea NN Wars - Purpose & Full Intent
+# Date: 2025-03-12
+
+# Purpose
+Game: Deep Sea NN Wars: Where the Narrative Lies Deep
+Tone: Adult, snarky, Firefly-meets-Matrix—analogue grit, quantum core, pop culture riffs (50s *Lost in Space* to 2069 near-future rot). Retro pixel art, modern twists.
+Audience: Sharp adults—18+ humor/refs (dark, fiscal, existential), broad appeal, not niche or grindy.
+Intent: 30-min parody shooter—blast UFOs, shape the narrative, or crash laughing in a VR headset escape from 2069’s grim mess. Rewards playstyle variety (kill, spare, align), mocks woke excess, breaks fourth wall with taunts, SMS, and dev insights (e.g., “AI bridges my creative gap”—Len, Feb 27). Players strap in to fight a screen-soaked ‘verse, only to be yanked back by real-world interruptions.
+
+# Core Mechanics
+- Length: ~30 mins avg, max 2 retries - short for noobs, longer for pros, rewards variety, no grind
+- Progression: E-Mat cadet (0-500 pts, 1 hit), EMF (500-1500 pts, 3 hits), EMW (1500+ pts, 5 hits, bounce) - rise from doormat to elite
+- Alignment: Rapture (good, $0 USAID), Evil ($70T+ USAID), Zen (neutral, ~$35T USAID), Libertarian (freedom, 1T mining fund) - tracked via kills/spares, USAID shifts (±200B/action), mothership/flyby choices
+- Controls: Space (basic shoot), M (homing missiles, tag UFO first), WASD/Arrows (move), H (hyperspace), S (spare UFO)
+- Credits: Kills (+10), spares (+5), asteroid drops (+20), NORA crashes (+50), mining (100-500) - spent at Traders (Missiles: 500c, Chaff: 200c)
+- UFOs: 15 total - ngo, climatecrisis, orangemanbad, pharma, dei, isis, plannedparenthood, demon, angel, doge, trump, voxpop, cnn, NORA, grok, tiktokflop
+  - Good: angel, doge, trump, voxpop
+  - Evil: demon, isis, orangemanbad, NORA
+  - Neutral: dei, ngo, climatecrisis, pharma, plannedparenthood, cnn, grok, tiktokflop
+  - Sparing: Fly-off timer (S key), shifts USAID/ticker (e.g., +50B/-3 corruption for angel)
+- Motherships: Holy Trinity (rapture), Lucifer (hell), Zen (neutral)
+  - Choices: 1) Enter (endgame, fly-in Easter eggs), 2) Reject (gone, collision = lose life + speed penalty), 3) Keep Fighting (flyby buffs, returns later)
+  - Flyby Buffs: Zen ("Precision Surfer"), God ("Enlightened Pilgrim"), Lucifer ("Tempting Fate")
+- Trader: Rare (1/18000 frames, faster if credits > 2000), dock for upgrades
+- Mining: Huge asteroids (1/5000 frames, slow, 80px), dock → minigame (tap M, 10s, 100-500c + scroll chance)
+- NORA: Rare (1/3000 frames, USAID > 1T, scales to 1/1500 at 5T), cloud drains health (-1/sec), score (-10/sec), shields from Demon/ISIS, UFOs veer (50%), crash (20%, +50c/scroll)
+- Saved State: C key resumes progress within 30-min cap
+- Manual Reward: U key gives +1 life, 30s invuln - RTFM taunts
+- God Mode: “GODMODE” Easter egg - hidden in manual hints
+
+# Features
+- Intro: Assets/Text/Story/Intro/Intro.txt - scrolls with “It’s 2069, Cadet [last_name]… strap in and enter the battle!”, ~45s read, sets grim 2069 escape into VR game
+- Player Names: "Fullname First Lastname—choose wisely" - parsed (first/middle/last), variants (formal, nickname, initials), rude swaps delayed, gibberish → "Bob" with slow taunt + hitch (lose life)
+- Easter Eggs: 10 total (Egg Fu Yung.txt) - key combos, milestones, dev nods (e.g., “Grok-ness hums!”—Len, Feb 27)
+- Poems: 10 in Assets/Text/Poems - vibe/Easter eggs, dev process nods (e.g., “Crash fixed, hull grows”—Mar 02), 2-5% drop rate (28 total, Len’s stash pending)
+- Prophecies: 10 in Assets/Text/Prophecy - lore/story, Nostradamus-tech style, 5-10% drop rate
+- SMS: First at 3-5 mins (15s post-sms.wav), then 1-2 mins, from Assets/Text/SMS/ - friend, family, work, spam, time-based, 2069 interruptions yanking players back from VR escape
+- Trigger Sensitive Mode: Post-ending unlock, 10-min romp, satirical UFOs (Trump, KKK, Elon, Nazi), participation award
+- Taunts: Retry taunts escalate (e.g., “Len, epic fail!” after retry2), alignment-based, UFO taunts back
+- Audio:
+  - Channels: 2-3 simultaneous, rare sounds once/playthrough
+  - UFOs: Collision/Destroyed, /Hit, Shot/Destroyed, /Hit (100%), Spawn (50%), Taunts/Negative (20%, misaligned), /Positive (20%, aligned), Reward/Kills (100%, 5 kills), /Spared (100%, 5 spares)
+  - Player: player_destroyed.wav (death), player_hit.wav (hit), player_shoot.wav (shot), Player_missile.wav (missile), thrust_hum.wav (50%, smooth)
+  - Motherships: Spawn (100%), FlyAway (100%, Choices 2/3)
+  - NORA: Spawn (100%, fizz)
+  - Ticker: Stinger/stinger_[network]_[number].wav (100% with headline)
+- Animations: Thrust (orange particles), Spawn (star collapse/explosion), NORA Cloud (pulsing gray .png)
+  - Style: Retro pixel - Player/UFOs (32x32px, upgrades add bits), Trader/NORA (64x64px), Motherships (128x128px, quirky)
+- Mothership Interactions: 
+  - God: Old English, “Child” (no Cadet), formal, divine—no blasters, wing refs
+  - Lucifer: Friendly to a point, “Lord [last_name]” or [nickname], promises power
+  - Zen: “Padawan” or neutral titles, calm and balanced
+  - Choices: Enter, Keep Fighting, Reject - text options, audio replies via `say`
+  - Flyby: Post-2/3, WASD triggers buff; no choice + fly off skips mothership
+- Game Over Outros: Rapture, Evil, Zen, Libertarian - Star Wars scroll, ~30s, auto-triggers after 10s
+
+- Intro: “After the TikTok Tumble of ‘59… creativity atop a dangerous underbelly” - scrolls nod (Lore, Echoes, Fate)
+- Player Names: "Fullname First Lastname—choose wisely" - parsed, variants, rude swaps delayed, gibberish → "Bob" + taunt
+- Easter Eggs: 10 total (Egg Fu Yung.txt) - key combos, dev nods
+- E-Scrolls: 
+  - Lore (15, 5%) - Pirate’s Voyage: rude Cockney/sexual to prim/cucked pleas, ‘59 fall
+  - Echoes (15, 3%) - Echoes of AI Ascendance: techy, creative to Skynet-warning, human intent drives
+  - Fate (15, 7%) - Pilgrim’s Journey: flowery, child-to-adult dogma, savior whispers
+- SMS: 10 total, 3-5 min start, 1-2 min after - friend, family, work, spam, 2069 interruptions
+- Trigger Sensitive Mode: Post-ending unlock, 10-min romp, satirical UFOs
+- Taunts: Retry taunts escalate, alignment-based, UFO jibes back
+- Audio: Channels (2-3), UFOs (Collision, Shot, Spawn, Taunts, Reward), Player (destroyed, hit, shoot, missile), Motherships (Spawn, FlyAway)
+- Comic: 5-10 pages—manual art, cutscenes from TheStory.txt
+
+# Pop Culture Nods
+- 50s: *Lost in Space* - "Danger, [playername]!" UFO
+- 60s: *Star Trek* - "Prosper, fool!" UFO
+- 70s: *Star Wars* - "Our only gorram hope!", "Obey-by Wan" taunt
+- 80s: *Terminator* - Skynet mothership tease
+- 90s: *Matrix* - E-Mat vs. MSM-Net, VR headset escape
+- 00s: *Firefly* - Gorram grit, “strap in” junk rig
+- 2069: Near-future rot - TikTok Tumble ‘59, USAID’s $35T dark pool
+
+# Tone & Humor
+- Dark & Grounded: 2069’s a worse 2025—screen-soaked, debt-ridden, birth rates tanked. Players escape via VR, but SMS (e.g., “Call your mother!”) drags ‘em back.
+- Laugh-Out-Loud Stupid: UFOs like “TikTok Flop” spam memes, “Grok UFO” taunts “Built by xAI, crashed by Len!”—absurd yet sharp.
+- Snarky Escape: “Strap in and enter the battle!”—VR’s your junk rig rebellion against a grim ‘verse, not a sim of it.
+
+# Technical Notes
+- Assets: 
+  - Engine: 12 .py files (main.py, constants.py, etc.)
+  - Text: Poems (28/10), Prophecy (0/10), SMS (4/?), Story/Intro, Cutscenes/Motherships/, Cutscenes/Game Over/
+  - Sound: Startup/Story/, SMS/, Stingers/
+- Grokfix: Scans Assets/ for .txt, .py—needs Len’s full Poems/ stash to log all 28
+- Audio: `say` generates mothership replies (e.g., “MINE VOICE DOTH SHAKE!”), player choices text-only

@@ -1,0 +1,38 @@
+File: MB_DeepSeaNNWars.txt [DSNNW_MB]
+Purpose: Lightweight hub for Deep_Sea_NN_Wars, Post 2 for Grok chats, linking narrative and modules
+Path: Downloads/Apex/Tools/Brains/
+Tags: [#Deep_Sea_NN_Wars, #Fiction, #Game, #For_Processing]
+Envisioned by Len: 13-April-2025
+Version: 4.0.0
+Status: Active
+Dependencies:
+→ Narrative_Book.txt [DSNNW_NB] → /Projects/Deep_Sea_NN_Wars/ ([DBP_DSNNW_NB_Link])
+→ Narrative_Hub.txt [DSNNW_NH] → /Projects/Deep_Sea_NN_Wars/ ([DBP_DSNNW_NH_Link])
+→ Mechanics_Design.txt [DSNNW_MD] → /Projects/Deep_Sea_NN_Wars/ ([DBP_DSNNW_MD_Link])
+→ game_logic.py [DSNNW_GL] → /Projects/Deep_Sea_NN_Wars/ ([DBP_DSNNW_GL_Link])
+→ Full_Tags.txt [FT] → /Tools/Config_Files/ ([DBP_FT_Link])
+→ Apex_Chat_Guide.txt [ACG] → /Manuals/ ([DBP_ACG_Link])
+Grokked by Len and Grok: 13-April-2025
+[Summary]
+Deep_Sea_NN_Wars: 2069 space shooter, a chaotic brawl with 46 UFOs, 4 win states (Rapture, Lucifer, Zen, Libertarian), blending satire and choice-driven narrative.
+[Overview]
+Goal: Craft a replayable game with AI factions, emergent stories, and modular code.
+Scope: Narrative arcs (e.g., Pirate AI), mechanics (combat, trade), audio/text assets, UI.
+Read Narrative_Book.txt [DSNNW_NB] for story and vibe (/Projects/Deep_Sea_NN_Wars/, [DBP_DSNNW_NB_Link]).
+[Table of Contents]
+01) Framework and Anatomy: Engine, asset pulls (#Framework, #Mechanics)
+02) Narrative: Arcs, characters (#Narrative_Themes, #Fiction)
+03) Text Elements: Scrolls, poems, tickers (#Narrative_Themes)
+04) Gameplay: Actions, win states (#Gameplay)
+05) Game Engine: Python files (main.py, game_logic.py) (#Mechanics)
+06) Player Data: Alignment, scores (#Gameplay)
+07) Folder Structure: Asset layout (#Structure)
+08) Runtime Systems: Audio, tickers (#Audio)
+09) UFO Framework: UFO types, logic (#Mechanics)
+10) Safe Spaces: Retreat zones (#Gameplay)
+11) Drops: Kill rewards (#Gameplay)
+12) Random Visitors: Flavor entities (#Narrative_Themes)
+13) Power-ups: Boosts (#Gameplay)
+14) Mining: Resources (#Mechanics)
+15) Trading & Shopping: Economy (#Mechanics)
+16) Project Teamwork: Devs, testers (#Structure)

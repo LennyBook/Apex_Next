@@ -1,0 +1,32 @@
+--- Player Manual ---
+Date: March 02, 2025
+Purpose: Guide for players with lore snippets in repeating-letter style.
+
+- Welcome, Warrior!
+  You’re an E-Mat—lowly, trodden, but ready to rise! Fight through the digital debris of 2169 as Elite Matrix Fighters (EMF’s) and aim for the elite EMW rank. Blast asteroids, zap UFOs, and save the real world from disinformation doom!
+
+- Controls:
+  - Move: Arrow Keys or WASD
+  - Shoot: Space (bullets) or M (missiles, pending)
+  - Pause: P
+  - God Mode: G (cheat, don’t tell!)
+  - Save: S
+  - Hyper Jump: H (to safe space, pending)
+
+- HUD Highlights:
+  - Score: Your glory gauge!
+  - Lives: How many crashes you can take.
+  - Hull Strength: Hits you can endure (1=E-Mats, 3=EMF’s, 5=EMW’s with bounce).
+  - Funding: USAID/CNN/X-Pose/InfoWars—track your impact!
+  - Ticker: News flashes—truth or trash?
+
+- Lore Snippets:
+  - TikTok Tumble Trauma: “Teens traded tots for trends, tumbling Earth into turmoil!”
+  - Man Bun Militia Mutiny: “Militant manbuns mangled meat markets—madness ensued!”
+  - Soy Siege Saga: “Soy-sipping slackers sank society—strength sapped!”
+
+- Tips:
+  - Early game: Dodge huge asteroids—they’ll crush your E-Mat hull!
+  - Score 500: EMF rank—tougher ship, take 3 hits!
+  - Score 1500: EMW rank—bounce off chaos like a boss!
+  - EMF Pulse: Zap UFOs, watch ’em crash—grab lore scrolls or power-ups!

@@ -1,0 +1,56 @@
+--- Deep Sea NN Wars Dev Manual ---
+Last Updated: March 04, 2025
+Purpose: Tech notes for devs—tracks creation of Deep Sea NN Wars and User Manual (18+).
+
+--- Timeline ---
+- Feb 27, 2025: Len sparks it—Poems #1–#6, Grok UFO born.
+- Feb 28, 2025: 13 UFOs, Poem #7, 10 eggs set.
+- Mar 02, 2025: Poem #8, CTD fix notes.
+- Mar 03, 2025: Poem #9, Easter eggs merged.
+- Mar 04, 2025: Title shift, motherships updated, scrolls added.
+
+--- Setup ---
+- Python 3.x, Pygame, FFmpeg, macOS `say` (Windows TBD).
+- `chmod +x Scripts/PlayerNameGen/nameGen.sh`.
+- Run: `python main.py` from `/Users/len/Downloads/Asteroid Game/`.
+
+--- File Structure ---
+- main.py: Game loop, input, TTS via `Popen`.
+- constants.py: Sizes, delays (TITLE_WELCOME_DELAY=300).
+- assets.py: Loads sounds/images, TTS folder (`Sound/Special/PlayerName/`).
+- game_state.py: State, hull (1/3/5), scrolls (5 for testing).
+- game_logic.py: WASD/M/H, scrolls drop (10%), ticker (bottom).
+- ufo_logic.py: UFOs (Angel slows, ISIS explodes), motherships indestructible.
+- powerups.py: EMF Pulse, Hellfire, Divine Bolt.
+- rendering.py: HUD (health, alignment, scores), title/gameplay/game_over split.
+- endings.py: Rapture/Evil/Zen via motherships, Poem #9 on retry 2.
+- title_rendering.py: Star Wars scroll planned.
+- gameplay_rendering.py: HUD, ticker, scrolls.
+- game_over_rendering.py: Stats, high scores.
+
+--- Key Mechanics ---
+- Hull: E-Mats=1, EMF=3 (500 pts), EMW=5 (1500 pts, bounce) in `game_state.py`.
+- Scrolls: 5 drop (10% UFOs/asteroids) in `game_logic.py`, Poems #1–#5.
+- Funding: USAID-only ($35T start) in `game_state.py`—Zen uncorrupts, Evil boosts, Rapture sinks.
+- UFOs: Playstyle spawns in `ufo_logic.py`—15 types, behaviors updated.
+- Motherships: Holy Trinity/Lucifer/Zen in `ufo_logic.py`, indestructible, dialogue in `endings.py`.
+
+--- Easter Eggs ---
+1. INSIGHT: Poem #1 (death 1).
+2. GROKCRASH: “Built by xAI…” (UFO hit).
+3. STINGER: “Stingers saved…” (title).
+4. INSIGHT: Poem #2 (death 2).
+5. L33TLIFE: Poem #5 (+2 lives, 500 pts).
+6–9 TBD: Poems #3, #4, #6, #7 as drops; #8 at 1500 pts; #9 retry 2.
+
+--- Poems ---
+1–9 full text in `game_state.py`—5 in scrolls, rest queued.
+
+--- Insights ---
+(Updated with Poems #1–#9 text in *DevInsights.txt*—see below.)
+
+--- Future Build Notes ---
+- Windows: `espeak`/`pyttsx3`, `pyinstaller`.
+- macOS: `say`, `py2app`.
+- Paths: `BASE_DIR`—say “update paths for [platform]”.
+- Cleanup: Strip G key—say “finalize build”.

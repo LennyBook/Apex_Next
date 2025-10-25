@@ -1,0 +1,17 @@
+Game Project Ideas
+
+Ideas for my game projects in general, starting with “Futures Present Past” Project  - What I love most about gaming - being lost in the atmosphere that a game creates, that allows for the suspension of disbelief. For me its weather effects - Rain, Snow, Fog, day night cycles, unique places that have unique and distinctive colour and audio palettes. 
+
+Matters states - Ice, Water, Steam - used for puzzles - solid, liquid, gas.
+
+Sound is just as important as the graphics - perhaps more so as it will cement the moments when combined with animations/cutscenes.
+
+Physics should also be considered and how they can be implemented in game.
+
+
+Deep Sea NN Wars Ideas to ensure they are accounted for
+
+Scrolls & Poems, De-Chunker, e-chunks, decryption. Moep’s.
+
+Need to discuss the last know working version that was a single .py file and then the current that has issues and needs to be overhauled/fixed to a working state. Lets discuss and work through each item requiring clarification
+

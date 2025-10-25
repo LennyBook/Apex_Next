@@ -1,0 +1,90 @@
+[Raw_Text_Start]
+File: Deep_Sea_NN_Wars_Hub.txt
+Purpose: Directs Deep_Sea_NN_Wars development, linking DSNNW assets, tasks, and navigation within Apex for Flask UI browsing.
+Path: Downloads/Apex/Hubs/Deep_Sea_NN_Wars/
+Envisioned by Len: 21-February-2025
+Version: 1.5.3
+Tags: [#Deep_Sea_NN_Wars, #Game, #High_Priority, #Game_Engine, #Narrative_Draft, #DSNNW_Hub_Update, #Flask_UI]
+Status: In_Progress
+Grokked by Len and Grok: 26-April-2025
+This File Part: 1 of 1
+Entity Count: Games: 1, Sections: 12, Tasks: ~100, Files: ~20
+Dependencies: [Assets.py, Constants.py, Endings.py, Game_Logic.py, Game_Over_Rendering.py, Game_State.py, Gameplay_Rendering.py, Main.py, Powerups.py, Rendering.py, Title_Rendering.py, UFO_Logic.py, Patcher.py, Name_Gen.sh, Full_Tags.txt, New_File_Template.txt, Marketing_Guide.txt, Apex_Structure.txt, Deep_Sea_NN_Wars_Assets.txt, Deep_Sea_NN_Wars_Site_Map.txt, Deep_Sea_NN_Wars_Project_Tasks.txt, Deep_Sea_NN_Wars_Narrative_Hub.txt, Deep_Sea_NN_Wars_Gameplay.txt, Deep_Sea_NN_Wars_Social_Engagement.txt, Deep_Sea_NN_Wars_Cheat_Sheet.txt, n.json, High_Scores.txt, Multi_Tool.py, Apex_Master_Hub.txt]
+Description and Summary: Hub for Deep_Sea_NN_Wars, a 2069 satirical space shooter with choice-driven narratives. Links 12 TOC sections to DSNNW files for Flask UI navigation and manages ~100 tasks via *Deep_Sea_NN_Wars_Project_Tasks.txt* (Post 05). Integrates with *Apex_Master_Hub.txt* for Apex coordination. Drives a complex game’s development.
+
+[Project Overview]
+Summary: A 2069 space shooter with satire, dynamic narratives, and modular Python code, guided by 12 TOC sections within Apex.
+Description: Deep_Sea_NN_Wars drops you into a 2069 abyss packed with 46 UFOs, inspired by the “TikTok Tumble of ‘59.” As an E-Mat Warrior, you choose to spare or destroy UFOs like DEI, forging a path—good, evil, neutral, or libertarian—to Rapture, Lucifer, Zen, or Libertarian endings. Anti-woke satire shapes the story through scrolls, poems, and tickers (e.g., CNN, VoxPop), with audio intros and fourth-wall breaks adding grit. Built with Python scripts like *Game_Logic.py* in *Apex/Projects/Games/Deep_Sea_NN_Wars/*, it’s for players seeking chaos, developers tweaking code, and backers backing bold sci-fi. Narrative uses British English (e.g., colour); code uses US English (e.g., color).
+Tags: [#Deep_Sea_NN_Wars, #Game_Engine, #Narrative_Draft, #UFO_Types, #Game_Marketing, #Social_Engagement, #DSNNW_Hub_Update, #Flask_UI, #Anti_Woke]
+
+Key Files & Tools:
+- Main.py: Starts the game. Path: Apex/Projects/Games/Deep_Sea_NN_Wars/Assets/Engine/ [#Game_Engine]
+- Game_Logic.py: Runs gameplay mechanics. Path: Apex/Projects/Games/Deep_Sea_NN_Wars/Assets/Engine/ [#Game_Engine]
+- UFO_Logic.py: Sets UFO behaviour. Path: Apex/Projects/Games/Deep_Sea_NN_Wars/Assets/Engine/ [#UFO_Types]
+- Scan_Assets.py: Scans assets. Path: Apex/Tools/Scripts/ [#Asset_Scanning]
+- Patcher.py: Applies patches. Path: Apex/Tools/Scripts/ [#Tool_Usage]
+- Name_Gen.sh: Generates audio/names. Path: Apex/Tools/Scripts/, Apex/Tools/Runtime/ [#Asset_Creation]
+- Multi_Tool.py: Automates Apex tasks. Path: Apex/Tools/Scripts/ [#Apex_Process]
+
+Projects Tasks:
+- Deep_Sea_NN_Wars_Project_Tasks.txt [Link] Path: Apex/Hubs/Shared/ #Navigation #Task_Management
+
+Project Structure:
+- Assets: Deep_Sea_NN_Wars_Assets.txt [Link] Path: Apex/Hubs/Shared/ #Navigation #Asset_Scanning
+- Site Map: Deep_Sea_NN_Wars_Site_Map.txt [Link] Path: Apex/Hubs/Shared/ #Navigation
+
+Shared Resources:
+- Full_Tags.txt: Defines Apex tags. Path: Apex/Hubs/Shared/ [#Tag_Management]
+- New_File_Template.txt: Standardizes headers. Path: Apex/Hubs/Shared/ [#File_Management]
+- Marketing_Guide.txt: Guides marketing. Path: Apex/Hubs/Shared/ [#Game_Marketing]
+- Apex_Structure.txt: Lists system assets. Path: Apex/Hubs/Shared/ [#Asset_Scanning]
+- Apex_Master_Hub.txt: Oversees all projects. Path: Apex/Hubs/ [#Apex_Process]
+
+[Table_Of_Contents_Overview]
+Summary: Links 12 sections to DSNNW files for Flask UI navigation, with tags connecting elements (e.g., #Narrative_Draft to Narrative Hub).
+Tags: [#Navigation, #Flask_UI]
+
+[Table_Of_Contents]
+01) Narrative Hub: Deep_Sea_NN_Wars_Narrative_Hub.txt [Link] Path: Apex/Hubs/Deep_Sea_NN_Wars/ #Narrative_Draft
+02) Gameplay: Deep_Sea_NN_Wars_Gameplay.txt [Link] Path: Apex/Hubs/Deep_Sea_NN_Wars/ #Gameplay
+03) Game Engine Files: Deep_Sea_NN_Wars_Game_Engine_Files.txt [Link] Path: Apex/Hubs/Deep_Sea_NN_Wars/ #Game_Engine
+04) UFO Framework: Deep_Sea_NN_Wars_UFO_Framework.txt [Link] Path: Apex/Hubs/Deep_Sea_NN_Wars/ #UFO_Types
+05) Runtime Systems: Deep_Sea_NN_Wars_Runtime_Systems.txt [Link] Path: Apex/Hubs/Deep_Sea_NN_Wars/ #Asset_Creation
+06) Drops: Deep_Sea_NN_Wars_Drops.txt [Link] Path: Apex/Hubs/Deep_Sea_NN_Wars/ #Gameplay
+07) Folder Structure: Deep_Sea_NN_Wars_Folder_Structure.txt [Link] Path: Apex/Hubs/Deep_Sea_NN_Wars/ #File_Management
+08) Social Engagement: Deep_Sea_NN_Wars_Social_Engagement.txt [Link] Path: Apex/Hubs/Deep_Sea_NN_Wars/ #Social_Engagement
+09) Cheat Sheet: Deep_Sea_NN_Wars_Cheat_Sheet.txt [Link] Path: Apex/Hubs/Deep_Sea_NN_Wars/ #Game_Marketing
+10) Trading & Shopping: Deep_Sea_NN_Wars_Trading_Shopping.txt [Link] Path: Apex/Hubs/Deep_Sea_NN_Wars/ #Gameplay
+11) Project Teamwork: Deep_Sea_NN_Wars_Project_Teamwork.txt [Link] Path: Apex/Hubs/Deep_Sea_NN_Wars/ #Team_Collaboration
+12) Assets Overview: Deep_Sea_NN_Wars_Assets.txt [Link] Path: Apex/Hubs/Shared/ #Asset_Scanning
+
+[Next_File]
+- Deep_Sea_NN_Wars_Project_Tasks.txt: Expected as Post 05, contains DSNNW tasks. Path: Apex/Hubs/Shared/ #Task_Management
+
+[Project_Rules]
+- “archive narrative”: Stores #Narrative_Draft in *Deep_Sea_NN_Wars_Narrative_Hub.txt*.
+- “parse mechanics”: Logs #Game_Engine tasks to *Deep_Sea_NN_Wars_Project_Tasks.txt*.
+- “scan assets”: Triggers *Scan_Assets.py* via *Multi_Tool.py*, generates *Deep_Sea_NN_Wars_Assets.txt*, #Asset_Scanning.
+- “call script”: Invokes scripts (e.g., *Patcher.py*, *Name_Gen.sh*) via *Multi_Tool.py*’s *call_script* function.
+- “use camel case”: Filenames and descriptions follow Word_Word2_Word3.extension (e.g., *Scan_Assets.py*).
+- “use British English”: Narrative text uses British English (e.g., colour), code uses US English (e.g., color).
+- “validate tags”: Ensures tags exist in *Full_Tags.txt* v3.4, #Tag_Management.
+- “validate dependencies”: Verifies dependencies via *Multi_Tool.py*, #Asset_Scanning.
+- “tag links”: [Link] entries include #Navigation for Flask UI.
+- “social engagement”: Ensures *Deep_Sea_NN_Wars_Social_Engagement.txt* follows *Apex_Master_Hub.txt*’s *Social Engagement Rule*, #Social_Engagement.
+Precedence: Overrides *Grok_Configuration.txt* for DSNNW-specific processes.
+Scope: Applies as Post 04.
+
+[Template_Metadata]
+Project-Agnostic Sections: Table_Of_Contents_Overview, Social_Engagement
+Project-Specific Sections: Game_Engine_Files, Runtime_Systems, Player_Data, Gameplay, UFO_Framework, Power_Ups, Drops, Trading_and_Shopping, Narrative_Hub, Text_Elements, Gameplay_Mechanics
+Optional Sections: Related_Projects (e.g., *Apex_Master_Hub.txt*)
+Tags: [#Template, #Structure]
+
+[Error_Handling]
+- If *Deep_Sea_NN_Wars_Assets.txt* is missing, trigger *Scan_Assets.py*.
+- If *Deep_Sea_NN_Wars_Project_Tasks.txt* is missing, prompt: “Len, expecting *Deep_Sea_NN_Wars_Project_Tasks.txt* as Post 05.”
+- If dependencies are missing, log to *CrashGuard_26_April_2025.txt* and notify user.
+Tags: [#Error_Handling, #Robustness]
+
+[Raw_Text_End]

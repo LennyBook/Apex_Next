@@ -1,0 +1,63 @@
+"""
+patch_game_file.py - Patch game .py files from clipboard or file
+"""
+import os
+import sys
+
+BASE_DIR = "/Users/len/Downloads/Deep Sea NN Wars/"  # Update if needed
+PYTHON_DIR = os.path.join(BASE_DIR, "Assets", "Python")
+TEMP_FILE = os.path.join(BASE_DIR, "temp_patch.txt")
+
+def apply_patch():
+    """Patch a .py file from clipboard or temp file."""
+    print("Which game file to patch? (e.g., main.py, game_state.py)")
+    filename = input("Enter filename: ").strip()
+    if not filename.endswith(".py"):
+        filename += ".py"
+    
+    filepath = os.path.join(PYTHON_DIR, filename)
+    if not os.path.exists(PYTHON_DIR):
+        print(f"Error: {PYTHON_DIR} not found—check your game folder.")
+        return
+    
+    print("\nOptions:")
+    print("1. Paste code into this terminal (end with Ctrl+D or Ctrl+Z).")
+    print(f"2. Save code to {TEMP_FILE} first, then press Enter here.")
+    choice = input("Choose 1 or 2: ").strip()
+    
+    if choice == "1":
+        print("Paste code now, end with Ctrl+D (Unix) or Ctrl+Z (Windows):")
+        try:
+            content = sys.stdin.read().strip()
+        except EOFError:
+            pass
+        if not content:
+            print("Error: No content pasted.")
+            return
+    elif choice == "2":
+        input(f"Save code to {TEMP_FILE}, then press Enter: ")
+        if not os.path.exists(TEMP_FILE):
+            print(f"Error: {TEMP_FILE} not found—did you save it?")
+            return
+        with open(TEMP_FILE, "r", encoding="utf-8") as f:
+            content = f.read().strip()
+        if not content:
+            print(f"Error: {TEMP_FILE} is empty—paste the code first.")
+            return
+        os.remove(TEMP_FILE)
+    else:
+        print("Invalid choice—use 1 or 2.")
+        return
+    
+    try:
+        with open(filepath, "w", encoding="utf-8") as f:
+            f.write(content)
+        print(f"Patched {filepath} successfully!")
+        with open(filepath, "r", encoding="utf-8") as f:
+            lines_written = len(f.readlines())
+        print(f"Wrote {lines_written} lines to {filename}.")
+    except IOError as e:
+        print(f"Error writing file: {e}")
+
+if __name__ == "__main__":
+    apply_patch()

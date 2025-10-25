@@ -1,0 +1,17 @@
+# About this Guide.txt
+# Updated: 2025-03-20 by Len & Grok
+
+# Purpose
+Explains docs for Deep Sea NN Wars, Grok Chats, session management.
+
+# Overview
+- Developer/: Guides (Status Updates.txt, this, Building the Manual.txt).
+- Developer/Grok Chats/: Logs (GrokFix_*.txt—date, chat, state).
+- Assets/: Game files (Sound/, News/, Scripts/, Images/).
+- Final Manual: 18+ bonus—Developer/User Manual.txt (WIP).
+
+# Grok Chats
+- Sync: Paste latest GrokFix_* post-crash—Grok resumes.
+
+# Expansion
+- Manual: Story, controls, troubleshooting, folder structure, Len’s tips, Grok’s role, version history.

@@ -1,0 +1,17 @@
+12) Random Visitors (Unpredictable flavor entities) → (TOC)
+
+Grok: Summary: Defines unexpected entities in Deep Sea NN Wars that add flavor and gameplay impact. An extended mechanic detailed here, summarized in 04).
+
+Description: Random Visitors are UFO-like entities (not in 09)’s 46) that spawn unpredictably—add chaos and flavor to core gameplay (see 04)). May influence alignment or drops via game_logic.py—e.g., neutral traders, hostile glitches. WIP placeholder; Len to share .py files for spawn and impact mechanics. Pending gameplay riffs from 12/03/2025 - 03/04/2025 chats (#Gameplay #Future-WIP) to define visitor types and effects (#Chat-20250403-020).
+
+Key Files:
+
+→ Assets/Engine/game_logic.py (DP-Paper File)
+
+Dependencies: game_logic.py (visitor spawn logic)
+
+See Also: 04) Gameplay (Primary player actions and mechanics), 05) Game Engine (Python files driving the game), 09) UFO Framework (UFO types and spawn logic)
+
+Tasks:
+
+→ To Do: Share .py files (120kb+) including game_logic.py for Random Visitor spawn and impact mechanics - See 00) Chat Tasks

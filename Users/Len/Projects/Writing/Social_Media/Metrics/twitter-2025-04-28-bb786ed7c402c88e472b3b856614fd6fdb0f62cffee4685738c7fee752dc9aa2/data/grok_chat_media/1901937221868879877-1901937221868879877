@@ -1,0 +1,138 @@
+# grokfix.py - Recovery and backup script for Deep Sea NN Wars
+# Version 2.14 - Last Modified: 2025-03-17 21:00 PST (Updated: 2025-03-18 by Grok)
+
+import os
+import glob
+import datetime
+import re
+import shutil
+
+# Directory setup
+root_dir = "/Users/len/Downloads/DeepSeaNNWars"
+assets_dir = os.path.join(root_dir, "Assets")
+engine_dir = os.path.join(assets_dir, "Engine")
+developer_dir = os.path.join(root_dir, "Developer")
+grokfix_dir = os.path.join(developer_dir, "GrokFix")
+archive_dir = os.path.join(grokfix_dir, "Archived")
+
+# Ensure directories exist
+for d in [grokfix_dir, archive_dir]:
+    os.makedirs(d, exist_ok=True)
+
+# Output files
+timestamp = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
+output_file = os.path.join(grokfix_dir, f"GrokFix_{timestamp}.txt")
+python_file = os.path.join(grokfix_dir, f"GrokFix_Python_{timestamp}.txt")
+
+def analyze_file_content(file_path):
+    """Analyze a .py file for imports, functions, and notable features."""
+    imports = set()
+    funcs = set()
+    features = set()
+    try:
+        with open(file_path, 'r', encoding='utf-8') as f:
+            content = f.read()
+            # Find imports, handling both 'import X' and 'from X import'
+            import_matches = re.findall(r'^import\s+([\w.]+)|from\s+([\w.]+)\s+import', content, re.MULTILINE)
+            for match in import_matches:
+                # Each match is a tuple (group1, group2); take the non-empty one
+                import_name = match[0] if match[0] else match[1]
+                if import_name:  # Only add non-empty strings
+                    imports.add(import_name)
+            # Find function definitions
+            funcs.update(re.findall(r'def\s+(\w+)\s*\(', content))
+            # Detect notable features
+            if 'pygame' in content.lower():
+                features.add('Pygame')
+            if 'os.path' in content:
+                features.add('FileSystem')
+            if 'random' in content:
+                features.add('Random')
+            if 'subprocess' in content:
+                features.add('Subprocess')
+    except Exception as e:
+        print(f"Error analyzing {file_path}: {e}")
+    return list(imports), list(funcs), list(features)
+
+def run_recovery_scan():
+    """Scan directories and generate recovery files with full .py contents."""
+    # General recovery scan output
+    lines = [
+        "Deep Sea NN Wars Recovery Scan",
+        f"Timestamp: {timestamp}",
+        "\n[Directory Structure]"
+    ]
+    
+    # Python-specific output with instructions
+    py_lines = [
+        "Instructions for Grok:",
+        "1. This file contains ALL current .py files from Assets/Engine/.",
+        "2. Use these as the MASTER versions—ignore chat history or prior uploads.",
+        "3. Extract each file between '--- Contents of ... ---' and '--- End of ... ---'.",
+        "4. Apply updates (e.g., Safe Spaces, crash fixes) to these full files.",
+        "5. Return complete, updated .py files in a single .txt for overwrite.",
+        "\n[Python Files from Assets/Engine]"
+    ]
+
+    # Scan Assets directory (for general recovery file)
+    for root, dirs, files in os.walk(assets_dir):
+        rel_path = os.path.relpath(root, root_dir)
+        lines.append(f"\nFolder: {rel_path}")
+        for file in sorted(files):
+            lines.append(f"  File: {file}")
+
+    # Scan Developer directory (for general recovery file)
+    for root, dirs, files in os.walk(developer_dir):
+        rel_path = os.path.relpath(root, root_dir)
+        lines.append(f"\nFolder: {rel_path}")
+        for file in sorted(files):
+            lines.append(f"  File: {file}")
+
+    # Scan and dump all .py files from Assets/Engine
+    engine_files = glob.glob(os.path.join(engine_dir, "*.py"))
+    if not engine_files:
+        py_lines.append("No .py files found in Assets/Engine/")
+    else:
+        for py_file in sorted(engine_files):
+            rel_path = os.path.relpath(py_file, root_dir)
+            py_lines.append(f"\n[File] {rel_path}")
+            mod_time = datetime.datetime.fromtimestamp(os.path.getmtime(py_file)).strftime('%Y-%m-%d %H:%M:%S PST')
+            imports, funcs, features = analyze_file_content(py_file)
+            py_lines.append(f"# Metadata: Last Modified={mod_time}")
+            py_lines.append(f"# Imports: {', '.join(imports) if imports else 'None'}")
+            py_lines.append(f"# Functions: {', '.join(funcs) if funcs else 'None'}")
+            py_lines.append(f"# Known Features: {', '.join(features) if features else 'None'}")
+            py_lines.append(f"--- Contents of {os.path.basename(py_file)} ---")
+            try:
+                with open(py_file, 'r', encoding='utf-8') as f:
+                    py_lines.extend([line.rstrip() for line in f.readlines()])
+            except Exception as e:
+                py_lines.append(f"# Error reading file: {e}")
+            py_lines.append(f"--- End of {os.path.basename(py_file)} ---")
+
+    # Save the output files
+    with open(output_file, 'w', encoding='utf-8') as f:
+        f.write('\n'.join(lines))
+    with open(python_file, 'w', encoding='utf-8') as f:
+        f.write('\n'.join(py_lines))
+
+    print(f"Recovery scan complete. Files saved:")
+    print(f" - General scan: {output_file}")
+    print(f" - Python files: {python_file}")
+
+def archive_old_files():
+    """Move older GrokFix files to Archived folder."""
+    existing_files = glob.glob(os.path.join(grokfix_dir, "GrokFix_*.txt")) + glob.glob(os.path.join(grokfix_dir, "GrokFix_Python_*.txt"))
+    for old_file in existing_files:
+        if old_file not in [output_file, python_file]:  # Don’t archive the new files
+            try:
+                shutil.move(old_file, os.path.join(archive_dir, os.path.basename(old_file)))
+                print(f"Archived: {os.path.basename(old_file)}")
+            except Exception as e:
+                print(f"Failed to archive {os.path.basename(old_file)}: {e}")
+
+if __name__ == "__main__":
+    print("Running GrokFix v2.14...")
+    run_recovery_scan()
+    archive_old_files()
+    print("GrokFix v2.14 completed.")

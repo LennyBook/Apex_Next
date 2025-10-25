@@ -1,0 +1,95 @@
+import os
+import datetime
+
+root_dir = "/Users/len/Downloads/Deep Sea NN Wars/"  # Update this
+assets_dir = os.path.join(root_dir, "Assets")
+developer_dir = os.path.join(root_dir, "Developer")
+grok_chats_dir = os.path.join(developer_dir, "Grok Chats")
+todo_file = os.path.join(developer_dir, "FutureLenToDoExtended.txt")
+fix_file = os.path.join(grok_chats_dir, f"GrokFix_{datetime.datetime.now().strftime('%Y%m%d_%H%M%S')}.txt")
+py_fix_file = os.path.join(grok_chats_dir, f"GrokFix_Python_{datetime.datetime.now().strftime('%Y%m%d_%H%M%S')}.txt")
+
+def append_todo(section, content):
+    with open(todo_file, 'a', encoding='utf-8') as f:
+        f.write(f"\n--- {section} ({datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S PST')}) ---\n")
+        f.write(f"{content}\n")
+
+def run_recovery_scan():
+    now = datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S PST')
+    fix_lines = [
+        f"--- GrokFix Recovery File ---",
+        f"Date: {now}",
+        f"Root: {root_dir}",
+        f"Instructions: Grok, rebuild ALL 12 .py files (assets.py, constants.py, endings.py, game_logic.py, game_over_rendering.py, game_state.py, gameplay_rendering.py, main.py, powerups.py, rendering.py, title_rendering.py, ufo_logic.py) from GrokFix_Python_*.txt—these are Len’s live game files. Apply CTD fixes (init try/except, UFO cap 10, file I/O try/except, sound fallbacks). Add ourchat.txt features (14 UFOs, motherships, mining, ticker, etc.). Use ```python filename.py, filename right of language, <5k chars each. Len says 'REBUILD' to start, 'NEWBUILD' to finalize.",
+        f"Reminder: Len, upload GrokFix_*.txt, GrokFix_Python_*.txt, ourchat.txt in a clean chat—your Assets/Python/ files are assumed current.",
+        f""
+    ]
+    py_lines = [
+        f"--- GrokFix Python File ---",
+        f"Date: {now}",
+        f"Instructions: Grok, these are Len’s 12 live .py files from Assets/Python/. Rebuild them with ourchat.txt features. Full code, no summaries.",
+        f""
+    ]
+    
+    # Scan Assets
+    fix_lines.append("\n[Assets Structure and Key Files]")
+    def scan_folder(directory, depth=0, target_lines=None):
+        indent = "  " * depth
+        if target_lines is None:
+            target_lines = fix_lines
+        for item in sorted(os.listdir(directory)):
+            path = os.path.join(directory, item)
+            if os.path.isdir(path) and item != "__pycache__":
+                if item == "Scripts":  # Skip Assets/Scripts/
+                    continue
+                target_lines.append(f"{indent}[Folder] {item}/")
+                scan_folder(path, depth + 1, target_lines)
+            elif os.path.isfile(path):
+                if item.endswith('.txt') and "Text" in path.split(os.sep):
+                    if item not in ["gen_log.txt"]:
+                        target_lines.append(f"{indent}[File] {item}")
+                        target_lines.append(f"{indent}--- Contents of {item} ---")
+                        try:
+                            with open(path, 'r', encoding='utf-8') as f:
+                                target_lines.extend([f"{indent}{line.rstrip()}" for line in f.readlines()])
+                        except Exception as e:
+                            target_lines.append(f"{indent}Error: {e}")
+                        target_lines.append(f"{indent}--- End of {item} ---")
+                elif "Sound" in path.split(os.sep) and item.endswith(('.wav', '.mp3')):
+                    target_lines.append(f"{indent}[Sound File] {item}")
+                elif item.endswith('.py') and "Python" in path.split(os.sep):
+                    py_lines.append(f"{indent}[File] {item}")
+                    py_lines.append(f"{indent}--- Contents of {item} ---")
+                    try:
+                        with open(path, 'r', encoding='utf-8') as f:
+                            py_lines.extend([f"{indent}{line.rstrip()}" for line in f.readlines()])
+                    except Exception as e:
+                        py_lines.append(f"{indent}Error: {e}")
+                    py_lines.append(f"{indent}--- End of {item} ---")
+    
+    scan_folder(assets_dir)
+    
+    # Scan Developer (loose .txt only, skip Grok Chats)
+    fix_lines.append("\n[Developer Loose .txt Files]")
+    for item in sorted(os.listdir(developer_dir)):
+        path = os.path.join(developer_dir, item)
+        if os.path.isfile(path) and item.endswith('.txt') and "Grok Chats" not in path:
+            fix_lines.append(f"[File] {item}")
+            fix_lines.append(f"--- Contents of {item} ---")
+            try:
+                with open(path, 'r', encoding='utf-8') as f:
+                    fix_lines.extend([f"{line.rstrip()}" for line in f.readlines()])
+            except Exception as e:
+                fix_lines.append(f"Error: {e}")
+            fix_lines.append(f"--- End of {item} ---")
+    
+    os.makedirs(grok_chats_dir, exist_ok=True)
+    with open(fix_file, 'w', encoding='utf-8') as f:
+        f.write("\n".join(fix_lines))
+    with open(py_fix_file, 'w', encoding='utf-8') as f:
+        f.write("\n".join(py_lines))
+    print(f"Saved: {fix_file}, {py_fix_file}")
+
+if __name__ == "__main__":
+    append_todo("Process Fix", "Updated grok_todo_manager.py—trusts all 12 .py files in Assets/Python/ as live, no main.py override unless dump mismatches pasted version")
+    run_recovery_scan()

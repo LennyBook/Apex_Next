@@ -1,0 +1,18 @@
+# Build a Python Game with Grok - OSX.txt
+# Updated: 2025-03-20 by Len & Grok
+
+# Purpose
+Setup Deep Sea NN Wars on macOS Sequoia 15.4 (Feb 27, 2025).
+
+# Steps
+1. Homebrew: /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)".
+2. Python 3.12.2: brew install python@3.12.
+3. Deps: pip3 install pygame==2.5.2, pyttsx3==2.90, requests==2.31.0, beautifulsoup4==4.12.3; brew install ffmpeg@6; pip3 install pyinstaller==6.4.0.
+4. Files: ~/Downloads/Asteroid Game/ (main.py, etc., Sound/, News/, Scripts/, Artwork/).
+5. Script: chmod +x Scripts/PlayerNameGen/nameGen.sh.
+6. Audio: mkdir -p Sound/General/Startup/Stingers, add .wav.
+7. Run: python3 main.py.
+8. Package: pyinstaller -F --add-data "Sound:Sound" ... main.py.
+
+# Notes
+- Grok checks newer deps—update commands later.

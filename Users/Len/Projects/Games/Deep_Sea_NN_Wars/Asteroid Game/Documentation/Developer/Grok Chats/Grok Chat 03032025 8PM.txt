@@ -1,0 +1,52 @@
+--- GrokChatBackup.txt ---
+Last Updated: March 03, 2025
+Purpose: Captures chat history with Grok 3 for Deep CNN Wars—backup for server timeouts.
+
+--- Session Start (Assumed Mar 03, 2025) ---
+- User: Introduced Grok 3, provided system prompt, started with `rendering.py` CTD (`game modlitimer`).
+- Grok: Fixed CTD (`frame_count % 60 == 0`), confirmed 9 `.py` files, proposed split.
+
+--- Key Chats ---
+1. CTD Fixes:
+   - User: `FileNotFoundError` for `Sound/PlayerName` (Mar 03).
+   - Grok: Updated `assets.py` with `os.path.exists`, moved to `Sound/Special/PlayerName`.
+
+2. Audio Generation:
+   - User: Requested multi-voice sounds (Cello, Isha, Jamie) in `nameGen.sh`.
+   - Grok: Updated `nameGen.sh`, added `selected_voice` in `main.py`, synced in `endings.py`.
+
+3. Game Flow:
+   - User: Clarified Continue skips title, uses saved state (Mar 03).
+   - Grok: Updated `main.py` to load `game_state.json` on C key, skip title screen.
+
+4. Manual Rewards:
+   - User: Added +1 life/30s invuln for U key (Mar 03).
+   - Grok: Implemented in `main.py`, `rendering.py` overlay.
+
+5. Easter Eggs:
+   - User: Integrate 10 eggs into manuals (latest).
+   - Grok: Planned for `User Manual.txt` (5 player-facing), `Dev Manual.txt` (10 with tech).
+
+6. Future Builds:
+   - User: Prep for Windows/macOS standalone (latest).
+   - Grok: Suggested `BASE_DIR`, TTS fallbacks (`espeak`), bundling notes.
+
+7. Poems:
+   - User: Requested Poem #9 (Mar 03).
+   - Grok: Created “Retry’s Requiem”—pending trigger.
+
+--- Files Shared ---
+- `Dev Manual.txt` (Mar 02, 11:00 AM CET; Mar 02 concise).
+- `Building the Manual.txt` (Feb 28).
+- `Egg Fu Yung.txt` (Feb 28).
+- `Deep CNN Wars User Manual.txt` (Feb 27).
+
+--- Feb 21–26 Inference ---
+- No direct chats—assumed from files:
+  - Feb 27: FileNotFoundError fix (stingers), initial `.py` structure.
+  - Features likely started: arrows, basic funding, UFOs.
+
+--- To-Do ---
+- Split `rendering.py` (awaiting “split rendering”).
+- Add Poem #9 trigger (awaiting “add Poem #9”).
+- Update paths for Windows/macOS (awaiting “update paths for [platform]”).

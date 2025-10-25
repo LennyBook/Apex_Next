@@ -1,0 +1,22 @@
+--- Status Updates ---
+Last Updated: March 02, 2025, ~11:00 AM CET
+Purpose: Tracks ongoing work, pending tasks, and ideas for Deep CNN Wars.
+
+- In Progress:
+  - CTD fixed (1): Added TITLE_WELCOME_DELAY = 300 to constants.py (done).
+  - CTD fixed (2): Added CYAN = (0, 255, 255) to constants.py, moved spawn_star_particles() to main.py, updated rendering.py for live game.player_name display (done).
+  - Full rebuild: All 8 .py files updated with durability, EMF Pulse, WASD, sound sequence, Motherships (done Mar 02).
+  - User Manual: Merged old User Manual.txt with new features (done).
+  - Dev Manual: Merged Building the Manual.txt with Poem #8, Egg Fu Yung updates (done).
+  - Poem #8: "Code’s Comeback Call" added (done).
+  - Egg Fu Yung.txt: Created with 10 eggs, updated with CODECALL (done).
+
+- Pending:
+  - Test rebuilt files: Verify CTD fixes, durability, EMF Pulse, WASD, player name display.
+  - Adjust ticker to 3-5 min updates (10800-18000 frames).
+  - Decide Zen Mothership ending style.
+  - Add PPNN/X-Pose sound assets.
+  - Implement ship docking/mining, Timed Bombs, Super Bomb, hyper jump, safe space rarity, intro, game over roast, tutorial.
+
+- Ideas Queue:
+  [Unchanged—see prior full version]

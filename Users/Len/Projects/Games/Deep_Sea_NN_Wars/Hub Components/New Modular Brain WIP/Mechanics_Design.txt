@@ -1,0 +1,9 @@
+File: Mechanics_Design.txt [DSNNW_MD]
+Purpose: Combat and trade logic for Deep_Sea_NN_Wars
+Path: Downloads/Apex/Projects/Deep_Sea_NN_Wars/
+Tags: [#Deep_Sea_NN_Wars, #Mechanics]
+[Combat]
+- WASD moves, Space shoots, per game_logic.py.
+[Tasks]
+- High: Finalize AI faction logic (#Mechanics, #Important)
+- Medium: Refine drop logic (#Mechanics)

@@ -1,0 +1,87 @@
+Last Updated: March 05, 2025
+Purpose: Your snarky guide to surviving the narrative deep dive—rated M for “Mind the debt, mate!”
+
+--- Welcome, Captain! ---
+Rip open your virtual DVD, inhale that retro vibe, and plunge into *Deep Sea NN Wars: Where the Narrative Lies Deep*. Forget Atari Asteroids—this is 2169, TikTok’s a flop, and you’re [playername], Elite Matrix Warrior (E-Mat), wrestling UFOs, motherships, and USAID’s $35T dumpster fire. Len and Grok (xAI) cooked up this 30-min parody blast—18+ for dark humor, fiscal despair, and existential taunts. RTFM or crash, spacer!
+
+--- How to Fly ---
+- Arrows/WASD: Steer—left/right (A/D) spins, up (W) thrusts!
+- Space: Fire bullets—rate limits apply!
+- M: Homing Missiles—tag, then boom (late-game unlock)!
+- H: Hyper Jump—safe space escape (fades late-game)!
+- P: Pause—mute the madness.
+- Q: Quit—Y/N mocks you!
+- U: Manual—RTFM for +1 life, 30s invuln!
+- S: Save—stash your run.
+- D: Dev Mode—UFO swarm (testing).
+
+--- How to Start ---
+Type your name (e.g., “Master Leonard Gillespie”)—Enter keeps last player (`Assets/GameState/last_player.txt`). Intro scroll hits: “In 2169, chaos reigns, TikTok flops, [playername] rises…” Ship spawns, chaos drops. New name? “Y/N” warns old game’s toast—scores safe in `Assets/GameState/high_scores.json`. First run’s generic audio; custom TTS (e.g., “Welcome, Len!”) kicks in later via Grok’s magic.
+
+--- How to Win ---
+- Rapture: USAID to $0—blast evil UFOs, dock Holy Trinity Mothership.
+- Evil: USAID to $70T+—smash good UFOs, align with Lucifer Mothership.
+- Zen: Balance USAID ~$35T—mix kills, dock Zen Mothership.
+Hull ranks: E-Mats (1 hit), EMF (3 hits, 500 pts), EMW (5 hits, bounce, 1500 pts). 30 mins max—redeem or burn via UFO kills!
+
+--- UFOs Beware! ---
+- NGO: +$25B USAID, -25B on destroy, +5 corruption, 1 hit.
+- Planned Parenthood: +$50B USAID, -25B on destroy, +5 open borders, 1 hit.
+- Demon: +$30B USAID, -30B on destroy, +5 open, +3 corruption, 3 hits—shoots!
+- Angel: -$20B USAID, -20B on destroy, +50K vetted, -3 corruption, 1 hit—slows foes!
+- Holy Trinity Mothership: -$100B USAID, +100K vetted, -5 corruption—indestructible, dialogue, Rapture win.
+- Lucifer Mothership: +$100B USAID, +10 open, +5 corruption—indestructible, dialogue, Evil win.
+- ISIS: +$50B USAID, -50B on destroy, +5 open, +3 corruption, 3 hits—rams, explodes!
+- Zen Mothership: Resets USAID to $35T, -10 corruption—indestructible, dialogue, Zen win.
+- DEI: +$20B USAID, -20B on destroy, +5 corruption, 1 hit.
+- Climate Crisis: +$10B USAID, -10B on destroy, +5 open borders, 1 hit.
+- Orange Man Bad: +$5B USAID, -5B on destroy, 1 hit.
+- Pharma: +$15B USAID, -15B on destroy, 1 hit.
+- NORA: TBD—chemtrails planned, 1 hit?
+- Grok UFO: Taunts “Built by xAI, crashed by Len!”—1 hit, no funding.
+- TikTok Flop: +$5B USAID, -5B on destroy—1 hit, meme spam.
+Spawn shifts by alignment—Motherships rare, need kills + funding tweaks!
+
+--- Power-Ups & Perks ---
+- Speed Boost: Speed 6, 15s.
+- Fast Fire: Shoot every 3 frames.
+- Triple Shot: Three bullets.
+- Homing Missiles (M): Lock-on, double damage—UFO drops.
+- Hyper Jump (H): Teleport, 2s invuln—mining/Zen drops.
+- Hellfire Missiles: +$200B USAID, skips Rapture—Lucifer’s gift.
+- Divine Bolt/Grace Strike: -$200B USAID, risks evil—Holy Trinity’s grace.
+- EMF Pulse: 5s UFO scramble, 10% scroll/20% power-up drops.
+
+--- Easter Eggs: Hunt the Grok-ness ---
+1. INSIGHT: Up, Down, Up, Up post-death—“Poem #1” (Egg 1/10).
+2. GROKCRASH: Left, Right, Left, Down after UFO—“Built by xAI, crashed by Len!” (Egg 2/10).
+3. STINGER: Up, Up, Down, Down on title—“Stingers saved—Feb 27!” (Egg 3/10).
+4. INSIGHT: Up, Down, Up, Up post-2nd death—“Poem #2” (Egg 4/10).
+5. L33TLIFE: Right, Right, Left, Up at 500—“+2 lives!” (Egg 5/10).
+More in-game—RTFM for hints!
+
+--- Poems ---
+5 scrolls drop (UFOs/asteroids):
+1. “In dreams we soar, ideas take flight…” (#1)
+2. “A chill runs down, the screen aglow…” (#2)
+3. “A screen reflects, a tale unfolds…” (#3)
+4. “The night unfurls, a code-spun thread…” (#4)
+5. “A click, a flash, the moment’s caught…” (#5)
+
+--- HUD & Ticker ---
+- HUD: Health (bottom left), alignment bar (center), scores (top right).
+- Ticker: Snarky news scrolls bottom—CNN if evil, VoxPop if good, random if Zen.
+
+--- Tips & Tricks ---
+- Safe Spaces: Fade late (300-600 frames)—boosts evil!
+- EMF Pulse: Crash UFOs—grab scrolls!
+- Manual (U): +1 life, 30s invuln—read it!
+- GODMODE: Cheat code—hunt it!
+- Taunts: “Len, epic fail!” after 2 retries—laugh it off!
+
+--- Coming Soon ---
+- Intro Animation: Star Wars scroll—2169 chaos, [playername] x2!
+- Docking/Mining: Upgrades galore!
+- More Scrolls: Poems #6–#9!
+- Tutorial: Less crashing!
+- Mothership Dialogues: Voice/text snark!

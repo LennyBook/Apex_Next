@@ -1,0 +1,40 @@
+Date: 2025-03-13
+Files: 12 in Assets/Engine (main.py, constants.py, assets.py, game_state.py, game_logic.py, ufo_logic.py, powerups.py, rendering.py, title_rendering.py, gameplay_rendering.py, game_over_rendering.py, endings.py)
+Status: v2.3, gameplay_rendering.py patched
+Progression: E-Mat (0-500 pts, 1 hit), EMF (500-1500 pts, 3 hits), EMW (1500+ pts, 5 hits, bounce) - half-done in game_state.py
+Timeline: 2069 - Cadet [lastname] wakes from soy-sopped naivety, prophesied figure
+
+Implemented:
+- Length: ~30 mins avg, 2 retries (main.py)
+- Controls: Space (shoot), M (missiles), WASD/Arrows (move), H (hyperspace), S (spare), C (save), U (+1 life, 30s invuln) - game_logic.py
+- Audio: 2-3 channels, player (destroyed, hit, shoot, missile), NameGen.sh - assets.py
+- UFOs: 15 - ngo, climatecrisis, orangemanbad, pharma, dei, isis, plannedparenthood, demon, angel, doge, trump, voxpop, cnn, NORA, grok - partial in ufo_logic.py
+- Motherships: God (Choices/enter.txt, keepfighting.txt, reject.txt; Speeches/speech.txt, Reply1-3.txt) - game_logic.py, endings.py
+- Animations: Thrust (orange), Spawn (star collapse) - half-done in gameplay_rendering.py
+- Names: First/last parsed, variants (formal: EMF Radiator [lastname], nickname, rude: D.H.), gibberish → Bob + taunt - game_state.py, gameplay_rendering.py
+- SMS: 4/25+ (friend, family, work, spam) - game_logic.py, gameplay_rendering.py
+- Easter Eggs: 5/10 (#1, #2, #5, #8, #9) - game_logic.py
+- Poems: 6/29 (#1, #2, #5, #8, #9, #3) - assets.py, game_logic.py
+- Intro: 2069 “sink-or-swim culture war,” 45s - title_rendering.py
+Half-Done:
+- Alignment: Rapture, Evil, Zen, Libertarian (kills/spares, USAID ±200B) - game_state.py, ufo_logic.py
+- Safe Spaces: Random spawn, invulnerability - game_logic.py
+- Mothership Choices: Enter (endgame), Keep Fighting (buff), Reject (skip) - game_logic.py (God only)
+- Taunts: Retry1, retry2 escalate - endings.py, nameGen.sh
+Pending:
+- Credits: Kills (+10), spares (+5), asteroid drops (+20), NORA (+50), mining (100-500) - game_state.py
+- Scrolls: 15 each (Lore, Echoes, Fate), 5-7% drop, C-key sharing - assets.py
+- Motherships: Lucifer, Zen full logic - ufo_logic.py
+- Endings: Libertarian (1T), God’s Warrior, Chaos Shepherd, Karma Weaver - endings.py
+- Trigger Sensitive: 10-min satire - main.py
+- Helper Ships: Freedom fighters - game_logic.py
+- Battleships: DEI Dreadnought, Pharma Frigate, VoxPop Vanguard - ufo_logic.py
+- Ticker: CNN, Xpose, Parody, Ads (Finance, Pharma, Shopping, Travel) - gameplay_rendering.py
+- Safe Spaces: -5 pts/sec, DEI antics, taunts - game_logic.py
+To-Do:
+- Fix CTD (await Len’s report)
+- Implement full UFO list, animations - ufo_logic.py
+- Add *Text/News/One Liners/Newsticker.txt* - assets.py
+- Patch safe space taunts - game_logic.py
+--- Scope Update (2025-03-13 16:44:31 PST) ---
+Expanded GameState.txt with full mechanics, features, status—guides grokfix.py analysis.

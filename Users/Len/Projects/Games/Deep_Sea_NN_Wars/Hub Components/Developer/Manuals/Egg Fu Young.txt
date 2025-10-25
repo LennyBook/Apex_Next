@@ -1,0 +1,16 @@
+# Egg Fu Yung.txt
+# Updated: 2025-03-20 by Len & Grok
+
+# Purpose
+Cheat sheet for Deep Sea NN Wars Easter eggs.
+
+# Eggs
+1. Poem #1: INSIGHT (Up, Down, Up, Up post-death)—“Egg 1/10”.
+2. Grok’s Crash: GROKCRASH (Left, Right, Left, Down post-UFO)—“Built by xAI, crashed by Len!”.
+3. Stinger: STINGER (Up, Up, Down, Down on title)—“Stingers saved—Feb 27!”.
+4. Poem #2: INSIGHT (Up, Down, Up, Up post-2nd death)—“Egg 4/10”.
+5. Life Hack: L33TLIFE (Right, Right, Left, Up at 500)—“Live longer, nerd!”.
+(10 total—see original).
+
+# TO_VERIFY:
+- 5 hooked?—live status unknown.

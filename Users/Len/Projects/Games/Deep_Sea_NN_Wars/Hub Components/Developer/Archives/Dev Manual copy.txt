@@ -1,0 +1,75 @@
+--- Deep CNN Wars Dev Manual ---
+Last Updated: March 03, 2025
+Purpose: Technical notes for devs—chronicles the creation of Deep CNN Wars and User Manual (18+), with implementation details and insights.
+
+--- Timeline ---
+- Feb 27, 2025: Len sparks the game—initial `User Manual.txt`, Grok UFO born, Poem #1–#6 logged.
+- Feb 28, 2025: `Building the Manual.txt` refines user guide, 13 UFOs added, Poem #7, `Egg Fu Yung.txt` sets 10 eggs.
+- Mar 02, 2025: Two `Dev Manual.txt` drafts—detailed (11:00 AM CET) with Poem #8, concise tech notes with to-dos.
+- Mar 03, 2025: Full merge—Easter eggs integrated, Windows/macOS build prep added.
+
+--- Setup ---
+- Python 3.x, Pygame, FFmpeg, macOS `say` (Windows: `espeak` TBD).
+- `chmod +x Scripts/PlayerNameGen/nameGen.sh`.
+- Run: `python main.py` from `/Users/len/Downloads/Asteroid Game/` (dev root).
+
+--- File Structure ---
+- main.py: Game loop, WASD/input, sound sequence (Stinger → title.wav + Welcome → Name → Launch).
+- constants.py: Game constants (TITLE_WELCOME_DELAY=300 fixes CTD).
+- assets.py: Sound/image loading (X-Pose/PPNN, `Sound/Special/PlayerName/`).
+- game_state.py: Core state, durability (E-Mats=1, EMF=3, EMW=5), UFO/asteroid hits.
+- game_logic.py: Movement (WASD), bullets (EMF Pulse), ticker (3-sec updates).
+- ufo_logic.py: UFO spawning, durability (weak=1, strong=3), EMF Pulse crashes (10% lore, 20% power-ups).
+- powerups.py: Power-up spawning (EMF Pulse added).
+- rendering.py: Drawing, HUD (hits displayed)—to split into title/gameplay/game_over.
+- endings.py: Win/loss logic, taunts by `continue_count`.
+
+--- Key Mechanics ---
+- Durability: Player (E-Mats=1, EMF=3 at 500, EMW=5 bounce at 1500 in `game_state.py`). UFOs (weak=1, strong=3, Motherships special in `ufo_logic.py`). Asteroids (1/2/3 hits in `game_state.py`).
+- EMF Pulse: 5-sec UFO scramble (`ufo_logic.py`), asteroid crashes drop loot (10% lore, 20% power-ups in `game_logic.py`).
+- Funding: USAID ($35T start), CNN ($750B), X-Pose/InfoWars tracked (`game_state.py`), endings tuned (Rapture: $0, Evil: $70T+, Zen: ~$35T in `endings.py`).
+- Audio: `nameGen.sh` generates player sounds (`Sound/Special/PlayerName/{name}`), async via `Popen` (`main.py`).
+- Manual: U key overlay (`rendering.py`), +1 life/30s invuln (`main.py`).
+
+--- Easter Eggs ---
+10 eggs from `Egg Fu Yung.txt` (Feb 28):
+1. INSIGHT: Up, Down, Up, Up post-death—Poem #1 (`game_logic.py`).
+2. GROKCRASH: Left, Right, Left, Down after UFO hit—“Built by xAI, crashed by Len!” (`rendering.py` ticker).
+3. STINGER: Up, Up, Down, Down on title—“Stingers saved—Feb 27!” (`main.py`).
+4. POEMPEEK: lenplayswithgrok.com/insight1—external hint (manual only).
+5. CODECALL: Post-CTD—“Hull grows tough…” Poem #8 (`game_logic.py`).
+6. L33TLIFE: Right, Right, Left, Up at 500 score—bonus life (`game_logic.py`).
+7. ZAPZAP: Down, Up, Down, Up at 120s safe space—power surge (`game_logic.py`).
+8. UFOSPIN: Left, Up, Right, Down after 5 UFO kills—UFO dance (`ufo_logic.py`).
+9. GODZILLA: Up, Down, Left, Right after 10 thrust asteroid kills—infinite ammo (`game_logic.py`).
+10. FREEMONEY: Right, Left, Up, Down at $1T debt—funding wipe (`game_logic.py`).
+
+--- Insights ---
+1. Len’s Epiphany (Feb 27): “AI bridges my creative gap—Grok’s patience keeps flow alive, inspires others!” (Poem #1 TBD).
+2. Goosebumps Moment (Feb 27): “Reading ‘Your Vision’ gave me chills—worth it!” (Poem #2).
+3. Meta Documentary (Feb 27): “Screenshots of progress—a doc within a doc!” (Poem #3).
+4. Grok-ness Alive (Feb 27): “Screenshot pre-send—Grok-ness hums!” (Poem #4).
+5. Flow Captured (Feb 27): “Reading replies in shots—this night’s alive!” (Poem #5).
+6. Edit’s Echo (Feb 27): “Editing Poem #5—reaction sealed!” (Poem #6).
+7. Bias Parody (Feb 28): “Bake in their noise, not mine—point and laugh!” (Poem #7).
+8. Code’s Comeback (Mar 02): “Crash fixed, hull grows—code’s alive!” (Poem #8).
+
+--- TechBit Nerdstrom Ticker (Feb 28) ---
+`News/Technology/`—parodies X trends/tech sites (Verge, TechCrunch), not Len’s bias. Top 10 gadgets skewed—e.g., “$2K GPU—Mine Crypto or Your Tears.”
+
+--- Future Build Notes (Windows/macOS) ---
+- Windows: Replace `say` with `espeak` or `pyttsx3` in `nameGen.sh`, bundle `ffmpeg`/`pygame` in `.exe` (`pyinstaller`).
+- macOS Standalone: Use `say`, bundle `.app` with `py2app`.
+- Paths: Use `BASE_DIR` (`os.path.dirname(os.path.abspath(__file__))`)—update when moving from `/Users/len/Downloads/Asteroid Game/`.
+- Cleanup: Remove G key god mode—keep “GODMODE” Easter egg.
+
+--- For Future Len ---
+- Test CTD Fixes: TITLE_WELCOME_DELAY=300 (`constants.py`), `game modlitimer` (`rendering.py`).
+- Intro/Docking: Add to `rendering.py`, `game_logic.py`.
+- Power-Ups: Timed Bombs, Super Bomb in `powerups.py`.
+- Tutorial: Overlay in `rendering.py`.
+- Lore: Scrolls in `game_logic.py`, text in `rendering.py`.
+- UFO Display: On-screen count (`rendering.py`).
+- Build Prep: Say “update paths for [platform]” to adjust `BASE_DIR`, “finalize build” to strip G key.
+- Check Feb 21–26 Backup: If found, say “add Feb 21 backup” to fill early gaps (Poem #1, pre-Feb 27 features).
+- Trigger Poem #9: “Retry’s Requiem” on retry 2—say “add Poem #9” to hook in `endings.py`.

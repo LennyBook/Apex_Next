@@ -1,0 +1,23 @@
+06) Player Data (State tracking for alignment and progress) → (TOC)
+
+Grok: Summary: Tracks player state and progress in Deep Sea NN Wars. Live data in n.json updates via game_state.py, tying to alignment and gameplay choices.
+
+Description: Tracks live state in Assets/GameState/n.json via game_state.py—variables include usaid_funding, national_debt, ufo_kills (ngo, dei, trump, etc.), poems_displayed, corruption_index. last_player.txt and high_scores.txt in Assets/GameState/ store additional data (roles TBD from .py files). n.json links to nameGen.sh audio output. Len to share game_state.py to confirm n.json vars and last_player.txt/high_scores.txt mechanics. Pending alignment notes from 12/03/2025 chats (#Narrative #Future-WIP) to detail good/evil/neutral/libertarian shifts (#Chat-20250403-020).
+
+Key Files:
+
+→ Assets/GameState/n.json (DP-Paper File)
+→ Assets/GameState/last_player.txt (DP-Paper File)
+→ Assets/GameState/high_scores.txt (DP-Paper File)
+→ Assets/Engine/game_state.py (DP-Paper File)
+→ Assets/Tools/PlayerNameGen/nameGen.sh (DP-Paper File)
+
+Dependencies: game_state.py (state tracking), last_player.txt/high_scores.txt (Assets/GameState/)
+
+See Also: 01) Framework & Anatomy (Structural glue for engine and assets), 05) Game Engine (Python files driving the game)
+
+Tasks:
+
+→ To Do: Test nameGen.sh audio output with Intro.txt - See 00) Chat Tasks
+→ To Do: Share 12 .py files (120kb+) for 05) Game Engine including game_state.py - See 00) Chat Tasks (#Chat-20250403-033)
+→ To Do: Confirm priority—UFO examples, .py files, or other - See 00) Chat Tasks (#Chat-20250403-033)

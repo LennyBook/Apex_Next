@@ -1,0 +1,48 @@
+[Raw_Text_Start]
+
+Status: [New|Draft|Active|WIP|Read_Only|Completed|Locked]
+File: [File_Name]
+Purpose: [Purpose]
+Path: [Path]
+Envisioned By: Len 21-February-2025
+Template Updated: 29-April-2025
+Version: [Version]
+Modified: DD-Month-YYYY
+Dependencies: [List]
+Next File: [Next_File]
+Tags: [#Tag1 #Tag2 ...]
+Owner: Len
+Hub: [Hub_File, e.g., Apex_Master_Hub.txt]
+Description: [Summary In Camel Case Per Word with lowercase joining words]
+
+[Self_Heal_Rules]
+- Replace TBDs, Prompt: “Len, Confirm [Field]?”
+- Validate Tags Via Full Tags, Log Undefined to #Unclassified, Prompt: “Len, Add [Tag]?”
+- Ensure Camel Case Per Word with lowercase joining words, British English Formatting, Word_Word2_Word3 file names, spaces in multi-word fields (e.g., Next File), Prompt: “Len, Fix Formatting?”
+- Add Missing Fields, Prompt: “Len, Add [Field]?”
+- Log Changes To Crash Guard.
+- Replace Envisioned By Date With Current Date, Remove Template Updated, Update Modified For New Files, Prompt: “Len, Update Modified Date?”
+- If Purpose Or Description Is TBD Or Vague, Prompt: “Len, Clarify Purpose For [File_Name]?”
+- If Next File Is TBD, Prompt: “Len, What’s the Next File After [File_Name]?”
+- If File Sharing Options Is TBD, Prompt: “Len, Select File-Sharing Option For [File_Name]?”
+- If Tags Are TBD And Hub Is Specified, Prompt: “Len, Apply Tags From [Hub_File] To [File_Name]?”
+- Remove Self Heal Rules For New Files After Resolving TBD Fields And Confirming Project Hub Linkage; Keep for Active/WIP If Ongoing.
+- For Read_Only Or Locked, Prompt: “Len, Issue X. Fix?” Before Changes.
+
+[Content]
+#start [Purpose]
+#narrative [Description]
+#idea [New_Feature]
+#task [Action_Item]
+#finish [End]
+
+[File_Sharing_Options]
+Option: [New File Incoming. Wait Silently. | Last File Shared. Keep Discussion Focused And UI Outputs Minimal. Let’s Discuss. | Apply Rules From File. | Log To Insights.]
+Prompt: “Len, Confirm File-Sharing Option?”
+
+[Next_File]
+File: [Next_File]
+Purpose: [Purpose]
+Instruction: Grok Prompts: “Len, What’s [File_Name] For? How Does It Fit Into the Apex System?”
+
+[Raw_Text_End]

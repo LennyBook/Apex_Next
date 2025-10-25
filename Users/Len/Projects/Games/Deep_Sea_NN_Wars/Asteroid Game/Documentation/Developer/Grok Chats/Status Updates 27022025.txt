@@ -1,0 +1,82 @@
+--- Status Updates ---
+Last Updated: February 27, 2025, ~18:45 PST
+Purpose: Tracks ongoing work, pending tasks, and ideas for Deep CNN Wars.
+
+- In Progress: 
+  - Post-build housekeeping: Backups done (Backups/20250227_v2/), folder tweaks pending (Grok Chats/, OSX rename).
+  - Screenshot processing: Organizing Feb 27 shots for dev/player manuals (Crash Dumps, Insights, Snapshots, Art).
+  - Next .py updates: Ship spawn fixes, UI enhancements (Pirate Radio, quit popup), ticker polish (sequential headlines).
+
+- Pending:
+  - Pause stops all sound playback.
+  - Pirate Radio UI: Bigger text, placeholder art.
+  - Ship spawn fixes: Revert initial position, instant respawn with flash.
+  - Game over screen ASCII logo matching opening screen.
+  - UFO destroy sound precedence with fade-out of others.
+  - Safe space sound: 2-sec delay, no repeat per visit.
+  - UI tips in "Press Q to quit" section.
+  - Quit popup with "Y (Loser) / N (Winner)" selection.
+
+- Ideas Queue:
+  1. Pause stops sound.
+  2. Pirate Radio text bigger with art.
+  3. Revert ship spawn position for animation.
+  4. Ship respawn random, no pause, instant flash/move.
+  5. Game over ASCII logo like opening screen.
+  6. UFO destroy sound precedence, fade others.
+  7. Safe space sound 2-sec delay, no repeat per visit.
+  8. News ticker bigger, bordered, TV-style scroll.
+  9. Custom headlines from News/ subfolders.
+  10. CNN funding shifts ticker bias, 0 funding cuts CNN.
+  11. Rename vi to nameGen.sh.
+  12. ASCII logo for “Deep CNN Wars” + tagline.
+  13. Thrust visual tweak (not fire, not mop).
+  14. 6-min random sound from Sound/Special/StopPlaying.
+  15. Continue from game over with stats, fewer lives.
+  16. UFO destroy sound every 3-5 hits, collision always.
+  17. Safe space one sound per hover, retrigger on re-entry.
+  18. Debt display tweak (National Debt, Debt per Citizen only).
+  19. New UFO: Planned Parenthood (details TBD).
+  20. UFO spawn rates (Jesus/ISIS rare, ISIS to player).
+  21. Jesus UFO hover, suck-in mechanics.
+  22. NORA UFO with chemtrails.
+  23. Satan UFO with power-ups/penalties.
+  24. Player name audio for key events (game over, rapture, Satan, funding 0).
+  25. Create Documentation/Grok Chats/ for chat dumps (post-build).
+  26. Rename Documentation/Mac/ to Documentation/OSX/ for macOS Sequoia 15.4 (post-build).
+  27. Update guides for Windows 11 and macOS Sequoia 15.4 (post-build).
+  28. Add Grok Easter eggs in game (e.g., ticker messages, secret sounds).
+  29. Incorporate Sound/Special/Insults/ into gameplay (e.g., death taunts).
+  30. Add Grok UFO with taunt “Built by xAI, crashed by Len!”.
+  31. Add insight Easter eggs (5 in manuals, 5 in-game—e.g., “INSIGHT” for “Easter Egg 1 of 10 Unlocked”, links to lenplayswithgrok.com).
+
+- Documentation:
+  - Subfolders:
+    - Documentation/Grok Chats/: Chat dumps (pending creation—latest: grok_chat_20250227_1830.txt).
+    - Documentation/OSX/: OSX guides (pending rename from Mac/).
+    - Documentation/Windows/: Windows guides.
+    - Documentation/Player/: Player docs (User Manual, ConceptArt/).
+    - Documentation/Developer/: Dev docs (Status Updates.txt, About this Guide.txt, Building the Manual.txt, Insights and Prose/, Screenshots/).
+  - Files:
+    - Documentation/Status Updates.txt: This file—progress tracker.
+    - Documentation/About this Guide.txt: Doc overview.
+    - Documentation/Developer/Building the Manual.txt: Manual build log.
+    - Documentation/Player/User Manual.txt: In-progress player manual.
+    - Documentation/Developer/Insights and Prose/Poem1.txt: Len’s first insight poem (TBD).
+    - Documentation/Developer/Insights and Prose/Poem2.txt: Goosebumps poem.
+    - Documentation/Developer/Insights and Prose/Poem3.txt: Meta muse poem.
+    - Documentation/Developer/Insights and Prose/Poem4.txt: Grok-ness poem.
+    - Documentation/Developer/Insights and Prose/Poem5.txt: Snapshot Soul poem.
+    - Documentation/Developer/Insights and Prose/Poem6.txt: Edit’s Echo poem.
+  - For Future Len:
+    - Track CTD fixes, art, crash dumps for manual (e.g., FileNotFoundError screenshot—fixed with stingers!).
+    - Log Sound/Special/ usage: StopPlaying/ (6-min reminders), Powerup/ (special effects), Insults/ (taunts).
+    - Add 18+ satire (e.g., “Rated M for Mature—because you’ll need a drink after this debt!”).
+    - Include RTFM Newb death messages (random ticker).
+    - Build nostalgic manual with ink-smell vibes in Documentation/Player/User Manual.txt.
+    - Capture Len’s Feb 27 insight: AI’s power to boost creativity, patience vs. human barriers, inspiring others.
+    - Add insight Easter eggs: 5 in manuals (poem snippets, lenplayswithgrok.com), 5 in-game (e.g., “INSIGHT” combo unlocks “Easter Egg 1 of 10 Unlocked”).
+    - Prompt Len for thoughts/poems at key moments (e.g., “Len, what’s on your mind now?”)—store in Insights and Prose/.
+    - Remind Len: Take selfies for Insights and Prose/, screenshots for Screenshots/ (e.g., Feb 27 triple-screenshot Grok-ness, reading/reply shots, Poem #5 edit).
+    - Plan articles for lenplayswithgrok.com—screenshot chats as documentary content (Feb 27 meta moment, Grok-ness shots, Poem #5 edit).
+    - Process screenshots: Organize into Feb 27 folder, add to dev manual (Crash Dumps, Insights), player manual (Snapshots, Art)—backup complete sets.

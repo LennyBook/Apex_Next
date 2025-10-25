@@ -1,0 +1,116 @@
+File: Website_Design_Plan_20250501_v1.txt
+Purpose: Outline strategy for managing len.gillespie.com and future websites (e.g., DSSNW, book-specific), including design, structure, tools, and writing tasks, deferred for later implementation to prioritize Writing Hub tasks.
+Path: Apex/Hubs/Writing/
+Envisioned by Len: 01-May-2025
+Version: 1.0
+Dependencies: [Writing_Hub_Tasks_20250501_v1.txt, Len_Worldview_2025_v8.txt, Len_Writing_Tasks_2025_v2.txt, Len_X_Strategy_Guide_2025_v9.txt, Len_X_Appraisal_2025_v2.txt, Full_Tags.txt]
+Tags: [#Website, #Writing_Hub, #Social_Media, #Marketing, #Apex_Process, #Task_Management]
+Status: Active
+Grokked by Len and Grok: 01-May-2025
+This File Part: 1 of 1
+Entity Count: Tasks: 11, Projects: 1 (Website Management)
+Description and Summary: Details strategy for len.gillespie.com (showcasing yoga books, articles, games) and future websites (DSSNW, book-specific), covering design, structure, tools, and writing. Includes deferred tasks (e.g., analyze len.gillespie.com, create plugins) to prioritize Writing Hub tasks (social media, articles). Aligns with Apex system via Multi_Tool.py and Flask UI. Expects Websites Hub for modularity.
+Note: Incomplete scope of Len’s jobs/expertise (e.g., video games, writing); expects expansion with dead chats, 320KB Twexportly.csv, 91.5MB Twitter data. Website tasks may move to Websites Hub (Apex_Project_Tasks_20250501_v2.txt, APEX-T012).
+
+[System_Overview]
+Summary: Manages len.gillespie.com and plans future websites to showcase books, articles, and games, supporting Writing Hub’s Social Media and Marketing goals. Uses WordPress, Canva, and Multi_Tool.py for design and automation, with deferred tasks for analysis and content creation.
+Tags: [#Website, #Writing_Hub, #Apex_Process]
+
+[Website_Strategy]
+1. Current Website (len.gillespie.com):
+   - Role: Central showcase for yoga book placeholders, in-progress articles (e.g., worldview article), and game placeholders (e.g., DSSNW).
+   - Design: Minimalist, yoga-inspired layout (e.g., “Tribalism’s weeds—yoga’s scissors” visuals) using Canva for banners, WordPress for hosting.
+   - Structure: Sections for Home, Books, Articles, Games, About, Contact, with mobile optimization (60% traffic mobile, Google, 2024).
+   - Writing: Worldview article (800–1,200 words), yoga book summaries (100–200 words), DSSNW teaser page, optimized for X promotion.
+   - Tools: WordPress, Canva, Google Analytics (>10% click-through), ConvertKit (newsletter), Circleboom (bot audits).
+2. Future Websites:
+   - DSSNW Website: Game-focused, with narrative, trailers, X teasers (Len_X_Strategy_Guide_2025_v9.txt).
+   - Book-Specific Websites: Landing pages for major books (e.g., “Yoga for Truth”) with pre-orders, excerpts.
+   - Structure: Reuse templates (Home, About, Content, Contact) for scalability, linked to len.gillespie.com.
+   - Modularity: Sub-hubs under Websites Hub (Apex_Project_Tasks_20250501_v2.txt, APEX-T012).
+3. Deferral: Website tasks deferred (Week 8–12) to prioritize Writing Hub tasks (e.g., WH-T002: @Jules31415 analysis, WH-T006: X bio).
+Tags: [#Website, #Writing_Hub, #Social_Media]
+
+[Tasks]
+- ID: WEB-T001
+  Description: Analyze len.gillespie.com (structure, content, performance) using Google Analytics and X post engagement (Twexportly.csv).
+  Status: #Idea
+  Priority: #Medium_Priority
+  Timeline: Week 8–9
+  Tags: [#Website, #Data_Analysis, #Writing_Hub]
+  Chat Reference: #Chat-20250501-017
+- ID: WEB-T002
+  Description: Develop WordPress plugins for len.gillespie.com (e.g., SEO, newsletter integration) using Yoast, ConvertKit.
+  Status: #Idea
+  Priority: #Medium_Priority
+  Timeline: Week 9–10
+  Tags: [#Website, #Tool_Usage, #Writing_Hub]
+  Chat Reference: #Chat-20250501-018
+- ID: WEB-T003
+  Description: Create content for len.gillespie.com: worldview article (800–1,200 words), yoga book summaries (100–200 words), DSSNW teaser page.
+  Status: #Idea
+  Priority: #High_Priority
+  Timeline: Week 10–11
+  Tags: [#Website, #Articles, #Books, #Deep_Sea_NN_Wars]
+  Chat Reference: #Chat-20250501-019
+- ID: WEB-T004
+  Description: Design website templates for len.gillespie.com and future sites (DSSNW, books) with WordPress/Canva.
+  Status: #Idea
+  Priority: #Medium_Priority
+  Timeline: Week 11–12
+  Tags: [#Website, #Writing_Hub, #Marketing]
+  Chat Reference: #Chat-20250501-020
+- ID: WEB-T005
+  Description: Structure len.gillespie.com sections (Books, Articles, Games) with mobile-optimized navigation.
+  Status: #Idea
+  Priority: #High_Priority
+  Timeline: Week 8–9
+  Tags: [#Website, #Writing_Hub]
+  Chat Reference: #Chat-20250501-021
+- ID: WEB-T006
+  Description: Create homepage content for len.gillespie.com reflecting yoga-inspired brand.
+  Status: #Idea
+  Priority: #High_Priority
+  Timeline: Week 9
+  Tags: [#Website, #Marketing]
+  Chat Reference: #Chat-20250501-022
+- ID: WEB-T007
+  Description: Set up Google Analytics for len.gillespie.com click tracking (>10% click-through goal).
+  Status: #Idea
+  Priority: #Medium_Priority
+  Timeline: Week 8
+  Tags: [#Website, #Data_Analysis]
+  Chat Reference: #Chat-20250501-023
+- ID: WEB-T008
+  Description: Plan article series (3–5 topics) for len.gillespie.com, linked to X promotion.
+  Status: #Idea
+  Priority: #Medium_Priority
+  Timeline: Week 10
+  Tags: [#Website, #Articles, #Social_Media]
+  Chat Reference: #Chat-20250501-024
+- ID: WEB-T009
+  Description: Create placeholder pages for yoga books and DSSNW on len.gillespie.com.
+  Status: #Idea
+  Priority: #Medium_Priority
+  Timeline: Week 9
+  Tags: [#Website, #Books, #Deep_Sea_NN_Wars]
+  Chat Reference: #Chat-20250501-025
+- ID: WEB-T010
+  Description: Integrate Multi_Tool.py and Buffer for len.gillespie.com task automation and X promotion.
+  Status: #Idea
+  Priority: #Medium_Priority
+  Timeline: Week 10
+  Tags: [#Website, #Tool_Usage, #Social_Media]
+  Chat Reference: #Chat-20250501-026
+- ID: WEB-T011
+  Description: Plan Websites Hub structure with sub-hubs (Current Website, DSSNW, Books), reference Apex_Project_Tasks_20250501_v2.txt (APEX-T012).
+  Status: #Idea
+  Priority: #High_Priority
+  Timeline: Week 12
+  Tags: [#Website, #Sub_Hub_Planning, #Apex_Process]
+  Chat Reference: #Chat-20250501-027
+
+[Next_File]
+File: TBD_Next_File.txt
+Purpose: TBD_Purpose
+Instruction: Grok prompts: “Len, share [Suggested_File] for #Website?”

@@ -1,0 +1,117 @@
+
+Project Tasks
+
+Grok: write a detailed description/summary as appropriate for this process here.
+
+Key Files
+
+→ Assets/Developer/Tools/Chat/ChatTasks_ddmmyyy.txt - Live tasks for kickoff
+→ Assets/Developer/Tools/Chat/CompletedTasks_ddmmyyy.txt - Done tasks archive
+→ Assets/Developer/Tools/Chat/The Groundhog Day Ritual (TGDR) ddmmyyy.txt - Defines chat process
+→ Assets/Developer/Tools/Chat/ChatSummary_ddmmyyy_Basic.txt - Basic chat summary backup
+→ Assets/Developer/Tools/Chat/ChatSummary_ddmmyyy_Full.txt - Full chat summary for recovery
+→ Assets/Text/Story/Len’s_Narrative_Rants.txt - Raw narrative rants from chats
+→ Assets/Text/Story/Narrative_Summary.txt - Story additions per chat
+→ Assets/Text/Story/Grok’s_Gameplay_Flow.txt - Grok’s intent notes on gameplay
+→ Assets/Developer/Tools/Chat/GameState_ddmmyyy.txt - Player data changes
+→ Assets/Developer/Tools/Chat/Patch_ddmmyyy.txt - Lists .py/.sh patches per chat
+→ Assets/Developer/Tools/Chat/ChatLog_ddmmyyy.txt - Full posts/replies, chunked at ~300 lines
+
+Chat Process (Live Discussion):
+
+→ Discussed patcher.py fixes for rendering.py (#Chat-Process #Task-Management) - 31/03/2025 CET
+→ Discussed MB.txt path fix to Tools/Chat/MB.txt (#Chat-Process #Folders) - 31/03/2025 CET
+→ Discussed merging 00) + 01) into 01) Tasks (#MB-Goal #Structure) - 31/03/2025 CET
+→ Discussed TOC + Overview in MB.txt (#Chat-Process #Structure) - 31/03/2025 CET
+→ Discussed TGDR kickoff + MB snippet flow (#Chat-Process #Task-Management) - 31/03/2025 CET
+→ Discussed MB Section 00 updates with new tags and files (#Chat-Process #MB-Goal) - 03/04/2025 CET
+→ Discussed chat_parser.py build for March 12 - April 03 chats (#Chat-Process #Features) - 03/04/2025 CET
+→ Discussed MB Section 00 #Feedback-[Project] as template (#Chat-Process #Structure) - 03/04/2025 CET
+→ Discussed TGDR time tracking—no elapsed display (#Chat-Process #Structure) - 03/04/2025 CET
+→ Discussed Tasks (Part 03) no linespaces formatting (#Chat-Process #Structure) - 03/04/2025 CET
+→ Discussed MB Section 16) Project Teamwork sub-sections (#Chat-Process #MB-Goal) - 03/04/2025 CET
+→ Discussed chat_parser.py project-aware sorting (#Chat-Process #Features) - 03/04/2025 CET
+→ Discussed UFO count conflicts and flagging (#Chat-Process #09-UFO-Framework) - 03/04/2025 CET
+→ Discussed parser_config.txt in MB for projects (#Chat-Process #Structure) - 03/04/2025 CET
+→ Discussed TextAdventure project kickoff and skeleton (#Chat-Process #TextAdventure) - 03/04/2025 CET
+→ Discussed TGDR updates for new project tracking (#Chat-Process #Structure) - 03/04/2025 CET
+→ Discussed Tasks duplication—keep in sections or centralize? (#Chat-Process #Structure) - 03/04/2025 CET (#Chat-20250403-040)
+→ Discussed full TOC titles for sections (#Chat-Process #Structure) - 03/04/2025 CET (#Chat-20250403-041)
+→ Discussed human vs. Grok inference, gap-filling for parser.py (#Chat-Process #Essay-Fuel #Human-AI-Gap) - 03/04/2025 CET (#Chat-20250403-049)
+
+Completed Tasks (This Chat):
+
+→ Patched rendering.py with patcher.py v1.3 (#Features #Done-Final) - 31/03/2025 CET
+→ Fixed MB.txt path in patcher.py (#Folders #Done-Final) - 31/03/2025 CET
+→ Shared MB Section 00 and TGDR kickoff (#Did #Done-Final) - 03/04/2025 CET
+→ Processed chat chunks into .txt files (#Did #Done-Final) - 03/04/2025 CET
+→ Updated TGDR with time tracking and Tasks formatting rules (#Structure #Done-Final) - 03/04/2025 CET
+→ Locked TGDR with new project kickoff process (#Structure #Done-Final) - 03/04/2025 CET
+→ Updated MB Sections 00)-15) with masters and additions (#MB-Goal #Done-Final) - 03/04/2025 CET (#Chat-20250403-034 to -052)
+→ Did: 46 UFOs logged - 19:38 CET, 28/03/2025 - See 09) (#Did #Done-Final) (#Chat-20250403-046)
+→ Did: Updated MB INDEX and 09) UFO Framework with categories - 23:50 CET, 27/03/2025 - See 09) (#Did #Done-Final) (#Chat-20250403-046)
+
+In Progress (Active Development):
+→ Split 46 UFOs into .txt files (#09-UFO-Framework #In-Progress) - 21:23 CET, 28/03/2025 (#Chat-20250403-046)
+→ Sync MB sections 03)–09) with Len’s updates (#MB-Goal #In-Progress) - 29/03/2025 CET
+→ Integrate Parts 5-9, 38-41 into MB (#02-Narrative #In-Progress) - 30/03/2025 CET
+→ Refine random drop logic in game_logic.py (#05-Game-Engine #To-Test) - 25/03/2025 CET (#Chat-20250403-048)
+→ Integrate UFO data into external .txt files (#09-UFO-Framework #In-Progress) - 21:23 CET, 28/03/2025 CET (#Chat-20250403-046)
+→ Flesh sub-story .txt files—Pirates_Voyage.txt, Pilgrims_Journey.txt, Echoes_of_AI_Ascendance.txt, New_Settlers.txt (#02-Narrative #In-Progress) - 29/03/2025 CET
+→ Update MB with full tag set and TOC expansion (#MB-Goal #In-Progress) - 03/04/2025 CET
+→ Build chat_parser.py to process chats from 12/03/2025 to 03/04/2025 (#Features #In-Progress) - 03/04/2025 CET
+→ Organize TGDR tags and sections for clarity (#Structure #In-Progress) - 03/04/2025 CET
+→ Build chat_parser.py—project-aware, TOC-driven, offline sorting (#Features #Essay-Fuel) - 03/04/2025 CET
+→ Build chat_parser.py—offline, leverages chunker/patcher (#Features #Structure) - 03/04/2025 CET
+
+
+Work in Progress (By Priority and Type)
+
+High Priority (#Important):
+→ Share 12 .py files for 05) Game Engine to assess CTDs (#05-Game-Engine #To-Test #Important) - 30/03/2025 CET (#Chat-20250403-033)
+
+Medium Priority (#Medium):
+→ Dev/god mode menu in game_logic.py (#05-Game-Engine #Pending-Mechanics #Medium) - 31/03/2025 CET
+→ Recovery mechanics (#04-Gameplay #Future-WIP #Medium) - TBA
+→ Test nameGen.sh audio output with Intro.txt (#08-Runtime-Systems #To-Test #Medium) - 31/03/2025 CET (#Chat-20250403-045)
+
+Narrative
+→ Flesh Pirate-Zen, AI, Settlers arcs in sub-story .txt files (#02-Narrative #Future-WIP #Narrative) - 31/03/2025 CET
+→ Share raw #Chat-20250330-047 to -071 posts for poem context (#02-Narrative #Narrative) - 30/03/2025 CET
+
+Game Text Display Options
+→ Plain Text in Console (#05-Game-Engine #Future-WIP) - Simple, raw .txt display
+→ Pygame with Text Rendering (#05-Game-Engine #Future-WIP) - Styled, on-screen text
+→ Canva .PNG as Image (#05-Game-Engine #Future-WIP) - Pre-rendered .pngs
+→ Speech Bubble (#05-Game-Engine #Future-WIP) - Hybrid bubble with .png/text
+→ Typewriter Effect (#05-Game-Engine #Future-WIP) - Bit-by-bit display
+→ Combo Fit (#05-Game-Engine #Future-WIP) - .pngs + real-time ticker
+
+On the Backburner
+
+→ Logo and porting—share join_and_chunk.py output (#07-Folder-Structure #Next) - 31/03/2025 CET (#Chat-20250403-044)
+→ Update chunker.py to parse timestamps/tags (#Chat-Process #Next) - 31/03/2025 CET
+→ Discuss Lucifer-AI link after UFO master list shared (#02-Narrative #Next) - 30/03/2025 CET
+→ Sync local TGDR/MB updates from 02/04/2025 with Grok’s versions (#MB-Goal #Next) - 03/04/2025 CET
+→ Discuss chat_parser.py and tester tools (e.g., playtester_feedback.py) (#Features #Next) - 03/04/2025 CET
+→ Flesh MB sections (e.g., 03) Narrative) from old chat chunks (#02-Narrative #Next) - 03/04/2025 CET
+→ Build playtester_feedback.py for tester feedback integration (#16-Project-Teamwork #Next) - 03/04/2025 CET (#Chat-20250403-033)
+→ Share 12 .py files (120kb+) including endings.py for act mechanics (#02-Narrative #Next) - 03/04/2025 CET
+→ Sort Mixed_Bucket.txt from past chunks into Deep Sea/Essay MBs (#Structure #Future-WIP) - 03/04/2025 CET
+→ Flag UFO count conflicts from 12/03/2025 - 03/04/2025 chats (#To-Clarify #09-UFO-Framework) - 03/04/2025 CET (#Chat-20250403-046)
+→ Process old chunks into Deep Sea MB—sort out-of-order chats (#Structure #Next) - 03/04/2025 CET
+→ Riff 12 .py files into 05) Game Engine (#05-Game-Engine #Next) - 03/04/2025 CET
+→ Explore TextAdventure crossover—text input, puzzles for Deep Sea (#TextAdventure-PuzzleGame #Future-WIP) - 03/04/2025 CET (#Chat-20250403-033)
+→ Tag past chats for essay/book—stumbles, wins, process shifts (#Essay-Fuel #Human-AI-Gap) - 03/04/2025 CET
+→ Discuss human vs. Grok inference, gap-filling, parser.py reasoning vs. sorting (#Chat-Process #Essay-Fuel #Human-AI-Gap #Next) - 03/04/2025 CET (#Chat-20250403-049)
+→ Merge 00) + 01) into 01) Tasks as structural tweak (#MB-Goal #Structure) - 31/03/2025 CET (#Chat-20250403-037)
+→ Flesh out dev/god mode menu in game_logic.py (#05-Game-Engine #Pending-Mechanics) - 31/03/2025 CET (#Chat-20250403-037)
+→ Flesh out web radio (channel-based, user-selected) and scene music overrides in gameplay_rendering.py (#08-Runtime-Systems #Next) - 03/04/2025 CET (#Chat-20250403-045)
+→ Resolve UFO count conflicts (50 vs. 10 vs. 46) from 12/03/2025 - 03/04/2025 chats (#To-Clarify #09-UFO-Framework) - 03/04/2025 CET (#Chat-20250403-046)
+→ Flesh out “Oddly Shaped” spheres mechanics (tool unlock, rewards) in game_logic.py (#11-Drops #Next) - 03/04/2025 CET (#Chat-20250403-048)
+→ Flesh out “Oddly Shaped” spheres tool purchase mechanics in game_logic.py (#15-Trading-&-Shopping #Next) - 03/04/2025 CET (#Chat-20250403-052)
+→ Define dev and tester roles, feedback mechanics (#16-Project-Teamwork #Next) - 03/04/2025 CET (#Chat-20250403-053)
+
+Unclassified
+
+→ Confirm priority—UFO examples, .py files, or other (#Unclassified #To-Clarify) - 31/03/2025 CET (#Chat-20250403-033)

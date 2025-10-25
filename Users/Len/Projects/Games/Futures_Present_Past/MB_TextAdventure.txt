@@ -1,0 +1,45 @@
+parser_config.txt
+Project: TextAdventure
+MB: MB_TextAdventure.txt
+TOC: 00) Project Hub, 02) Narrative Hub, 03) Text Elements, 04) Core Gameplay, 05) Game Engine, 06) Puzzle Framework
+Tags: #TextAdventure-Narrative, #TextAdventure-PuzzleGame, #TextAdventure-Cutscenes, #TextAdventure-LogicPuzzles, #TextAdventure-Features
+
+00) Project Hub → (TOC)
+Description: Central hub for TextAdventure—Zork-inspired text-based puzzle game with graphical elements, cutscenes, logic puzzles (#videogame #TextAdventure). Len’s riff: ‘Get ideas out of my head, shareable, genre-bending’ (#Narrative) - 03/04/2025 CET.
+Key Files: TBD
+Tasks: 
+→ To Do: Define core hook—puzzle-driven or narrative-led (#TextAdventure-Narrative #Next) - 03/04/2025 CET
+→ To Do: Spec graphical style—retro pixels or sleek renders (#TextAdventure-Cutscenes #Next) - 03/04/2025 CET
+
+02) Narrative Hub → (TOC)
+Description: Core story arcs—scenes presented for player interaction, inspired by Zork’s text-driven worlds (#TextAdventure-Narrative). Len’s riff: ‘Shareable with others, probably genre-bending out of principle’—hints at unconventional arcs (#Narrative) - 03/04/2025 CET.
+Key Files: 
+→ Assets/Text/Story/Scenes/scene_descriptions.txt (Pending Len’s riffs)
+Pending: Narrative rants from 12/03/2025 - 03/04/2025 chats via chat_parser.py (#TextAdventure-Narrative #Future-WIP).
+
+03) Text Elements → (TOC)
+Description: Flavor via text scenes, cutscene scripts, puzzle descriptions (#TextAdventure-Cutscenes #TextAdventure-LogicPuzzles). Zork-style descriptions (e.g., ‘You are in a dark room, a rusty lamp flickers’) meet graphical cues (#TextAdventure-Narrative) - 03/04/2025 CET.
+Key Files: 
+→ Assets/Text/Story/Scenes/scene_descriptions.txt (Pending)
+→ Assets/Text/Story/Cutscenes/cutscene_scripts.txt (Pending)
+Pending: Text riffs from 12/03/2025 - 03/04/2025 chats (#TextAdventure-Narrative #Future-WIP).
+
+04) Core Gameplay → (TOC)
+Description: Player interacts with scenes via text input (e.g., ‘take lamp’, ‘solve puzzle’), triggers graphical cutscenes, solves logic puzzles (#TextAdventure-PuzzleGame). Combines Zork’s parser with Myst’s visual beats (#TextAdventure-Features) - 03/04/2025 CET.
+Key Files: TBD
+Tasks:
+→ To Do: Define input commands—Zork-like verbs or broader? (#TextAdventure-PuzzleGame #Next) - 03/04/2025 CET
+→ To Do: Spec cutscene triggers—puzzle solves or narrative choices? (#TextAdventure-Cutscenes #Next) - 03/04/2025 CET
+
+05) Game Engine → (TOC)
+Description: Text parser, graphical UI, cutscene renderer—builds on Zork-style input, adds visuals (#TextAdventure-Features). Logic puzzle solver ties to gameplay (#TextAdventure-LogicPuzzles) - 03/04/2025 CET.
+Key Files: 
+→ Assets/Engine/text_parser.py (Pending)
+→ Assets/Engine/ui_graphics.py (Pending)
+→ Assets/Engine/cutscene_renderer.py (Pending)
+
+06) Puzzle Framework → (TOC)
+Description: Logic puzzles drive progression—e.g., riddles, pattern-matching, item combos (#TextAdventure-LogicPuzzles). Inspired by Myst’s brain-teasers, tied to text scenes (#TextAdventure-PuzzleGame) - 03/04/2025 CET.
+Key Files: TBD
+Tasks:
+→ To Do: Define puzzle types—riddles, spatial, or hybrid? (#TextAdventure-LogicPuzzles #Next) - 03/04/2025 CET

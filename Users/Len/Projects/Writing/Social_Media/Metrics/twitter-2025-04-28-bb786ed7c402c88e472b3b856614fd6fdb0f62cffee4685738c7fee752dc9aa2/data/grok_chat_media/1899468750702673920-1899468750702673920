@@ -1,0 +1,82 @@
+--- grokcontext.txt ---
+Date: 2025-03-09 (Updated: 2025-03-09)
+Game: Deep Sea NN Wars - Where the Narrative Lies Deep
+Tone: Adult, snarky, *Firefly*-meets-*Matrix*—analogue grit, quantum core, pop culture riffs. Retro art, modern twists.
+Audience: Sharp adults—humor/refs 18+, broad for regulars, not niche.
+
+Core Mechanics:
+- Length: ~30 mins avg—short for noobs, longer for pros. Rewards variety, no grind.
+- Alignment: Rapture (good), Evil, Zen (neutral), Libertarian (freedom). Tracked via kills/spares, USAID shifts (±200B/action), post-flyby shifts (e.g., Good → Evil if kill angel).
+- UFOs: ngo, climatecrisis, orangemanbad, pharma, dei, isis, plannedparenthood, demon, angel, doge, trump, voxpop, cnn, NORA. Good (angel, doge, trump, voxpop), Evil (demon, isis, orangemanbad, NORA), Neutral (dei, ngo, etc.). Sparing logic—fly-off timer, USAID/ticker updates.
+- Motherships: Holy Trinity (rapture), Lucifer (hell), Zen (neutral). Choices: 1) Enter (endgame, fly-in Easter eggs), 2) Reject (gone, collision = lose life + penalty), 3) Keep Fighting (flyby buffs, returns later). Libertarian—1T mining fund wins.
+- Intro: Assets/Text/Story/Intro/Intro.txt—scrolls with [playername]. Sound/Startup/Story/intro_[voice].wav (Cello, Isha, Jamie), else story.wav.
+- Credits: Kills (+10), spares (+5), asteroid drops (+20), NORA crashes (+50), mining (100-500). Spent at Traders.
+
+Player Names:
+- Input: main.py grabs [playername], saves to GameState/last_player.txt. Accepts "First Last" (space-split, 3-part on backburner).
+- Variants: "Bob Smith" → "Bob," "Mr. Smith," "Sir Bob Smithalot." Rude (e.g., "ThrobbingCock") → "Sir Thob Cocksalot." Gibberish → "Bob," slow-types original (1-2x/game).
+- NameGen.sh: Background—Sound/Special/PlayerName/[playername]/*.wav, Sound/Startup/Story/intro_[voice].wav. Voices: Cello, Isha, Jamie. Tracks selected_voice/playthrough.
+- Taunts: Delayed—ticker, scrolls, motherships. Zen jabs (e.g., "Acolyte Len, still surfin’?"). Player taunts UFOs—rare, TBD.
+- Woke Mode: Post-win—DEI parody, sanitized text/audio (e.g., "Brave Bob triumphs!"). Toggles safespace sounds.
+- Future Len: VoiceGen.sh for Assets/Text/OneLiners/Len/*.txt, Sound/Special/Insults/Len/, sparse (e.g., "Len says: Crash harder!"). Personal Voice for website.
+
+Audio:
+- Balance: Sparse, 2-3 simultaneous (channels 0-2). Rare sounds (e.g., big kills, NORA, Trader, Motherships) once/playthrough (game.unique_sound_played).
+- NameGen.sh: Voices Intro.txt into intro_[voice].wav. One voice/playthrough.
+- OneLiners: Assets/Text/OneLiners/Len/*.txt, /Grok/*.txt. Voiced to Sound/Special/Insults/[Len|Grok]/. Text in ticker, audio for UFOs, safespace.
+- UFOs: Sound/UFOs/[type]/Collision/Destroyed, /Hit, Shot/Destroyed, /Hit (100%), Spawn (50%), Taunts/Negative (20%, misaligned), /Positive (20%, aligned), Reward/Kills (100%, 5 kills), /Spared (100%, 5 spares).
+- Player: Sound/General/Player/player_destroyed.wav (death), player_hit.wav (hit), player_shoot.wav (shot), Player_missile.wav (missile), thrust_hum.wav (50%, smooth). Taunts—1/3 after 3 hits/1 death/10 misses, alignment-based.
+- Safe Spaces: Sound/SafeSpace/Hover (1/3/sec), /Spawn (once, unique).
+- Motherships: Sound/Motherships/[type]/Spawn (100%), /FlyAway (100%, Choices 2/3).
+- NORA: Sound/UFOs/NORA/Spawn (100%, fizz).
+- Ticker: Sound/Special/News/[network]/Stinger/stinger_[network]_[number].wav (100% with headline).
+- Naming: [event]_[variant]_[number].wav (e.g., spawn_angel_01.wav, stinger_cnn_02.wav).
+
+Mechanics:
+- NORA: Rare (1/3000 frames, USAID > 1T, scales to 1/1500 at 5T), cloud drains health (-1/sec), score (-10/sec), shields from Demon/ISIS. UFOs veer (50%), crash (20%, +50c/scroll).
+- Trader: 1/18000 frames (faster if credits > 2000, e.g., 1/9000), dock for upgrades (Missiles: 500c, Chaff: 200c).
+- Mining: Huge asteroids (1/5000 frames, slow, 80px), dock → minigame (tap “M”, 10s, 100-500c + scroll chance).
+- Upgrades: Homing Missiles (tag + launch), Chaff (key “C”, decoy).
+
+Animations:
+- Thrust: Orange particles (spawn_thrust()), smooth hum.
+- Spawn: Star collapse/explosion (spawn_star_particles()).
+- NORA Cloud: Pulsing gray .png (64x64px, alpha 50-100).
+- Style: Retro pixel—Player/UFOs (32x32px, upgrades add bits), Trader/NORA (64x64px), Motherships (128x128px, quirky).
+
+Pop Culture:
+- *Lost in Space*: Robot B-9 UFO—"Danger, [playername]!"
+- *Star Trek*: Klingon UFO—"Prosper, fool!"
+- *Star Wars*: "Obey-bi Wan," "Padawan Len" (Zen).
+- *Terminator*: Skynet mothership tease.
+- *Matrix*: E-Mat Rustlers vs. MSM-Net.
+
+Mothership Dialogues:
+- Paths: Assets/Text/Story/Cutscenes/Motherships/[God|Lucifer|Zen]/default.txt, Choices/enter.txt, reject.txt, keepfighting.txt, Speech/speech.txt.
+- Collision: Lose life, speed penalty. Fly-In: Easter eggs (God—"Into the Light"). Flyby: Buffs (Zen—"Precision Surfer," God—"Enlightened Pilgrim," Lucifer—"Tempting Fate").
+
+Next Steps:
+- main.py: Subprocess for NameGen.sh, selected_voice.
+- game_state.py: Full names, rude checks, used_quips/selected_voice/alignment_shift/credits.
+- ufo_logic.py: Sparing, USAID, UFO audio, NORA cloud.
+- endings.py: Mothership 3-choice, collision/flyby, Trader dock.
+- gameplay_rendering.py: Ticker taunts/stingers, Woke Mode, one-liners, thrust/cloud anims.
+- game_logic.py: Mining minigame.
+
+--- grokcontext.txt ---
+Date: 2025-03-09 (Updated: 2025-03-09)
+Game: Deep Sea NN Wars - Where the Narrative Lies Deep
+Tone: Adult, snarky, *Firefly*-meets-*Matrix*—analogue grit, quantum core, pop culture riffs.
+Audience: Sharp adults—humor and refs skew 18+, not for kids or dullards.
+
+Core Mechanics:
+- Alignment: Rapture (good), Evil, Zen (neutral), Libertarian (freedom). Tracked via UFO kills/spares, USAID funding shifts (±200B per action). Impacts endings. Post-flyby shifts (e.g., Good → Evil if kill angel).
+- UFOs: ngo, climatecrisis, orangemanbad, pharma, dei, isis, plannedparenthood, demon, angel, doge, trump, voxpop, cnn, NORA. Good (angel, doge, trump, voxpop), Evil (demon, isis, orangemanbad), Neutral (dei, ngo, etc.), NORA (mixed). Sparing logic—fly-off timer, USAID/ticker updates.
+- Motherships: Holy Trinity (rapture), Lucifer (hell), Zen (neutral). Choices: 1) Enter (endgame, fly-in Easter eggs), 2) Reject (mothership gone, collision = lose life + penalty), 3) Keep Fighting (flyby buffs, returns later). Libertarian skips docking—1T mining fund wins.
+- Intro: Assets/Text/Story/Intro/Intro.txt—scrolls with [playername]. Sound/Startup/Story/intro_[voice].wav (Cello, Isha, Jamie), else story.wav hums.
+- Credits: Earned via kills (+10), spares (+5), NORA drops (+50). Spent at Trader ships (missiles: 500c, chaff: 200c).
+
+Player Names:
+- Input: main.py grabs [playername], saves to GameState/last_player.txt. Accepts "First Last" (e.g., "Bob Smith"), space-split parsing, 3-part names logged for later.
+- Variants: "Bob Smith" → "Bob," "Mr. Smith," "Sir Bob Smithalot." Rude (e.g., "ThrobbingCock") → "Sir Thob Cocksalot." Gibberish → "Bob," slow-types original later (1-2x/game).
+- NameGen.sh: Background process—generates Sound/Special/PlayerName/[playername]/*.wav (e.g., "Welcome, Len!") and Sound/Startup/Story/intSorry about that, something didn't go as planned. Please try again, and if you're still seeing this message, go ahead and restart the app.

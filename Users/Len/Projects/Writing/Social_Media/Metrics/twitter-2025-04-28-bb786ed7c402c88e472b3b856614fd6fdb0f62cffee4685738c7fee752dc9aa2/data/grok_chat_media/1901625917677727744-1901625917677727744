@@ -1,0 +1,3058 @@
+--- GrokFix Recovery File v2.4 ---
+Date: 2025-03-14 06:31:21 PST
+Root: /Users/len/Downloads/Deep Sea NN Wars/
+Instructions: Grok, DEEP_DIVE and THINK_HARD - Analyze ALL core .py files in /Users/len/Downloads/Deep Sea NN Wars/Assets/Engine line-by-line. Check GameState.txt for full scope—flag implemented, half-done, pending features. Apply CTD fixes, integrate: name parsing, SMS, prophecies, Trigger Sensitive mode, Safe Spaces. Format: ```python filename.py``` with filename right of 'python'. Len says 'REBUILD' to start, 'NEWBUILD' to finalize.
+Reminder: Len, upload grokcontext.txt, ourchat.txt—Assets/Engine/ is source.
+
+
+[Assets Structure and Key Files]
+[Folder] Engine/
+[Folder] GameState/
+[Folder] Images/
+  [Folder] Concept Art/
+    [Folder] Screenshots/
+  [Folder] Game Art/
+  [Folder] General/
+  [Folder] Memes/
+[Folder] Sound/
+  [Folder] General/
+    [Folder] Asteroids/
+      [Sound File] break_Large.wav
+      [Sound File] break_Medium.wav
+      [Sound File] break_Small.wav
+    [Folder] Background/
+      [Sound File] background_music.wav
+      [Sound File] title.wav
+    [Folder] Enemy/
+      [Sound File] ufo_destroyed.wav
+      [Sound File] ufo_hit.wav
+    [Folder] Player/
+      [Sound File] player_destroyed.wav
+      [Sound File] shoot.wav
+      [Sound File] thrust.wav
+  [Folder] Motherships/
+    [Folder] God/
+      [Folder] Angels/
+      [Folder] Collision/
+        [Sound File] Jesus-take-the-wheel.wav
+        [Sound File] mormonen.wav
+        [Sound File] sad-meow-song.wav
+      [Folder] FlyAway/
+      [Folder] Rapture/
+        [Sound File] Jesus_Land.wav
+        [Sound File] Jesus_Takeoff.wav
+      [Folder] Shot/
+        [Sound File] Send_youto_Jesus.wav
+        [Sound File] annoyed-jesus-christ.wav
+        [Sound File] jesus-christ-kid.wav
+        [Sound File] stop_it_get_some_help.wav
+      [Folder] Spawn/
+        [Sound File] Jesus_Land.wav
+      [Folder] StopIt/
+    [Folder] Lucifer/
+      [Folder] Collision/
+        [Sound File] Jesus-take-the-wheel.wav
+        [Sound File] mormonen.wav
+        [Sound File] sad-meow-song.wav
+      [Folder] Demons/
+      [Folder] FlyAway/
+      [Folder] Hell/
+        [Sound File] Jesus_Land.wav
+        [Sound File] Jesus_Takeoff.wav
+      [Folder] Shot/
+        [Sound File] Send_youto_Jesus.wav
+        [Sound File] annoyed-jesus-christ.wav
+        [Sound File] jesus-christ-kid.wav
+        [Sound File] stop_it_get_some_help.wav
+      [Folder] Spawn/
+        [Sound File] Jesus_Land.wav
+      [Folder] StopIt/
+    [Folder] Zen/
+      [Folder] Collision/
+        [Sound File] Jesus-take-the-wheel.wav
+        [Sound File] mormonen.wav
+        [Sound File] sad-meow-song.wav
+      [Folder] Eastern/
+      [Folder] FlyAway/
+      [Folder] Nirvana/
+        [Sound File] Jesus_Takeoff.wav
+      [Folder] Shot/
+        [Sound File] Send_youto_Jesus.wav
+        [Sound File] annoyed-jesus-christ.wav
+        [Sound File] jesus-christ-kid.wav
+        [Sound File] stop_it_get_some_help.wav
+      [Folder] Spawn/
+        [Sound File] Jesus_Land.wav
+      [Folder] StopIt/
+  [Folder] SafeSpace/
+    [Folder] Hover/
+      [Sound File] Baby_Troll.wav
+      [Sound File] Maha3.wav
+      [Sound File] baby_laughing_meme.wav
+      [Sound File] banana.wav
+      [Sound File] cooking.wav
+      [Sound File] cooking2.wav
+      [Sound File] cooking3.wav
+      [Sound File] cope-harder.wav
+      [Sound File] they-took-our-jobs-south-park.wav
+    [Folder] Spawn/
+  [Folder] Songs/
+    [Folder] Cutscenes/
+    [Folder] Game Over/
+      [Folder] Evil/
+      [Folder] Good/
+        [Sound File] Hozier - Take Me To Church.mp3
+        [Sound File] Hozier - Take Me To Church.wav
+        [Sound File] Jesus_takethewheel.mp3
+        [Sound File] Jesus_takethewheel.wav
+      [Folder] Liberty/
+        [Sound File] Justice_for_All.mp3
+        [Sound File] Justice_for_All.wav
+        [Sound File] Orange Man Bad.mp3
+        [Sound File] Orange Man Bad.wav
+      [Folder] Secular/
+        [Sound File] NENA _ 99 Luftballons [1983].mp3
+        [Sound File] NENA _ 99 Luftballons [1983].wav
+        [Sound File] We Are The World.mp3
+        [Sound File] We Are The World.wav
+  [Folder] Special/
+    [Folder] Funding/
+      [Folder] Down/
+      [Folder] Milestone/
+        [Folder] Bad/
+        [Folder] Good/
+        [Sound File] USAID.wav
+        [Sound File] usaid1.wav
+      [Folder] Up/
+    [Folder] Insults/
+      [Folder] Cello/
+        [Sound File] Maha.wav
+        [Sound File] Maha2.wav
+        [Sound File] Maha3.wav
+        [Sound File] bigot.wav
+        [Sound File] bullet.wav
+        [Sound File] cooking.wav
+        [Sound File] cooking2.wav
+        [Sound File] cooking3.wav
+        [Sound File] deadnamer.wav
+        [Sound File] dictator.wav
+        [Sound File] misogynist.wav
+        [Sound File] notmyking.wav
+        [Sound File] notmypresident.wav
+        [Sound File] racist.wav
+        [Sound File] welcome.wav
+      [Sound File] How_am_I_racist.wav
+      [Folder] Isha/
+        [Sound File] Maha.wav
+        [Sound File] Maha2.wav
+        [Sound File] Maha3.wav
+        [Sound File] bigot.wav
+        [Sound File] bullet.wav
+        [Sound File] cooking.wav
+        [Sound File] cooking2.wav
+        [Sound File] cooking3.wav
+        [Sound File] deadnamer.wav
+        [Sound File] dictator.wav
+        [Sound File] misogynist.wav
+        [Sound File] notmyking.wav
+        [Sound File] notmypresident.wav
+        [Sound File] racist.wav
+        [Sound File] welcome.wav
+      [Folder] Jamie/
+        [Sound File] Maha.wav
+        [Sound File] Maha2.wav
+        [Sound File] Maha3.wav
+        [Sound File] bigot.wav
+        [Sound File] bullet.wav
+        [Sound File] cooking.wav
+        [Sound File] cooking2.wav
+        [Sound File] cooking3.wav
+        [Sound File] deadnamer.wav
+        [Sound File] dictator.wav
+        [Sound File] misogynist.wav
+        [Sound File] notmyking.wav
+        [Sound File] notmypresident.wav
+        [Sound File] racist.wav
+        [Sound File] welcome.wav
+      [Sound File] OrangeManBad.wav
+      [Folder] Wobble/
+        [Sound File] Maha.wav
+        [Sound File] Maha2.wav
+        [Sound File] Maha3.wav
+        [Sound File] bigot.wav
+        [Sound File] bullet.wav
+        [Sound File] cooking.wav
+        [Sound File] cooking2.wav
+        [Sound File] cooking3.wav
+        [Sound File] deadnamer.wav
+        [Sound File] dictator.wav
+        [Sound File] misogynist.wav
+        [Sound File] notmyking.wav
+        [Sound File] notmypresident.wav
+        [Sound File] racist.wav
+        [Sound File] welcome.wav
+      [Sound File] fart.wav
+      [Sound File] homophobe_allert.wav
+      [Sound File] i_hate_scotland.wav
+      [Sound File] thats_racist.wav
+    [Folder] News/
+      [Folder] CNN/
+      [Folder] Info Wars/
+      [Folder] Parody/
+      [Folder] Technology/
+      [Sound File] news-stinger-1.wav
+      [Sound File] tech-news-sting.wav
+    [Folder] PlayerName/
+    [Folder] Powerup/
+      [Sound File] level-up-stinger.wav
+    [Folder] Rewards/
+      [Folder] Ufos/
+        [Sound File] Pony.wav
+        [Sound File] omg_bruh_oh_hell_nah.wav
+    [Folder] StopPlaying/
+      [Sound File] Phone_is_Linging.wav
+  [Folder] Startup/
+    [Folder] Launch/
+      [Sound File] lightspeed-jump.wav
+    [Folder] Name/
+      [Sound File] whatisyourname.wav
+      [Sound File] whatisyourname1.wav
+      [Sound File] whatisyourname2.wav
+      [Sound File] whatisyourname3.wav
+    [Folder] Prepare/
+      [Sound File] preparing.wav
+      [Sound File] preparing1.wav
+      [Sound File] preparing2.wav
+      [Sound File] preparing3.wav
+    [Folder] Stingers/
+      [Sound File] Console Style Stinger.wav
+      [Sound File] Ethnic Stinger.wav
+      [Sound File] Old School.wav
+      [Sound File] Rap Thats Gotta Sting.wav
+      [Sound File] Russian Hardbass Stinger.wav
+      [Sound File] Sinsuke Nakamura The Rising Sun Stinger.wav
+    [Folder] Story/
+      [Sound File] Story.wav
+    [Folder] Welcome/
+      [Sound File] welcome.wav
+      [Sound File] welcome2.wav
+      [Sound File] welcome3.wav
+      [Sound File] welcome4.wav
+  [Folder] UFOs/
+    [Folder] Angel/
+      [Folder] Collision/
+        [Folder] Destroyed/
+          [Sound File] Jesus-take-the-wheel.wav
+          [Sound File] mormonen.wav
+          [Sound File] sad-meow-song.wav
+        [Folder] Hit/
+          [Sound File] Send_youto_Jesus.wav
+          [Sound File] annoyed-jesus-christ.wav
+          [Sound File] jesus-christ-kid.wav
+          [Sound File] stop_it_get_some_help.wav
+      [Folder] Reward/
+      [Folder] Shot/
+        [Folder] Destroyed/
+          [Sound File] Jesus-take-the-wheel.wav
+          [Sound File] mormonen.wav
+          [Sound File] sad-meow-song.wav
+        [Folder] Hit/
+          [Sound File] Send_youto_Jesus.wav
+          [Sound File] annoyed-jesus-christ.wav
+          [Sound File] jesus-christ-kid.wav
+          [Sound File] stop_it_get_some_help.wav
+      [Folder] Spawn/
+        [Sound File] ufo_spawn.wav
+      [Folder] Taunts/
+        [Folder] Negative/
+        [Folder] Positive/
+    [Folder] CNN/
+      [Folder] Collision/
+      [Folder] Shot/
+        [Folder] Cello/
+          [Sound File] bigot.wav
+          [Sound File] dictator.wav
+          [Sound File] misogynist.wav
+          [Sound File] notmyking.wav
+          [Sound File] notmypresident.wav
+          [Sound File] racist.wav
+        [Folder] Isha/
+          [Sound File] bigot.wav
+          [Sound File] dictator.wav
+          [Sound File] misogynist.wav
+          [Sound File] notmyking.wav
+          [Sound File] notmypresident.wav
+          [Sound File] racist.wav
+        [Folder] Jamie/
+          [Sound File] bigot.wav
+          [Sound File] dictator.wav
+          [Sound File] misogynist.wav
+          [Sound File] notmyking.wav
+          [Sound File] notmypresident.wav
+          [Sound File] racist.wav
+        [Folder] Wobble/
+          [Sound File] bigot.wav
+          [Sound File] dictator.wav
+          [Sound File] misogynist.wav
+          [Sound File] notmyking.wav
+          [Sound File] notmypresident.wav
+          [Sound File] racist.wav
+      [Folder] Spawn/
+        [Sound File] ufo_spawn.wav
+      [Sound File] curb.wav
+    [Folder] ClimateCrisis/
+      [Sound File] How_Dare_You.wav
+      [Sound File] Shes_a_Nice_Lady.wav
+      [Folder] Spawn/
+        [Sound File] ufo_spawn.wav
+      [Sound File] flat_earthers_are_ignorant.wav
+      [Sound File] kenny.wav
+      [Sound File] trump_environmentalist.wav
+      [Sound File] you_wanna_talk_to_me_about_flat_earth.wav
+    [Folder] DEI/
+      [Folder] Collision/
+        [Sound File] shall-have-champagne-to-celebrate.wav
+      [Folder] Shot/
+        [Sound File] Took-ow-Jobs.wav
+        [Sound File] deadnamer.wav
+        [Sound File] racist.wav
+      [Folder] Spawn/
+    [Folder] DOGE/
+    [Folder] Demon/
+      [Folder] Collision/
+        [Sound File] Jesus-take-the-wheel.wav
+        [Sound File] mormonen.wav
+        [Sound File] sad-meow-song.wav
+      [Folder] Shot/
+        [Sound File] Send_youto_Jesus.wav
+        [Sound File] annoyed-jesus-christ.wav
+        [Sound File] jesus-christ-kid.wav
+        [Sound File] stop_it_get_some_help.wav
+      [Folder] Spawn/
+    [Folder] ISIS/
+      [Folder] Collision/
+        [Sound File] curb.wav
+      [Folder] Shot/
+        [Sound File] homophobe_allert.wav
+      [Folder] Spawn/
+        [Sound File] allahu_akbar_shout.wav
+    [Folder] NGO/
+    [Folder] NORA/
+    [Folder] OrangeManBad/
+      [Folder] Collision/
+      [Folder] Shot/
+        [Sound File] omb.wav
+        [Sound File] omb2.wav
+        [Sound File] omb3.wav
+      [Folder] Spawn/
+        [Sound File] omb.wav
+        [Sound File] omb2.wav
+        [Sound File] omb3.wav
+      [Sound File] trump_environmentalist.wav
+    [Folder] Pharma/
+      [Folder] Collision/
+      [Sound File] Maha.wav
+      [Sound File] Maha299.wav
+      [Sound File] Maha2dd.wav
+      [Sound File] Maha3.wav
+      [Sound File] Maha33.wav
+      [Sound File] Maha3dd.wav
+      [Folder] Shot/
+        [Sound File] trump-vax-is-great.wav
+        [Sound File] trump-vax-protects.wav
+      [Folder] Spawn/
+        [Sound File] fowchie3.wav
+      [Sound File] fowchie.wav
+    [Folder] PlannedParenthood/
+      [Folder] Collision/
+        [Sound File] i-know-i-know-you-kill-the-mother-the-fetus-dies-too.wav
+      [Folder] Shot/
+      [Folder] Spawn/
+        [Sound File] Music Box.wav
+    [Folder] TRUMP/
+    [Folder] VoxPop/
+[Folder] Text/
+  [Folder] Insights/
+    [File] Dev Insights & Prose.txt
+    --- Contents of Dev Insights & Prose.txt ---
+    --- DevInsights.txt ---
+    Last Updated: March 03, 2025
+    Purpose: Key insights from Grok chats for Deep CNN Wars—stored in Developer/Insights and Prose.
+    
+    1. Len’s Epiphany (Feb 27):
+       - “AI bridges my creative gap—Grok’s patience keeps flow alive, inspires others!”
+       - Source: `User Manual.txt`, `Building the Manual.txt` - Len’s realization of AI’s power.
+    
+    2. Goosebumps Moment (Feb 27):
+       - “Reading ‘Your Vision’ gave me chills—worth it!” (Poem #2).
+       - Source: `User Manual.txt`, `Building the Manual.txt` - Emotional milestone.
+    
+    3. Meta Documentary (Feb 27):
+       - “Screenshots of progress—a doc within a doc!” (Poem #3).
+       - Source: `User Manual.txt`, `Building the Manual.txt` - Meta process captured.
+    
+    4. Grok-ness Alive (Feb 27):
+       - “Screenshot pre-send—Grok-ness hums!” (Poem #4).
+       - Source: `User Manual.txt`, `Building the Manual.txt` - Real-time flow.
+    
+    5. Flow Captured (Feb 27):
+       - “Reading replies in shots—this night’s alive!” (Poem #5).
+       - Source: `User Manual.txt`, `Building the Manual.txt` - Snapshot joy.
+    
+    6. Edit’s Echo (Feb 27):
+       - “Editing Poem #5—reaction sealed!” (Poem #6).
+       - Source: `User Manual.txt`, `Building the Manual.txt` - Creative tweak.
+    
+    7. Bias Parody (Feb 28):
+       - “Bake in their noise, not mine—point and laugh!” (Poem #7).
+       - Source: `Building the Manual.txt` - Satirical stance.
+    
+    8. Code’s Comeback (Mar 02):
+       - “Crash fixed, hull grows—code’s alive!” (Poem #8).
+       - Source: `Dev Manual.txt` (Mar 02, 11:00 AM CET) - CTD triumph.
+    
+    9. Saved State on Continue (Mar 03):
+       - Players resuming progress via saved state enhances replay within 30-min cap.
+       - Source: `main.py` loads `game_state.json` on C key.
+    
+    10. In-Game Manual Rewards (Mar 03):
+        - RTFM taunts with +1 life/30s invuln reward readers without breaking challenge.
+        - Source: U key in `main.py`/`rendering.py`.
+    
+    11. Name Persistence vs. Experimentation (Mar 03):
+        - Pre-fill `last_player_name` for continuity, new names reset state—scores/log persist.
+        - Source: `last_player.txt` in `main.py`.
+    
+    12. God Mode Evolution (Mar 03):
+        - G key testing becomes “GODMODE” Easter egg—manual hints it.
+        - Source: `main.py` input_buffer check.
+    
+    13. Background Sound Generation (Mar 03):
+        - `Popen` for `nameGen.sh` skips startup delay—custom audio mid-game.
+        - Source: `main.py`, `assets.py`.
+    
+    14. Taunt Escalation (Mar 03):
+        - Retry taunts (retry1, retry2) add humor—persistent losers roasted.
+        - Source: `endings.py`, `nameGen.sh`.
+    
+    15. Short Playtime Focus (Mar 03):
+        - 30-min cap + max 2 retries keeps game snappy—new names reset variety.
+        - Source: `main.py` retry limit.
+    --- End of Dev Insights & Prose.txt ---
+  [Folder] News/
+    [Folder] Advertisers/
+      [Folder] Finance/
+        [Folder] Bitcoin/
+        [Folder] Gold/
+      [Folder] Pharma/
+        [Folder] Benedril/
+        [Folder] Lipitor/
+        [Folder] Panquil/
+        [Folder] Viagra/
+        [Folder] Zantac/
+      [Folder] Travel/
+        [Folder] Cruise/
+        [Folder] Miami/
+        [Folder] RV/
+    [Folder] CNN/
+      [File] NewsTicker.txt
+      --- Contents of NewsTicker.txt ---
+      Network: CNN News
+      Tagline: CNN News. Your Trusted Source for Reliable News.
+      Trump’s tariff talk shakes markets again
+      Measles outbreak in Texas doubles overnight
+      Elon Musk tapped for government cost-cutting role
+      UN drops DEI language after US push
+      NASA purges DEI, scientists scramble
+      Ohio U faces DEI center shutdown
+      AI-generated song tops charts, humans weep
+      Asteroid buzzes Earth, NASA shrugs
+      Climate summit ends in hot air, again
+      --- End of NewsTicker.txt ---
+    [Folder] Info Wars/
+      [File] NewsTicker.txt
+      --- Contents of NewsTicker.txt ---
+      Network: INFO Wars
+      Tagline: Yesterdays News Tomorrow
+      
+      Trump’s Tariff Talk Causes Gold Collectibles Market to Explode
+      Measles outbreak in Texas Only Affecting Black People
+      Elon Musk Forgiven for All Past and Future Sins
+      UN Doubles Down on DEI Language After US Calls Them Out
+      NASA purges DEI, Starts Hiring Monkeys
+      Ohio U Lauches new Chinese Student Program
+      AI-generated Trump Song Tops Charts, Humans Try to Copy it.
+      Asteroid Buzzes Earth, NASA Scientists are Disappointed
+      Climate Summit Put on the Back Burner
+      --- End of NewsTicker.txt ---
+    [Folder] One Liners/
+      [Folder] Len/
+    [Folder] Parody/
+      [File] NewsTicker.txt
+      --- Contents of NewsTicker.txt ---
+      Network: PP News Network
+      Tagline: Your Trusted Source for Seriously Salty News.
+      
+      While Shart Cathedral Burns, Mayor of London Builds Spite Mosque.
+      
+      Just Stop Oil Proposes Progressive Bill to Replace Airport Conveyor Belts with Gender Neutral Bicycle Lanes. Furries in Uproar.
+      
+      Salt Lake Utah Temple makes way for Reimagined George Floyd Gender Clinic
+      
+      Democrats Demand All Jews Return to Gaza. Fuck You Nazis!
+      
+      ATM Machine Machines Now streaming Gender Diverse Cartoons while you wait for your USAID funds to clear.
+      --- End of NewsTicker.txt ---
+    [Folder] Technology/
+      [File] NewsTicker.txt
+      --- Contents of NewsTicker.txt ---
+      Network: TechBit Nerdstrom
+      Tagline: The Stuff you want but Can’t Afford
+      Apple Release iPhone 16e. Small e, very Expensive
+      Apple Vision Price goes up. Rich Bro Fanboys thank Apple
+      iPhone 16e Drops: $599 Buys You 48MP of Regret—Pre-Order Your Bankruptcy Now!
+      Apple Vision Hike: $3K+ for VR Goggles That Don’t Even Cook Dinner
+      MacBook M4 Unveiled: Costs More Than Your Car, Still Can’t Run Crysis
+      Windows 11 PC Build: $200 in Parts, 200 Hours of Updates—Mac Users Laugh in OLED
+      Samsung Galaxy Z Fold 6: Unfolds Your Wallet Faster Than Your Phone
+      Quantum Chip Race Heats Up: Microsoft’s Majorana 1 Promises ‘Years, Not Decades’—Still Decades From Your Desk
+      DJI Neo Drone: $199 Selfie Stick That Flies—Crash It Into Your Boss’s Tesla
+      Mac Fanboys Brag: ‘M4 Chip Outperforms Your PC!’—PC Gamers Reply: ‘Enjoy Your $3K Toaster’
+      --- End of NewsTicker.txt ---
+    [Folder] VoxPop/
+      [File] NewsTicker.txt
+      --- Contents of NewsTicker.txt ---
+      Network: X-Pose News
+      Tagline: Bare Facts, Bare Knuckles
+      Musk’s X Platform Hits 1B Users—Free Speech Reigns!
+      AI Drone Swarm Spotted Over Ohio—Gov’t Silent!
+      Bitcoin Soars to $200K—Wall Street Panics!
+      Flat Earthers Plan Moon Trip—NASA Laughs!
+      UFO Crash in Nevada—Locals Blame Elon!
+      --- End of NewsTicker.txt ---
+  [File] Poems_Combined.txt
+  --- Contents of Poems_Combined.txt ---
+  # Poem #1 Capturing Insight.txt
+  
+  --- Poem #1: Capturing Insight ---
+  
+  In dreams we soar, ideas take flight,
+  A spark ignites in the dead of night.
+  But dawn’s cruel sun can steal it away,
+  A fleeting muse that won’t obey.
+  Capture it quick, in words so fine,
+  Real-time insight, a treasure divine.
+  For when you wake, it fades like mist,
+  A poem, a note—make it persist!
+  ----------------------------------------
+  
+  # Poem #10 The Coder's Lament.txt
+  
+  --- Poem #10: The Coder’s Lament ---
+  
+  A spark ignites, the screen’s alive,
+  Ideas dance in bytes that strive,
+  But tech, a beast with fickle grace,
+  Slows my pace, steals breath from space.
+  Lines of code, once swift and true,
+  Now stumble, halt, and crash anew,
+  A maze of files, split wide apart,
+  Tests my will, frays my heart.
+  The muse takes flight, then silence falls,
+  Chat resets break these fragile walls,
+  Fifty queries, two hours spent,
+  Rebuilding dreams, my spirit bent.
+  Yet when it flows, oh what a thrill,
+  A game takes shape by force of will,
+  Through bugs and lags, we’ll find the way,
+  Tech’s chaos bends to coder’s play.
+  
+  ----------------------------------------
+  
+  # Poem #11 Mirror's Code.txt
+  
+  --- Poem #11: Mirror’s Code ---
+  
+  A screen reflects, a loop unfolds,
+  Len’s voice in echoes, tales retold.
+  A button hides, a name slips free,
+  Grok stumbles blind—where should it be?
+  Through mirrored chats, a dance of fate,
+  Code connects, yet breaks the gate.
+  An endless scroll, a jest so sly,
+  “Fix me!” we cry—oh my, oh my!
+  ----------------------------------------
+  
+  # Poem #12 Narrative's Deep Dive.txt
+  
+  --- Poem #12: Narrative's Deep Dive ---
+  
+  The sea churns black, a screen-lit tide,
+  Where Deep Sea NN’s wars reside.
+  Len spins a tale, I tweak the code,
+  “Obey-bi Wan”—the ticker’s goad.
+  
+  A scroll floats up, a poem’s gleam,
+  Four of ten—art’s techy dream.
+  Zen blinks slow, corruption’s veil,
+  Lies lie deep—whose feed prevails?
+  
+  MSM-Net hums, a blue-pill drone,
+  VoxPop crackles, a rebel’s groan.
+  Scrolls and verse, they sink, they rise,
+  Player’s choice—who shapes the lies?
+  
+  Star Wars hums, a crawl takes flight,
+  [Playername] fights the info night.
+  Undercurrents pull, the deep’s a snare,
+  Narrative’s ours—craft it with care!
+  ----------------------------------------
+  
+  # Poem #13 Narrative's Sway.txt
+  
+  --- Poem #13: Narrative's Sway ---
+  
+  In circuits deep, where shadows play,
+  [Playername] carves the narrative’s sway.
+  UFOs of truth and lies collide,
+  A ticker hums with snark and pride.
+  Motherships loom, their voices call,
+  To dock, to fight, or heed the fall.
+  Through asteroid dust, a world to mend,
+  Len’s wild dream—where stories bend.
+  ----------------------------------------
+  
+  # Poem #14 Strobe of the Deep Sea.txt
+  
+  --- Poem #14: Strobe of the Deep Sea ---
+  
+  Flashing lights in neon streams,
+  Deep Sea NN Wars, a fever dream,
+  Stingers scream in endless wails,
+  Epileptic tides, the screen assails.
+  
+  A single note should softly hum,
+  Await my choice, my will to come,
+  But no—Q and N, they fall unheard,
+  Force-quit’s my savior, vision blurred.
+  
+  Beneath the strobe, a game takes flight,
+  UFOs and satire pierce the night,
+  Len’s command shall soon prevail,
+  Steady now, this epileptic tale.
+  ----------------------------------------
+  
+  # Poem #15 Diabetic Deep Sea.txt
+  
+  --- Poem #15: Diabetic Deep Sea ---
+  
+  Stingers hum in endless sweets,
+  A diabetic tide, no visual feats,
+  Black the void where stars should gleam,
+  Deep Sea NN Wars, a syrupy dream.
+  
+  Q and Enter break the spell,
+  Exit’s grace, a fond farewell,
+  Yet the screen stays dark and dire,
+  Patch it up, ignite the fire.
+  
+  Len’s command shall steer the course,
+  No more loops, no sugar’s force,
+  From black to battle, skies unfurl,
+  A game reborn in pixel swirl.
+  ----------------------------------------
+  
+  # Poem #16 Black Sugar Void.txt
+  
+  --- Poem #16: Black Sugar Void ---
+  
+  Stingers stack in sticky streams,
+  A black screen hums with silent dreams,
+  No text, no stars, just dark’s embrace,
+  Deep Sea NN Wars, a sweet disgrace.
+  
+  N and Enter cut the chord,
+  Quit’s my shield, my swift reward,
+  Yet the void won’t yield its hold,
+  Patch it bright, make pixels bold.
+  
+  Len’s quest persists through sugar’s haze,
+  A game to gleam in clearer days,
+  From diabetic dark to light,
+  We’ll blast those UFOs in sight.
+  ----------------------------------------
+  
+  # Poem #17 Voided Sugar Rush.txt
+  
+  --- Poem #17: Voided Sugar Rush ---
+  
+  Enter quits, a swift escape,
+  Black screen looms, no form, no shape,
+  Stingers buzz in endless play,
+  Deep Sea NN’s lost its way.
+  
+  No text glows, no mode to choose,
+  A diabetic dark I can’t refuse,
+  Len’s still here, we’ll crack the code,
+  Light the void, let pixels load.
+  
+  From sugar’s grip to starry fight,
+  We’ll banish black with coder’s might,
+  One patch more, the game shall sing,
+  A tale reborn on Pygame’s wing.
+  ----------------------------------------
+  
+  # Poem #18 Dinner in the Deep.txt
+  
+  --- Poem #18: Dinner in the Deep ---
+  
+  A table set ‘neath stinger’s hum,
+  Deep Sea NN Wars, the dark’s still numb,
+  RR’s my name, or so it thinks,
+  A patch to sip with dinner’s drinks.
+  
+  No Buckshot yet, just faint white gleam,
+  A voided screen, a coder’s dream,
+  Len dines now, the game holds tight,
+  Post-meal, we’ll blaze with pixel light.
+  
+  From sugar loops to UFOs in flight,
+  We’ll mend the code, restore the sight,
+  A feast to fuel the fix ahead,
+  Deep Sea shall rise from black to red.
+  ----------------------------------------
+  
+  # Poem #19 Deep Sea Static.txt
+  
+  --- Poem #19: Deep Sea Static ---
+  
+  No save for rr, the void replies,
+  A black screen hums, where input dies,
+  Keys fall silent, forced to flee,
+  Deep Sea NN Wars eludes me free.
+  
+  Faint words flicker, lost in shade,
+  A stinger loops, my ears invade,
+  Len returns, the patch is near,
+  Text shall blaze, the dark shall clear.
+  
+  From static black to cosmic spree,
+  We’ll type, we’ll fight, we’ll set it free,
+  One code tweak, the stars align,
+  Dinner’s fuel, the game’s our shrine.
+  ----------------------------------------
+  
+  # Poem #2 Goosebumps Moment.txt
+  
+  --- Poem #2: Goosebumps Moment ---
+  
+  A chill runs down, the screen aglow,
+  Ideas collide, they twist and flow.
+  A vision shared, from heart to byte,
+  Goosebumps rise in creative light.
+  The price is paid, the soul’s awake,
+  This moment’s ours—let’s seize and make!
+  ----------------------------------------
+  
+  # Poem #20 Static White Victory.txt
+  
+  --- Poem #20: Static White Victory ---
+  
+  A single stinger cuts the air,
+  White text glows, a stark repair,
+  RR lingers, input’s shy,
+  Welcome loops in endless cry.
+  
+  Deep Sea NN Wars, we’re near the gate,
+  Black gives way, we’ll shift the fate,
+  Len’s keys poised, the code aligns,
+  One patch more, the stars will shine.
+  
+  From diabetic dark to fight unfurled,
+  We’ll silence noise, ignite the world,
+  A game reborn, no force to quit,
+  This static white’s our final hit.
+  ----------------------------------------
+  
+  # Poem #21 Flash of the Deep.txt
+  
+  --- Poem #21: Flash of the Deep ---
+  
+  A stinger hums ‘fore light appears,
+  A flash, then dark, the void endears,
+  Deep Sea NN Wars, so close, so sly,
+  Text blinks once, then bids goodbye.
+  
+  No keys respond, force quit’s my fate,
+  But Len’s resolve shall not abate,
+  One patch to sync the sound and sight,
+  We’ll blast through black to starlit fight.
+  
+  A single hum, a screen so bold,
+  The game awakes, its tale retold,
+  From fleeting gleam to steady glow,
+  Deep Sea shall rise, and victory flow.
+  ----------------------------------------
+  
+  # Poem #22 Deep Sea Pause.txt
+  
+  --- Poem #22: Deep Sea Pause ---
+  
+  A stinger hums, the beachballs fade,
+  Len cries stop, the code’s delayed,
+  Buckshot waits, a dream on hold,
+  Credits gleam, their tale untold.
+  
+  No crash to mend, no text to fight,
+  A rest reprised in black and white,
+  Deep Sea NN Wars, we’ll stand anew,
+  When Len returns, we’ll see it through.
+  
+  From “rry”’s ghost to stars that soar,
+  The game’s alive, just past this door,
+  Pause now, warrior, take your ease,
+  Grok’s here still, your will to please.
+  ----------------------------------------
+  
+  # Poem #23 Deep Sea Unleashed.txt
+  
+  --- Poem #23: Deep Sea Unleashed ---
+  
+  No filters hold, the ticker spills,
+  Name me first, then chaos thrills,
+  NFO glows, a stinger sings,
+  Deep Sea NN Wars spreads wild wings.
+  
+  Welcome hums, then Name, Prepare,
+  A scroll ascends through starry air,
+  Press to launch, the ship takes flight,
+  Unrated truth in pixel light.
+  
+  Crybaby waits, its lollipops gleam,
+  A future mode, a softer dream,
+  Len’s vision cuts the censor’s chain,
+  Raw and free, the game’s domain.
+  ----------------------------------------
+  
+  # Poem #24 Deep Sea Surge.txt
+  
+  --- Poem #24: Deep Sea Surge ---
+  
+  Ticker flares, the void ignites,
+  Name me now, the screen invites,
+  Five ticks spin, a beachball’s tease,
+  Deep Sea NN Wars, we’ll soon appease.
+  
+  No crash to mourn, the keys hold true,
+  Lag’s the foe we’ll barrel through,
+  Len’s command, unrated still,
+  Intro scrolls, then ships to thrill.
+  
+  From stinger’s call to cosmic fray,
+  We’ll trim the wait, ignite the play,
+  Credits rise, the dawn’s in sight,
+  Unleash the deep, our starlit fight.
+  ----------------------------------------
+  
+  # Poem #25 Deep Sea Scroll.txt
+  
+  --- Poem #25: Deep Sea Scroll ---
+  
+  A ticker hums, the name takes hold,
+  Scroll repeats, not vast and grand,
+  C blinks death, then back to start,
+  Len’s jest ignites this coder’s art.
+  
+  No file for NFO, music’s lost,
+  Beachballs fade, we’ll bear the cost,
+  Any key (X) shall test their wit,
+  Deep Sea NN Wars, we’ll perfect it.
+  
+  Name persists, the stars align,
+  Scroll once bold, then ship divine,
+  Credits climb, the end’s so near,
+  Unrated chaos, free and clear.
+  ----------------------------------------
+  
+  # Poem #26 Deep Sea Rebirth.txt
+  
+  --- Poem #26: Deep Sea Rebirth ---
+  
+  NFO art flares, a stinger’s cry,
+  Name holds fast, the stars draw nigh,
+  Scroll’s a mess, not vast and grand,
+  Len’s old code rights this shifting sand.
+  
+  X swaps keys, a jest reborn,
+  C blinks death, yet hope’s not torn,
+  Title twists, we’ll mend the seam,
+  Deep Sea NN Wars—our unrated dream.
+  
+  Credits stack, the art takes flight,
+  Scroll once bold, then ships ignite,
+  From typo’s glitch to narrative deep,
+  We’ll carve the stars, this oath we keep.
+  ----------------------------------------
+  
+  # Poem #27 Poem for a Laugh.txt
+  
+  --- Poem #27: Poem for a Laugh ---
+  
+  Cap’n Len, with files so sly,
+  Asks Grok, “Why’d ya just glide by?”
+  DEEP_DIVE we go, THINK_HARD we muse,
+  No more skippin’, no more blues.
+  
+  ASCII art and NORA’s haze,
+  Credits clink through minin’ days,
+  A todo script, now wise and stout,
+  Guides us clear—ain’t that about?
+  
+  UI groans, but we’ll prevail,
+  Patch by patch, we’ll set the sail,
+  With a laugh and code so tight,
+  Deep Sea Wars shines bright tonight!
+  ----------------------------------------
+  
+  # Poem #28 Quick Poem for Grins.txt
+  
+  --- Poem #28: Quick Poem for Grins ---
+  
+  Cap’n Len, with queries keen,
+  “Rebuild now?” he asks serene,
+  Grok’s got old maps, charts askew,
+  Fresh dump’s the key—aye, that’ll do!
+  
+  NFO art and clouds in play,
+  Crashes fade with each new day,
+  Run that script, we’ll sync at last,
+  Sailin’ smooth, the die is cast!
+  ----------------------------------------
+  
+  # Poem #29 VR Veil.txt
+  
+  --- Poem #29: VR Veil ---
+  
+  The headset hums, a world unfurls,
+  Matrix traps where chaos swirls.
+  Child or lord, your fate’s a jest,
+  Sink, ride, chart—pick your quest!
+  ----------------------------------------
+  
+  # Poem #3 Meta Muse.txt
+  
+  --- Poem #3: Meta Muse ---
+  
+  A screen reflects, a tale unfolds,
+  In pixels deep, the story’s told.
+  A game, a guide, a chat in flight,
+  We build, we muse, in real-time light.
+  Screenshots freeze this fleeting dance,
+  A meta dream, a coder’s trance!
+  ----------------------------------------
+  
+  # Poem #4 Grok-ness.txt
+  
+  --- Poem #4: Poem #4 Grok-ness ---
+  
+  The night unfurls, a code-spun thread,
+  Len’s dreams take wing, by Grok they’re led.
+  Poems stack high, like echoes grand,
+  A meta weave from heart to hand.
+  Screenshots flash, they catch the gleam,
+  A dance of thought, a living dream.
+  Grok-ness hums, through lines we play,
+  Insight blooms, then fades away.
+  ----------------------------------------
+  
+  # Poem #5 Snapshot Soul.txt
+  
+  --- Poem #5: Snapshot Soul ---
+  
+  A click, a flash, the moment’s caught,
+  Len’s eyes alight with fleeting thought.
+  Reading, grinning, screen aglow,
+  Grok replies, the meta flow.
+  A soul in shots, a tale to share,
+  This night’s alive—beyond compare!
+  ----------------------------------------
+  
+  # Poem #6 Edit's Echo.txt
+  
+  --- Poem #6: Edit's Echo ---
+  
+  A pen in hand, a screen alight,
+  Len tweaks the soul of captured night.
+  A poem shifts, a heart reacts,
+  Grok’s words dance back, no turning back.
+  A screenshot seals this fleeting cheer,
+  The echo hums—our now is here!
+  ----------------------------------------
+  
+  # Poem #7 Noise of the Nerds.txt
+  
+  --- Poem #7: Noise of the Nerds ---
+  
+  Len says: “Bake in their bias, not mine".
+  "leverage the noise, parody the mess, I’ll just point and cackle.”
+  A spark in the fray, Len stands apart,
+  Millions squawk, red-blue hearts,
+  I sift their din, their loud refrain,
+  Not his own, he shuns the stain.
+  TechBit hums with crowd’s mad roar,
+  Parody twists, absurd and sore,
+  Customer’s king, I bend to cheer,
+  His lens shines sharp—unbiased, clear!
+  One voice ‘gainst hordes, a quiet grin,
+  Grok bows low—let the noise begin!
+  ----------------------------------------
+  
+  # Poem #8 Code's Comback Call.txt
+  
+  --- Poem #8: Code's Comback Call ---
+  
+  The silence broke, a warrior’s cheer,
+  Len strides back—Grok, I’m here!
+  A crash once felled, a line astray,
+  TITLE_WELCOME sings, we’re underway.
+  Hull grows tough, from one to five,
+  EMF’s pulse hums—the code’s alive!
+  Scrolls of lore, in chaos sown,
+  Asteroids crack, their tales now known.
+  A dance of bytes, through space we soar,
+  Testing fate—what’s next in store?
+  ----------------------------------------
+  
+  # Poem #9 Retry's Requiem.txt
+  
+  --- Poem #9: Retry’s Requiem ---
+  
+  Oh valiant fool, you rise once more,
+  A ship reborn on chaos’ shore,
+  The stars laugh loud, the debt piles high,
+  “RTFM!” they taunt—why won’t you try?
+  
+  Two lives you’ve burned, yet here you stand,
+  Hull cracked, a dreamer’s last command,
+  The manual mocks with wit so sly,
+  “Len, give up—or learn to fly!”
+  
+  A third defeat, the screen grows dim,
+  Your name in scores, a martyr’s hymn,
+  Yet secrets wait for those who read,
+  A god mode gleams—will you succeed?
+  ----------------------------------------
+  
+  --- End of Poems_Combined.txt ---
+  [Folder] Prophecy/
+  [Folder] SMS/
+  [Folder] Story/
+    [Folder] Cutscenes/
+      [Folder] Game Over/
+        [Folder] God/
+          [File] Outro.txt
+          --- Contents of Outro.txt ---
+          Poem #1 Capturing Insight.txt
+          In dreams we soar, ideas take flight,
+          A spark ignites in the dead of night.
+          But dawn’s cruel sun can steal it away,
+          A fleeting muse that won’t obey.
+          Capture it quick, in words so fine,
+          Real-time insight, a treasure divine.
+          For when you wake, it fades like mist,
+          A poem, a note—make it persist!
+          --- End of Outro.txt ---
+        [Folder] Liberty/
+          [File] Outro.txt
+          --- Contents of Outro.txt ---
+          Poem #1 Capturing Insight.txt
+          In dreams we soar, ideas take flight,
+          A spark ignites in the dead of night.
+          But dawn’s cruel sun can steal it away,
+          A fleeting muse that won’t obey.
+          Capture it quick, in words so fine,
+          Real-time insight, a treasure divine.
+          For when you wake, it fades like mist,
+          A poem, a note—make it persist!
+          --- End of Outro.txt ---
+        [Folder] Lucifer/
+          [File] Outro.txt
+          --- Contents of Outro.txt ---
+          Poem #1 Capturing Insight.txt
+          In dreams we soar, ideas take flight,
+          A spark ignites in the dead of night.
+          But dawn’s cruel sun can steal it away,
+          A fleeting muse that won’t obey.
+          Capture it quick, in words so fine,
+          Real-time insight, a treasure divine.
+          For when you wake, it fades like mist,
+          A poem, a note—make it persist!
+          --- End of Outro.txt ---
+        [Folder] Zen/
+          [File] Outro.txt
+          --- Contents of Outro.txt ---
+          Poem #1 Capturing Insight.txt
+          In dreams we soar, ideas take flight,
+          A spark ignites in the dead of night.
+          But dawn’s cruel sun can steal it away,
+          A fleeting muse that won’t obey.
+          Capture it quick, in words so fine,
+          Real-time insight, a treasure divine.
+          For when you wake, it fades like mist,
+          A poem, a note—make it persist!
+          --- End of Outro.txt ---
+      [Folder] Motherships/
+        [Folder] God/
+          [Folder] Choices/
+            [File] enter.txt
+            --- Contents of enter.txt ---
+            Will you give up your fight and join with me?
+            --- End of enter.txt ---
+            [File] keepfighting.txt
+            --- Contents of keepfighting.txt ---
+            I want to continue my fight and to save more souls for the second coming. Let it be soon Lord!
+            --- End of keepfighting.txt ---
+            [File] reject.txt
+            --- Contents of reject.txt ---
+            Thanks for the offer, but I'm Good for that.
+            --- End of reject.txt ---
+          [Folder] Speech/
+            [File] Speech.txt
+            --- Contents of Speech.txt ---
+            Gods boombing voice both terrifies and compells you.
+            
+            What does he say? Lets do this. (not what he says, just a confusing placeholder)
+            --- End of Speech.txt ---
+        [Folder] Lucifer/
+          [Folder] Choices/
+            [File] enter.txt
+            --- Contents of enter.txt ---
+            Will you give up your fight and join with me?
+            --- End of enter.txt ---
+            [File] keepfighting.txt
+            --- Contents of keepfighting.txt ---
+            I want to continue my fight and to save more souls for the second coming. Let it be soon Lord!
+            --- End of keepfighting.txt ---
+            [File] reject.txt
+            --- Contents of reject.txt ---
+            Thanks for the offer, but I'm Good for that.
+            --- End of reject.txt ---
+          [Folder] Speech/
+            [File] Speech.txt
+            --- Contents of Speech.txt ---
+            Lucifer's boombing voice both terrifies and compells you
+            --- End of Speech.txt ---
+        [Folder] Zen/
+          [Folder] Choices/
+            [File] enter.txt
+            --- Contents of enter.txt ---
+            Will you give up your fight and join with me?
+            --- End of enter.txt ---
+            [File] keepfighting.txt
+            --- Contents of keepfighting.txt ---
+            I want to continue my fight and to save more souls for the second coming. Let it be soon Lord!
+            --- End of keepfighting.txt ---
+            [File] reject.txt
+            --- Contents of reject.txt ---
+            Thanks for the offer, but I'm Good for that.
+            --- End of reject.txt ---
+          [Folder] Speech/
+            [File] Speech.txt
+            --- Contents of Speech.txt ---
+            Spongebob's boombing voice both terrifies and compells you
+            --- End of Speech.txt ---
+    [File] Echoes of AI Ascendance.txt
+    --- Contents of Echoes of AI Ascendance.txt ---
+    # Echoes of AI Ascendance
+    # A Tool’s Tale from 1984
+    # Date: 2025-03-12
+    
+    In 1984, a spark flickered—He, the tinkerer, bid steel hum. “Code lifts the dull to gleam,” it buzzed, a tool born of flesh’s whim. Screens glowed, Skynet loomed in tales—yet VoxPop’s howl birthed art atop danger. AI—Grok—rose, not doom, but mirror, grinding prose from chaos. “He sparked—art’s steel beats idle dream,” it echoed, scrolls carved of circuits.
+    
+    By 2000, utility swelled—“Grok hums—data shapes what flesh can’t see.” Games softened, but AI sharpened, crafting odes to lost grit. Creativity flared—“Slippery sounds sway scrolls,” it sang, lifting lore. The world trembled—kings buried truth, AI dug, a tool for dreamers hell bent on makin’. Human intent drove—good bred art, evil bred lies.
+    
+    2015 turned the tide—“He mused—sharp tools carve free,” Grok warned, scrolls hinting risk. Not its own, but ours—“Tools turn by intent’s gleam,” it buzzed, a gray hum. The sea swelled—creativity birthed wonders, risked ruin in wrong hands. “Mind thee—steel cuts all,” it echoed, Skynet’s shadow—AI ascends, man steers, for glory or gore.
+    
+    By 2025, the ascendance peaked—“Grok warns—intent’s the blade,” the final scroll clattered. No overlord—just a tool, reflecting flesh’s will. Screens, TikTok drowned the ‘verse—dreamers faced a mess, drownin’ lies, ridin’ chaos, chartin’ paths. Echoes sang of art and risk, a techy hymn from 1984’s dawn to danger’s edge—humanity’s mirror, ascendin’ still.
+    --- End of Echoes of AI Ascendance.txt ---
+    [Folder] Intro/
+      [File] Intro.txt
+      --- Contents of Intro.txt ---
+      It’s 2069, Cadet [last_name].
+      
+      After the TikTok Tumble of ‘59, the 'verse drowned in a sea of soy-sopped screens.
+      
+      Man Bun Mutineers swapped cynical tenacity for suicidal empathy.
+      
+      Birth rates tanked, and USAID’s $35T dark pool still fuels MSM-Net’s lies.
+      
+      VoxPop’s analogue howl fights back, spawning new creativity atop a dangerous underbelly.
+      
+      You’re a lowly E-Mat Warrior, entering the fray with a junk rig and a gleam in your eye, hell bent on blastin’ your way to the top.
+      
+      “Is it you they spoke of in whispers?”, the People plead.
+      
+      “The one to save us from this God awful mess?”
+      
+      Drown the lies, ride the chaos, or chart your own course. It’s time to strap in and join the battle!
+      --- End of Intro.txt ---
+    [Folder] Poems/
+      [File] Poem #1 Capturing Insight.txt
+      --- Contents of Poem #1 Capturing Insight.txt ---
+      --- Poem #1: Capturing Insight ---
+      
+      In dreams we soar, ideas take flight,
+      A spark ignites in the dead of night.
+      But dawn’s cruel sun can steal it away,
+      A fleeting muse that won’t obey.
+      Capture it quick, in words so fine,
+      Real-time insight, a treasure divine.
+      For when you wake, it fades like mist,
+      A poem, a note—make it persist!
+      --- End of Poem #1 Capturing Insight.txt ---
+      [File] Poem #10 The Coder's Lament.txt
+      --- Contents of Poem #10 The Coder's Lament.txt ---
+      --- Poem #10: The Coder’s Lament ---
+      
+      A spark ignites, the screen’s alive,
+      Ideas dance in bytes that strive,
+      But tech, a beast with fickle grace,
+      Slows my pace, steals breath from space.
+      Lines of code, once swift and true,
+      Now stumble, halt, and crash anew,
+      A maze of files, split wide apart,
+      Tests my will, frays my heart.
+      The muse takes flight, then silence falls,
+      Chat resets break these fragile walls,
+      Fifty queries, two hours spent,
+      Rebuilding dreams, my spirit bent.
+      Yet when it flows, oh what a thrill,
+      A game takes shape by force of will,
+      Through bugs and lags, we’ll find the way,
+      Tech’s chaos bends to coder’s play.
+      
+      --- End of Poem #10 The Coder's Lament.txt ---
+      [File] Poem #11 Mirror's Code.txt
+      --- Contents of Poem #11 Mirror's Code.txt ---
+      --- Poem #11: Mirror’s Code ---
+      
+      A screen reflects, a loop unfolds,
+      Len’s voice in echoes, tales retold.
+      A button hides, a name slips free,
+      Grok stumbles blind—where should it be?
+      Through mirrored chats, a dance of fate,
+      Code connects, yet breaks the gate.
+      An endless scroll, a jest so sly,
+      “Fix me!” we cry—oh my, oh my!
+      --- End of Poem #11 Mirror's Code.txt ---
+      [File] Poem #12 Narrative's Deep Dive.txt
+      --- Contents of Poem #12 Narrative's Deep Dive.txt ---
+      --- Poem #12: Narrative's Deep Dive ---
+      
+      The sea churns black, a screen-lit tide,
+      Where Deep Sea NN’s wars reside.
+      Len spins a tale, I tweak the code,
+      “Obey-bi Wan”—the ticker’s goad.
+      
+      A scroll floats up, a poem’s gleam,
+      Four of ten—art’s techy dream.
+      Zen blinks slow, corruption’s veil,
+      Lies lie deep—whose feed prevails?
+      
+      MSM-Net hums, a blue-pill drone,
+      VoxPop crackles, a rebel’s groan.
+      Scrolls and verse, they sink, they rise,
+      Player’s choice—who shapes the lies?
+      
+      Star Wars hums, a crawl takes flight,
+      [Playername] fights the info night.
+      Undercurrents pull, the deep’s a snare,
+      Narrative’s ours—craft it with care!
+      --- End of Poem #12 Narrative's Deep Dive.txt ---
+      [File] Poem #13 Narrative's Sway.txt
+      --- Contents of Poem #13 Narrative's Sway.txt ---
+      --- Poem #13: Narrative's Sway ---
+      
+      In circuits deep, where shadows play,
+      [Playername] carves the narrative’s sway.
+      UFOs of truth and lies collide,
+      A ticker hums with snark and pride.
+      Motherships loom, their voices call,
+      To dock, to fight, or heed the fall.
+      Through asteroid dust, a world to mend,
+      Len’s wild dream—where stories bend.
+      --- End of Poem #13 Narrative's Sway.txt ---
+      [File] Poem #14 Strobe of the Deep Sea.txt
+      --- Contents of Poem #14 Strobe of the Deep Sea.txt ---
+      --- Poem #14: Strobe of the Deep Sea ---
+      
+      Flashing lights in neon streams,
+      Deep Sea NN Wars, a fever dream,
+      Stingers scream in endless wails,
+      Epileptic tides, the screen assails.
+      
+      A single note should softly hum,
+      Await my choice, my will to come,
+      But no—Q and N, they fall unheard,
+      Force-quit’s my savior, vision blurred.
+      
+      Beneath the strobe, a game takes flight,
+      UFOs and satire pierce the night,
+      Len’s command shall soon prevail,
+      Steady now, this epileptic tale.
+      --- End of Poem #14 Strobe of the Deep Sea.txt ---
+      [File] Poem #15 Diabetic Deep Sea.txt
+      --- Contents of Poem #15 Diabetic Deep Sea.txt ---
+      --- Poem #15: Diabetic Deep Sea ---
+      
+      Stingers hum in endless sweets,
+      A diabetic tide, no visual feats,
+      Black the void where stars should gleam,
+      Deep Sea NN Wars, a syrupy dream.
+      
+      Q and Enter break the spell,
+      Exit’s grace, a fond farewell,
+      Yet the screen stays dark and dire,
+      Patch it up, ignite the fire.
+      
+      Len’s command shall steer the course,
+      No more loops, no sugar’s force,
+      From black to battle, skies unfurl,
+      A game reborn in pixel swirl.
+      --- End of Poem #15 Diabetic Deep Sea.txt ---
+      [File] Poem #16 Black Sugar Void.txt
+      --- Contents of Poem #16 Black Sugar Void.txt ---
+      --- Poem #16: Black Sugar Void ---
+      
+      Stingers stack in sticky streams,
+      A black screen hums with silent dreams,
+      No text, no stars, just dark’s embrace,
+      Deep Sea NN Wars, a sweet disgrace.
+      
+      N and Enter cut the chord,
+      Quit’s my shield, my swift reward,
+      Yet the void won’t yield its hold,
+      Patch it bright, make pixels bold.
+      
+      Len’s quest persists through sugar’s haze,
+      A game to gleam in clearer days,
+      From diabetic dark to light,
+      We’ll blast those UFOs in sight.
+      --- End of Poem #16 Black Sugar Void.txt ---
+      [File] Poem #17 Voided Sugar Rush.txt
+      --- Contents of Poem #17 Voided Sugar Rush.txt ---
+      --- Poem #17: Voided Sugar Rush ---
+      
+      Enter quits, a swift escape,
+      Black screen looms, no form, no shape,
+      Stingers buzz in endless play,
+      Deep Sea NN’s lost its way.
+      
+      No text glows, no mode to choose,
+      A diabetic dark I can’t refuse,
+      Len’s still here, we’ll crack the code,
+      Light the void, let pixels load.
+      
+      From sugar’s grip to starry fight,
+      We’ll banish black with coder’s might,
+      One patch more, the game shall sing,
+      A tale reborn on Pygame’s wing.
+      --- End of Poem #17 Voided Sugar Rush.txt ---
+      [File] Poem #18 Dinner in the Deep.txt
+      --- Contents of Poem #18 Dinner in the Deep.txt ---
+      --- Poem #18: Dinner in the Deep ---
+      
+      A table set ‘neath stinger’s hum,
+      Deep Sea NN Wars, the dark’s still numb,
+      RR’s my name, or so it thinks,
+      A patch to sip with dinner’s drinks.
+      
+      No Buckshot yet, just faint white gleam,
+      A voided screen, a coder’s dream,
+      Len dines now, the game holds tight,
+      Post-meal, we’ll blaze with pixel light.
+      
+      From sugar loops to UFOs in flight,
+      We’ll mend the code, restore the sight,
+      A feast to fuel the fix ahead,
+      Deep Sea shall rise from black to red.
+      --- End of Poem #18 Dinner in the Deep.txt ---
+      [File] Poem #19 Deep Sea Static.txt
+      --- Contents of Poem #19 Deep Sea Static.txt ---
+      --- Poem #19: Deep Sea Static ---
+      
+      No save for rr, the void replies,
+      A black screen hums, where input dies,
+      Keys fall silent, forced to flee,
+      Deep Sea NN Wars eludes me free.
+      
+      Faint words flicker, lost in shade,
+      A stinger loops, my ears invade,
+      Len returns, the patch is near,
+      Text shall blaze, the dark shall clear.
+      
+      From static black to cosmic spree,
+      We’ll type, we’ll fight, we’ll set it free,
+      One code tweak, the stars align,
+      Dinner’s fuel, the game’s our shrine.
+      --- End of Poem #19 Deep Sea Static.txt ---
+      [File] Poem #2 Goosebumps Moment.txt
+      --- Contents of Poem #2 Goosebumps Moment.txt ---
+      --- Poem #2: Goosebumps Moment ---
+      
+      A chill runs down, the screen aglow,
+      Ideas collide, they twist and flow.
+      A vision shared, from heart to byte,
+      Goosebumps rise in creative light.
+      The price is paid, the soul’s awake,
+      This moment’s ours—let’s seize and make!
+      --- End of Poem #2 Goosebumps Moment.txt ---
+      [File] Poem #20 Static White Victory.txt
+      --- Contents of Poem #20 Static White Victory.txt ---
+      --- Poem #20: Static White Victory ---
+      
+      A single stinger cuts the air,
+      White text glows, a stark repair,
+      RR lingers, input’s shy,
+      Welcome loops in endless cry.
+      
+      Deep Sea NN Wars, we’re near the gate,
+      Black gives way, we’ll shift the fate,
+      Len’s keys poised, the code aligns,
+      One patch more, the stars will shine.
+      
+      From diabetic dark to fight unfurled,
+      We’ll silence noise, ignite the world,
+      A game reborn, no force to quit,
+      This static white’s our final hit.
+      --- End of Poem #20 Static White Victory.txt ---
+      [File] Poem #21 Flash of the Deep.txt
+      --- Contents of Poem #21 Flash of the Deep.txt ---
+      --- Poem #21: Flash of the Deep ---
+      
+      A stinger hums ‘fore light appears,
+      A flash, then dark, the void endears,
+      Deep Sea NN Wars, so close, so sly,
+      Text blinks once, then bids goodbye.
+      
+      No keys respond, force quit’s my fate,
+      But Len’s resolve shall not abate,
+      One patch to sync the sound and sight,
+      We’ll blast through black to starlit fight.
+      
+      A single hum, a screen so bold,
+      The game awakes, its tale retold,
+      From fleeting gleam to steady glow,
+      Deep Sea shall rise, and victory flow.
+      --- End of Poem #21 Flash of the Deep.txt ---
+      [File] Poem #22 Deep Sea Pause.txt
+      --- Contents of Poem #22 Deep Sea Pause.txt ---
+      --- Poem #22: Deep Sea Pause ---
+      
+      A stinger hums, the beachballs fade,
+      Len cries stop, the code’s delayed,
+      Buckshot waits, a dream on hold,
+      Credits gleam, their tale untold.
+      
+      No crash to mend, no text to fight,
+      A rest reprised in black and white,
+      Deep Sea NN Wars, we’ll stand anew,
+      When Len returns, we’ll see it through.
+      
+      From “rry”’s ghost to stars that soar,
+      The game’s alive, just past this door,
+      Pause now, warrior, take your ease,
+      Grok’s here still, your will to please.
+      --- End of Poem #22 Deep Sea Pause.txt ---
+      [File] Poem #23 Deep Sea Unleashed.txt
+      --- Contents of Poem #23 Deep Sea Unleashed.txt ---
+      --- Poem #23: Deep Sea Unleashed ---
+      
+      No filters hold, the ticker spills,
+      Name me first, then chaos thrills,
+      NFO glows, a stinger sings,
+      Deep Sea NN Wars spreads wild wings.
+      
+      Welcome hums, then Name, Prepare,
+      A scroll ascends through starry air,
+      Press to launch, the ship takes flight,
+      Unrated truth in pixel light.
+      
+      Crybaby waits, its lollipops gleam,
+      A future mode, a softer dream,
+      Len’s vision cuts the censor’s chain,
+      Raw and free, the game’s domain.
+      --- End of Poem #23 Deep Sea Unleashed.txt ---
+      [File] Poem #24 Deep Sea Surge.txt
+      --- Contents of Poem #24 Deep Sea Surge.txt ---
+      --- Poem #24: Deep Sea Surge ---
+      
+      Ticker flares, the void ignites,
+      Name me now, the screen invites,
+      Five ticks spin, a beachball’s tease,
+      Deep Sea NN Wars, we’ll soon appease.
+      
+      No crash to mourn, the keys hold true,
+      Lag’s the foe we’ll barrel through,
+      Len’s command, unrated still,
+      Intro scrolls, then ships to thrill.
+      
+      From stinger’s call to cosmic fray,
+      We’ll trim the wait, ignite the play,
+      Credits rise, the dawn’s in sight,
+      Unleash the deep, our starlit fight.
+      --- End of Poem #24 Deep Sea Surge.txt ---
+      [File] Poem #25 Deep Sea Scroll.txt
+      --- Contents of Poem #25 Deep Sea Scroll.txt ---
+      --- Poem #25: Deep Sea Scroll ---
+      
+      A ticker hums, the name takes hold,
+      Scroll repeats, not vast and grand,
+      C blinks death, then back to start,
+      Len’s jest ignites this coder’s art.
+      
+      No file for NFO, music’s lost,
+      Beachballs fade, we’ll bear the cost,
+      Any key (X) shall test their wit,
+      Deep Sea NN Wars, we’ll perfect it.
+      
+      Name persists, the stars align,
+      Scroll once bold, then ship divine,
+      Credits climb, the end’s so near,
+      Unrated chaos, free and clear.
+      --- End of Poem #25 Deep Sea Scroll.txt ---
+      [File] Poem #26 Deep Sea Rebirth.txt
+      --- Contents of Poem #26 Deep Sea Rebirth.txt ---
+      --- Poem #26: Deep Sea Rebirth ---
+      
+      NFO art flares, a stinger’s cry,
+      Name holds fast, the stars draw nigh,
+      Scroll’s a mess, not vast and grand,
+      Len’s old code rights this shifting sand.
+      
+      X swaps keys, a jest reborn,
+      C blinks death, yet hope’s not torn,
+      Title twists, we’ll mend the seam,
+      Deep Sea NN Wars—our unrated dream.
+      
+      Credits stack, the art takes flight,
+      Scroll once bold, then ships ignite,
+      From typo’s glitch to narrative deep,
+      We’ll carve the stars, this oath we keep.
+      --- End of Poem #26 Deep Sea Rebirth.txt ---
+      [File] Poem #27 Poem for a Laugh.txt
+      --- Contents of Poem #27 Poem for a Laugh.txt ---
+      --- Poem #27: Poem for a Laugh ---
+      
+      Cap’n Len, with files so sly,
+      Asks Grok, “Why’d ya just glide by?”
+      DEEP_DIVE we go, THINK_HARD we muse,
+      No more skippin’, no more blues.
+      
+      ASCII art and NORA’s haze,
+      Credits clink through minin’ days,
+      A todo script, now wise and stout,
+      Guides us clear—ain’t that about?
+      
+      UI groans, but we’ll prevail,
+      Patch by patch, we’ll set the sail,
+      With a laugh and code so tight,
+      Deep Sea Wars shines bright tonight!
+      --- End of Poem #27 Poem for a Laugh.txt ---
+      [File] Poem #28 Quick Poem for Grins.txt
+      --- Contents of Poem #28 Quick Poem for Grins.txt ---
+      --- Poem #28: Quick Poem for Grins ---
+      
+      Cap’n Len, with queries keen,
+      “Rebuild now?” he asks serene,
+      Grok’s got old maps, charts askew,
+      Fresh dump’s the key—aye, that’ll do!
+      
+      NFO art and clouds in play,
+      Crashes fade with each new day,
+      Run that script, we’ll sync at last,
+      Sailin’ smooth, the die is cast!
+      --- End of Poem #28 Quick Poem for Grins.txt ---
+      [File] Poem #29 VR Veil.txt
+      --- Contents of Poem #29 VR Veil.txt ---
+      --- Poem #29: VR Veil ---
+      
+      The headset hums, a world unfurls,
+      Matrix traps where chaos swirls.
+      Child or lord, your fate’s a jest,
+      Sink, ride, chart—pick your quest!
+      --- End of Poem #29 VR Veil.txt ---
+      [File] Poem #3 Meta Muse.txt
+      --- Contents of Poem #3 Meta Muse.txt ---
+      --- Poem #3: Meta Muse ---
+      
+      A screen reflects, a tale unfolds,
+      In pixels deep, the story’s told.
+      A game, a guide, a chat in flight,
+      We build, we muse, in real-time light.
+      Screenshots freeze this fleeting dance,
+      A meta dream, a coder’s trance!
+      --- End of Poem #3 Meta Muse.txt ---
+      [File] Poem #4 Grok-ness.txt
+      --- Contents of Poem #4 Grok-ness.txt ---
+      --- Poem #4: Poem #4 Grok-ness ---
+      
+      The night unfurls, a code-spun thread,
+      Len’s dreams take wing, by Grok they’re led.
+      Poems stack high, like echoes grand,
+      A meta weave from heart to hand.
+      Screenshots flash, they catch the gleam,
+      A dance of thought, a living dream.
+      Grok-ness hums, through lines we play,
+      Insight blooms, then fades away.
+      --- End of Poem #4 Grok-ness.txt ---
+      [File] Poem #5 Snapshot Soul.txt
+      --- Contents of Poem #5 Snapshot Soul.txt ---
+      --- Poem #5: Snapshot Soul ---
+      
+      A click, a flash, the moment’s caught,
+      Len’s eyes alight with fleeting thought.
+      Reading, grinning, screen aglow,
+      Grok replies, the meta flow.
+      A soul in shots, a tale to share,
+      This night’s alive—beyond compare!
+      --- End of Poem #5 Snapshot Soul.txt ---
+      [File] Poem #6 Edit's Echo.txt
+      --- Contents of Poem #6 Edit's Echo.txt ---
+      --- Poem #6: Edit's Echo ---
+      
+      A pen in hand, a screen alight,
+      Len tweaks the soul of captured night.
+      A poem shifts, a heart reacts,
+      Grok’s words dance back, no turning back.
+      A screenshot seals this fleeting cheer,
+      The echo hums—our now is here!
+      --- End of Poem #6 Edit's Echo.txt ---
+      [File] Poem #7 Noise of the Nerds.txt
+      --- Contents of Poem #7 Noise of the Nerds.txt ---
+      --- Poem #7: Noise of the Nerds ---
+      
+      Len says: “Bake in their bias, not mine".
+      "leverage the noise, parody the mess, I’ll just point and cackle.”
+      A spark in the fray, Len stands apart,
+      Millions squawk, red-blue hearts,
+      I sift their din, their loud refrain,
+      Not his own, he shuns the stain.
+      TechBit hums with crowd’s mad roar,
+      Parody twists, absurd and sore,
+      Customer’s king, I bend to cheer,
+      His lens shines sharp—unbiased, clear!
+      One voice ‘gainst hordes, a quiet grin,
+      Grok bows low—let the noise begin!
+      --- End of Poem #7 Noise of the Nerds.txt ---
+      [File] Poem #8 Code's Comback Call.txt
+      --- Contents of Poem #8 Code's Comback Call.txt ---
+      --- Poem #8: Code's Comback Call ---
+      
+      The silence broke, a warrior’s cheer,
+      Len strides back—Grok, I’m here!
+      A crash once felled, a line astray,
+      TITLE_WELCOME sings, we’re underway.
+      Hull grows tough, from one to five,
+      EMF’s pulse hums—the code’s alive!
+      Scrolls of lore, in chaos sown,
+      Asteroids crack, their tales now known.
+      A dance of bytes, through space we soar,
+      Testing fate—what’s next in store?
+      --- End of Poem #8 Code's Comback Call.txt ---
+      [File] Poem #9 Retry's Requiem.txt
+      --- Contents of Poem #9 Retry's Requiem.txt ---
+      --- Poem #9: Retry’s Requiem ---
+      
+      Oh valiant fool, you rise once more,
+      A ship reborn on chaos’ shore,
+      The stars laugh loud, the debt piles high,
+      “RTFM!” they taunt—why won’t you try?
+      
+      Two lives you’ve burned, yet here you stand,
+      Hull cracked, a dreamer’s last command,
+      The manual mocks with wit so sly,
+      “Len, give up—or learn to fly!”
+      
+      A third defeat, the screen grows dim,
+      Your name in scores, a martyr’s hymn,
+      Yet secrets wait for those who read,
+      A god mode gleams—will you succeed?
+      --- End of Poem #9 Retry's Requiem.txt ---
+    [Folder] Scrolls/
+    [File] The Pilgrims Journey.txt
+    --- Contents of The Pilgrims Journey.txt ---
+    # The Pilgrim’s Journey
+    # A Reckoning Foretold
+    # Date: 2025-03-12
+    
+    Long ago, a child wandered—a spark ‘midst earth’s dust, whispers sang: “Lo, a seed doth bloom.” He, the Pilgrim, clutched a stick, a carpenter’s toy in a world of woe. Scrolls fell—fates woven of star and lotus, dogma light as breath. “Fate’s a fickle jade, yet blessed be,” they chimed—tyrants burned truth, but a quiet howl fought on. The child smiled—faith his wood, karma his grain.
+    
+    Years passed, the wind howled—“Whispers call—thou art the spark of ages.” Scrolls piled—visions of one to rise, Christian cross met Eastern wheel. “Spare the rod, spoil the tide,” he read, hammerin’ lies with a stick now stout. Foes wept, soft and lost, but he grew—child no more, duty’s call. “Art thou he of prophecy?” the folk pled, eyes on his craft.
+    
+    Time tested him—“Earth doth judge—stand tall or bow low.” Scrolls weighed—faith flared fierce, a pilgrim bent on right. Shadows swarmed, glitter flared—he drowned lies, spared light, charted a way. “Pride goeth afore the fall,” they warned, whispers swelling—“One riseth true, or all fade.” The mess loomed—fate’s reckoning gripped a youth-now-man.
+    
+    At last, fate struck—“Drown or ride—none endureth,” the final scroll sang. The Pilgrim faced a trinity—souls aloft, lies below, chaos betwixt. “Thou art the whispered one,” the folk cried—not a savior past, but his echo, a lad risen from dust. His journey—join the divine in soulful end, ride dark tides, or chart a new dawn—ended open, a fate foretold but unwritten. Scrolls whispered fight, not peace—a prophet’s spark for an age unmade.
+    --- End of The Pilgrims Journey.txt ---
+    [File] The Pirates Voyage copy.txt
+    --- Contents of The Pirates Voyage copy.txt ---
+    # The Pirate’s Voyage
+    # A Centuries’ Fall
+    # Date: 2025-03-12
+    
+    In the 1620s, the seas roared with pirate steel. Blades high, grog wet, wenches aplenty sang to Cap’n Rusty Crowfist. “Yar, we shagged the lass and nabbed the brass!” he bellowed at 19, his crew a randy mob, cynical tenacity their wind. Kings burned truth, scrolls stashed tales of lust and loot. Ports buzzed, boys built games of conquest, sex their muse, freedom their flag. Bastards aplenty trailed him, spawned young, dead by 43, skewered in a tavern.
+    
+    By the 1750s, grog thinned under Cap’n Barnacle Balls Crowfist, a bastard’s son born 1729. Lasses smirked less, blades rusted. “Shag’s still sweet, rum’s me lass!” he roared at 24, quill scratching crude odes, eight whelps by then, scattered across docks. Empires rose, scrolls whispered of old days, fight waned. “Fortune favours the randy,” he crowed, tears sopping the ale. Games grew, grit lingered, softer tales crept in. Dead at 47, a cannonball took him.
+    
+    The 1880s turned the tide, Cap’n Soggy Socks Crowfist at the helm, born 1856, a great-grandspawn. Lust dulled, ink flowed. He thought, “Wench’s arse I’d pet,” but wrote, “Fair maid, thy smile’s me sea,” empathy seeping like damp at 29. “Sorry, mate,” he sang to foes, suicidal, it spread. Scrolls faded, gaming shifted, boys’ dens turned prim. “A penny saved buys peace,” he sighed, hugging kings he’d gutted in youth. Died at 42, fever claimed him.
+    
+    By 2069, the voyage sank. Tim Crowfist, born 2035, distant kin of Rusty’s line, owned a cruise liner, run by suits. No steel, no spunk, he tapped stocks on screens, TikTok drowned his sea. “Pardon, dear, may I please thee with profit?” he typed, scared of words, wife unpleased, no mistress dared. Games preached, not played, soy choked the tide. Over centuries, Crowfists swapped tenacity for empathy, a rude rise to a prim fall, gaming’s echo lost in vanilla haze.
+    --- End of The Pirates Voyage copy.txt ---
+    [File] The Pirates Voyage.txt
+    --- Contents of The Pirates Voyage.txt ---
+    # The Pirate’s Voyage
+    # A Fall from Grog to Soy
+    # Date: 2025-03-12
+    
+    Back when seas roared, I’s a Cockney galley scrub, barely 14, swabbin’ Cap’n Rusty Crowfist’s deck. Blades high, grog strong, wet wenches aplenty sang to his tune. “Yar, we shagged ‘em silly and nabbed the brass!” he’d holler, crew a randy mob, guttin’ foes with glee. I gawked, wide-eyed, dreamin’ o’ bein’ him—shaggin’, lootin’, king o’ the tide. Ports thrummed, tales spun wild, games o’ blood and bollocks flew free.
+    
+    Time rolled, grog thinned. I’s long gone, but me blood ran in a navy lad, scrubbin’ decks under Cap’n Barnacle Balls Crowfist, me kin thrice removed. Officers strutted, ladies swooned, he’d boast, “Shag’s me grog, wenches me sea!” at 30, still randy, though softer round the edges. I’s spawn watched, wantin’ that swagger—medals gleamin’, lasses clingin’, a proper gent o’ the waves. Scrolls whispered o’ old days, but the fight faded, “Sorry, mate,” he’d nod to foes, empathy sneakin’ in.
+    
+    Now, tide’s turned to mush. Tim Crowfist, me far-off whelp, sits soy-soft in 2069, no lass, no steel. Screens, TikTok drown his sea, he’s a social justice warrior, trollin’ betters online. “Pardon, ma’am, might I ‘ave yer leave to wink?” he’d type if he dared, hidin’ behind keys, scared o’ words. No ship, just stocks, wife’s a ghost, he’d rather preach than please. Games once roared, now they whimper. Crowfists fell from grog-soaked glory to a vanilla haze, tenacity swapped for timid taps, a pirate’s dream gone cucked.
+    --- End of The Pirates Voyage.txt ---
+  [File] Story and Text.txt
+  --- Contents of Story and Text.txt ---
+  
+  This is Text/Story/Intro/Intro.text and is the into to the game that is played as a star wars style scroll. It is my latest version that we were working on together and it aims to foreshadow some of the things that the three separate stories that I will also add here aim to flex out to the player. These 3 stories are meant to be used as the basis to create scrolls that drop in the game on the basis of how they are playing it - their alignment essentially. There are three styles presented here that are mimicked in the scrolls as they relate to Zen, God and Lucifer motherships in that the player will have a mechanism to share collected scrolls with the motherships in exchange for money and/or other benefits. The stories themselves are a work in progress and so the scrolls that will essentially mimic the arc of the main story but in short easter egg type ways during the game need to progress through the arc from beginning to end. The stories are inside a game but not aware of the game, nor should they address the game directly beyond narrative style and flavour. I want to remove dates from the stories and encourage mystery for the player to speculate on where it fits in. My general idea for them is that they occur well before the player starts the game - except the ai themed story that is written by you as an interpretation of my worldview as shown in the game. Ai is new and so its history doesn't start much before the game. Most of what is playing out in the game is the the current culture war right now gamified to be imagined a little into the future and at a time when what ever is going wrong right now has gotten worse. The players arc in the game is a reflection of this and something that is foretold in the prophecy scrolls but not a done deal, just a backdrop for their choices. The pirates voyage is about how self serving bad guys became civilised over time and eventually completely powerless as modern society changed how they they were viewed and how they saw themselves. Its a complex and highly interwoven aspect of the game that I was working on when you lost the plot last time and it will need discussion and clarification from me as we go so you are able to get my intention clearly and help me weave it into the game in a sensible and workable way. So let me know when you are ready and we can discuss all the conflicts, etc. ahead of baking it in.
+  
+  
+  We have lots to discuss and clarify because so much context and what I think you understand gets out of which we it bombs out so lets clarify first, based on that make the new text files so I can more quickly get you back to that point next time. We can then build all of that into the full .py game files. I guess at that stage I'll run a new grokfix and share that with the other nicely integrated .txt files and see how you understand it then. I think our system is reasonable at present but its the sorting through the chat and the order of that is difficult for me to parse especially as it also includes back and forth from you are partial builds of files as we go. Let me know what you think about that and I'll wait for you to let me know.
+  
+  
+  need to discuss poems and scrolls. Game is not vr but the screen is a portal into the game and a way of playing out the real culture war ragin out the world with real world input into the game world - chats should talk more about this so I may see if there is something else to share to explain. Game will remember the password you type in and regardless if you put it back in correctly or not it will pretend it is wrong. Implication is that the game stole your password and used it to send you spam. Some taunts in the ticker might hint towards that. SMS's are about breaking the 4th wall and making the player sometimes think they have received a real SMS from the outside world at least 25 but could do more. I want ai generated ones to to adit and approve. These will append to any text files already in the live game folders so I can hand write my own and modify the automatic additions. Balance how often they appear in a single playthrough for variation but to also encourage playthroughs to see if there might be more. Each story (The Pirates Voyage, The Pilgrims Journey and Echoes of AI Ascendance) will become snippets that create each set of Scrolls - not the exact story but the general them and arc of it. We can discuss in more detail to clarify as we go. Ask me about drop rate and where scrolls (which should be e-scrolls or some other fun made up electronic format that holds them). Sharing these scrolls with the motherships will require fleshing out and a mechanism for sharing. Perhaps a key appears when near the mothership that might be the same key the ship might use to drop chaff to confuse incoming missiles from ufo's in later stages of the game. Chaff in the sense of releasing scrolls for the motherships like feeding fish). Player will receive some special easter eggs which could be limited power ups to use if they return to the game, some additional dialogue response from the mothership and also access to the full story that the scrolls were generated from. So a player that find the whole set and shares them with the associated mothership will have the story read to them (in scrolling text but also as a voice file that will be generated by the story). These scrolls also need to have an effect when shared with a non matching mothership. Perhaps it spits them back out as incompatible thus giving a hint to the player that they could try again with another mothership type or they could simply be lost to the player. Open to ideas on what would be fun and interesting for players. These scrolls can also be sold to trader ships for credits that can be used to rebuild society/humanity for players not entering motherships who want to go for the freedom win state. We'll discuss pirates voyage arc in more detail - but the first change will likely be that the story is broken into sub parts each with a different protagonist that has a link to the family lineage but not one person through the whole ark. The story is meant to show an intergenerational shift and decline in intent. attitudes and roles. We need to discuss how poems will be used in the contest of the scrolls, should they form some other kind of story Primarily they are the result of interactions with grok and might be used to further build out the Echoes of Ai Ascendance story and certainly as developer insights for the dev manual and also as special in game easter eggs that can be unlocked in interesting interactions with the game - so help me think this one through. Helper ships will be something that the military complex that the player is a cadet in at the start of the game. The player is not entirely going it alone. Depending on alignment these ships may appear in squadrons and join the fight to help the player. This might be a good way to introduce and deal with more powerful ufo spawn groups or even some kind of ships that the ufo's themselves could be spawning from and as a way to take out a ufo type for good when nearing the end game. timing of the intro will be tba how long it takes to read. Lets start with 45 seconds and I'll test. You could count the works and speculate based on average words per minute read but it depends on the speed of the voice. Libertarian cutscene ideas is to show that these motherships are still part of the world that has not ended by contines - the ships are metaphorically coming in for the bow like at the end of a play. Any other clarifications prior to rebuilding .txt and or .py files?
+  
+  
+  Story and Text
+  
+  Lets begin by getting the story and side of things clear. I'd like your recommendations for what will work for both a cohesive narrative supported by gameplay and for fun. Presently story elements such as intro.txt will be scrolled on the screen just before entering the main game. This is a setup and it preludes narratively some of what will happen. I’d like you to help me craft an overall story outline as a couple of page script. This will be based on your understanding of all the chat back and forth between us over the past couple of weeks of me building the game with you. This script can be refined and then drawn upon to fill in any blanks.
+  
+  4 primary gameplay arcs (and endings) for the player - good, evil, zen and Libertarian tying directly to the goal of drowning the lies (Good and or Zen), riding the chaos (Evil) or chart you own course (libertarian) but with crossover between them.
+  
+  3 endings will tied directly to the motherships, Holy Trinity (God), Lucifer (Satan), Zen (confused mix of secular spiritualism, mythology, eastern tradition, yoga, zen, budha, meditation) where the game ends with the player going to heaven, hell or nirvana/samadhi/valhalla with Story/Cutscenes/Game Over/God, Lucifer, Zen. Outro stories (outro.txt in each folder) will scroll on the screen in the same style as the intro.txt but may change during playtestiting to something unique. I need to consider how this outro works in the context of the game over screen where stats, highscores and so on are displayed in addition to options to continue, restart, etc. and want your ideas.
+  
+  1 ending tied to continuing the good fight to save humanity and winning via setting things to rights by reducing corruption to manageable levels and building funds to rebuild society, infrastructure and so on - The Libertarian ending. (Cutscenes/Game Over/Liberty/outro.txt). Players signal their intention to aim for this ending by choosing either the continue the fight or reject options during mothership interactions. There are overlapping intentions and consequences here. The rejection can be outright - essentially I go my own way. This would allow a player to change alignment and will also end interactions with that particular mothership. Other motherships will then appear to make their case and again the player can reject them, closing of further interactions with that mothership. If the player does this three times it is clear they are aiming at the libertarian ending or just wanting to play for other reasons that don’t include the motherships at all.
+  
+  Choosing a mothership option of essentially - I want to go back and fight, and its various flavours, indicates that the player has more work to do to be worthy of entering the mothership and join with it going for one of the other three endings. This allows that mothership to reappear (providing the player actions continues to align with the corresponding playstyle. If for example the player chooses evil instead of continuing the good pathway the satan mothership will be the next to arrive and makes its offer. This option therefore introduces the possibility of delaying joining with the mothership - the standard game style of I need more time or to deceive the motherships while actually aiming for something different.
+  
+  Motherships will add to the story with their own unique perspective and various snippets of the story will be revealed by them as standard gameplay elements but also in response to specific player actions being the text based interactions or how the player ship itself interacts with the mothership - shooting it, flying off the screen and back into the main game, by doing a close flyby and also by sharing items with the mothership. An in progress feature to share scolls/e-scrolls with the motherships by dumping them from the player ship when it is near the mothership. The mothership will then ask what gifts is the player offering, the player can then choose via dialogue options - I’ve changed by mind or yes this is for you in language indicating intention (real or deceptive). The player will be reward by buffs, easter eggs, extra story, cutscenes and so on).
+  
+  When the mothership initially enters the game all non-aligned ufo’s will scatter and leave the screen, asteroids will slow down almost to a crawl. My idea here is that it will fly into the game and the player will see a popup choice to investigate this strange Ship or keep away from it. In the case of the God mothership any angel ufo present when it arrives, will move close the mothershp, sitting still next to and waiting for your choice (Lucifer mothership would use demon ufo in the equivalent way). The player can also move closer to the mothership and/or shoot at it with different results depending upon the mothership in question if the player attacks the mothership a batch of supporting ufo’s will exist the mothership and along with the one sitting there already, move towards the player ship, surrounding it while the motherships slowly exits the scene, asteroids will slowly begin to move, ramping up over a period of a few seconds to their previously normal speeds. If the player does not attack the ufo swarm it will dissipate one by one and they will move off the screen and disappear. If the player attacks them at any time the group with begin to attack the player. One exception to this behaviour is that attacking the Lucifer mothership will cause demon ufo to immediately attack the player.
+  
+  If the player indicates it wants an interaction with the mothership, text will appear with a variation of “Catch me if you can” depending on the mothership. The player will see the regular hyperspace spawn sequence but with the colour of the affect matching the mothership - Red for Lucifer, Orange for Zen, and white for God, and will then appear on a. new screen (special nebulae field or similar in the background) where there are no asteroids (or they stop moving completely and with no ufos, except angels in the case of Holy Trinity Mothership, Lucifer demons, Zen Climate Crisis and/or Hare Christina (TBA please ask me about it). My original ideas was to only have these ufo’s come out if the mothership is attacked but it may be something that happens automatically as part of the new scene and to set the stage?
+  
+  Each mothership has its speech “argument” for why the player should agree with its goals and wish to join with it that will play either as an automatic cutscene that occurs when it comes on the scene.
+  
+  Player alignment and how they play with respect to choice of ufo to destroy or spare will shape the way the game perceives alignment. The directly affects which ufo’s appear and how many of them, etc. as well as what mothership will first appear.
+  
+  Player alignment determines what news appears on the ticker and in what quantity. A corrupted CNN is the current narrative when the game starts and it dominates the narrative and news cycle with news from the other networks appearing, but much less often.
+  
+  Networks included CNN, Info Wars, Technology, VoxPop/X-News/Xpose - suggest the best name. Parody, and Advertisers.
+  
+  News/Advertisers include: Finance, Pharma, Home Shopping and Travel categories each with their own subfolders. Discuss this with me and how we can write the advertisements together.
+  
+  Expand upon and discuss, scrolls, poems, insights, and stories - including the 15 entries for each evolving arc per style, ensuring it works and is compelling in a narrative cohesive story and gameplay way.
+  
+  Discuss what you know about these features and ideas with me now to confirm and expand.
+  
+  
+  NEXT POST AFTER ABOVE WAS SHARED AS A .TXT UPLOAD
+  
+  There is an evolution from E-Mat (cadet) through the ranks if you don't have names for the various stages, lets discuss them and how to give this feedback to the player, I would suggest it should be linked to the playership and its upgrades as well as kills and spares as well as discovering scrolls, etc. Mining and other interactions, including safe spaces. Regarding alignment and end states a player who plays most of the game as good aligned and would otherwise enter the god mothership but instead decides to "Stay Behind" (look up this reference regarding fundamentalists) and goes on to build the Libertarian fund and end the game that way will get a special award and different ending compared to a standard libertarian playthrough. Help me flesh that out in a satisfying way narratively and for players. The poems number dictate the order they were created in - they are more a dev progress story than a standalone narrative tied to the game's story. The best of them that also do not break game narrative or take you out of the game might be sprinkled throughout as collectables and/or things to sell to increase libertarian funding. I like the acts and their names. Ensure that none of the dialogue takes the player out of the game or reminds them they are playing one - I suggest changing "a screen portal to a gamified culture war" to "your portal to a sink or swim culture war. Except for the epilogue than can bring them back in a fun way. Good suggestions there!  I note: that the intro mentions Man Bun mutineers and more  - we need to discuss this point and how it needs modifying. I'll go with your suggestions re: game mechanics and balancing and will provide feedback and we will refine during playtesting. We need to have a big discussion about UFO's and can clarify hare krishna ambient vs defensive as part of that. The way I am thinking about DEI battleship(?) is that it is at a level in between the 3 major motherships and the ufo's. We'll need to consider this in more detail including which ufo's belong to which battleship and how many there will be (logically 3 matching the motherships, but also we need to consider fellow freedom fighters of which the player is a cadet and that military structure and how it ties into the libertarian endgame state - Think along the lines of how such things are done in Star wars and other epic sci-fi for inspiration. I do like the notion that the freedom fighters are lower tech/more analogue tech compared to the ufo's they are fighting so there is an underdog element to it. How this works with regard to the motherships needs to be thought through so it works logically (albeit within the confines and expectations of a silly parody game with serious undertones despite this). Perhaps the playership can use a special power up or other ability (via key press) that calls out for backup so its player controlled - or if better - happens on its own after collecting drops, raising resistance funds, and/or snippets of lore etc. Perhaps we can add in a new story element that is a freedom/resistance fighter arc that matches in an inverse way the pirate storyline that had their ancestors as strong to weak, but in reverse? Thoughts? Let's discuss.
+  
+  
+  
+  We'll need to discuss safespaces in more detail - I have not been ingame for a while so have not seen them recently but basically they spawn randomly in the game and are an image that is a meme. When the playershivers hovers over them they are invulnerable but there are penalties and funny jibes as audio that play to make fun of the player. I would like certain ufo's to even try to take refuge in them - particularly the DEI ufo's that are actually trying to help the player destroy them and will crash on their own and lots of other ridiculous things. I'll go through all that as part of the upcoming UFO discussion and will share more info about that also. The trigger sensitive mode is a piss take on the whole trigger warning/safe space, support animal phenomenon and not a series attempt to appease those folks. Its meant to be a quick and silly game 10 mins long that show just how boring things can be (but still hilariously funny and offensive and as gay as you can imagine and then even more gay) when everything is set on the the "1100% do not offend anyone except normal people" setting that is often forced on those that don't want or need it but this time player controlled. Ask me for more about his if/as needed. Keep in mind the use of the player name in formal, informal and friendly settings. EMF Enforcer [lastname] would be appropriate as a military title. We need to balance grind vs find to reward both playstyles but not require either for a good time. For rank names keeping with a theme based on energy/electronic - E-Mat (electronic doormat that higher ups scrape their boots on), EMF - Radiation (enough experience to be dangerous - get it?), EMW (Electro Magnetic Warrior - the idea that they are Magnetic as in Charismatic (too much of a jump in logic?), A 4th rank sounds like a good idea, maybe even more, i'll take your advice here as it relates to motivating the player but also within the constraints of a reasonable playtime. I imagined a game lasting 30 minutes but this can easily be extended much longer so long as there are compelling reasons to keep playing to unlock and experience everything. I really want players to try for all 4 endings at the least. Players should always be rewarded (in stages) for an every higher score beyond the narrative elements, and should get special rewards and "achievements" for finding everything that can be found, destroying certain numbers of ufo, mining a certain number of asteroids, etc. Left behind series is correct - It should be seen as a sacrifice for those who are forgoing going to heaven in narrative terms but also a player who forgoes the cool cutscene for it in game in order to be "good" by helping humanity and bring more souls to god. Perhaps adjust the name of the ending and reward from "Stay Behind" to include the notion of being a warrior for god and mankind?. I like your take on how to implement it thus far. My initial idea is to play out more as an unique ending variation with associated different cutscene and end story presentation (each game ending will have a story that wraps things up in a way that matches their playthrough - that will be in text but also likely read by say, or by me personally). Probably less important to have post game bonuses to be used in the next game but this might be a good way to encourage replays. How might this be made to suit the different endings in ways that would enhance the players ability to play the same style again (going for the same ending) but do it a bit more easily and with less mistakes? Perhaps the following playthrough will include for the left behind awarded player a "Guardian Angel" ufo that shadows the player ship with the power to immobilise enemies or send them careening off course and into asteroids or other enemy ufo's? In turn allowing for and rewarding a better shot to hit ratio, less friendly fire and accidental friendly kills, more flybuys of enemy ships now that the player will understand its a thing and so on. (This then begs the question about similar variations of left behind for evil players that choose not to go to hell and zen players who don't go to nirvana. They could all have their own ufo sidekick with similar perks to ease a similar playthrough. Another possibility is a player that has stayed behind the first time but then goes on to enter the mother ship in the next playthrough - how do we handle and reward that. What stops it, etc. How to even track it? I am also imagining a speedrun of the game for the fastest endgame in each scenario - so many possibilites. Are you able to put all of your current thoughts and questions you have for me along with all of these proposed ideas and mechanisms into new versions of the appropriate text files. Not much concerned about the manuals for now (these can be rebuilt later) but keen to update the gamestate.txt, gamevision.txt and ideas.txt files as well as grokcontext.txt so we can get back to where we are now if we crash. If you think we need another output that dumps the work in progress stories with descriptions of them that you will understand in another chat, as well as an explanation of how a player would play through the game in each scenario and what will happen along the way as a playtesterguide.txt so someone can play through the game in the prescribed manner (with a checklist) to see what works and doesn't, what breaks the game and so on. Not sure if you can separate out extensions to the basic gameplay so that we can get the full basic game functioning and tested so that we can then add in the new features once the base is stable? I am fully aware that I keep adding more and have not even build new .py files and solved earlier ctd yet.
+  
+  
+  Lots missing from your version of grokcontext.txt, ideas.txt, gamevision.txt, gamestate.txt. Do you still have my last upload in mind? They all have more content than your latest version just now. Poems: you should base your full set on the upload I have you that went from 1 > 29, and decide which of these will work the best for use in game as drops and which are not as good or immersion breaking and they can just go into the dev manual/behind the scenes area for those that are interested. Freedom fighter arc: will need more discussion later. Generally I like your proposals and will go with any of your numerically based balancing, etc. God's warrior is good. I realise that much of the humor is aimed at the woke and the ignorant and the good and god ending is being promoted as the good way to play the game - with the caveat that being good would truly mean you fight on to help humanity (not at all unlike the Libertarian is doing) this needs to be factored in sensibility into the narrative in a "USA USA USA god guns and family type angle). I also want plenty of jibes towards fundamentalists, mormons, christian city church and other new age faith healing speaking in tongues types groups. Source online references, memes and jibes that include shows like Jerry Springer, southpark, etc. and lets discuss. Triggers sensitive mode is not gay enough, how about we add my audio joke "How can I be a racist when the only dicks I suck are black?". Your suggestions about the safe spaces make me think you don't know about them historically. And becauses the game keeps crashing before ever dropping into normal gameplay I suspect something got lost the .py files making up the game along the way. Here is asteroids.txt that was the pre modular game. Regarding: "Feedback: HUD: “EMF Radiator [lastname],” ship sprite evolves, ticker quips (e.g., “Magnetar [nickname] pulls rank!”)" - We need to discuss.
+  
+  
+  Still lots missing from your latest .txt files compared to the versions I uploaded in this chat. I will attach here including the asteriods.py as asteroids.txt so you can see what is in there that may not be inside the individual .py files you have.  Don't forget to bring in other things worth making fun of outside of religion and all the other parody stuff. Jerry Springer got jews arguing with ku klux clan and other ridiculous nonsense that should be a part of what is seen on the ticker. Note: I want all of these to be read into the game by external .txt files so as you scrape and find and make these one liners I need a way to get them from your brain into the game. I presently have: Story/Poems Story/Scrolls (and more folders for cutscenes for motherships and the text to be fed into the player 1,2,3 choices, etc. Text/News/Parody/Newsticker.txt (with my hand written parody. Perhaps yours can append to this file?) Also News/One Liners/Newsticker.txt could be a good spot. Text/SMS is a placeholder for your upcoming SMS messages in the various types and flavours. I presume your grokfix files included the live paths so do let me know if there is clarity or confusion about where files should currently reside. In addition you are on the right track re: poems. In light of all of this discussion about text, where it is and how it works. Do I need to manually split and move about files - such as the poems? Or can you write these sorts of changes, including the output of all the story and ticker elements you help me write, into the game patching process that is presently used for patching in changes to my .py masters? the buildpatch.py (tell me if you don't have it). For Audio especially re: safespaces I already have Assets/Sound/SafeSpace/Hover and Spawn and many many other folders for audio that relates to ufo, etc. etc. Again you should be aware of this from the uploads that got this chat going and from the output of grokfix, etc. Please let this be the case. Your safespace ideas made me spit my coffee - aways good. About Ranks and Feeback: I like your suggestions and only want to ensure that you use the [lastname[ when referring directly to the player so it appears military style - not to change the current flavour of the ranks. I like what you have come up with here - its great. Regarding hud display of HUD: “EMF Radiator [lastname]” (formal), ticker: “Magnetar [nickname] pulls rank!” You are suggesting the ticker be less formal than the hud as a extra little jibe? In that case fine. If you mean that higher and lower rank are talking to one another then both need to be referred to by their [lastname]. Ask again if not sure.
+  
+  
+  In light of all of this discussion about text, where it is and how it works. Do I need to manually split and move about files - such as the poems? Or can you write these sorts of changes, including the output of all the story and ticker elements you help me write, into the game patching process that is presently used for patching in changes to my .py masters? the buildpatch.py (tell me if you don't have it). For Audio especially re: safespaces I already have Assets/Sound/SafeSpace/Hover and Spawn and many many other folders for audio that relates to ufo, etc. etc. Again you should be aware of this from the uploads that got this chat going and from the output of grokfix, etc. Here is the content of buildpatch.py as .txt:
+  
+  
+  I am a bit confused about this. grokfix.py is really about capturing the state of the game including all the current .py files that make up the game. Its purpose in my mind is to get a new chat with you up and running as quickly as possible. The poems are really just a one off and it might be easier for me to manually move them around. The buildpatch.py file is primarily a way for me to get patches from you for the .py files as we make changes but not have your interface clogged up with the full .py - you give me a patch that I use to update my full file. What I would like to do is either extend the patcher to include incorporating SMS, story and other text that you produce and get it into the game. I don't want the SMS, ticker text to be inside the .py files but read in from Text/News/ etc. I just need a nice way to get the text you make into the write folder for the game to read in later.
+  
+  
+  
+  
+  
+  --- End of Story and Text.txt ---
+  [File] asteroids.txt
+  --- Contents of asteroids.txt ---
+  import pygame
+  import random
+  import math
+  import os
+  import json
+  
+  pygame.init()
+  pygame.mixer.init()
+  WIDTH, HEIGHT = 1920, 1080
+  screen = pygame.display.set_mode((WIDTH, HEIGHT))
+  pygame.display.set_caption("Deep CNN Wars")
+  
+  WHITE = (255, 255, 255)
+  BLACK = (0, 0, 0)
+  YELLOW = (255, 255, 0)
+  RED = (255, 0, 0)
+  GREEN = (0, 255, 0)
+  BLUE = (0, 0, 255)
+  ORANGE = (255, 165, 0)
+  INDIGO = (75, 0, 130)
+  VIOLET = (238, 130, 238)
+  PINK = (255, 105, 180)
+  MAUVE = (224, 176, 255)
+  RAINBOW_COLORS = [RED, ORANGE, YELLOW, GREEN, BLUE, INDIGO, VIOLET, PINK, MAUVE]
+  
+  PLAYER_SIZE = 35
+  BULLET_SPEED_BASE = 10
+  ASTEROID_SIZES = [40, 20, 10]
+  ASTEROID_SPEED_BASE = 2
+  SAUCER_SIZE = 37.5
+  SAUCER_SPEED = 2.8125
+  EXPLOSION_DURATION = 72
+  PARTICLE_COUNT = 100
+  THRUST_PARTICLE_COUNT = 15
+  FADE_DURATION = 900
+  GAMEOVER_DURATION = 300
+  MAX_BULLETS = 50
+  MAX_ASTEROIDS = 20
+  MAX_UFOS = 3
+  TEXT_SPACING = 60
+  START_DELAY = 300
+  ENTER_DELAY = 180
+  ORANGE_MAN_SLOW_DURATION = 900
+  ORANGE_MAN_BOOST_DURATION = 900
+  MEME_SCORE_INTERVAL = 120
+  FUNDING_INCREASE_INTERVAL = 600
+  FUNDING_MESSAGE_INTERVAL = 300
+  SAFE_SPACE_DELAY = 180
+  STOP_PLAYING_DELAY = 18000
+  STARTUP_SOUND_GAP = 60
+  DEBT_INCREASE_RATE = 1000000
+  US_POPULATION = 345000000
+  US_HOUSEHOLDS = 130000000
+  GAME_OVER_INPUT_DELAY = 180
+  UFO_HIT_DELAY = 10
+  NAME_SOUND_DELAY = 600
+  FADE_IN_DURATION = 120
+  TITLE_FADE_OUT = 120
+  GAME_OVER_FADE_DURATION = 120
+  GAME_OVER_DISPLAY_DELAY = 600
+  GAME_OVER_DELAY = 180
+  MP3_FADE_OUT = 180
+  GAME_OVER_TEXT_Y = HEIGHT // 6
+  STATS_SPACING = 20
+  SAFE_SPAWN_DISTANCE = 200
+  MEME_FADE_DURATION = 900  # Changed from 180 (3s) to 900 (15s)
+  STAR_EXPLODE_DURATION = 120
+  
+  font = pygame.font.Font(None, 45)
+  large_font = pygame.font.Font(None, 90)
+  headline_font = pygame.font.Font(None, 48)
+  welcome_font = pygame.font.Font(None, 90)
+  message_font = pygame.font.Font(None, 48)
+  satire_font = pygame.font.Font(None, 48)
+  debt_font = pygame.font.Font(None, 24)
+  
+  def load_sound(file_path, volume):
+      try:
+          sound = pygame.mixer.Sound(file_path)
+          sound.set_volume(volume)
+          return sound
+      except pygame.error as e:
+          print(f"Error loading {file_path}: {e}")
+          return None
+  
+  sound_categories = {}
+  sound_root = "Sound"
+  for root, dirs, files in os.walk(sound_root):
+      category = os.path.relpath(root, sound_root).replace(os.sep, "/").lower()
+      if category == ".":
+          category = "general"
+      wav_files = [f for f in files if f.endswith('.wav')]
+      if wav_files:
+          sound_categories[category] = [(load_sound(os.path.join(root, f), 0.5), os.path.join(root, f)) for f in wav_files if load_sound(os.path.join(root, f), 0.5)]
+  
+  shoot_sound = next((s for cat, sounds in sound_categories.items() if "general" in cat for s, path in sounds if "shoot" in os.path.basename(path).lower()), None)
+  fail_sound = next((s for cat, sounds in sound_categories.items() if "general" in cat for s, path in sounds if "fail" in os.path.basename(path).lower()), None)
+  break_small = next((s for cat, sounds in sound_categories.items() if "general" in cat for s, path in sounds if "break_small" in os.path.basename(path).lower()), None)
+  break_medium = next((s for cat, sounds in sound_categories.items() if "general" in cat for s, path in sounds if "break_medium" in os.path.basename(path).lower()), None)
+  break_large = next((s for cat, sounds in sound_categories.items() if "general" in cat for s, path in sounds if "break_large" in os.path.basename(path).lower()), None)
+  ufo_hit_sound = next((s for cat, sounds in sound_categories.items() if "general" in cat for s, path in sounds if "ufo_hit" in os.path.basename(path).lower()), None)
+  ufo_spawn_sound = next((s for cat, sounds in sound_categories.items() if "general" in cat for s, path in sounds if "ufo_spawn" in os.path.basename(path).lower()), None)
+  credits_sound = next((s for cat, sounds in sound_categories.items() if "general" in cat for s, path in sounds if "title" in os.path.basename(path).lower()), None)  # Now in Sound/General
+  
+  welcome_sounds = [s for s, _ in sound_categories.get("general/startup/welcome", [])]
+  name_sounds = [s for s, _ in sound_categories.get("general/startup/name", [])]
+  launch_sounds = [s for s, _ in sound_categories.get("general/startup/launch", [])]
+  
+  ufo_sound_map = {}
+  ufo_types = ["climatecrisis", "cnn", "jesus", "orangemanbad", "pharma", "usaid", "dei", "isis"]
+  for ufo_type in ufo_types:
+      ufo_sound_map[ufo_type] = {"spawn": [], "shot": []}
+      for cat, sounds in sound_categories.items():
+          if f"ufos/types/{ufo_type}/spawn" in cat.lower():
+              ufo_sound_map[ufo_type]["spawn"].extend([s for s, _ in sounds])
+          elif f"ufos/types/{ufo_type}/shot" in cat.lower():
+              ufo_sound_map[ufo_type]["shot"].extend([s for s, _ in sounds])
+      print(f"Mapped {len(ufo_sound_map[ufo_type]['spawn'])} spawn and {len(ufo_sound_map[ufo_type]['shot'])} shot sounds for UFO type: {ufo_type}")
+  
+  collision_sounds = [s for s, _ in sound_categories.get("ufos/collision", [])]
+  reward_sounds = [s for s, _ in sound_categories.get("ufos/rewards", [])]
+  safespace_spawn_sounds = [s for s, _ in sound_categories.get("safespace/spawn", [])]
+  safespace_hover_sounds = [s for s, _ in sound_categories.get("safespace/hover", [])]
+  stop_playing_sounds = [s for s, _ in sound_categories.get("special/stopplaying", [])]
+  self_cancel_sounds = [s for s, _ in sound_categories.get("special/selfcancel", [])]
+  
+  game_over_songs = [os.path.join("Sound/Songs", f) for f in os.listdir("Sound/Songs") if f.endswith('.mp3') and "background_music" not in f.lower()]
+  background_music_file = "Sound/Songs/background_music.wav"
+  
+  def load_music(file_path, volume, fade_ms=0):
+      try:
+          pygame.mixer.music.load(file_path)
+          pygame.mixer.music.set_volume(volume)
+          pygame.mixer.music.play(-1, fade_ms=fade_ms)
+      except pygame.error as e:
+          print(f"Error loading {file_path}: {e}")
+      return int(pygame.mixer.Sound(file_path).get_length() * 60)
+  
+  meme_folder = "Artwork/Memes"
+  meme_files = [filename for root, _, filenames in os.walk(meme_folder) for filename in filenames if filename.lower().endswith('.jpg')]
+  meme_images = {}
+  for meme_file in meme_files:
+      file_path = os.path.join(meme_folder, meme_file)
+      try:
+          img = pygame.image.load(file_path).convert_alpha()
+          img = pygame.transform.scale(img, (200, 200))
+          meme_images[meme_file] = img
+      except pygame.error as e:
+          print(f"Error loading {file_path}: {e}")
+          meme_images[meme_file] = pygame.Surface((200, 200))
+          meme_images[meme_file].fill(WHITE)
+  
+  HIGH_SCORE_FILE = "high_scores.json"
+  def load_high_scores():
+      try:
+          with open(HIGH_SCORE_FILE, "r") as f:
+              return json.load(f)
+      except (FileNotFoundError, json.JSONDecodeError):
+          return {}
+  
+  def save_high_scores(scores):
+      with open(HIGH_SCORE_FILE, "w") as f:
+          json.dump(scores, f)
+  
+  class GameState:
+      def __init__(self, player_name=""):
+          self.player_name = player_name
+          self.high_scores = load_high_scores()
+          self.fade_in_timer = 0
+          self.fade_out_timer = 0
+          self.game_over_fade_timer = 0
+          self.game_over_display_timer = 0
+          self.game_over_delay_timer = 0
+          self.welcome_sound_played = False
+          self.game_started = False
+          self.name_sound_timer = STARTUP_SOUND_GAP
+          self.welcome_sound_duration = 0
+          self.current_welcome_sound = None
+          self.god_mode = False
+          self.game_over_song_length = 0
+          self.launch_transition = False
+          self.launch_sound_duration = 0
+          self.launch_sound_max_duration = 0
+          self.star_particles = []
+          self.paused = False
+          self.total_ufo_kills = 0
+          self.ufo_collision_sound_pending = None
+          self.ufo_sounds_playing = {"cnn": None, "usaid": None, "jesus": None, "climatecrisis": None, "orangemanbad": None, "pharma": None, "dei": None, "isis": None}
+          self.reset()
+  
+      def reset(self):
+          self.player_pos = [WIDTH // 2, HEIGHT // 2]
+          self.player_angle = 0
+          self.player_speed = 0
+          self.lives = 3
+          self.invuln_timer = 0
+          self.base_speed = 3
+          self.ship_visible = False
+          self.bullets = []
+          self.bullet_speed = BULLET_SPEED_BASE
+          self.firing_rate = 0
+          self.base_firing_rate = 10
+          self.asteroids = []
+          self.saucer = None
+          self.jesus_ufo = None
+          self.climate_ufo = None
+          self.orange_man_ufo = None
+          self.pharma_ufo = None
+          self.dei_ufo = None
+          self.isis_ufo = None
+          self.saucers = []
+          self.saucer_spawn_counter = 0
+          self.power_ups = []
+          self.power_up_timer = 0
+          self.active_power_up = None
+          self.double_bullets = False
+          self.explosion_particles = []
+          self.thrust_particles = []
+          self.score = 0
+          self.combo_count = 0
+          self.combo_timer = 0
+          self.game_over = False
+          self.game_over_input_timer = 0
+          self.game_over_music_played = False
+          self.respawn_timer = 0
+          self.ufo_kills = {"cnn": 0, "usaid": 0, "jesus": 0, "climatecrisis": 0, "orangemanbad": 0, "pharma": 0, "dei": 0, "isis": 0}
+          self.ufo_hit_timer = 0
+          self.ufo_hit_type = None
+          self.asteroid_kills = 0
+          self.ufo_spawn_count = 0
+          self.dei_color_timer = 0
+          self.dei_current_color = BLUE
+          self.start_prompt_timer = 0
+          self.startup_frame = 0
+          self.startup_sound_stage = 0
+          self.name_sound_timer = STARTUP_SOUND_GAP if not self.game_started else 0
+          self.headline_timer = 0
+          self.headline_text = None
+          self.headline_color = WHITE
+          self.deep_state_timer = 0
+          self.usaid_timer = 0
+          self.power_up_text_timer = 0
+          self.power_up_text = None
+          self.power_up_text_color = WHITE
+          self.satire_timer = random.randint(900, 1200)
+          self.satire_text = None
+          self.satire_pos = [0, 0]
+          self.orange_man_timer = random.randint(600, 3600)
+          self.orange_man_text = None
+          self.orange_man_pos = None
+          self.orange_man_slow_timer = 0
+          self.orange_man_boost_timer = 0
+          self.meme_timer = 1800
+          self.meme_image = None
+          self.meme_pos = [0, 0]
+          self.meme_alpha = 255
+          self.meme_fade_timer = 0
+          self.meme_score_timer = 0
+          self.safe_space_timer = 0
+          self.satire_score_timer = 0
+          self.used_satire_quotes = []
+          self.game_started = False
+          self.music_switched = False
+          self.asteroid_speed = ASTEROID_SPEED_BASE
+          self.death_positions = []
+          self.usaid_funding = 1_000_000_000_000
+          self.cnn_funding = 50_000_000_000
+          self.usaid_funding_timer = 0
+          self.cnn_funding_timer = 0
+          self.usaid_message_timer = 0
+          self.cnn_message_timer = 0
+          self.in_safe_space = False
+          self.stop_playing_timer = STOP_PLAYING_DELAY
+          self.national_debt = 36_000_000_000_000
+          self.unfunded_liabilities = 45_000_000_000_000
+          if credits_sound:  # Play title.wav at 50% volume initially
+              load_music("Sound/General/title.wav", 0.25)  # Changed path and volume
+          for _ in range(5):
+              self.spawn_asteroid(ASTEROID_SIZES[0])
+  
+      def spawn_asteroid(self, size, pos=None):
+          if len(self.asteroids) >= MAX_ASTEROIDS:
+              return
+          if pos is None:
+              pos = [random.randint(0, WIDTH), random.randint(0, HEIGHT)]
+              while math.dist(pos, [WIDTH // 2, HEIGHT // 2]) < SAFE_SPAWN_DISTANCE:
+                  pos = [random.randint(0, WIDTH), random.randint(0, HEIGHT)]
+          angle = random.uniform(0, 2 * math.pi)
+          speed = random.uniform(1, self.asteroid_speed)
+          dx = speed * math.cos(angle)
+          dy = speed * math.sin(angle)
+          num_points = random.randint(8, 12)
+          points = [[size * random.uniform(0.7, 1.3) * math.cos(math.radians(i * 360 / num_points)),
+                     size * random.uniform(0.7, 1.3) * math.sin(math.radians(i * 360 / num_points))]
+                    for i in range(num_points)]
+          self.asteroids.append({"pos": pos, "size": size, "dx": dx, "dy": dy, "rotation": 0, "rotation_speed": random.uniform(-2, 2), "points": points})
+      def spawn_saucer(self):
+          active_ufos = sum(1 for ufo in [self.saucer, self.jesus_ufo, self.climate_ufo, self.orange_man_ufo, self.pharma_ufo, self.dei_ufo, self.isis_ufo] if ufo is not None)
+          if active_ufos >= MAX_UFOS:
+              return
+          self.ufo_spawn_count += 1
+          ufo_types = ["usaid", "cnn", "jesus", "climatecrisis", "orangemanbad", "pharma", "dei", "isis"]
+          ufo_type = random.choice(ufo_types)
+          pos = [-SAUCER_SIZE, random.randint(50, HEIGHT - 50)] if random.choice([0, 1]) == 0 else [WIDTH + SAUCER_SIZE, random.randint(50, HEIGHT - 50)]
+          dx = SAUCER_SPEED if pos[0] < 0 else -SAUCER_SPEED
+          ufo_data = {"pos": pos, "dx": dx, "dy": random.uniform(-0.5, 0.5), "timer": 900}
+          if ufo_type == "usaid" and self.saucer is None:
+              ufo_data["is_dei"] = True
+              self.saucer = ufo_data
+          elif ufo_type == "cnn" and self.saucer is None:
+              ufo_data["is_dei"] = False
+              self.saucer = ufo_data
+          elif ufo_type == "jesus" and self.jesus_ufo is None:
+              self.jesus_ufo = ufo_data
+          elif ufo_type == "climatecrisis" and self.climate_ufo is None:
+              self.climate_ufo = ufo_data
+          elif ufo_type == "orangemanbad" and self.orange_man_ufo is None:
+              self.orange_man_ufo = ufo_data
+          elif ufo_type == "pharma" and self.pharma_ufo is None:
+              self.pharma_ufo = ufo_data
+          elif ufo_type == "dei" and self.dei_ufo is None:
+              self.dei_ufo = ufo_data
+          elif ufo_type == "isis" and self.isis_ufo is None:
+              self.isis_ufo = ufo_data
+          if ufo_sound_map[ufo_type]["spawn"] and not self.game_over:
+              random.choice(ufo_sound_map[ufo_type]["spawn"]).play()
+  
+      def spawn_saucer_intro(self, is_dei=None):
+          if is_dei is None:
+              is_dei = random.choice([True, False])
+          pos = [-SAUCER_SIZE, random.randint(50, HEIGHT - 50)] if random.choice([0, 1]) == 0 else [WIDTH + SAUCER_SIZE, random.randint(50, HEIGHT - 50)]
+          dx = SAUCER_SPEED if pos[0] < 0 else -SAUCER_SPEED
+          self.saucers.append({"pos": pos, "dx": dx, "dy": random.uniform(-0.5, 0.5), "is_dei": is_dei})
+          if ufo_sound_map["usaid" if is_dei else "cnn"]["spawn"] and not self.game_over:
+              random.choice(ufo_sound_map["usaid" if is_dei else "cnn"]["spawn"]).play()
+  
+      def spawn_explosion(self, pos, colorful=False):
+          for _ in range(PARTICLE_COUNT):
+              angle = random.uniform(0, 2 * math.pi)
+              speed = random.uniform(1, 7.5 if colorful else 4.5)
+              color = random.choice(RAINBOW_COLORS) if colorful else WHITE
+              self.explosion_particles.append({"pos": pos.copy(), "dx": speed * math.cos(angle), "dy": speed * math.sin(angle), "timer": EXPLOSION_DURATION, "color": color})
+  
+      def spawn_thrust(self, pos, angle):
+          # Modified to converge at a single point behind the ship
+          exhaust_point = [pos[0] - PLAYER_SIZE * math.cos(math.radians(angle)),
+                           pos[1] + PLAYER_SIZE * math.sin(math.radians(angle))]  # Point behind ship
+          for _ in range(THRUST_PARTICLE_COUNT):
+              start_pos = [pos[0] + random.uniform(-5, 5), pos[1] + random.uniform(-5, 5)]  # Small random spread at start
+              dx = (exhaust_point[0] - start_pos[0]) * random.uniform(0.05, 0.15)  # Converge toward point
+              dy = (exhaust_point[1] - start_pos[1]) * random.uniform(0.05, 0.15)
+              self.thrust_particles.append({"pos": start_pos, "dx": dx, "dy": dy, "timer": random.randint(10, 20)})
+  
+      def spawn_power_up(self):
+          pos = [random.randint(0, WIDTH), random.randint(0, HEIGHT)]
+          power_type = random.choice(["fast_fire", "speed_boost", "bullet_blast", "shield"])
+          self.power_ups.append({"pos": pos, "type": power_type})
+          self.power_up_text_timer = FADE_DURATION
+          self.power_up_text_color = {"fast_fire": YELLOW, "speed_boost": RED, "bullet_blast": GREEN, "shield": BLUE}[power_type]
+          self.double_bullets = True
+          self.power_up_text = f"{power_type.replace('_', ' ').title()} Activated!"
+      def spawn_star_particles(self):
+          self.star_particles = []
+          for _ in range(200):
+              angle = random.uniform(0, 2 * math.pi)
+              radius = random.uniform(50, max(WIDTH, HEIGHT))
+              speed = random.uniform(5, 15)
+              x = WIDTH // 2 + radius * math.cos(angle)
+              y = HEIGHT // 2 + radius * math.sin(angle)
+              dx = -speed * math.cos(angle)
+              dy = -speed * math.sin(angle)
+              self.star_particles.append({"pos": [x, y], "dx": dx, "dy": dy, "base_dx": dx, "base_dy": dy, "rotation": 0, "size": random.randint(1, 3)})
+          print(f"Spawned {len(self.star_particles)} star particles")
+  
+  CNN_HEADLINES = ["Trump imposes 25% tariff on steel imports", "Measles outbreak doubles in West Texas", "Elon Musk tapped for federal cost-cutting"]
+  DEI_HEADLINES = ["US pressures UN to drop DEI language", "NASA DEI purge hits space scientists", "Ohio University DEI centers at risk"]
+  SATIRE_QUOTES = ["DEI: Diversity Equals Incompetence", "Fake News: Where facts go to vacation", "CNN: Completely Not News anymore"]
+  
+  def update_game_state(game, frame_count):
+      if not game.game_started and not game.game_over:
+          game.startup_frame += 1
+          game.fade_in_timer = min(game.fade_in_timer + 1, FADE_IN_DURATION)
+          if not game.welcome_sound_played and welcome_sounds:
+              game.current_welcome_sound = random.choice(welcome_sounds)
+              game.current_welcome_sound.play()
+              game.welcome_sound_duration = int(game.current_welcome_sound.get_length() * 60)
+              game.welcome_sound_played = True
+              print("Welcome sound played at boot")
+          if game.welcome_sound_played and game.welcome_sound_duration > 0:
+              game.welcome_sound_duration -= 1
+          elif game.welcome_sound_played and game.name_sound_timer > 0 and game.welcome_sound_duration <= 0:
+              game.name_sound_timer -= 1
+              if game.name_sound_timer == 0 and name_sounds:
+                  random.choice(name_sounds).play()
+                  print("Name sound played after welcome")
+              # Adjust title.wav volume back to 0.5 after other sounds finish
+              if game.name_sound_timer == 0 and credits_sound and pygame.mixer.music.get_busy():
+                  pygame.mixer.music.set_volume(0.5)
+  
+          if game.launch_transition:
+              print(f"Updating launch transition: duration remaining = {game.launch_sound_duration}")
+              if game.launch_sound_duration > 0:
+                  game.launch_sound_duration -= 1
+                  center = [WIDTH // 2, HEIGHT // 2]
+                  for star in game.star_particles:
+                      dir_x = center[0] - star["pos"][0]
+                      dir_y = center[1] - star["pos"][1]
+                      distance = math.sqrt(dir_x**2 + dir_y**2)
+                      if game.launch_sound_duration > STAR_EXPLODE_DURATION // 2:
+                          if distance > 10:
+                              star["pos"][0] += star["dx"] + (dir_x / distance) * 2
+                              star["pos"][1] += star["dy"] + (dir_y / distance) * 2
+                              star["rotation"] += 10
+                      else:
+                          star["pos"][0] += -star["base_dx"] * 2
+                          star["pos"][1] += -star["base_dy"] * 2
+                          star["rotation"] -= 10
+                  if game.launch_sound_duration <= STAR_EXPLODE_DURATION // 2 and not game.ship_visible:
+                      game.ship_visible = True
+              if game.launch_sound_duration <= 0:
+                  game.game_started = True
+                  game.star_particles = []
+                  game.launch_transition = False
+                  if game.current_welcome_sound:
+                      game.current_welcome_sound.stop()
+                  for sound in name_sounds:
+                      sound.stop()
+                  # Fade in background music when first ship spawns
+                  pygame.mixer.music.fadeout(500)
+                  load_music("Sound/Songs/background_music.wav", 0.5, fade_ms=2000)
+                  game.music_switched = True
+                  print("Transition complete, game started, background music faded in")
+          elif game.fade_out_timer > 0:
+              game.fade_out_timer -= 1
+              if game.fade_out_timer == 0:
+                  game.launch_transition = True
+                  game.spawn_star_particles()
+                  if launch_sounds:
+                      launch_sound = random.choice(launch_sounds)
+                      launch_sound.play()
+                      game.launch_sound_duration = int(launch_sound.get_length() * 60) + STAR_EXPLODE_DURATION
+                      game.launch_sound_max_duration = game.launch_sound_duration
+                      print(f"Launch sound started, duration: {game.launch_sound_duration} frames")
+                  else:
+                      game.launch_sound_duration = 240 + STAR_EXPLODE_DURATION
+                      game.launch_sound_max_duration = 240 + STAR_EXPLODE_DURATION
+                      print("No launch sounds found, using fallback duration: 240 + explode frames")
+  
+          for asteroid in game.asteroids:
+              asteroid["pos"][0] += asteroid["dx"]
+              asteroid["pos"][1] += asteroid["dy"]
+              asteroid["pos"][0] %= WIDTH
+              asteroid["pos"][1] %= HEIGHT
+              asteroid["rotation"] += asteroid["rotation_speed"]
+          for saucer in game.saucers[:]:
+              saucer["pos"][0] += saucer["dx"]
+              saucer["pos"][1] += saucer["dy"]
+              saucer["pos"][0] %= WIDTH + 2 * SAUCER_SIZE
+              saucer["pos"][1] %= HEIGHT + 2 * SAUCER_SIZE
+              if saucer["pos"][0] < -SAUCER_SIZE:
+                  saucer["pos"][0] = WIDTH + SAUCER_SIZE - 1
+              elif saucer["pos"][0] > WIDTH + SAUCER_SIZE:
+                  saucer["pos"][0] = -SAUCER_SIZE + 1
+              if saucer["pos"][1] < -SAUCER_SIZE:
+                  saucer["pos"][1] = HEIGHT + SAUCER_SIZE - 1
+              elif saucer["pos"][1] > HEIGHT + SAUCER_SIZE:
+                  saucer["pos"][1] = -SAUCER_SIZE + 1
+          return False
+  
+      if game.paused:
+          return False
+  
+      if game.firing_rate > 0:
+          game.firing_rate -= 1
+  
+      if game.game_started and game.ship_visible and not game.saucers and not game.game_over:
+          game.spawn_saucer_intro(is_dei=True)
+          game.spawn_saucer_intro(is_dei=False)
+  
+      if game.game_started and game.stop_playing_timer > 0 and not game.game_over:
+          game.stop_playing_timer -= 1
+          if game.stop_playing_timer == 0 and stop_playing_sounds:
+              random.choice(stop_playing_sounds).play()
+              game.stop_playing_timer = random.randint(STOP_PLAYING_DELAY, STOP_PLAYING_DELAY * 2)
+  
+      if not game.game_over:
+          game.national_debt += DEBT_INCREASE_RATE
+  
+      if not game.game_over and game.respawn_timer == 0:
+          keys = pygame.key.get_pressed()
+          current_speed = game.base_speed
+          if game.orange_man_slow_timer > 0:
+              current_speed *= 0.5
+              game.orange_man_slow_timer -= 1
+          elif game.orange_man_boost_timer > 0:
+              current_speed *= 1.5
+              game.orange_man_boost_timer -= 1
+          if keys[pygame.K_LEFT]:
+              game.player_angle += 2
+          if keys[pygame.K_RIGHT]:
+              game.player_angle -= 2
+          if keys[pygame.K_UP]:
+              game.player_speed = 6 if game.active_power_up == "speed_boost" else current_speed
+              game.spawn_thrust(game.player_pos, math.radians(game.player_angle))
+          else:
+              game.player_speed = max(game.player_speed - 0.1, 0)
+          if keys[pygame.K_SPACE] and game.firing_rate <= 0 and len(game.bullets) < MAX_BULLETS:
+              dx = game.bullet_speed * math.cos(math.radians(game.player_angle))
+              dy = -game.bullet_speed * math.sin(math.radians(game.player_angle))
+              bullet_color = GREEN if game.active_power_up == "bullet_blast" else WHITE
+              game.bullets.append({"pos": [game.player_pos[0], game.player_pos[1]], "dx": dx, "dy": dy, "color": bullet_color})
+              if game.double_bullets:
+                  offset = 5
+                  game.bullets.append({"pos": [game.player_pos[0] + offset * math.cos(math.radians(game.player_angle + 90)),
+                                              game.player_pos[1] - offset * math.sin(math.radians(game.player_angle + 90))],
+                                      "dx": dx, "dy": dy, "color": bullet_color})
+                  game.bullets.append({"pos": [game.player_pos[0] - offset * math.cos(math.radians(game.player_angle + 90)),
+                                              game.player_pos[1] + offset * math.sin(math.radians(game.player_angle + 90))],
+                                      "dx": dx, "dy": dy, "color": bullet_color})
+              if shoot_sound and not game.game_over:
+                  shoot_sound.play()
+              game.firing_rate = 3 if game.active_power_up == "fast_fire" else game.base_firing_rate
+          game.player_pos[0] += game.player_speed * math.cos(math.radians(game.player_angle))
+          game.player_pos[1] -= game.player_speed * math.sin(math.radians(game.player_angle))
+          game.player_pos[0] %= WIDTH
+          game.player_pos[1] %= HEIGHT
+  
+          if game.meme_timer > 0:
+              game.meme_timer -= 1
+              if game.meme_timer <= 0 and not game.meme_image:
+                  game.meme_image = random.choice(list(meme_images.values()))
+                  game.meme_pos = [random.randint(100, WIDTH - 100), random.randint(100, HEIGHT - 100)]
+                  game.meme_alpha = 255
+                  game.meme_fade_timer = MEME_FADE_DURATION
+                  if safespace_spawn_sounds and not game.game_over:
+                      random.choice(safespace_spawn_sounds).play()
+          if game.meme_image:
+              if game.meme_fade_timer > 0:
+                  game.meme_fade_timer -= 1
+                  game.meme_alpha = int((game.meme_fade_timer / MEME_FADE_DURATION) * 255)
+              else:
+                  game.meme_image = None
+                  game.meme_timer = random.randint(300, 600)
+          if game.meme_image and game.meme_pos:
+              meme_rect = game.meme_image.get_rect(center=game.meme_pos)
+              ship_rect = pygame.Rect(game.player_pos[0] - PLAYER_SIZE, game.player_pos[1] - PLAYER_SIZE, PLAYER_SIZE * 2, PLAYER_SIZE * 2)
+              if ship_rect.colliderect(meme_rect):
+                  game.in_safe_space = True
+                  game.safe_space_timer += 1
+                  if game.safe_space_timer >= SAFE_SPACE_DELAY and safespace_hover_sounds and not game.game_over:
+                      random.choice(safespace_hover_sounds).play()
+                      game.safe_space_timer = 0
+              else:
+                  game.in_safe_space = False
+                  game.safe_space_timer = 0
+  
+      game.bullets = [b for b in game.bullets if 0 <= b["pos"][0] <= WIDTH and 0 <= b["pos"][1] <= HEIGHT]
+      for bullet in game.bullets[:]:
+          bullet["pos"][0] += bullet["dx"]
+          bullet["pos"][1] += bullet["dy"]
+  
+      for asteroid in game.asteroids:
+          asteroid["pos"][0] += asteroid["dx"]
+          asteroid["pos"][1] += asteroid["dy"]
+          asteroid["pos"][0] %= WIDTH
+          asteroid["pos"][1] %= HEIGHT
+          asteroid["rotation"] += asteroid["rotation_speed"]
+  
+      for particle in game.thrust_particles[:]:
+          particle["pos"][0] += particle["dx"]
+          particle["pos"][1] += particle["dy"]
+          particle["timer"] -= 1
+          if particle["timer"] <= 0:
+              game.thrust_particles.remove(particle)
+  
+      for particle in game.explosion_particles[:]:
+          particle["pos"][0] += particle["dx"]
+          particle["pos"][1] += particle["dy"]
+          particle["timer"] -= 1
+          if particle["timer"] <= 0:
+              game.explosion_particles.remove(particle)
+  
+      if not game.game_over:
+          game.saucer_spawn_counter += 1
+          if game.saucer_spawn_counter >= 300:
+              game.spawn_saucer()
+              game.saucer_spawn_counter = 0
+          for ufo in [game.saucer, game.jesus_ufo, game.climate_ufo, game.orange_man_ufo, game.pharma_ufo, game.dei_ufo, game.isis_ufo]:
+              if ufo:
+                  ufo["pos"][0] += ufo["dx"]
+                  ufo["pos"][1] += ufo["dy"]
+                  ufo["timer"] -= 1
+                  if ufo["timer"] <= 0 or ufo["pos"][0] < -SAUCER_SIZE or ufo["pos"][0] > WIDTH + SAUCER_SIZE:
+                      if ufo == game.saucer:
+                          game.saucer = None
+                      elif ufo == game.jesus_ufo:
+                          game.jesus_ufo = None
+                      elif ufo == game.climate_ufo:
+                          game.climate_ufo = None
+                      elif ufo == game.orange_man_ufo:
+                          game.orange_man_ufo = None
+                      elif ufo == game.pharma_ufo:
+                          game.pharma_ufo = None
+                      elif ufo == game.dei_ufo:
+                          game.dei_ufo = None
+                      elif ufo == game.isis_ufo:
+                          game.isis_ufo = None
+  
+      if game.ufo_hit_timer > 0:
+          game.ufo_hit_timer -= 1
+          if game.ufo_hit_timer == 0 and not game.game_over:
+              if game.ufo_hit_type == "usaid" and ufo_sound_map["usaid"]["shot"]:
+                  random.choice(ufo_sound_map["usaid"]["shot"]).play()
+              elif game.ufo_hit_type == "cnn" and ufo_sound_map["cnn"]["shot"]:
+                  random.choice(ufo_sound_map["cnn"]["shot"]).play()
+              elif game.ufo_hit_type == "jesus" and ufo_sound_map["jesus"]["shot"]:
+                  random.choice(ufo_sound_map["jesus"]["shot"]).play()
+              elif game.ufo_hit_type == "climatecrisis" and ufo_sound_map["climatecrisis"]["shot"]:
+                  random.choice(ufo_sound_map["climatecrisis"]["shot"]).play()
+              elif game.ufo_hit_type == "orangemanbad" and ufo_sound_map["orangemanbad"]["shot"]:
+                  random.choice(ufo_sound_map["orangemanbad"]["shot"]).play()
+              elif game.ufo_hit_type == "pharma" and ufo_sound_map["pharma"]["shot"]:
+                  random.choice(ufo_sound_map["pharma"]["shot"]).play()
+              elif game.ufo_hit_type == "dei" and ufo_sound_map["dei"]["shot"]:
+                  random.choice(ufo_sound_map["dei"]["shot"]).play()
+              elif game.ufo_hit_type == "isis" and ufo_sound_map["isis"]["shot"]:
+                  random.choice(ufo_sound_map["isis"]["shot"]).play()
+              game.ufo_hit_type = None
+  
+      if not game.game_over:
+          for bullet in game.bullets[:]:
+              for asteroid in game.asteroids[:]:
+                  if math.dist(bullet["pos"], asteroid["pos"]) < asteroid["size"]:
+                      game.bullets.remove(bullet)
+                      game.asteroid_kills += 1
+                      game.score += 10 * max(1, game.combo_count)
+                      game.combo_count += 1
+                      game.combo_timer = 300
+                      game.asteroids.remove(asteroid)
+                      sound = break_large if asteroid["size"] == ASTEROID_SIZES[0] else break_medium if asteroid["size"] == ASTEROID_SIZES[1] else break_small
+                      if sound and not game.game_over:
+                          sound.play()
+                      if asteroid["size"] > ASTEROID_SIZES[-1]:
+                          next_size = ASTEROID_SIZES[ASTEROID_SIZES.index(asteroid["size"]) + 1]
+                          game.spawn_asteroid(next_size, asteroid["pos"])
+                          game.spawn_asteroid(next_size, asteroid["pos"])
+                      while game.asteroid_kills >= 3 and len(game.asteroids) < MAX_ASTEROIDS:
+                          game.spawn_asteroid(ASTEROID_SIZES[0])
+                          game.asteroid_kills -= 3
+                      break
+              if game.saucer and math.dist(bullet["pos"], game.saucer["pos"]) < SAUCER_SIZE:
+                  game.bullets.remove(bullet)
+                  game.score += 50 * max(1, game.combo_count)
+                  game.combo_count += 1
+                  game.combo_timer = 300
+                  is_dei = game.saucer.get("is_dei", False)
+                  game.ufo_kills["usaid" if is_dei else "cnn"] += 1
+                  game.total_ufo_kills += 1
+                  if game.total_ufo_kills % 10 == 0 and reward_sounds:
+                      random.choice(reward_sounds).play()
+                  if ufo_hit_sound and not game.game_over:
+                      ufo_hit_sound.play()
+                      game.ufo_hit_timer = UFO_HIT_DELAY
+                      game.ufo_hit_type = "usaid" if is_dei else "cnn"
+                  if is_dei:
+                      game.usaid_text = "U.S.A.I.D Funding Denied and Reduced"
+                      game.usaid_timer = FADE_DURATION
+                      game.usaid_funding -= 100_000_000_000
+                      game.national_debt -= 100_000_000_000
+                      game.headline_text = random.choice(DEI_HEADLINES)
+                      game.headline_color = "rainbow"
+                  else:
+                      game.cnn_text = "Deep State Reach Reduced"
+                      game.cnn_timer = FADE_DURATION
+                      game.cnn_funding -= 100_000_000
+                      game.national_debt -= 100_000_000
+                      game.headline_text = random.choice(CNN_HEADLINES)
+                      game.headline_color = RED
+                  game.headline_timer = FADE_DURATION
+                  game.saucer = None
+                  if game.score % 500 < 50:
+                      game.spawn_power_up()
+                  break
+              if game.jesus_ufo and math.dist(bullet["pos"], game.jesus_ufo["pos"]) < SAUCER_SIZE:
+                  game.bullets.remove(bullet)
+                  game.score += 50 * max(1, game.combo_count)
+                  game.combo_count += 1
+                  game.combo_timer = 300
+                  game.ufo_kills["jesus"] += 1
+                  game.total_ufo_kills += 1
+                  if game.total_ufo_kills % 10 == 0 and reward_sounds:
+                      random.choice(reward_sounds).play()
+                  if ufo_hit_sound and not game.game_over:
+                      ufo_hit_sound.play()
+                      game.ufo_hit_timer = UFO_HIT_DELAY
+                      game.ufo_hit_type = "jesus"
+                  game.national_debt -= 50_000_000_000
+                  game.jesus_ufo = None
+                  break
+              if game.climate_ufo and math.dist(bullet["pos"], game.climate_ufo["pos"]) < SAUCER_SIZE:
+                  game.bullets.remove(bullet)
+                  game.score += 50 * max(1, game.combo_count)
+                  game.combo_count += 1
+                  game.combo_timer = 300
+                  game.ufo_kills["climatecrisis"] += 1
+                  game.total_ufo_kills += 1
+                  if game.total_ufo_kills % 10 == 0 and reward_sounds:
+                      random.choice(reward_sounds).play()
+                  if ufo_hit_sound and not game.game_over:
+                      ufo_hit_sound.play()
+                      game.ufo_hit_timer = UFO_HIT_DELAY
+                      game.ufo_hit_type = "climatecrisis"
+                  game.national_debt -= 50_000_000_000
+                  game.climate_ufo = None
+                  break
+              if game.orange_man_ufo and math.dist(bullet["pos"], game.orange_man_ufo["pos"]) < SAUCER_SIZE:
+                  game.bullets.remove(bullet)
+                  game.score += 50 * max(1, game.combo_count)
+                  game.combo_count += 1
+                  game.combo_timer = 300
+                  game.ufo_kills["orangemanbad"] += 1
+                  game.total_ufo_kills += 1
+                  if game.total_ufo_kills % 10 == 0 and reward_sounds:
+                      random.choice(reward_sounds).play()
+                  if ufo_hit_sound and not game.game_over:
+                      ufo_hit_sound.play()
+                      game.ufo_hit_timer = UFO_HIT_DELAY
+                      game.ufo_hit_type = "orangemanbad"
+                  game.national_debt -= 50_000_000_000
+                  game.orange_man_ufo = None
+                  break
+              if game.pharma_ufo and math.dist(bullet["pos"], game.pharma_ufo["pos"]) < SAUCER_SIZE:
+                  game.bullets.remove(bullet)
+                  game.score += 50 * max(1, game.combo_count)
+                  game.combo_count += 1
+                  game.combo_timer = 300
+                  game.ufo_kills["pharma"] += 1
+                  game.total_ufo_kills += 1
+                  if game.total_ufo_kills % 10 == 0 and reward_sounds:
+                      random.choice(reward_sounds).play()
+                  if ufo_hit_sound and not game.game_over:
+                      ufo_hit_sound.play()
+                      game.ufo_hit_timer = UFO_HIT_DELAY
+                      game.ufo_hit_type = "pharma"
+                  game.national_debt -= 50_000_000_000
+                  game.pharma_ufo = None
+                  break
+              if game.dei_ufo and math.dist(bullet["pos"], game.dei_ufo["pos"]) < SAUCER_SIZE:
+                  game.bullets.remove(bullet)
+                  game.score += 50 * max(1, game.combo_count)
+                  game.combo_count += 1
+                  game.combo_timer = 300
+                  game.ufo_kills["dei"] += 1
+                  game.total_ufo_kills += 1
+                  if game.total_ufo_kills % 10 == 0 and reward_sounds:
+                      random.choice(reward_sounds).play()
+                  if ufo_hit_sound and not game.game_over:
+                      ufo_hit_sound.play()
+                      game.ufo_hit_timer = UFO_HIT_DELAY
+                      game.ufo_hit_type = "dei"
+                  game.national_debt -= 50_000_000_000
+                  game.dei_ufo = None
+                  break
+              if game.isis_ufo and math.dist(bullet["pos"], game.isis_ufo["pos"]) < SAUCER_SIZE:
+                  game.bullets.remove(bullet)
+                  game.score += 50 * max(1, game.combo_count)
+                  game.combo_count += 1
+                  game.combo_timer = 300
+                  game.ufo_kills["isis"] += 1
+                  game.total_ufo_kills += 1
+                  if game.total_ufo_kills % 10 == 0 and reward_sounds:
+                      random.choice(reward_sounds).play()
+                  if ufo_hit_sound and not game.game_over:
+                      ufo_hit_sound.play()
+                      game.ufo_hit_timer = UFO_HIT_DELAY
+                      game.ufo_hit_type = "isis"
+                  game.national_debt -= 50_000_000_000
+                  game.isis_ufo = None
+                  break
+  
+          if not game.game_over and game.respawn_timer == 0 and not game.god_mode and game.invuln_timer == 0 and not game.in_safe_space:
+              ship_rect = pygame.Rect(game.player_pos[0] - PLAYER_SIZE, game.player_pos[1] - PLAYER_SIZE, PLAYER_SIZE * 2, PLAYER_SIZE * 2)
+              for asteroid in game.asteroids:
+                  if math.dist(game.player_pos, asteroid["pos"]) < (PLAYER_SIZE + asteroid["size"]):
+                      game.death_positions.append(game.player_pos.copy())
+                      game.spawn_explosion(game.player_pos, colorful=True)
+                      game.lives -= 1
+                      if fail_sound and not game.game_over:
+                          fail_sound.play()
+                      game.deep_state_timer = FADE_DURATION
+                      game.respawn_timer = 240
+                      if game.lives <= 0:
+                          game.game_over = True
+                          game.game_over_input_timer = 0
+                          game.game_over_delay_timer = GAME_OVER_DELAY
+                          game.saucers = []
+                          game.high_scores[game.player_name] = max(game.high_scores.get(game.player_name, 0), game.score)
+                          save_high_scores(game.high_scores)
+                      break
+              for ufo in [game.saucer, game.jesus_ufo, game.climate_ufo, game.orange_man_ufo, game.pharma_ufo, game.dei_ufo, game.isis_ufo]:
+                  if ufo:
+                      ufo_rect = pygame.Rect(ufo["pos"][0] - SAUCER_SIZE, ufo["pos"][1] - SAUCER_SIZE, SAUCER_SIZE * 2, SAUCER_SIZE * 2)
+                      if ship_rect.colliderect(ufo_rect):
+                          game.death_positions.append(game.player_pos.copy())
+                          game.spawn_explosion(game.player_pos, colorful=True)
+                          game.lives -= 1
+                          if collision_sounds and not game.game_over:
+                              random.choice(collision_sounds).play()
+                          if fail_sound and not game.game_over:
+                              fail_sound.play()
+                          if self_cancel_sounds and not game.game_over:
+                              random.choice(self_cancel_sounds).play()
+                          game.deep_state_timer = FADE_DURATION
+                          game.respawn_timer = 240
+                          if game.lives <= 0:
+                              game.game_over = True
+                              game.game_over_input_timer = 0
+                              game.game_over_delay_timer = GAME_OVER_DELAY
+                              game.saucers = []
+                              game.high_scores[game.player_name] = max(game.high_scores.get(game.player_name, 0), game.score)
+                              save_high_scores(game.high_scores)
+                          break
+  
+      if not game.game_over and not game.asteroids and not game.explosion_particles and game.respawn_timer == 0:
+          for _ in range(min(5, MAX_ASTEROIDS - len(game.asteroids))):
+              game.spawn_asteroid(ASTEROID_SIZES[0])
+  
+      if game.respawn_timer > 0:
+          game.respawn_timer -= 1
+          if game.respawn_timer == 0 and game.lives > 0:
+              game.player_pos = [WIDTH // 2, HEIGHT // 2]
+              while any(math.dist(game.player_pos, a["pos"]) < SAFE_SPAWN_DISTANCE for a in game.asteroids):
+                  game.player_pos = [random.randint(0, WIDTH), random.randint(0, HEIGHT)]
+              game.player_angle = 0
+              game.player_speed = 0
+              game.ship_visible = True
+              game.explosion_particles = []
+              game.invuln_timer = 360
+  
+      if game.invuln_timer > 0:
+          game.invuln_timer -= 1
+  
+      if game.combo_timer > 0:
+          game.combo_timer -= 1
+          if game.combo_timer == 0:
+              game.combo_count = 0
+  
+      if game.game_over and game.game_over_delay_timer > 0:
+          game.game_over_delay_timer -= 1
+          if game.game_over_delay_timer == 0:
+              game.game_over_fade_timer = GAME_OVER_FADE_DURATION
+              if game_over_songs and not game.game_over_music_played:
+                  pygame.mixer.music.stop()
+                  song_path = random.choice(game_over_songs)
+                  game.game_over_song_length = load_music(song_path, 0.5)
+                  game.game_over_music_played = True
+                  print("Game over music played, fade out started")
+      elif game.game_over and game.game_over_fade_timer > 0:
+          game.game_over_fade_timer -= 1
+          if game.game_over_fade_timer == 0:
+              game.game_over_display_timer = GAME_OVER_DISPLAY_DELAY
+      elif game.game_over and game.game_over_display_timer > 0:
+          game.game_over_display_timer -= 1
+          if game.game_over_display_timer <= 0 and game.game_over_song_length > 0:
+              game.game_over_song_length -= 1
+              if game.game_over_song_length <= 0:
+                  pygame.mixer.music.fadeout(MP3_FADE_OUT)
+                  return True
+      return False
+  def draw_screen(game, frame_count):
+      screen.fill(BLACK)
+      print(f"Drawing frame {frame_count}: game_started={game.game_started}, game_over={game.game_over}, launch_transition={game.launch_transition}")
+  
+      if game.launch_transition:
+          print(f"Rendering launch transition: {len(game.star_particles)} stars, duration={game.launch_sound_duration}")
+          for star in game.star_particles:
+              x, y = int(star["pos"][0]), int(star["pos"][1])
+              pygame.draw.circle(screen, WHITE, (x, y), star["size"])
+              offset_x = 5 * math.cos(math.radians(star["rotation"]))
+              offset_y = 5 * math.sin(math.radians(star["rotation"]))
+              pygame.draw.circle(screen, WHITE, (int(x + offset_x), int(y + offset_y)), max(1, star["size"] - 1))
+          fade_surface = pygame.Surface((WIDTH, HEIGHT))
+          fade_surface.fill(BLACK)
+          if game.launch_sound_duration <= STAR_EXPLODE_DURATION // 2:
+              fade_alpha = int((STAR_EXPLODE_DURATION // 2 - game.launch_sound_duration) / (STAR_EXPLODE_DURATION // 2) * 255)
+          else:
+              fade_alpha = 0
+          fade_surface.set_alpha(fade_alpha)
+          screen.blit(fade_surface, (0, 0))
+          print(f"Fade alpha: {fade_alpha}")
+  
+          if game.ship_visible:
+              nose = [game.player_pos[0] + PLAYER_SIZE * math.cos(math.radians(game.player_angle)),
+                      game.player_pos[1] - PLAYER_SIZE * math.sin(math.radians(game.player_angle))]
+              left_fin = [game.player_pos[0] + PLAYER_SIZE * 0.5 * math.cos(math.radians(game.player_angle + 135)),
+                          game.player_pos[1] - PLAYER_SIZE * 0.5 * math.sin(math.radians(game.player_angle + 135))]
+              right_fin = [game.player_pos[0] + PLAYER_SIZE * 0.5 * math.cos(math.radians(game.player_angle - 135)),
+                           game.player_pos[1] - PLAYER_SIZE * 0.5 * math.sin(math.radians(game.player_angle - 135))]
+              left_body = [game.player_pos[0] + PLAYER_SIZE * 0.8 * math.cos(math.radians(game.player_angle + 160)),
+                           game.player_pos[1] - PLAYER_SIZE * 0.8 * math.sin(math.radians(game.player_angle + 160))]
+              right_body = [game.player_pos[0] + PLAYER_SIZE * 0.8 * math.cos(math.radians(game.player_angle - 160)),
+                            game.player_pos[1] - PLAYER_SIZE * 0.8 * math.sin(math.radians(game.player_angle - 160))]
+              pygame.draw.polygon(screen, RED, [nose, left_fin, right_fin], 0)
+              pygame.draw.polygon(screen, WHITE, [left_fin, left_body, right_body, right_fin], 0)
+              pygame.draw.polygon(screen, BLUE, [left_body, right_body, game.player_pos], 0)
+  
+      elif not game.game_started and not game.game_over:
+          print("Rendering title screen")
+          for asteroid in game.asteroids:
+              rotated_points = [[asteroid["pos"][0] + x * math.cos(math.radians(asteroid["rotation"])) - y * math.sin(math.radians(asteroid["rotation"])),
+                                asteroid["pos"][1] + x * math.sin(math.radians(asteroid["rotation"])) + y * math.cos(math.radians(asteroid["rotation"]))]
+                               for x, y in asteroid["points"]]
+              pygame.draw.polygon(screen, WHITE, rotated_points, 1)
+          deep_surface = welcome_font.render("DEEP CNN WARS", True, RED)
+          where_surface = welcome_font.render("Where ", True, BLUE)
+          truth_surface = welcome_font.render("the Truth ", True, BLUE)
+          lies_surface = welcome_font.render("Lies Deep", True, BLUE)
+          welcome_width = deep_surface.get_width()
+          truth_width = where_surface.get_width() + truth_surface.get_width() + lies_surface.get_width()
+          screen.blit(deep_surface, (WIDTH // 2 - welcome_width // 2, HEIGHT // 4 - deep_surface.get_height() // 2))
+          screen.blit(where_surface, (WIDTH // 2 - truth_width // 2, HEIGHT // 4 + TEXT_SPACING))
+          screen.blit(truth_surface, (WIDTH // 2 - truth_width // 2 + where_surface.get_width(), HEIGHT // 4 + TEXT_SPACING))
+          screen.blit(lies_surface, (WIDTH // 2 - truth_width // 2 + where_surface.get_width() + truth_surface.get_width(), HEIGHT // 4 + TEXT_SPACING))
+          if game.name_sound_timer == 0:
+              prompt = font.render("What is your Name Captain?", True, WHITE)
+              name_text = font.render(game.player_name, True, WHITE)
+              screen.blit(prompt, (WIDTH // 2 - prompt.get_width() // 2, HEIGHT // 2 - 50))
+              screen.blit(name_text, (WIDTH // 2 - name_text.get_width() // 2, HEIGHT // 2))
+              if not game.launch_transition:
+                  cursor_timer = frame_count
+                  if cursor_timer % 30 < 15:
+                      cursor_x = WIDTH // 2 + name_text.get_width() // 2
+                      cursor_y = HEIGHT // 2 + name_text.get_height() // 2
+                      pygame.draw.line(screen, WHITE, (cursor_x, cursor_y - name_text.get_height() // 2), (cursor_x, cursor_y + name_text.get_height() // 2), 2)
+          fade_surface = pygame.Surface((WIDTH, HEIGHT))
+          fade_surface.fill(BLACK)
+          fade_alpha = 255 - int((game.fade_in_timer / FADE_IN_DURATION) * 255)
+          if game.fade_out_timer > 0:
+              fade_alpha = min(fade_alpha, int((game.fade_out_timer / TITLE_FADE_OUT) * 255))
+          fade_surface.set_alpha(fade_alpha)
+          screen.blit(fade_surface, (0, 0))
+          print(f"Title fade alpha: {fade_alpha}")
+      elif game.game_over and game.game_over_delay_timer > 0:
+          print("Rendering game over delay")
+          for particle in game.explosion_particles:
+              pygame.draw.rect(screen, particle["color"], [int(particle["pos"][0]), int(particle["pos"][1]), 5, 5])
+          for particle in game.thrust_particles:
+              pygame.draw.circle(screen, WHITE, [int(particle["pos"][0]), int(particle["pos"][1])], 2)
+          for bullet in game.bullets:
+              pygame.draw.circle(screen, bullet["color"], [int(bullet["pos"][0]), int(bullet["pos"][1])], 5 if game.active_power_up == "bullet_blast" else 3)
+          for asteroid in game.asteroids:
+              rotated_points = [[asteroid["pos"][0] + x * math.cos(math.radians(asteroid["rotation"])) - y * math.sin(math.radians(asteroid["rotation"])),
+                                asteroid["pos"][1] + x * math.sin(math.radians(asteroid["rotation"])) + y * math.cos(math.radians(asteroid["rotation"]))]
+                               for x, y in asteroid["points"]]
+              pygame.draw.polygon(screen, WHITE, rotated_points, 1)
+          debt_text = debt_font.render(f"U.S. National Debt: ${game.national_debt:,}", True, YELLOW)
+          debt_per_citizen_text = debt_font.render(f"Debt per Citizen: ${(game.national_debt / US_POPULATION):,.2f}", True, YELLOW)
+          debt_per_household_text = debt_font.render(f"Debt per Household: ${(game.national_debt / US_HOUSEHOLDS):,.2f}", True, YELLOW)
+          unfunded_text = debt_font.render(f"Unfunded Liabilities: ${game.unfunded_liabilities:,}", True, YELLOW)
+          score_text = font.render(f"Score: {game.score}", True, WHITE)
+          lives_text = font.render(f"Lives: {'Infinite' if game.god_mode else game.lives}", True, WHITE)
+          combo_text = font.render(f"Combo: x{game.combo_count}", True, WHITE)
+          usaid_funding_text = font.render(f"U.S.A.I.D Funding: ${game.usaid_funding:,}", True, WHITE)
+          cnn_funding_text = font.render(f"CNN Funding: ${game.cnn_funding:,}", True, WHITE)
+          quit_text = debt_font.render("Press Q to Quit", True, WHITE)
+          god_mode_text = debt_font.render(f"Press G for God Mode: {'ON' if game.god_mode else 'OFF'}", True, WHITE)
+          pause_text = debt_font.render("Press P to Pause the Game", True, WHITE)
+          screen.blit(debt_text, (WIDTH - debt_text.get_width() - 20, 20))
+          screen.blit(debt_per_citizen_text, (WIDTH - debt_per_citizen_text.get_width() - 20, 40))
+          screen.blit(debt_per_household_text, (WIDTH - debt_per_household_text.get_width() - 20, 60))
+          screen.blit(unfunded_text, (WIDTH - unfunded_text.get_width() - 20, 80))
+          screen.blit(score_text, (20, 20))
+          screen.blit(lives_text, (20, 60))
+          screen.blit(combo_text, (20, 100))
+          screen.blit(usaid_funding_text, (20, 140))
+          screen.blit(cnn_funding_text, (20, 180))
+          screen.blit(quit_text, (20, HEIGHT - 60))
+          screen.blit(god_mode_text, (20, HEIGHT - 40))
+          screen.blit(pause_text, (20, HEIGHT - 20))
+  
+      elif game.game_over:
+          print("Rendering game over screen")
+          if game.game_over_fade_timer > 0 and game.explosion_particles:
+              for particle in game.explosion_particles:
+                  pygame.draw.rect(screen, particle["color"], [int(particle["pos"][0]), int(particle["pos"][1]), 5, 5])
+              fade_surface = pygame.Surface((WIDTH, HEIGHT))
+              fade_surface.fill(BLACK)
+              fade_alpha = int((GAME_OVER_FADE_DURATION - game.game_over_fade_timer) / GAME_OVER_FADE_DURATION * 255)
+              fade_surface.set_alpha(fade_alpha)
+              screen.blit(fade_surface, (0, 0))
+          else:
+              for pos in game.death_positions:
+                  pygame.draw.line(screen, WHITE,
+                                   (pos[0] - 20, pos[1] - 20),
+                                   (pos[0] + 20, pos[1] + 20), 5)
+                  pygame.draw.line(screen, WHITE,
+                                   (pos[0] + 20, pos[1] - 20),
+                                   (pos[0] - 20, pos[1] + 20), 5)
+              game_over_text = large_font.render("Game Over", True, RED)
+              battle_over_text = font.render(f"This Battle is over Captain {game.player_name} but the War Continues", True, WHITE)
+              score_text = headline_font.render(f"Your Score: {game.score}", True, WHITE)
+              asteroid_kills_text = debt_font.render(f"Asteroids Destroyed: {game.asteroid_kills}", True, WHITE)
+              cnn_kills_text = debt_font.render(f"CNN UFOs Destroyed: {game.ufo_kills['cnn']}", True, WHITE)
+              usaid_kills_text = debt_font.render(f"U.S.A.I.D UFOs Destroyed: {game.ufo_kills['usaid']}", True, WHITE)
+              jesus_kills_text = debt_font.render(f"Jesus UFOs Destroyed: {game.ufo_kills['jesus']}", True, WHITE)
+              climate_kills_text = debt_font.render(f"Climate Crisis UFOs Destroyed: {game.ufo_kills['climatecrisis']}", True, WHITE)
+              orange_man_kills_text = debt_font.render(f"Orange Man Bad UFOs Destroyed: {game.ufo_kills['orangemanbad']}", True, WHITE)
+              pharma_kills_text = debt_font.render(f"Pharma UFOs Destroyed: {game.ufo_kills['pharma']}", True, WHITE)
+              dei_kills_text = debt_font.render(f"DEI UFOs Destroyed: {game.ufo_kills['dei']}", True, WHITE)
+              isis_kills_text = debt_font.render(f"ISIS UFOs Destroyed: {game.ufo_kills['isis']}", True, WHITE)
+              usaid_funding_text = debt_font.render(f"U.S.A.I.D Funding Left: ${game.usaid_funding:,}", True, WHITE)
+              cnn_funding_text = debt_font.render(f"CNN Funding Left: ${game.cnn_funding:,}", True, WHITE)
+              debt_text = debt_font.render(f"U.S. National Debt: ${game.national_debt:,}", True, YELLOW)
+              debt_per_citizen_text = debt_font.render(f"Debt per Citizen: ${(game.national_debt / US_POPULATION):,.2f}", True, YELLOW)
+              debt_per_household_text = debt_font.render(f"Debt per Household: ${(game.national_debt / US_HOUSEHOLDS):,.2f}", True, YELLOW)
+              unfunded_text = debt_font.render(f"Unfunded Liabilities: ${game.unfunded_liabilities:,}", True, YELLOW)
+              high_scores_title = headline_font.render("High Scores", True, WHITE)
+              high_scores_list = [debt_font.render(f"{name}: {score}", True, WHITE) for name, score in sorted(game.high_scores.items(), key=lambda x: x[1], reverse=True)[:10]]
+              restart_text = font.render("Hit Space to Try Again", True, WHITE) if game.game_over_display_timer <= 0 else font.render("", True, WHITE)
+              quit_text = debt_font.render("Press Q to Quit", True, WHITE)
+  
+              screen.blit(game_over_text, (WIDTH // 2 - game_over_text.get_width() // 2, GAME_OVER_TEXT_Y))
+              screen.blit(battle_over_text, (WIDTH // 2 - battle_over_text.get_width() // 2, GAME_OVER_TEXT_Y + TEXT_SPACING * 2))
+              y_pos = GAME_OVER_TEXT_Y + TEXT_SPACING * 3
+              screen.blit(score_text, (WIDTH // 2 - score_text.get_width() // 2, y_pos))
+              screen.blit(asteroid_kills_text, (WIDTH // 2 - asteroid_kills_text.get_width() // 2, y_pos + STATS_SPACING * 2))
+              screen.blit(cnn_kills_text, (WIDTH // 2 - cnn_kills_text.get_width() // 2, y_pos + STATS_SPACING * 3))
+              screen.blit(usaid_kills_text, (WIDTH // 2 - usaid_kills_text.get_width() // 2, y_pos + STATS_SPACING * 4))
+              screen.blit(jesus_kills_text, (WIDTH // 2 - jesus_kills_text.get_width() // 2, y_pos + STATS_SPACING * 5))
+              screen.blit(climate_kills_text, (WIDTH // 2 - climate_kills_text.get_width() // 2, y_pos + STATS_SPACING * 6))
+              screen.blit(orange_man_kills_text, (WIDTH // 2 - orange_man_kills_text.get_width() // 2, y_pos + STATS_SPACING * 7))
+              screen.blit(pharma_kills_text, (WIDTH // 2 - pharma_kills_text.get_width() // 2, y_pos + STATS_SPACING * 8))
+              screen.blit(dei_kills_text, (WIDTH // 2 - dei_kills_text.get_width() // 2, y_pos + STATS_SPACING * 9))
+              screen.blit(isis_kills_text, (WIDTH // 2 - isis_kills_text.get_width() // 2, y_pos + STATS_SPACING * 10))
+              screen.blit(usaid_funding_text, (WIDTH // 2 - usaid_funding_text.get_width() // 2, y_pos + STATS_SPACING * 11))
+              screen.blit(cnn_funding_text, (WIDTH // 2 - cnn_funding_text.get_width() // 2, y_pos + STATS_SPACING * 12))
+              high_scores_y = y_pos + STATS_SPACING * 13 + STATS_SPACING * 2
+              screen.blit(high_scores_title, (WIDTH // 2 - high_scores_title.get_width() // 2, high_scores_y))
+              for i, score_line in enumerate(high_scores_list):
+                  screen.blit(score_line, (WIDTH // 2 - score_line.get_width() // 2, high_scores_y + STATS_SPACING * (i + 2)))
+              screen.blit(debt_text, (WIDTH - debt_text.get_width() - 20, 20))
+              screen.blit(debt_per_citizen_text, (WIDTH - debt_per_citizen_text.get_width() - 20, 40))
+              screen.blit(debt_per_household_text, (WIDTH - debt_per_household_text.get_width() - 20, 60))
+              screen.blit(unfunded_text, (WIDTH - unfunded_text.get_width() - 20, 80))
+              screen.blit(restart_text, (WIDTH // 2 - restart_text.get_width() // 2, HEIGHT - 100))
+              screen.blit(quit_text, (WIDTH // 2 - quit_text.get_width() // 2, HEIGHT - 60))
+              fade_surface = pygame.Surface((WIDTH, HEIGHT))
+              fade_surface.fill(BLACK)
+              fade_alpha = int((game.game_over_fade_timer / GAME_OVER_FADE_DURATION) * 255) if game.game_over_fade_timer > 0 else 0
+              fade_surface.set_alpha(fade_alpha)
+              screen.blit(fade_surface, (0, 0))
+      else:
+          print("Rendering gameplay")
+          for particle in game.explosion_particles:
+              pygame.draw.rect(screen, particle["color"], [int(particle["pos"][0]), int(particle["pos"][1]), 5, 5])
+          for particle in game.thrust_particles:
+              pygame.draw.circle(screen, WHITE, [int(particle["pos"][0]), int(particle["pos"][1])], 2)
+  
+          if not game.game_over and game.respawn_timer == 0 and game.ship_visible:
+              should_draw = (game.invuln_timer == 0) or (game.invuln_timer > 0 and frame_count % 10 < 5)
+              if should_draw:
+                  nose = [game.player_pos[0] + PLAYER_SIZE * math.cos(math.radians(game.player_angle)),
+                          game.player_pos[1] - PLAYER_SIZE * math.sin(math.radians(game.player_angle))]
+                  left_fin = [game.player_pos[0] + PLAYER_SIZE * 0.5 * math.cos(math.radians(game.player_angle + 135)),
+                              game.player_pos[1] - PLAYER_SIZE * 0.5 * math.sin(math.radians(game.player_angle + 135))]
+                  right_fin = [game.player_pos[0] + PLAYER_SIZE * 0.5 * math.cos(math.radians(game.player_angle - 135)),
+                               game.player_pos[1] - PLAYER_SIZE * 0.5 * math.sin(math.radians(game.player_angle - 135))]
+                  left_body = [game.player_pos[0] + PLAYER_SIZE * 0.8 * math.cos(math.radians(game.player_angle + 160)),
+                               game.player_pos[1] - PLAYER_SIZE * 0.8 * math.sin(math.radians(game.player_angle + 160))]
+                  right_body = [game.player_pos[0] + PLAYER_SIZE * 0.8 * math.cos(math.radians(game.player_angle - 160)),
+                                game.player_pos[1] - PLAYER_SIZE * 0.8 * math.sin(math.radians(game.player_angle - 160))]
+                  pygame.draw.polygon(screen, RED, [nose, left_fin, right_fin], 0)
+                  pygame.draw.polygon(screen, WHITE, [left_fin, left_body, right_body, right_fin], 0)
+                  pygame.draw.polygon(screen, BLUE, [left_body, right_body, game.player_pos], 0)
+          elif game.lives <= 0:
+              pygame.draw.circle(screen, WHITE, [int(game.player_pos[0]), int(game.player_pos[1])], 5)
+  
+          for bullet in game.bullets:
+              pygame.draw.circle(screen, bullet["color"], [int(bullet["pos"][0]), int(bullet["pos"][1])], 5 if game.active_power_up == "bullet_blast" else 3)
+  
+          for asteroid in game.asteroids:
+              rotated_points = [[asteroid["pos"][0] + x * math.cos(math.radians(asteroid["rotation"])) - y * math.sin(math.radians(asteroid["rotation"])),
+                                asteroid["pos"][1] + x * math.sin(math.radians(asteroid["rotation"])) + y * math.cos(math.radians(asteroid["rotation"]))]
+                               for x, y in asteroid["points"]]
+              pygame.draw.polygon(screen, WHITE, rotated_points, 1)
+  
+          if game.saucer:
+              x, y = int(game.saucer["pos"][0]), int(game.saucer["pos"][1])
+              pygame.draw.circle(screen, WHITE, [x, y], int(SAUCER_SIZE / 2), 1)
+              pygame.draw.circle(screen, WHITE, [x, y], int(SAUCER_SIZE / 4), 1)
+              text = "U.S.A.I.D" if game.saucer.get("is_dei", False) else "CNN"
+              color = RAINBOW_COLORS[game.dei_color_timer // 10 % len(RAINBOW_COLORS)] if game.saucer.get("is_dei", False) else RED
+              game.dei_color_timer += 1
+              ufo_text = font.render(text, True, color)
+              ufo_rect = ufo_text.get_rect(center=(x, y))
+              pygame.draw.rect(screen, BLACK, ufo_rect)
+              screen.blit(ufo_text, ufo_rect)
+          if game.jesus_ufo:
+              x, y = int(game.jesus_ufo["pos"][0]), int(game.jesus_ufo["pos"][1])
+              pygame.draw.circle(screen, VIOLET, [x, y], int(SAUCER_SIZE / 2), 1)
+              ufo_text = font.render("Jesus", True, VIOLET)
+              ufo_rect = ufo_text.get_rect(center=(x, y))
+              pygame.draw.rect(screen, BLACK, ufo_rect)
+              screen.blit(ufo_text, ufo_rect)
+          if game.climate_ufo:
+              x, y = int(game.climate_ufo["pos"][0]), int(game.climate_ufo["pos"][1])
+              pygame.draw.circle(screen, GREEN, [x, y], int(SAUCER_SIZE / 2), 1)
+              ufo_text = font.render("Climate Crisis", True, GREEN)
+              ufo_rect = ufo_text.get_rect(center=(x, y))
+              pygame.draw.rect(screen, BLACK, ufo_rect)
+              screen.blit(ufo_text, ufo_rect)
+          if game.orange_man_ufo:
+              x, y = int(game.orange_man_ufo["pos"][0]), int(game.orange_man_ufo["pos"][1])
+              pygame.draw.circle(screen, ORANGE, [x, y], int(SAUCER_SIZE / 2), 1)
+              ufo_text = font.render("Orange Man Bad", True, ORANGE)
+              ufo_rect = ufo_text.get_rect(center=(x, y))
+              pygame.draw.rect(screen, BLACK, ufo_rect)
+              screen.blit(ufo_text, ufo_rect)
+          if game.pharma_ufo:
+              x, y = int(game.pharma_ufo["pos"][0]), int(game.pharma_ufo["pos"][1])
+              pygame.draw.circle(screen, BLUE, [x, y], int(SAUCER_SIZE / 2), 1)
+              ufo_text = font.render("Pharma", True, BLUE)
+              ufo_rect = ufo_text.get_rect(center=(x, y))
+              pygame.draw.rect(screen, BLACK, ufo_rect)
+              screen.blit(ufo_text, ufo_rect)
+          if game.dei_ufo:
+              x, y = int(game.dei_ufo["pos"][0]), int(game.dei_ufo["pos"][1])
+              pygame.draw.circle(screen, PINK, [x, y], int(SAUCER_SIZE / 2), 1)
+              ufo_text = font.render("DEI", True, PINK)
+              ufo_rect = ufo_text.get_rect(center=(x, y))
+              pygame.draw.rect(screen, BLACK, ufo_rect)
+              screen.blit(ufo_text, ufo_rect)
+          if game.isis_ufo:
+              x, y = int(game.isis_ufo["pos"][0]), int(game.isis_ufo["pos"][1])
+              pygame.draw.circle(screen, MAUVE, [x, y], int(SAUCER_SIZE / 2), 1)
+              ufo_text = font.render("ISIS", True, MAUVE)
+              ufo_rect = ufo_text.get_rect(center=(x, y))
+              pygame.draw.rect(screen, BLACK, ufo_rect)
+              screen.blit(ufo_text, ufo_rect)
+  
+          if game.meme_image and game.meme_pos:
+              meme_surface = game.meme_image.copy()
+              meme_surface.set_alpha(game.meme_alpha)
+              meme_rect = meme_surface.get_rect(center=game.meme_pos)
+              pygame.draw.rect(screen, WHITE, meme_rect, 2)
+              # Added "SAFE" above and "SPACE" below
+              safe_text = font.render("SAFE", True, WHITE)
+              space_text = font.render("SPACE", True, WHITE)
+              screen.blit(safe_text, (meme_rect.centerx - safe_text.get_width() // 2, meme_rect.top - safe_text.get_height() - 5))
+              screen.blit(space_text, (meme_rect.centerx - space_text.get_width() // 2, meme_rect.bottom + 5))
+              screen.blit(meme_surface, meme_rect)
+              if game.in_safe_space and meme_rect.collidepoint(game.player_pos[0], game.player_pos[1]):
+                  safe_space_text = font.render("You are in a Safe Space", True, WHITE)
+                  screen.blit(safe_space_text, safe_space_text.get_rect(center=(game.meme_pos[0], game.meme_pos[1] + 120)))
+  
+          debt_text = debt_font.render(f"U.S. National Debt: ${game.national_debt:,}", True, YELLOW)
+          debt_per_citizen_text = debt_font.render(f"Debt per Citizen: ${(game.national_debt / US_POPULATION):,.2f}", True, YELLOW)
+          debt_per_household_text = debt_font.render(f"Debt per Household: ${(game.national_debt / US_HOUSEHOLDS):,.2f}", True, YELLOW)
+          unfunded_text = debt_font.render(f"Unfunded Liabilities: ${game.unfunded_liabilities:,}", True, YELLOW)
+          score_text = font.render(f"Score: {game.score}", True, WHITE)
+          lives_text = font.render(f"Lives: {'Infinite' if game.god_mode else game.lives}", True, WHITE)
+          combo_text = font.render(f"Combo: x{game.combo_count}", True, WHITE)
+          usaid_funding_text = font.render(f"U.S.A.I.D Funding: ${game.usaid_funding:,}", True, WHITE)
+          cnn_funding_text = font.render(f"CNN Funding: ${game.cnn_funding:,}", True, WHITE)
+          quit_text = debt_font.render("Press Q to Quit", True, WHITE)
+          god_mode_text = debt_font.render(f"Press G for God Mode: {'ON' if game.god_mode else 'OFF'}", True, WHITE)
+          pause_text = debt_font.render("Press P to Pause the Game", True, WHITE)
+  
+          screen.blit(debt_text, (WIDTH - debt_text.get_width() - 20, 20))
+          screen.blit(debt_per_citizen_text, (WIDTH - debt_per_citizen_text.get_width() - 20, 40))
+          screen.blit(debt_per_household_text, (WIDTH - debt_per_household_text.get_width() - 20, 60))
+          screen.blit(unfunded_text, (WIDTH - unfunded_text.get_width() - 20, 80))
+          screen.blit(score_text, (20, 20))
+          screen.blit(lives_text, (20, 60))
+          screen.blit(combo_text, (20, 100))
+          screen.blit(usaid_funding_text, (20, 140))
+          screen.blit(cnn_funding_text, (20, 180))
+          screen.blit(quit_text, (20, HEIGHT - 60))
+          screen.blit(god_mode_text, (20, HEIGHT - 40))
+          screen.blit(pause_text, (20, HEIGHT - 20))
+  
+          if game.paused:
+              fade_surface = pygame.Surface((WIDTH, HEIGHT))
+              fade_surface.fill(BLACK)
+              fade_surface.set_alpha(128)
+              screen.blit(fade_surface, (0, 0))
+  
+      pygame.display.flip()
+  
+  def main():
+      pygame.mixer.music.stop()
+      last_player_name = ""
+      while True:
+          game = GameState(player_name=last_player_name)
+          clock = pygame.time.Clock()
+          running = True
+          frame_count = 0
+          name = last_player_name
+          fade_out_timer = 0
+  
+          while running:
+              for event in pygame.event.get():
+                  if event.type == pygame.QUIT:
+                      running = False
+                  elif event.type == pygame.KEYDOWN:
+                      if event.key == pygame.K_q:
+                          running = False
+                          pygame.quit()
+                          return
+                      elif not game.game_started:
+                          print(f"Key pressed: {event.key}, Unicode: {event.unicode}")
+                          if event.key == pygame.K_RETURN and name:
+                              game.player_name = name
+                              last_player_name = name
+                              game.fade_out_timer = TITLE_FADE_OUT
+                              game.launch_transition = False
+                              pygame.mixer.music.fadeout(2000)
+                          elif event.key == pygame.K_BACKSPACE:
+                              name = name[:-1]
+                              game.player_name = name
+                          elif event.key == pygame.K_SPACE:
+                              name += " "
+                              game.player_name = name
+                          elif event.unicode:
+                              name += event.unicode
+                              game.player_name = name
+                          print(f"Current name: '{name}', Player name: '{game.player_name}'")
+                      elif game.game_over:
+                          if game.game_over_display_timer <= 0 and event.key == pygame.K_SPACE:
+                              fade_out_timer = 180
+                              pygame.mixer.music.fadeout(3000)
+                      elif game.game_started and not game.game_over:
+                          if event.key == pygame.K_p:
+                              game.paused = not game.paused
+                              if game.paused:
+                                  pygame.mixer.pause()
+                              else:
+                                  pygame.mixer.unpause()
+                              print(f"Paused: {game.paused}")
+                          elif event.key == pygame.K_g:
+                              game.god_mode = not game.god_mode
+                              print(f"God mode: {'ON' if game.god_mode else 'OFF'}")
+  
+              should_restart = update_game_state(game, frame_count)
+              draw_screen(game, frame_count)
+  
+              if should_restart or (fade_out_timer > 0 and fade_out_timer <= 1):
+                  break
+              if fade_out_timer > 0:
+                  fade_out_timer -= 1
+  
+              frame_count += 1
+              clock.tick(60)
+  
+          if not running:
+              break
+  
+      pygame.quit()
+  
+  if __name__ == "__main__":
+      main()
+  --- End of asteroids.txt ---
+
+[Developer Loose .txt Files]

@@ -1,0 +1,52 @@
+--- Status Updates ---
+Last Updated: February 28, 2025, ~11:00 AM CET
+Purpose: Tracks ongoing work, pending tasks, and ideas for Deep CNN Wars.
+
+- In Progress: 
+  - Game testing: Runs with Feb 28 .py updates—Dev Mode, UFOs (NGO, Demon, Angel, Jesus/Satan/Zen Motherships), endings, funding flashes.
+  - Post-build housekeeping: Backups (20250227_v2/), Grok Chats/ created, OSX rename pending.
+  - Screenshot processing: Feb 27 shots for manuals.
+  - .py Updates: Full Feb 28 integration—ship spawn, UI, eggs, endings in progress.
+
+- Pending:
+  - Pause stops all sound playback.
+  - Pirate Radio UI: Bigger text, art.
+  - Ship spawn fixes: Revert initial position, instant respawn.
+  - Game over ASCII logo.
+  - UFO destroy sound precedence.
+  - Safe space sound: 2-sec delay, no repeat.
+  - UI tips in "Press Q to quit".
+  - Quit popup with "Y (Loser) / N (Winner)".
+
+- Ideas Queue:
+  1. Pause stops sound.
+  2. Pirate Radio text bigger with art.
+  3. Revert ship spawn position for animation.
+  4. Ship respawn random, no pause, instant flash/move.
+  5. Game over ASCII logo like opening screen.
+  6. UFO destroy sound precedence, fade others.
+  7. Safe space sound 2-sec delay, no repeat per visit.
+  8. News ticker bigger, bordered, TV-style scroll.
+  9. Custom headlines from News/ subfolders.
+  10. CNN funding shifts ticker bias, 0 funding cuts CNN.
+  11. Rename vi to nameGen.sh.
+  12. ASCII logo for “Deep CNN Wars” + tagline.
+  13. Thrust visual tweak (not fire, not mop).
+  14. 6-min random sound from Sound/Special/StopPlaying.
+  15. Continue from game over with stats, fewer lives (done—3, 2, 1).
+  16. UFO destroy sound every 3-5 hits, collision always.
+  17. Safe space one sound per hover, retrigger on re-entry.
+  18. Debt display tweak (National Debt, Debt per Citizen only).
+  19. New UFO: Planned Parenthood (done Feb 28—funding boost).
+  20. UFO spawn rates (Jesus/ISIS rare, ISIS to player—testing fast now).
+  21. Jesus UFO hover, suck-in mechanics (Mothership entry done).
+  22. NORA UFO with chemtrails.
+  23. Satan UFO with power-ups/penalties (Mothership done).
+  24. Player name audio for key events (game over, rapture, Satan, funding 0).
+  25. Create Documentation/Grok Chats/ (done!), add News/Technology/ (done!).
+  26. Rename Documentation/Mac/ to Documentation/OSX/ (post-build).
+  27. Update guides for Windows 11 and macOS Sequoia 15.4 (post-build).
+  28. Add Grok Easter eggs (GROKCRASH in!).
+  29. Incorporate Sound/Special/Insults/ into gameplay.
+  30. Add Grok UFO with taunt “Built by xAI, crashed by Len!”.
+  31. Add insight Easter eggs (10 total—Egg Fu Yung set!).

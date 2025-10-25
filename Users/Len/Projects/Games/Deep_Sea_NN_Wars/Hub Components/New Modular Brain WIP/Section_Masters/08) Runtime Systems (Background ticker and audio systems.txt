@@ -1,0 +1,29 @@
+08) Runtime Systems (Background ticker and audio systems) → (TOC)
+
+Grok: Summary: Defines background systems running during Deep Sea NN Wars gameplay. Handles ticker text, audio generation, web radio, scene music, and dynamic asset loading outside core loop.
+
+Description: Manages live processes—gameplay_rendering.py runs ticker text from Assets/Text/News/, nameGen.sh generates player audio to Assets/Sound/Special/PlayerName/, assets.py pulls UFO data from Assets/Text/UFOs/*.txt at runtime. Web radio (channel-based, user-selected background music) and scene music (game-specific tracks overriding radio for key scenes/cutscenes) run via gameplay_rendering.py—mood-setters, not core gameplay (see 04)). Ensures seamless content delivery beyond main.py loop; Len to share .py files for full mechanics. Pending runtime notes from 12/03/2025 chats (#Features #To-Test) to detail ticker and audio triggers (#Chat-20250403-020).
+
+Key Files:
+
+→ Assets/Engine/gameplay_rendering.py (DP-Paper File)
+→ Assets/Engine/assets.py (DP-Paper File)
+→ Assets/Text/News/CNN/newsticker_cnn.txt (DP-Paper File)
+→ Assets/Text/News/VoxPop/newsticker_voxpop.txt (DP-Paper File)
+→ Assets/Text/News/InfoWars/newsticker_infowars.txt (DP-Paper File)
+→ Assets/Text/News/Technology/newsticker_technology.txt (DP-Paper File)
+→ Assets/Text/News/Xpose/newsticker_xpose.txt (DP-Paper File)
+→ Assets/Text/News/Parody/newsticker_parody.txt (DP-Paper File)
+→ Assets/Text/News/Advertisers/newsticker_advertisers.txt (DP-Paper File)
+→ Assets/Sound/Special/PlayerName/player_name_gen.wav (DP-Paper File)
+→ Assets/Developer/Tools/PlayerNameGen/nameGen.sh (DP-Paper File)
+
+Dependencies: assets.py (asset loading), gameplay_rendering.py (tickers, web radio, scene music), nameGen.sh (audio output)
+
+See Also: 05) Game Engine (Python files driving the game), 06) Player Data (State tracking for alignment and progress), 04) Gameplay (Primary player actions and mechanics), 07) Folder Structure (Sitemap of assets and tools)
+
+Tasks:
+
+→ To Do: Test nameGen.sh audio output with Intro.txt - See 00) Chat Tasks
+→ To Do: Flesh out web radio (channel-based, user-selected) and scene music overrides (spacey background, key scenes/cutscenes) in gameplay_rendering.py - See 00) Chat Tasks
+→ To Do: Share .py files (120kb+) including gameplay_rendering.py for ticker, radio, and music mechanics - See 00) Chat Tasks

@@ -1,0 +1,19 @@
+11) Drops (Random rewards from UFO kills) → (TOC)
+
+Grok: Summary: Defines random rewards dropped by UFOs in Deep Sea NN Wars, including “Oddly Shaped” spheres requiring a tool to unlock. A core gameplay mechanic detailed here, summarized in 04).
+
+Description: Drops are random items (e.g., resources, power-ups) gained from UFO kills—part of core gameplay (see 04)). Managed by game_logic.py, with logic being refined for variety and balance (e.g., drop rates, types). “Oddly Shaped” spheres—unique drops (e.g., irregular orbs)—require a purchased tool (via 15) Trading and Shopping) to unlock rewards or effects; adds strategic layer—WIP idea, mechanics TBD in game_logic.py. Ties to mining and power-ups; Len to share .py files for drop and tool mechanics details. Pending gameplay riffs from 12/03/2025 - 03/04/2025 chats (#Gameplay #Future-WIP) to expand drop variety and sphere unlock effects (#Chat-20250403-020).
+
+Key Files:
+
+→ Assets/Engine/game_logic.py (DP-Paper File)
+
+Dependencies: game_logic.py (drop and tool unlock logic)
+
+See Also: 04) Gameplay (Primary player actions and mechanics), 05) Game Engine (Python files driving the game), 13) Power-ups (Temporary boosts from drops), 14) Mining (Resource gathering for funds), 15) Trading & Shopping (Economic actions with mined resources)
+
+Tasks:
+
+→ Being Tested: Refine random drop logic in game_logic.py - Started 25/03/2025 - Priority: Medium - See 00) Chat Tasks
+→ To Do: Share .py files (120kb+) including game_logic.py for drop mechanics and “Oddly Shaped” sphere tool unlock - See 00) Chat Tasks
+→ To Do: Flesh out “Oddly Shaped” spheres mechanics (tool unlock, rewards) in game_logic.py - See 00) Chat Tasks

@@ -1,0 +1,6 @@
+File: DSNNW_Tasks_20250413.txt
+Purpose: Chat tasks for Deep_Sea_NN_Wars
+Path: Downloads/Apex/Tools/For_Processing/Deep_Sea_NN_Wars/
+Tags: [#Deep_Sea_NN_Wars, #For_Processing]
+- Expand Pirate AI arc (#Narrative_Themes, #Important)
+- Test nameGen.sh audio (#Audio, #Medium)

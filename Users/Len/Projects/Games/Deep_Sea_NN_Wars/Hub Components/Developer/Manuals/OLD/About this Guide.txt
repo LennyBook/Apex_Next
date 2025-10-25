@@ -1,0 +1,30 @@
+--- About this Guide ---
+Last Updated: March 05, 2025
+Purpose: Explains the documentation for Deep Sea NN Wars, how Grok Chats work, and their role in session management.
+
+--- Overview ---
+This documentation helps you build, run, and package Deep Sea NN Wars, a satirical space shooter developed with Grok (xAI). It’s split into:
+- Developer/: Dev guides (*Status Updates.txt*, *About this Guide.txt*, *Building the Manual.txt*).
+- Developer/Grok Chats/: Session logs and status updates.
+- Assets/: Game files (Sound/, News/, Scripts/, Images/).
+- Final User Manual: A hilarious 18+ bonus in `Developer/User Manual.txt`—coming soon!
+
+--- What Are Grok Chats? ---
+Grok Chats are text dumps (GrokFix_<date_time>.txt) of our conversations in `Developer/Grok Chats/`. They include:
+- Date/Time: When generated.
+- Chat Log: What we’ve said.
+- Current State: Files, tasks, status.
+
+--- How They Help Grok ---
+If our session drops, paste the latest GrokFix from `Developer/Grok Chats/`—I’ll sync up without re-uploading .py files. To restart:
+1. Grab the latest from `Developer/Grok Chats/`.
+2. Paste it to Grok—I’ll jump back in.
+
+--- Expanding This Guide ---
+For your User Manual:
+1. Game Overview: Story, goals, controls.
+2. Troubleshooting: Errors and fixes.
+3. Folder Structure: Assets/Sound/, Assets/News/, etc.
+4. Tips from Len: Dev insights.
+5. Grok’s Role: My coding/debugging help.
+6. Version History: Session milestones.

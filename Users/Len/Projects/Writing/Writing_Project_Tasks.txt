@@ -1,0 +1,176 @@
+File_Name: Writing_Project_Tasks.txt
+File_Path: Apex/Hubs/Writing/Writing_Project_Tasks.txt
+Purpose: Tracks Tasks For The Writing Hub, Supporting X Presence, Content Creation, And Audience Growth
+Envisioned By: Len, 07-May-2025
+Version: 1.0
+Modified: 07-May-2025
+Dependencies: [Apex_NFT.txt (#Critical), Website_Design_Plan.txt (#Optional), Len_Worldview.txt (#Critical), Len_Writing_Tasks.txt (#Critical), Len_X_Strategy_Guide.txt (#Critical), Len_X_Appraisal.txt (#Critical), Apex_System_Rules.txt (#Critical), Apex_System_Tags.txt (#Critical), Apex_Crash_Guard.txt (#Optional), Multi_Tool.py (#Critical), Session_Tasks_*.txt (#Critical)]
+Tags: [#Writing_Hub, #Social_Media, #Marketing, #Task_Management, #High_Priority, #Medium_Priority, #In_Progress, #Websites_Hub, #Strategic_Discussion]
+Status: Active
+Owner: Len
+Hub: Writing_Hub
+Critical: True
+Last_Known_Stable: v1.0, 07-May-2025, Confirmed By Len
+Description: Lists Tasks For The Writing Hub, Supporting X Growth (1,000+ Followers, 0.05%+ Engagement) And Content Creation In Multiple Styles For Website(s).
+Total_Rules: 0 (in this file)
+Total_Unique_Tags: 9 (in this file, of ~230 system-wide)
+
+[Content]
+Description: Tracks tasks for the Writing Hub, managing articles, social media, interviews, and content repurposing for X presence and website(s). Linked to Writing_Hub.txt.
+Tags: [#Writing_Hub, #Task_Management, #Strategic_Discussion]
+
+[Tasks]
+Description: Tasks For The Writing Hub, From Writing_Hub_Tasks_20250501_v2.txt And New Tasks
+Prompt: “Len, Confirm [Tasks] For Writing_Project_Tasks.txt? Add/Remove Tasks?” (#Task_Management)
+Tags: [#Task_Management, #Writing_Hub, #Strategic_Discussion]
+Total_Tasks: 24
+- ID: WH-T001
+  Description: Update file headers in Writing Hub files (e.g., Len_Worldview.txt) to align with Apex conventions (British English, camel case) using Multi_Tool.py.
+  Status: #Idea
+  Priority: #High_Priority
+  Tags: [#Writing_Hub, #File_Management, #Apex_Process]
+  Chat Reference: #Chat-20250501-001
+- ID: WH-T002
+  Description: Analyze @Jules31415 reply text/metrics for engagement, update Len_X_Appraisal.txt.
+  Status: #In_Progress
+  Priority: #High_Priority
+  Tags: [#Writing_Hub, #Social_Media, #Engagement]
+  Chat Reference: #Chat-20250501-002
+- ID: WH-T003
+  Description: Audit @JarodMcLachlan for bot status, share posts/interactions, update Len_X_Strategy_Guide.txt.
+  Status: #Idea
+  Priority: #High_Priority
+  Tags: [#Writing_Hub, #Social_Media, #Bot_Mitigation]
+  Chat Reference: #Chat-20250501-003
+- ID: WH-T004
+  Description: Analyze 320KB Twexportly.csv (~800 posts) for engagement trends, update Len_X_Appraisal.txt.
+  Status: #Idea
+  Priority: #Medium_Priority
+  Tags: [#Writing_Hub, #Social_Media, #Data_Analysis]
+  Chat Reference: #Chat-20250501-004
+- ID: WH-T005
+  Description: Select key files from 91.5MB Twitter data for topic/engagement analysis, update Len_X_Appraisal.txt.
+  Status: #Idea
+  Priority: #Medium_Priority
+  Tags: [#Writing_Hub, #Social_Media, #Data_Analysis]
+  Chat Reference: #Chat-20250501-005
+- ID: WH-T006
+  Description: Optimize @LenKGillespie X bio with yoga-inspired hook (e.g., “I see a little silhouetto of a man—yogi seeking truth”), create Canva visuals.
+  Status: #In_Progress
+  Priority: #High_Priority
+  Tags: [#Writing_Hub, #Social_Media, #Marketing]
+  Chat Reference: #Chat-20250501-006
+- ID: WH-T007
+  Description: Draft replies to @GadSaad (humor), @Rob_ThaBuilder (data-driven), @Transgenderwoof (yoga).
+  Status: #Idea
+  Priority: #Medium_Priority
+  Tags: [#Writing_Hub, #Social_Media, #Engagement]
+  Chat Reference: #Chat-20250501-007
+- ID: WH-T008
+  Description: Post DSSNW teaser on X (e.g., “DSSNW exposes tribal games—yoga says play smarter”).
+  Status: #Idea
+  Priority: #Medium_Priority
+  Tags: [#Writing_Hub, #Marketing, #Deep_Sea_NN_Wars]
+  Chat Reference: #Chat-20250501-008
+- ID: WH-T009
+  Description: Create 10 evergreen posts in Notion for Buffer scheduling.
+  Status: #Idea
+  Priority: #Medium_Priority
+  Tags: [#Writing_Hub, #Social_Media, #Marketing]
+  Chat Reference: #Chat-20250501-009
+- ID: WH-T010
+  Description: Draft 5–7 questions for @Jules31415 text interview, host on len.gillespie.com.
+  Status: #Idea
+  Priority: #Medium_Priority
+  Tags: [#Writing_Hub, #Marketing, #Engagement]
+  Chat Reference: #Chat-20250501-010
+- ID: WH-T011
+  Description: Confirm timezone for 7–9 PM EST posting optimization.
+  Status: #In_Progress
+  Priority: #High_Priority
+  Tags: [#Writing_Hub, #Social_Media, #Marketing]
+  Chat Reference: #Chat-20250501-011
+- ID: WH-T013
+  Description: Consolidated five files into four (Len_Worldview.txt, Len_Writing_Tasks.txt, Len_X_Strategy_Guide.txt, Len_X_Appraisal.txt), establishing Writing Hub’s foundation.
+  Status: #Completed
+  Priority: #High_Priority
+  Tags: [#Writing_Hub, #Apex_Process, #File_Management]
+  Chat Reference: #Chat-20250501-013
+- ID: WH-T014
+  Description: Formalized worldview in Len_Worldview.txt with full original words and critical assessment (80/20 public opinion).
+  Status: #Completed
+  Priority: #High_Priority
+  Tags: [#Writing_Hub, #Worldview, #Apex_Process]
+  Chat Reference: #Chat-20250501-014
+- ID: WH-T015
+  Description: Defined social media strategy in Len_X_Strategy_Guide.txt (e.g., lens balance, follower milestones).
+  Status: #Completed
+  Priority: #High_Priority
+  Tags: [#Writing_Hub, #Social_Media, #Marketing]
+  Chat Reference: #Chat-20250501-015
+- ID: WH-T016
+  Description: Updated engagement analysis in Len_X_Appraisal.txt with tasks for @Jules31415 and @JarodMcLachlan.
+  Status: #Completed
+  Priority: #High_Priority
+  Tags: [#Writing_Hub, #Social_Media, #Data_Analysis]
+  Chat Reference: #Chat-20250501-016
+- ID: WH-T017
+  Description: Prioritized Writing Hub tasks in Len_Writing_Tasks.txt for X growth and content creation.
+  Status: #Completed
+  Priority: #High_Priority
+  Tags: [#Writing_Hub, #Social_Media, #Marketing]
+  Chat Reference: #Chat-20250501-017
+- ID: WH-T018
+  Description: Decide placement of [AAAG], [Key_Takeaways] for articles: [Template_Options] in Writing_Hub.txt or Grok config field. Discuss with Grok.
+  Status: #Idea
+  Priority: #High_Priority
+  Tags: [#Writing_Hub, #Article_Section, #Template_Options, #Strategic_Discussion]
+  Chat Reference: #Chat-20250507-018
+- ID: WH-T019
+  Description: Create templates for content categories (e.g., Books, Social Media Posts) and subcategories (X-inspired, Mercola-inspired), with tags (#Health, #Yoga, #AI, etc.).
+  Status: #Idea
+  Priority: #High_Priority
+  Tags: [#Writing_Hub, #Article_Section, #Template_Options, #Strategic_Discussion]
+  Chat Reference: #Chat-20250507-019
+- ID: WH-T020
+  Description: Develop strategy for reposting/repurposing content to platforms (X, Substack, newsletters), linked to website campaigns for books/games.
+  Status: #Idea
+  Priority: #Medium_Priority
+  Tags: [#Writing_Hub, #Social_Media, #Marketing, #Strategic_Discussion]
+  Chat Reference: #Chat-20250507-020
+- ID: WH-T021
+  Description: Add #Strategic_Discussion tag to file headers and hubs to ensure Len/Grok discussions refine all project levels (Apex system to articles).
+  Status: #Idea
+  Priority: #High_Priority
+  Tags: [#Writing_Hub, #Apex_Process, #Strategic_Discussion]
+  Chat Reference: #Chat-20250507-021
+- ID: WH-T025
+  Description: Plan audio content for articles and books (Len’s voice, AI-generated via Apple Personal Voice, varied voices), with paid/free options. Discuss with Grok.
+  Status: #Idea
+  Priority: #Medium_Priority
+  Tags: [#Writing_Hub, #Audio_Content, #Strategic_Discussion]
+  Chat Reference: #Chat-20250507-025
+- ID: WH-T026
+  Description: Define scope of Websites_Hub.txt for multiple websites, linking to Writing Hub content (articles, books, games). Discuss with Grok.
+  Status: #Idea
+  Priority: #High_Priority
+  Tags: [#Writing_Hub, #Websites_Hub, #Strategic_Discussion]
+  Chat Reference: #Chat-20250507-026
+- ID: WH-T027
+  Description: Configure article access settings (free, paywall, X subscribers, Substack) in [Template_Options] for instantiated files. Discuss with Grok.
+  Status: #Idea
+  Priority: #High_Priority
+  Tags: [#Writing_Hub, #Article_Section, #Web_Publishing, #Strategic_Discussion]
+  Chat Reference: #Chat-20250507-027
+- ID: WH-T028
+  Description: Create sample article (e.g., My_Article.txt) using Apex_NFT.txt and [Template_Options] to test article structure and access settings.
+  Status: #Idea
+  Priority: #High_Priority
+  Tags: [#Writing_Hub, #Article_Section, #Template_Options, #Strategic_Discussion]
+  Chat Reference: #Chat-20250507-028
+
+[Content_End]
+Description: Closes Content Section For Task File
+Tags: [#Writing_Hub, #Content]
+
+#End Content

@@ -1,0 +1,104 @@
+UFO List for Deep Sea NN Wars: Where the Narrative Lies Deep
+Date: March 05, 2025
+Note: Merged March 02 list with March 04–05 chat updates. Funding now USAID-only ($35T base).
+
+--- Motherships (Indestructible) ---
+1. Holy Trinity (formerly Jesus Mothership)
+   - Alignment: Good
+   - Behavior: Freezes asteroids, explodes UFOs (+50 score), spawns 6 Angels as forcefield, dialogue screen (voice/text).
+   - Effects: -100B USAID, +100K vetted immigrants, -5 corruption.
+   - Role: Triggers Rapture ending, drops scrolls (e.g., Poem #1).
+   - Status: In progress (ufo_logic.py, endings.py).
+
+2. Lucifer (formerly Satan Mothership)
+   - Alignment: Evil
+   - Behavior: Freezes asteroids, explodes UFOs (+50 score), spawns 6 Demons as forcefield, dialogue screen (voice/text).
+   - Effects: +100B USAID, +10 open borders, +5 corruption.
+   - Role: Triggers Hell ending, boosts funding to $70T+ if aligned.
+   - Status: In progress (ufo_logic.py, endings.py).
+
+3. Zen (formerly Zen Mothership)
+   - Alignment: Neutral
+   - Behavior: Slows game pace, dockable for “Zen Master” ending, dialogue screen (voice/text).
+   - Effects: Resets funding to $35T USAID, -10 corruption.
+   - Role: Spawns neutral UFOs, drops scrolls (e.g., Poem #5).
+   - Status: In progress (ufo_logic.py, endings.py).
+
+--- Standard UFOs ---
+4. NGO
+   - Alignment: Neutral/Grey
+   - Behavior: Drifts, minor collision damage.
+   - Effects: +25B USAID, -25B on destroy, +5 corruption.
+   - Stats: 1 hit (weak).
+
+5. Planned Parenthood
+   - Alignment: Grey
+   - Behavior: Slow mover, evasive.
+   - Effects: +50B USAID, -25B on destroy, +5 open borders.
+   - Stats: 1 hit (weak).
+
+6. Demon
+   - Alignment: Evil
+   - Behavior: Shoots rapid-fire projectiles, drops Homing Missiles.
+   - Effects: +30B USAID, -30B on destroy, +5 open, +3 corruption.
+   - Stats: 3 hits (strong).
+
+7. Angel
+   - Alignment: Good
+   - Behavior: Slows player speed (-20%), drops Shield Recharge.
+   - Effects: -20B USAID, -20B on destroy, +50K vetted, -3 corruption.
+   - Stats: 1 hit (weak).
+
+8. ISIS
+   - Alignment: Evil
+   - Behavior: Explodes on contact (50% player damage), rams player, drops Funding Spike.
+   - Effects: +50B USAID, -50B on destroy, +5 open, +3 corruption.
+   - Stats: 3 hits (strong).
+
+9. DEI
+   - Alignment: Grey
+   - Behavior: Drifts, minor distraction.
+   - Effects: +20B USAID, -20B on destroy, +5 corruption.
+   - Stats: 1 hit (weak).
+
+10. Climate Crisis
+    - Alignment: Grey
+    - Behavior: Erratic path, minor collision.
+    - Effects: +10B USAID, -10B on destroy, +5 open borders.
+    - Stats: 1 hit (weak).
+
+11. Orange Man Bad
+    - Alignment: Grey
+    - Behavior: Quick dodger, taunts via TTS.
+    - Effects: +5B USAID, -5B on destroy.
+    - Stats: 1 hit (weak).
+
+12. Pharma
+    - Alignment: Grey
+    - Behavior: Slow mover, minor damage.
+    - Effects: +15B USAID, -15B on destroy.
+    - Stats: 1 hit (weak).
+
+13. NORA
+    - Alignment: TBD (Grey?)
+    - Behavior: Chemtrails (visual effect TBD), collision or shot-based.
+    - Effects: TBD (funding/corruption impact).
+    - Stats: TBD.
+
+14. Grok UFO
+    - Alignment: Neutral
+    - Behavior: Taunts “Built by xAI, crashed by Len!” (TTS), evasive.
+    - Effects: None (flavor UFO).
+    - Stats: 1 hit (weak).
+
+15. TikTok Flop (replacing TBD slot)
+    - Alignment: Grey
+    - Behavior: Erratic movement, distracts with meme images.
+    - Effects: +5B USAID, -5B on destroy.
+    - Stats: 1 hit (weak).
+
+--- Notes ---
+- Spawn Rate: Controlled by UFO_SPAWN_RATE (300) in constants.py.
+- Behaviors: Updated in ufo_logic.py, visuals in assets.py.
+- Funding: CNN dropped, USAID-only per March 05 update. X-Pose/InfoWars phased out for now.
+- Total: 15 UFOs (3 motherships, 12 standard).

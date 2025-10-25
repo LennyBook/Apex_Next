@@ -1,0 +1,41 @@
+# DevManual.txt
+# Deep Sea NN Wars - Developer Guide
+# Updated: 2025-03-20 by Len & Grok
+
+# Purpose
+Tech notes for devs—tracks creation of Deep Sea NN Wars, 18+ parody shooter by Len and Grok (xAI).
+
+# Timeline
+- Feb 27: Len sparks—Poems #1–#6, Grok UFO, “AI bridges my creative gap!”.
+- Feb 28: 13 UFOs, Poem #7, 10 eggs (Egg Fu Yung.txt), “Bake in their noise”.
+- Mar 02: Poem #8, CTD fix (TITLE_WELCOME_DELAY=300), “Code’s alive!”.
+- Mar 03: Poem #9, eggs merged, saved state, manual rewards, god mode shift.
+- Mar 04: Title “Deep Sea NN Wars,” motherships, scrolls.
+- Mar 05: USAID-only, Poem #10 “Mirror’s Code” drafted, paths updated.
+
+# Setup
+- Python 3.x, Pygame, FFmpeg, macOS `say` (Windows TBD).
+- `chmod +x Developer/Tools/PlayerNameGen/nameGen.sh`.
+- Run: `python Assets/Engine/main.py`.
+
+# File Structure
+- main.py: Loop, input, TTS (Popen), saved state (C), manual (U), “GODMODE”.
+- constants.py: Sizes, delays (TITLE_WELCOME_DELAY=300, UFO_SPAWN_RATE=300).
+- assets.py: Sounds/images, TTS folder (Sound/Special/PlayerName/).
+- game_state.py: Hull (1/3/5), scrolls (5?), name parsing.
+- game_logic.py: WASD/M/H, scrolls (10%), ticker, taunts, eggs.
+- ufo_logic.py: UFOs (Angel slows, ISIS explodes), motherships.
+- powerups.py: EMF Pulse, Hellfire, Divine Bolt—WIP.
+- rendering.py: HUD (health, alignment, scores), split renders.
+- endings.py: Rapture/Evil/Zen, retry taunts.
+- title_rendering.py: 2069 scroll.
+- gameplay_rendering.py: HUD, ticker, scrolls, animations.
+- game_over_rendering.py: Stats, scores.
+
+# Insights
+1. “AI bridges my creative gap—Grok’s patience inspires!” (Feb 27).
+7. “Bake in their noise—point and laugh!” (Feb 28).
+10. Poem #10 “Mirror’s Code” added (Mar 05).
+
+# TO_VERIFY:
+- All features—live status unknown (12 .py files assumed).

@@ -1,0 +1,17 @@
+14) Mining (Resource gathering for funds) → (TOC)
+
+Grok: Summary: Defines resource gathering in Deep Sea NN Wars to fund gameplay. A core gameplay mechanic detailed here, summarized in 04).
+
+Description: Mining lets players gather resources (e.g., money, materials) to fund gameplay actions—core mechanic (see 04)). Placeholder in game_logic.py—yields power-ups (13)) or trading (15)). WIP for mining rates and zones; Len to share .py files for mechanics. Pending gameplay riffs from 12/03/2025 - 03/04/2025 chats (#Gameplay #Future-WIP) to detail resource types and mining zones (#Chat-20250403-020).
+
+Key Files:
+
+→ Assets/Engine/game_logic.py (DP-Paper File)
+
+Dependencies: game_logic.py (mining logic)
+
+See Also: 04) Gameplay (Primary player actions and mechanics), 05) Game Engine (Python files driving the game), 13) Power-ups (Temporary boosts from drops), 15) Trading & Shopping (Economic actions with mined resources)
+
+Tasks:
+
+→ To Do: Share .py files (120kb+) including game_logic.py for Mining mechanics (rates, zones) - See 00) Chat Tasks

@@ -1,0 +1,174 @@
+# Analysis & Rebuild Notes
+# Deep Sea NN Wars - Full Rebuild Details
+# Date: 2025-03-10
+# Purpose: Document bug fixes (GrokFix v2.3), new features (grokcontext.txt, chats), and clarifications applied to all 12 .py files.
+
+## assets.py
+- **Bug Fixes (GrokFix v2.3)**:
+  - Added try/except around `pygame.font.init()` to prevent CTD on font init failure.
+  - `load_sound` already had fallback returning `None`—retained for sound loading errors.
+  - Wrapped text loading in try/except for file I/O robustness.
+- **New Features**:
+  - Expanded sound dirs: `player_sounds`, `insults_sounds`, `game_over_songs` for new audio mechanics.
+  - Added multi-format support (.wav, .mp3) in `load_sound`.
+  - Introduced font variants: `large_font`, `headline_font`, `scroll_font` for intro, game over, scrolls.
+  - Enhanced `load_assets` to walk all `Assets/Text` subfolders (Intro, News, Poems, OneLiners).
+  - Added `unique` flag to `play_sound` for rare, once-per-playthrough audio (e.g., stingers).
+- **Clarifications**:
+  - Assumed `Insults` splits into Len/Grok subfolders—generic structure added, files pending.
+
+## constants.py
+- **Bug Fixes**:
+  - No direct CTD fixes (static file); added comments for clarity.
+- **New Features**:
+  - Adjusted `PLAYER_SIZE` and `SAUCER_SIZE` to 32px for retro style, added `TRADER_SIZE`, `NORA_CLOUD_SIZE`.
+  - Added mechanics constants: `USAID_SHIFT`, `NORA_SPAWN_RATE`, `TRADER_SPAWN_RATE`, `MINING_SPAWN_RATE`, `CREDITS_*`.
+  - Expanded `UFO_TYPES` to 14, added `MOTHERSHIP_TYPES`, defined 3 audio channels (`CHANNEL_*`).
+- **Clarifications**:
+  - "holy_trinity" replaces "jesus"—consistent naming.
+  - No 4th mothership (Libertarian)—confirm if intended.
+
+## endings.py
+- **Bug Fixes**:
+  - Used `.get()` for optional keys to avoid KeyError crashes.
+- **New Features**:
+  - Added mothership endings: `rapture_ending`, `evil_ending`, `zen_ending` via `mothership_docked`.
+  - Implemented `libertarian_ending` for 1T credits win.
+  - Shifted to numeric `alignment_value` (-1000 to 1000), updated via kills/spares in `update_ending_state`.
+  - Added USAID funding shifts (±200B per kill/spare).
+  - Personalized endings with `player_name`.
+  - Mothership collisions reduce health by 10.
+- **Clarifications**:
+  - Assumed `health` is numeric—if `hits`, adjust later.
+  - No Woke Mode ending—deferred to post-win toggle.
+
+## game_logic.py
+- **Bug Fixes**:
+  - Used `.get()` for optional keys to avoid KeyError.
+  - Retained list copy in `update_asteroids` for safe iteration.
+- **New Features**:
+  - Expanded `handle_mining` with tap-'M' minigame (10s, 100-500 credits, 20% scroll drop).
+  - Added `handle_trader` for docking (missiles 500c, chaff 200c).
+  - Implemented `handle_nora_cloud` with health/score drain (-1/-10 per sec).
+  - New `spawn_entities` for asteroids, traders (credit-scaled), NORA clouds (USAID-scaled).
+  - Added homing missiles ('M') and chaff ('C') to `update_player_movement`.
+- **Clarifications**:
+  - Assumed `health` numeric—sync with `game_state.py` if `hits`.
+  - Trader spawn scales with credits—adjust if too frequent.
+
+## game_over_rendering.py
+- **Bug Fixes**:
+  - Used `.get()` for optional keys (`ending_key`, `woke_mode`).
+  - Assumed font refs safe via assets dict.
+- **New Features**:
+  - Integrated dynamic endings via `get_ending_message`.
+  - Added stats: `credits`, `ufo_spares`, `usaid_funding`.
+  - Implemented Woke Mode toggle ('W') with pink overlay post-docking win.
+  - Reduced high scores to top 5.
+  - Updated NFO art date to 03/10/25.
+- **Clarifications**:
+  - `alignment` string-based—sync with numeric if phased out.
+  - Hardcoded 120-frame fade—add constant if needed.
+
+## game_state.py
+- **Bug Fixes**:
+  - Default `player_name="Bob"` for empty input.
+  - Dict comprehension for `ufo_kills`/`spared_ufos` to init all `UFO_TYPES`.
+- **New Features**:
+  - Added `_generate_name_variants` for taunts (rude, gibberish, alignment-specific).
+  - Introduced `selected_voice` for consistent TTS.
+  - Replaced `hits` with `health=100`.
+  - Added `missiles`, `chaff`, `chaff_particles`, `scrolls`, `credits`, `state`.
+  - Dual-tracked alignment (`alignment` string, `alignment_value` numeric).
+  - Added `nora_ufo`, `trader_ship`, `nora_cloud`, `mothership_docked`, `woke_mode`.
+- **Clarifications**:
+  - `poems` empty—assumes loading in `main.py`.
+  - Dual alignment—phase out string?
+
+## gameplay_rendering.py
+- **Bug Fixes**:
+  - Added `.get()` for `explosion_particles`, `ticker_pos`.
+  - Used raw `player_angle` (radians) for consistency.
+- **New Features**:
+  - Added rendering for `trader_ship`, `nora_cloud` (pulsing), `nora_ufo`.
+  - Enhanced animations: thrust (orange when moving), chaff (cyan), NORA pulse (50-100 alpha).
+  - Expanded UFOs to 14 with unique colors/labels.
+  - HUD includes `credits`, `missiles`, `chaff`, numeric alignment bar.
+  - Ticker uses alignment-driven taunts with `used_quips`.
+  - Player ship shows upgrade visuals (missile tip, chaff pod).
+- **Clarifications**:
+  - `poems` bounds checked—assumes loading elsewhere.
+  - Taunt thresholds (±500, <200)—adjust if needed.
+
+## main.py
+- **Bug Fixes**:
+  - Wrapped file I/O with try/except (`load_last_player`, `save_last_player`).
+  - Added error handling for `NameGen.sh`.
+  - Used `.get()` for asset dicts.
+- **New Features**:
+  - Woke Mode toggle ('W') with safe space sound.
+  - Channel-based audio with unique plays (stingers, launch, game over).
+  - Launched `NameGen.sh` in NFO state with `selected_voice`.
+  - Added mining, trader, NORA, UFO updates in gameplay loop.
+  - Integrated full ending logic with `ending_key`.
+- **Clarifications**:
+  - Replaced `update_game_state` with modular calls—wrapper needed?
+  - `poems` single-file—expand to all?
+
+## powerups.py
+- **Bug Fixes**:
+  - Checked for `None` attributes.
+  - Used lambdas for reversible effects.
+- **New Features**:
+  - Alignment restrictions: `hellfire` (evil), `divine_bolt`/`grace` (good), `nora_shield` (high USAID).
+  - Added `nora_shield` (heals in clouds), `mining_rush` (2x mining).
+  - Enhanced effects: clear motherships, stun UFOs, purge skies.
+  - Added `power_up_pos`, `power_up_color` for rendering.
+- **Clarifications**:
+  - `mining_bonus` 2x—adjust scaling?
+  - `grace_strike` spares angels—more exceptions?
+
+## rendering.py
+- **Bug Fixes**:
+  - Retained try/except for rendering calls.
+  - Used `.get()` for `font`.
+- **New Features**:
+  - Rendered power-ups with color and text.
+  - Added Woke Mode overlay (pink, "Brave [name]") outside game over.
+  - Unified state rendering with fallbacks.
+- **Clarifications**:
+  - Woke Mode overlay scope—persist across all states?
+  - Power-up position static—animate?
+
+## title_rendering.py
+- **Bug Fixes**:
+  - Used `.get()` for `assets["text"]`.
+  - Simplified attribute checks with `hasattr`.
+- **New Features**:
+  - Added name taunts for gibberish/rude inputs.
+  - Matrix vibes: "WAKE UP" flicker, green rain.
+  - Intro text from `Assets/Text/Story/Intro/Intro.txt` with variants.
+  - Adjusted scroll speeds, used `large_font`.
+- **Clarifications**:
+  - Ticker fade retained—alignment-specific here?
+  - Intro single-file—multi-file support?
+
+## ufo_logic.py
+- **Bug Fixes**:
+  - Capped UFOs at 10 with `active_ufos`.
+  - Used `.get()` for assets, safe attribute checks.
+- **New Features**:
+  - Expanded to 14 UFOs with `nora` cloud spawning.
+  - Added sparing ('S') with fly-off, credits, USAID shifts.
+  - Mothership choices: Enter (Y), Reject (N), Fight (collision).
+  - Audio triggers for spawns.
+  - Added explosion particles on collision.
+- **Clarifications**:
+  - `explosion_particles` lifecycle—add decay?
+  - Sparing USAID shifts—tweak values?
+  - No flyby buffs—intended?
+
+## Summary
+- **Bug Fixes**: All CTD, UFO cap, and sound fallback issues addressed across files.
+- **New Features**: Fully integrated 14 UFOs, motherships, mining, trader, NORA, Woke Mode, name taunts, audio enhancements.
+- **Pending**: Clarifications listed above need Len’s input for final tweaks.

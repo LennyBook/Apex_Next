@@ -1,0 +1,27 @@
+File: New_File_Template.txt [NFT]
+Purpose: Standard Header for Apex System Files
+Path: Downloads/Apex/Tools/Config_Files/
+Envisioned by Len: 13-April-2025
+Version: 1.1.0
+This File Part: 1 of 1
+Dependencies:
+→ Kickoff.txt [KO] → Downloads/Apex/Manuals/ (Dropbox Mirror)
+→ Apex_File_List.txt [AFL] → Downloads/Apex/Tools/Config_Files/ (Dropbox Mirror)
+Tags: [#Apex_Process, #Template_Update, #UseCase_MultiProject, #For_Processing]
+Status: Active
+Grokked by Len and Grok: 13-April-2025
+
+[Template]
+Count: TBD_ENTITY_TYPE: TBD_TOTAL - Sections: TBD_SECTIONS, Tasks: TBD_TASKS - #Did: TBD_DID, Tags: TBD_TAGS_COUNT (include #For_Processing, #Project_Name, #Scenario_*/#Error_*)
+File: New_File.txt [ShortName]
+Purpose: Intent with Scenario, e.g., Chat Tasks for #Scenario_Success_TaskSort
+Path: /[ProjectName]/For_Processing/, e.g., Downloads/Apex/For_Processing/, Downloads/Apex/Brains/Deep_Sea_NN_Wars/For_Processing/
+Envisioned by Len: dd-Month-yyyy
+Version: TBD_VERSION
+This File Part: TBD_PART (1 of 1 unless large)
+Dependencies:
+Tags: [#For_Processing, #Project_Name (e.g., #Apex_Process, #Deep_Sea_NN_Wars), optional #Scenario_* (e.g., #Scenario_Success_Filter), #Error_* (e.g., #Error_Crash_PreOutput), #Fiction/#Non_Fiction for creative; #For_Processing required for MT sorting]
+Status: TBD_STATUS (e.g., Active, Recovered with #Error_Crash_PreOutput)
+Grokked by Len and Grok: dd-Month-yyyy
+Context Rule: Grok fills TBD_* fields with chat context (e.g., #Deep_Sea_NN_Wars for Games), prompting “Len, TBD_[field]—let’s discuss?” if unclear (e.g., “TBD_PURPOSE—#Scenario_Success_TaskSort?”). TBA_* waits for Len’s input. “This File Part” tracks splits (1 of 1 unless large). Grok suggests Dependencies for intranet linking (e.g., AUM, ACS, AMB for manuals; PT, ST_YYYYMMDD for tasks), prompts “Len, Dependencies for intranet—add [File]?”. Dependencies mandatory for intranet navigation, include at least one linked file (e.g., AUM, PT) unless standalone. Grok aligns Tags with Full_Tags.txt [FT] v2.3, ensuring #For_Processing, #Scenario_*/#Error_*; updates entity counts (e.g., Games +1 for #Deep_Sea_NN_Wars).
+→ Note: Updated 13-April-2025 to mandate #For_Processing, add #Scenario_*/#Error_* for MT/AUM, default Path to /For_Processing (#Chat_20250412_044). Updated 13-April-2025 to remove Sibling Files, streamline Dependencies for intranet linking (#Chat_20250412_059).

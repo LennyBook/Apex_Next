@@ -1,0 +1,347 @@
+"""
+main.py - Main game loop and initialization for Deep Sea NN Wars
+Last Modified: 2025-03-09 12:52:06 PST (Updated: 2025-03-10)
+"""
+import pygame
+import os
+import subprocess
+import random
+import time
+from constants import *
+from game_state import GameState
+from game_logic import update_asteroids, handle_mining, handle_trader, handle_nora_cloud, spawn_entities, update_player_movement
+from endings import check_game_over, update_ending_state, reset_ending_state
+from rendering import draw_screen
+from assets import load_assets, play_sound, play_single_sound
+from gameplay_rendering import render_gameplay
+from title_rendering import draw_title_screen
+from ufo_logic import update_ufos
+from datetime import datetime
+
+BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+SOUND_DIR = os.path.join(BASE_DIR, "Sound")
+SCRIPT_DIR = os.path.join(BASE_DIR, "Assets", "Scripts")
+GAMESTATE_DIR = os.path.join(BASE_DIR, "GameState")
+
+# Pygame initialization with error handling
+pygame.mixer.pre_init(44100, -16, 2, 512)
+try:
+    pygame.init()
+    pygame.mixer.init()
+except pygame.error as e:
+    print(f"Pygame init failed: {e}—running without sound")
+    pygame.mixer.init = lambda: None
+
+screen = pygame.display.set_mode((WIDTH, HEIGHT))
+pygame.display.set_caption("Deep Sea NN Wars: Where the Narrative Lies Deep")
+
+def load_last_player():
+    """Load the last player name from file."""
+    path = os.path.join(GAMESTATE_DIR, "last_player.txt")
+    try:
+        os.makedirs(GAMESTATE_DIR, exist_ok=True)
+        with open(path, "r", encoding="utf-8") as f:
+            return f.read().strip()
+    except (IOError, PermissionError) as e:
+        print(f"Failed to load last player (continuing): {e}")
+        return ""
+
+def save_last_player(name):
+    """Save the current player name to file."""
+    path = os.path.join(GAMESTATE_DIR, "last_player.txt")
+    try:
+        os.makedirs(GAMESTATE_DIR, exist_ok=True)
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(name)
+    except (IOError, PermissionError) as e:
+        print(f"Failed to save last player: {e}")
+
+def load_ticker_lines():
+    """Load ticker lines from News subfolders."""
+    ticker_dir = os.path.join(BASE_DIR, "Assets", "Text", "News")
+    all_lines = []
+    for root, _, files in os.walk(ticker_dir):
+        for file in files:
+            if file == "NewsTicker.txt":
+                path = os.path.join(root, file)
+                try:
+                    with open(path, "r", encoding="utf-8") as f:
+                        lines = [line.strip() for line in f if line.strip() and not line.startswith(("Network:", "Tagline:"))]
+                        all_lines.extend(lines)
+                except Exception as e:
+                    print(f"Failed to load ticker {path}: {e}")
+    return all_lines if all_lines else ["No news today—blast away!"]
+
+def main():
+    """Main game loop."""
+    print("Loading assets...")
+    start_time = time.time()
+    assets = load_assets()
+    print(f"Assets loaded in {time.time() - start_time:.2f}s.")
+
+    clock = pygame.time.Clock()
+    running = True
+    last_player_name = load_last_player()
+    ticker_lines = load_ticker_lines()
+
+    while running:
+        dev_mode = False
+        game = GameState(player_name=last_player_name)
+        frame_count = 0
+        name = last_player_name
+        state = "any_key"
+        game.random_key = random.choice([pygame.K_x, pygame.K_z, pygame.K_j, pygame.K_k, pygame.K_l, pygame.K_q])
+        game.ticker_lines = ticker_lines
+        game.ticker_index = 0
+        game.ticker_alpha = 0
+        game.poems = assets["text"].get("Poems/poem1.txt", [])  # Placeholder, expand later
+
+        # Any Key Screen
+        while state == "any_key" and running:
+            screen.fill(BLACK)
+            draw_title_screen(game, frame_count, screen, assets)
+            pygame.display.flip()
+            for event in pygame.event.get():
+                if event.type == pygame.QUIT:
+                    running = False
+                elif event.type == pygame.KEYDOWN:
+                    if event.key == game.random_key:
+                        game.any_key_pressed = True
+                        state = "nfo"
+                        print("Any key pressed, moving to NFO")
+                    elif event.key == pygame.K_ESCAPE:
+                        running = False
+            clock.tick(60)
+            frame_count += 1
+
+        if not running:
+            break
+
+        # NFO + Name Input
+        pygame.mixer.stop()
+        play_single_sound(assets.get("title_sound"), CHANNEL_MAIN, 0.2)
+        print("Background title.wav queued")
+        screen.fill(BLACK)
+        draw_title_screen(game, frame_count, screen, assets)
+        pygame.display.flip()
+        play_sound(assets.get("stingers_sounds", {}), CHANNEL_VOICE, unique=True)
+        print("Stinger queued with fadeout")
+        pygame.mixer.Channel(CHANNEL_VOICE).fadeout(2000)
+        game.show_name = False
+        stinger_start = frame_count
+        namegen_process = None
+
+        while state == "nfo" and running:
+            if frame_count - stinger_start >= 180 and not game.show_name:  # ~3s
+                game.show_name = True
+                pygame.time.wait(5000)  # 5s delay
+                play_sound(assets.get("welcome_sounds", {}), CHANNEL_VOICE, unique=True)
+                play_sound(assets.get("name_sounds", {}), CHANNEL_VOICE, unique=True)
+                # Launch NameGen.sh
+                if not namegen_process:
+                    try:
+                        namegen_path = os.path.join(SCRIPT_DIR, "NameGen.sh")
+                        subprocess.Popen(["bash", namegen_path, game.player_name], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+                        print(f"Started NameGen.sh for {game.player_name}")
+                        namegen_process = True
+                    except Exception as e:
+                        print(f"NameGen.sh failed: {e}")
+
+            for event in pygame.event.get():
+                if event.type == pygame.QUIT:
+                    running = False
+                elif event.type == pygame.KEYDOWN and game.show_name:
+                    keys = pygame.key.get_pressed()
+                    try:
+                        if event.key == pygame.K_RETURN:
+                            if game.name_change_confirm:
+                                if game.name_change_selection == "Y":
+                                    game.player_name = name
+                                    game.name_variants = game._generate_name_variants(name)
+                                    save_last_player(name)
+                                    last_player_name = name
+                                    game.intro_shown = True
+                                    state = "intro"
+                                    pygame.mixer.fadeout(500)
+                                    intro_sound = assets["player_name_sounds"].get(name, {}).get(f"welcome_{game.selected_voice}.wav")
+                                    play_single_sound(intro_sound or os.path.join(SOUND_DIR, "Startup", "Story", "story.wav"), CHANNEL_MAIN)
+                                    print("New name confirmed, intro sound queued")
+                                elif game.name_change_selection == "N":
+                                    name = last_player_name
+                                    game.player_name = name
+                                    game.name_variants = game._generate_name_variants(name)
+                                    del game.name_change_confirm
+                                    print("Name change cancelled")
+                            elif name and name != last_player_name and last_player_name:
+                                game.name_change_confirm = True
+                                game.name_change_selection = "N"
+                                game.name_entered = True
+                            elif name:
+                                game.player_name = name
+                                game.name_variants = game._generate_name_variants(name)
+                                save_last_player(name)
+                                last_player_name = name
+                                game.intro_shown = True
+                                state = "intro"
+                                pygame.mixer.fadeout(500)
+                                intro_sound = assets["player_name_sounds"].get(name, {}).get(f"welcome_{game.selected_voice}.wav")
+                                play_single_sound(intro_sound or os.path.join(SOUND_DIR, "Startup", "Story", "story.wav"), CHANNEL_MAIN)
+                                print("Name locked, intro sound queued")
+                        elif event.key == pygame.K_ESCAPE and not game.name_change_confirm:
+                            running = False
+                        elif event.key == pygame.K_BACKSPACE:
+                            name = name[:-1] if name else ""
+                            game.player_name = name
+                            game.backspace_held = 1
+                        elif game.name_change_confirm:
+                            if event.key == pygame.K_y:
+                                game.name_change_selection = "Y"
+                            elif event.key == pygame.K_n:
+                                game.name_change_selection = "N"
+                        elif event.key not in (pygame.K_RETURN, pygame.K_ESCAPE):
+                            name += event.unicode if event.unicode else ""
+                            game.player_name = name
+                    except Exception as e:
+                        print(f"Name input error: {e}")
+
+            if keys[pygame.K_BACKSPACE] and name and game.show_name:
+                game.backspace_held += 1
+                if game.backspace_held > 10 and game.backspace_held % 5 == 0:
+                    name = name[:-1]
+                    game.player_name = name
+            else:
+                game.backspace_held = 0
+
+            screen.fill(BLACK)
+            draw_title_screen(game, frame_count, screen, assets)
+            pygame.display.flip()
+            clock.tick(60)
+            frame_count += 1
+
+        if not running:
+            break
+
+        # Intro Sequence
+        while state == "intro" and running:
+            screen.fill(BLACK)
+            draw_title_screen(game, frame_count, screen, assets)
+            if game.intro_phase == "done":
+                state = "launch"
+                pygame.mixer.fadeout(500)
+                play_sound(assets.get("prepare_sounds", {}), CHANNEL_VOICE, unique=True)
+                game.launch_transition = True
+                print("Prepare sound queued, starting launch")
+            pygame.event.pump()
+            pygame.display.flip()
+            clock.tick(60)
+            frame_count += 1
+
+        if not running:
+            break
+
+        # Launch Transition
+        while state == "launch" and running:
+            screen.fill(BLACK)
+            draw_title_screen(game, frame_count, screen, assets)
+            pygame.display.flip()
+            frame_count += 1
+            clock.tick(60)
+            if frame_count % 60 == 0:
+                state = "game"
+                game.launch_transition = False
+                play_sound(assets.get("launch_sounds", {}), CHANNEL_VOICE, unique=True)
+                game.game_started = True
+                game.game_over = False
+                game.ticker_queue = ticker_lines
+                play_single_sound(assets.get("background_music"), CHANNEL_MAIN, 0.5, fade_ms=2000)
+                print("Launch sound queued, entering game")
+
+        if not running:
+            break
+
+        # Gameplay Loop
+        while state == "game" and running:
+            events = pygame.event.get()
+            for event in events:
+                if event.type == pygame.QUIT:
+                    running = False
+                elif event.type == pygame.KEYDOWN:
+                    if event.key == pygame.K_q:
+                        game.quit_confirm = True
+                    elif event.key == pygame.K_p:
+                        game.paused = not game.paused
+                    elif event.key == pygame.K_b:
+                        game.spawn_menu_active = not game.spawn_menu_active
+
+            if game.quit_confirm:
+                keys = pygame.key.get_pressed()
+                if keys[pygame.K_y]:
+                    running = False
+                elif keys[pygame.K_n]:
+                    game.quit_confirm = False
+
+            if not game.paused:
+                keys = pygame.key.get_pressed()
+                update_asteroids(game)
+                spawn_entities(game, frame_count)
+                update_player_movement(game, keys)
+                handle_mining(game, keys)
+                handle_trader(game, keys)
+                handle_nora_cloud(game)
+                update_ufos(game, frame_count, assets, dev_mode)
+                update_ending_state(game, events)
+                is_over, ending_key = check_game_over(game)
+                if is_over:
+                    game.game_over = True
+                    game.ending_key = ending_key
+                    game.game_over_docking = ending_key in ("rapture_ending", "evil_ending", "zen_ending")
+                    state = "game_over"
+                    play_single_sound(assets["player_sounds"].get("player_destroyed.wav"), CHANNEL_EFFECTS, unique=True)
+
+            screen.fill(BLACK)
+            draw_screen(game, frame_count, screen, assets)
+            pygame.display.flip()
+            clock.tick(60)
+            frame_count += 1
+
+        # Game Over Loop
+        while state == "game_over" and running:
+            for event in pygame.event.get():
+                if event.type == pygame.QUIT:
+                    running = False
+                elif event.type == pygame.KEYDOWN:
+                    if event.key == pygame.K_q:
+                        running = False
+                    elif event.key == pygame.K_n:
+                        state = "any_key"
+                        reset_ending_state(game)
+                        game.__init__(player_name=last_player_name)
+                    elif event.key == pygame.K_c and game.continue_count < 2 and not game.game_over_docking:
+                        game.continue_count += 1
+                        game.lives = 3
+                        game.health = 100
+                        game.game_over = False
+                        state = "game"
+                    elif event.key == pygame.K_w and game.game_over_docking:
+                        game.woke_mode = not game.woke_mode
+                        if game.woke_mode:
+                            play_sound(assets["safespace_sounds"].get("Spawn", {}), CHANNEL_VOICE, unique=True)
+
+            if not game.game_over_sound_played:
+                alignment = "Good" if game.ending_key == "rapture_ending" else "Evil" if game.ending_key == "evil_ending" else "Secular" if game.ending_key == "zen_ending" else "Freedom"
+                song = random.choice(list(assets["game_over_songs"].get(alignment, {}).values()))
+                play_single_sound(song, CHANNEL_MAIN, 0.5, fade_ms=2000)
+                game.game_over_sound_played = True
+
+            screen.fill(BLACK)
+            draw_screen(game, frame_count, screen, assets)
+            game.game_over_fade_timer = max(0, game.game_over_fade_timer - 1)
+            pygame.display.flip()
+            clock.tick(60)
+            frame_count += 1
+
+    pygame.mixer.stop()
+    pygame.quit()
+
+if __name__ == "__main__":
+    main()

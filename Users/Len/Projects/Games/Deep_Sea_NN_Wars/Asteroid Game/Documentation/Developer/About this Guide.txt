@@ -1,0 +1,32 @@
+--- About this Guide ---
+Last Updated: February 27, 2025
+Purpose: Explains the documentation for Deep CNN Wars, how Grok Chats work, and their role in session management.
+
+--- Overview ---
+This documentation helps you build, run, and package Deep CNN Wars, a satirical space shooter developed with Grok (xAI). It’s split into:
+- Documentation/OSX/: Setup for macOS Sequoia 15.4.
+- Documentation/Windows/: Setup for Windows 11.
+- Documentation/Grok Chats/: Session logs and status updates.
+- Documentation/Player/: Future home of the User Manual (player-facing).
+- Documentation/Developer/: Dev guides (Status Updates.txt, About this Guide.txt, Building the Manual.txt).
+- Final User Manual: A hilarious 18+ bonus with art, tips, and satire—coming soon!
+
+--- What Are Grok Chats? ---
+Grok Chats are text dumps (grok_chat_<date_time>.txt) of our conversations. They include:
+- Date/Time and Session ID: When and what session.
+- Chat Log: What we’ve said.
+- Current State: Files, tasks, status.
+
+--- How They Help Grok ---
+If our session drops, paste the latest Grok Chat back to me—I’ll pick up without re-uploading .py files. To restart:
+1. Grab the latest from Documentation/Grok Chats/.
+2. Paste it to Grok—I’ll sync up fast.
+
+--- Expanding This Guide ---
+For your User Manual:
+1. Game Overview: Story, goals, controls.
+2. Troubleshooting: Errors and fixes.
+3. Folder Structure: Sound/, News/, etc.
+4. Tips from Len: Dev insights.
+5. Grok’s Role: My coding/debugging help.
+6. Version History: Session milestones.

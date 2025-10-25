@@ -1,0 +1,20 @@
+Grok Context for Deep Sea NN Wars - v2.5 (March 13, 2025)
+
+--- Intent ---
+- Len’s vision: 2069 snarky shooter, mysterious arcs, parody with depth - rebuild .py files for playtesting.
+- My role: Lock in chat details, update .txt files, prep patches post-confirmation.
+
+--- Chat Summary ---
+- Stories: 4 arcs - God (no names), Lucifer ([firstname]/[nickname], "Lord [lastname]"), Zen ("padawan"), Liberty ([firstname] [lastname]).
+- Scrolls: 60 (15/arc) - God (3-5 "L."), Lucifer (no names), Zen ("padawan"), Liberty ([lastname]/initial).
+- Poems: 29 to dev, 20-30 new (50c) - arc/UFO parody.
+- SMS: 40 (10/type), 4th-wall-breaking - to *Text/SMS/*.
+- Ticker: Scrape real news, parody in *Text/News/* - TBD balance.
+- UFOs: 16 total, 8 coded (CNN, ClimateCrisis, OrangeManBad, Pharma, DEI, ISIS, DOGE, TRUMP), 8 to code (Angel, Demon, NGO, NORA, PlannedParenthood, VoxPop, Hare Krishna, Grok) - DEI detailed, full qualities pending.
+- Safe Spaces: Invulnerability, -5 pts/sec, DEI recharge/crash - patch ready.
+- Battleships/Helper Ships: Conceptual - DEI Dreadnought, Pharma Frigate, VoxPop Vanguard.
+- CTD: SyntaxError in *gameplay_rendering.py* - rebuild will overwrite.
+
+--- Workflow ---
+- Updated .txt files - exclude prior superseded designs, *grokfix_files* (remade by Len).
+- Next: Rebuild master .py files (*main.py*, *game_logic.py*, etc.) post-confirmation.

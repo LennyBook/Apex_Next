@@ -1,0 +1,37 @@
+Power-Ups for Deep Sea NN Wars: Where the Narrative Lies Deep
+Date: March 05, 2025
+Note: Based on chat data (March 04–05). Expand as mechanics are finalized.
+
+--- Current Power-Ups ---
+1. Homing Missiles (M)
+   - Description: Locks onto nearest UFO or asteroid, deals double damage.
+   - Trigger: Press ‘M’ key.
+   - Source: Drops from UFO kills (e.g., Demon, ISIS types).
+   - Status: Implemented in game_logic.py.
+
+2. Hyperspace (H)
+   - Description: Teleports player to random safe location, avoids damage for 2 seconds.
+   - Trigger: Press ‘H’ key.
+   - Source: Mining asteroids or Zen mothership blessing.
+   - Status: Implemented in game_logic.py.
+
+--- Planned Power-Ups ---
+3. Alignment Boost
+   - Description: Temporarily shifts alignment (e.g., +10% Zen, -10% Evil).
+   - Trigger: Collect from Holy Trinity or Lucifer mothership encounters.
+   - Status: Pending in powerups.py.
+
+4. Shield Recharge
+   - Description: Restores 50% health to player ship.
+   - Trigger: Rare drop from Angel UFO or mining.
+   - Status: Pending in powerups.py.
+
+5. Funding Spike
+   - Description: Instant $5T USAID boost, risks alignment shift if Evil-aligned.
+   - Trigger: Destroy ISIS UFO or complete mining run.
+   - Status: Pending in game_logic.py, game_state.py.
+
+--- Notes ---
+- Power-ups tied to UFO kills, mining, or mothership events.
+- Balance TBD: Duration, drop rates, stacking limits.
+- Visuals: Add to assets.py (e.g., glowing orb for Hyperspace, missile icon for M).

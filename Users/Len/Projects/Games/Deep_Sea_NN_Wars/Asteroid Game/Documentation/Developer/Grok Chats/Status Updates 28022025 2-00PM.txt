@@ -1,0 +1,52 @@
+--- Status Updates ---
+Last Updated: February 28, 2025, ~11:00 AM CET
+Purpose: Tracks ongoing work, pending tasks, and ideas for Deep CNN Wars.
+
+- In Progress:
+  - Game testing: Runs with Feb 27 .py updates—Dev Mode, UFOs (NGO, Demon, Angel, Jesus/Satan/Zen Motherships), endings, funding flashes.
+  - Post-build housekeeping: Backups (20250227_v2/), Grok Chats/ created, OSX rename pending.
+  - Screenshot processing: Feb 27 shots for manuals.
+  - Received all .py files: main.py, rendering.py, ufo_logic.py, game_state.py, game_logic.py, constants.py, assets.py.
+  - Crash resolved: assets.py updated (Sound/Songs/Satan → Sound/Satan/Hell).
+  - New .py structure: Split game_logic.py into game_logic.py (slimmed), ufo_logic.py (expanded), powerups.py (new), endings.py (new)—8 files total built.
+  - New mechanics: Mothership linger (30s Saved/Left Behind, Damned/Unleashed), power-ups (Hellfire Missiles, Divine Bolt, Grace Strike), intent-based funding colors (evil=green up/red down, good=red up/green down, neutral=yellow balance/orange drift), Zen docking ending.
+
+- Pending:
+  - Test new .py files: Verify Mothership mechanics, power-up effects, funding colors, ending cutscenes.
+  - Polish spawn rates: Adjust from testing (all frequent) to final (Jesus/Satan/ISIS rare, tied to funding/kills).
+  - UI tweaks: Bigger Pirate Radio text/art, news ticker scroll, game over ASCII logo.
+  - Balance funding: Ensure 10-15 min gameplay (±10-20% from $35T start).
+  - Debug post-split: Watch for new CTDs (e.g., import errors, sound paths).
+
+- Ideas Queue:
+  1. Pause stops sound (done in main.py).
+  2. Pirate Radio text bigger with art (pending).
+  3. Revert ship spawn position for animation (pending).
+  4. Ship respawn random, no pause, instant flash/move (pending).
+  5. Game over ASCII logo like opening screen (pending).
+  6. UFO destroy sound precedence, fade others (pending).
+  7. Safe space sound 2-sec delay, no repeat per visit (pending—current 2-sec delay implemented).
+  8. News ticker bigger, bordered, TV-style scroll (pending—bordered, needs size/scroll tweak).
+  9. Custom headlines from News/ subfolders (done—CNN, InfoWars, Parody, Technology).
+  10. CNN funding shifts ticker bias, 0 funding cuts CNN (partially done—weights in game_logic.py).
+  11. Rename vi to nameGen.sh (pending).
+  12. ASCII logo for “Deep CNN Wars” + tagline (pending).
+  13. Thrust visual tweak (not fire, not mop) (pending).
+  14. 6-min random sound from Sound/Special/StopPlaying (done in game_logic.py).
+  15. Continue from game over with stats, fewer lives (done—3, 2, 1 in main.py).
+  16. UFO destroy sound every 3-5 hits, collision always (partially done—ufo_logic.py, needs precedence).
+  17. Safe space one sound per hover, retrigger on re-entry (pending—current retrigger in game_logic.py).
+  18. Debt display tweak (National Debt, Debt per Citizen only) (done in rendering.py).
+  19. New UFO: Planned Parenthood (done Feb 28—funding boost in ufo_logic.py).
+  20. UFO spawn rates (Jesus/ISIS rare, ISIS to player—testing fast now) (done in ufo_logic.py, needs polish).
+  21. Jesus UFO hover, suck-in mechanics (Mothership entry done in endings.py).
+  22. NORA UFO with chemtrails (pending).
+  23. Satan UFO with power-ups/penalties (Mothership done in endings.py).
+  24. Player name audio for key events (game over, rapture, Satan, funding 0) (partially done—game over in endings.py).
+  25. Create Documentation/Grok Chats/ (done!), add News/Technology/ (done!).
+  26. Rename Documentation/Mac/ to Documentation/OSX/ (post-build).
+  27. Update guides for Windows 11 and macOS Sequoia 15.4 (post-build).
+  28. Add Grok Easter eggs (GROKCRASH in game_logic.py).
+  29. Incorporate Sound/Special/Insults/ into gameplay (pending).
+  30. Add Grok UFO with taunt “Built by xAI, crashed by Len!” (pending).
+  31. Add insight Easter eggs (10 total—Egg Fu Yung set in game_logic.py/endings.py).

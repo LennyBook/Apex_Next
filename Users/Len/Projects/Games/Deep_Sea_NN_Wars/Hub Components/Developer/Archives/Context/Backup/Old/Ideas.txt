@@ -1,0 +1,46 @@
+# Ideas.txt
+# Deep Sea NN Wars - Concepts Tracked
+# Date: 2025-03-12
+
+# In (Implemented)
+- Intro: “Screens, TikTok” + “gleam in your eye” + scroll nods, title_rendering.py
+- E-Scrolls: Lore (rude-to-cucked), Echoes (creative-to-warning), Fate (child-to-fate), assets.py
+- Mothership Puff: God (souls), Lucifer (lies), Zen (mismatch), ufo_logic.py
+- Mutineers: Pirate, Freedom, Soy, Mulatto, game_logic.py
+- UFO Alignment: Evil (red), Good (white), Zen (blue), Liberty (yellow), ufo_logic.py
+- Ranks: E-Mat, EMF, EMW, EMX
+- Endings: 4 base + 3 “Stay Behind”
+- Poems: 12 drops (#1, #2, #5, #7, #8, #9, #12, #13, #23, #25, #27, #28)
+- Safe Spaces: DEI crashes, taunts
+
+# Incoming (Pending)
+- Comic: 5-10 pages, manual/cutscenes, assets.py
+- UFO Evolution: Woke (botox), Good (cracks), Climate (fire/ice), Pharma (needles), ufo_logic.py
+- Animations: Hit (flash), Explode (burst), Thrust (jets), gameplay_rendering.py
+- Helper Ships: VoxPop rigs, mid-game aid, game_logic.py
+- Libertarian End: 1T fund, three motherships, game_over_rendering.py
+- SMS: Full 10, 3-5 min start, 1-2 min after, game_logic.py
+- Standalone Stories: Updated timelines, Assets/Text/Story/
+
+# Being Thought About
+- Zork-Style Puzzler: Culture wars, deeper motives, future nod
+- Scroll Economy Impact: Mothership buffs (e.g., +accuracy), game_state.py
+- Mulatto Taunt: “Spill yer latte, [nickname]?”, game_logic.py
+- NORA Clouds: Chemtrail visuals, gameplay_rendering.py
+- Pirate Poetry: Mid-arc “permission to berth”, assets.py
+- UFO Swarms: Smaller early, evolve mid-game, ufo_logic.py
+- AI Danger Depth: Echoes late arc, more Skynet risk?, assets.py
+- Fate’s Tragic End: Cadet’s fate open, prophetic echo, assets.py
+- Pirate Lineage: Redbeard to Barnacle Balls, generational shift, assets.py
+
+
+
+Imminent:
+- Trigger Sensitive: “HowCanI.wav,” Pronoun Patrol
+- Ticker: *Text/News/One Liners/Newsticker.txt*
+- Helper Ships: F-key backup
+Thoughts:
+- Speedrun leaderboard
+- Battleships: DEI, Pharma, VoxPop
+- Resistance Rising: 15 scrolls
+- Jibes: Mormons, Springer chaos

@@ -1,0 +1,54 @@
+import os
+
+BASE_DIR = "/Users/len/Downloads/Deep Sea NN Wars/"
+PYTHON_DIR = os.path.join(BASE_DIR, "Assets", "Python")
+TEMP_FILE = os.path.join(BASE_DIR, "temp_patch.txt")
+
+def apply_patch():
+    """Patch a .py game file from a temp file you paste into."""
+    print("Which game file to patch? (e.g., main.py, game_state.py)")
+    filename = input("Enter filename: ").strip()
+    if not filename.endswith(".py"):
+        filename += ".py"
+    
+    filepath = os.path.join(PYTHON_DIR, filename)
+    if not os.path.exists(PYTHON_DIR):
+        print(f"Error: {PYTHON_DIR} not found—check your game folder.")
+        return
+    
+    print("\nFollow these steps:")
+    print(f"1. Open TextEdit (or any text editor).")
+    print(f"2. Paste my full {filename} code (Command+V).")
+    print(f"3. Save it as: {TEMP_FILE}")
+    print(f"   - In TextEdit: File > Save, type the path, uncheck 'If no extension...'")
+    print(f"4. Come back here and press Enter.")
+    input("Press Enter when you've saved the file: ")
+    
+    if not os.path.exists(TEMP_FILE):
+        print(f"Error: {TEMP_FILE} not found—did you save it?")
+        return
+    
+    try:
+        with open(TEMP_FILE, "r") as f:
+            content = f.read().strip()
+        if not content:
+            print(f"Error: {TEMP_FILE} is empty—paste the code first.")
+            return
+        
+        with open(filepath, "w") as f:
+            f.write(content)
+        print(f"Patched {filepath} successfully!")
+        
+        with open(filepath, "r") as f:
+            lines_written = len(f.readlines())
+        print(f"Wrote {lines_written} lines to {filename}.")
+        
+        os.remove(TEMP_FILE)
+        print(f"Cleaned up: {TEMP_FILE} deleted.")
+    except IOError as e:
+        print(f"Error writing file: {e}")
+    except Exception as e:
+        print(f"Unexpected error: {e}")
+
+if __name__ == "__main__":
+    apply_patch()

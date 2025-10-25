@@ -1,0 +1,88 @@
+File: Deep_Sea_NN_Wars_Project_Tasks.txt
+Purpose: Tracks Tasks for Deep Sea NN Wars Development
+Path: Downloads/Apex/Tools/For_Processing/Deep_Sea_NN_Wars/
+Envisioned by Len: 25-February-2025
+Version: 2.0.1
+Dependencies: [Multi_Tool.py, Full_Tags.txt, Deep_Sea_NN_Wars_Hub.txt, Deep_Sea_NN_Wars_Outline.txt, Deep_Sea_NN_Wars_Manual.txt, Deep_Sea_NN_Wars_User_Guide.txt]
+Tags: [#Deep_Sea_NN_Wars, #Task_Management, #Live_Task, #High_Priority, #Narrative_Themes, #Mechanics]
+Status: In_Progress
+Grokked by Len and Grok: 22-April-2025
+This File Part: 1 of 1
+Entity Count: Tasks: ~100
+
+[Live Tasks]
+- DSNNW-T001: Discuss tag rules for #Live_Task, #Unclassified in Apex chats. #Live_Task, #Chat-Process, #System, #High_Priority, 22/04/2025
+- DSNNW-T002: Draft Pirate_AI arc for Narrative_Hub.txt. #In_Progress, #02-Narrative, #Pirate_AI_Arc, #High_Priority, #Chat-20250403-046
+- DSNNW-T003: Clarify Flask_UI scope (Apex-wide or DSNNW-specific). #Live_Task, #Flask_UI, #Medium_Priority, 22/04/2025
+- DSNNW-T004: Confirm Deep_Sea_NN_Wars_Project_Tasks.txt organization (section-based vs. hybrid). #Live_Task, #Structure, #High_Priority, 22/04/2025
+- DSNNW-T005: Verify Section_Masters/ organization (e.g., sub-directories). #Live_Task, #Structure, #Medium_Priority, 22/04/2025
+- DSNNW-T006: Define initial tag rules (e.g., naming conventions). #Live_Task, #System, #High_Priority, 22/04/2025
+- DSNNW-T007: Specify outline usage (posts or stored files). #Live_Task, #System, #Medium_Priority, 22/04/2025
+- DSNNW-T008: Test DSNNW Hub and tasks with Grok prompts (e.g., “Need Narrative_Hub.txt?”). #Live_Task, #Deep_Sea_NN_Wars, #High_Priority, 22/04/2025
+
+[Completed Tasks]
+- DSNNW-T009: Patched rendering.py with patcher.py v1.3. #Did, #Done-Final, #05-Game-Engine, 31/03/2025, #Chat-20250403-034
+- DSNNW-T010: Fixed MB.txt path in patcher.py. #Did, #Done-Final, #07-Folder-Structure, 31/03/2025, #Chat-20250403-034
+- DSNNW-T011: Shared MB Section 00 and TGDR kickoff. #Did, #Done-Final, #Structure, 03/04/2025, #Chat-20250403-034
+- DSNNW-T012: Processed chat chunks into .txt files. #Did, #Done-Final, #Chat-Process, 03/04/2025, #Chat-20250403-034
+- DSNNW-T013: Updated TGDR with time tracking and Tasks formatting. #Did, #Done-Final, #Structure, 03/04/2025, #Chat-20250403-034
+- DSNNW-T014: Locked TGDR with new project kickoff process. #Did, #Done-Final, #Structure, 03/04/2025, #Chat-20250403-034
+- DSNNW-T015: Updated MB Sections 00-15 with masters. #Did, #Done-Final, #Structure, 03/04/2025, #Chat-20250403-034
+- DSNNW-T016: Logged 46 UFOs. #Did, #Done-Final, #09-UFO-Framework, 28/03/2025, #Chat-20250403-046
+- DSNNW-T017: Updated MB INDEX and UFO Framework with categories. #Did, #Done-Final, #09-UFO-Framework, 27/03/2025, #Chat-20250403-046
+
+[In Progress]
+- DSNNW-T018: Split 46 UFOs into .txt files. #In_Progress, #09-UFO-Framework, #UFO_Types, 28/03/2025, #Chat-20250403-046
+- DSNNW-T019: Sync MB sections 03-09 with Len’s updates. #In_Progress, #Structure, 29/03/2025
+- DSNNW-T020: Integrate Parts 5-9, 38-41 into MB. #In_Progress, #02-Narrative, #Narrative_Themes, 30/03/2025
+- DSNNW-T021: Refine random drop logic in game_logic.py. #In_Progress, #05-Game-Engine, #To-Test, 25/03/2025, #Chat-20250403-048
+- DSNNW-T022: Integrate UFO data into external .txt files. #In_Progress, #09-UFO-Framework, 28/03/2025, #Chat-20250403-046
+- DSNNW-T023: Flesh sub-story .txt files (Pirates_Voyage.txt, Pilgrims_Journey.txt, Echoes_of_AI_Ascendance.txt, New_Settlers.txt). #In_Progress, #02-Narrative, #Narrative_Themes, 29/03/2025
+- DSNNW-T024: Update MB with full tag set and TOC expansion. #In_Progress, #Structure, 03/04/2025
+- DSNNW-T025: Build chat_parser.py for 12/03/2025-03/04/2025 chats. #In_Progress, #Chat-Process, #Features, 03/04/2025
+- DSNNW-T026: Organize TGDR tags and sections for clarity. #In_Progress, #Structure, 03/04/2025
+- DSNNW-T027: Build chat_parser.py—project-aware, TOC-driven, offline sorting. #In_Progress, #Chat-Process, #Features, 03/04/2025
+
+[Work in Progress - High Priority]
+- DSNNW-T028: Share 12 .py files for Game Engine to assess CTDs. #To-Test, #05-Game-Engine, #Important, 30/03/2025, #Chat-20250403-033
+- DSNNW-T029: Flesh Pirate-Zen, AI, Settlers arcs in sub-story .txt files. #Future-WIP, #02-Narrative, #Narrative_Themes, 31/03/2025
+- DSNNW-T030: Share raw #Chat-20250330-047 to -071 posts for poem context. #02-Narrative, #Narrative_Themes, 30/03/2025
+
+[Work in Progress - Medium Priority]
+- DSNNW-T031: Dev/god mode menu in game_logic.py. #Pending-Mechanics, #05-Game-Engine, #Medium, 31/03/2025
+- DSNNW-T032: Test nameGen.sh audio output with Intro.txt. #To-Test, #08-Runtime-Systems, #Medium, 31/03/2025, #Chat-20250403-045
+- DSNNW-T033: Recovery mechanics for Safe Spaces. #Future-WIP, #12-Safe-Spaces, #Medium, TBA
+- DSNNW-T034: Plain Text in Console for text display. #Future-WIP, #05-Game-Engine, #Medium, 31/03/2025
+- DSNNW-T035: Pygame with Text Rendering. #Future-WIP, #05-Game-Engine, #Medium, 31/03/2025
+- DSNNW-T036: Canva .PNG as Image for text display. #Future-WIP, #05-Game-Engine, #Medium, 31/03/2025
+- DSNNW-T037: Speech Bubble for text display. #Future-WIP, #05-Game-Engine, #Medium, 31/03/2025
+- DSNNW-T038: Typewriter Effect for text display. #Future-WIP, #05-Game-Engine, #Medium, 31/03/2025
+- DSNNW-T039: Combo Fit (.pngs + ticker) for text display. #Future-WIP, #05-Game-Engine, #Medium, 31/03/2025
+
+[Backburner]
+- DSNNW-T040: Logo and porting—share join_and_chunk.py output. #Next, #07-Folder-Structure, 31/03/2025, #Chat-20250403-044
+- DSNNW-T041: Update chunker.py to parse timestamps/tags. #Next, #Chat-Process, 31/03/2025
+- DSNNW-T042: Discuss Lucifer-AI link after UFO master list shared. #Next, #02-Narrative, 30/03/2025
+- DSNNW-T043: Sync local TGDR/MB updates from 02/04/2025. #Next, #Structure, 03/04/2025
+- DSNNW-T044: Discuss chat_parser.py and tester tools (e.g., playtester_feedback.py). #Next, #Chat-Process, 03/04/2025
+- DSNNW-T045: Flesh MB sections (e.g., 03) Narrative) from old chat chunks. #Next, #02-Narrative, 03/04/2025
+- DSNNW-T046: Build playtester_feedback.py for tester feedback. #Next, #16-Project-Teamwork, 03/04/2025, #Chat-20250403-033
+- DSNNW-T047: Share 12 .py files including endings.py for act mechanics. #Next, #02-Narrative, 03/04/2025
+- DSNNW-T048: Sort Mixed_Bucket.txt into Deep Sea/Essay MBs. #Future-WIP, #Structure, 03/04/2025
+- DSNNW-T049: Resolve UFO count conflicts (50 vs. 46). #To_Clarify, #09-UFO-Framework, 03/04/2025, #Chat-20250403-046
+- DSNNW-T050: Process old chunks into Deep Sea MB—sort out-of-order chats. #Next, #Structure, 03/04/2025
+- DSNNW-T051: Riff 12 .py files into Game Engine. #Next, #05-Game-Engine, 03/04/2025
+- DSNNW-T052: Explore TextAdventure crossover—text input, puzzles. #Future-WIP, #Text_Adventure, 03/04/2025, #Chat-20250403-033
+- DSNNW-T053: Flesh out web radio and scene music overrides in gameplay_rendering.py. #Next, #08-Runtime-Systems, 03/04/2025, #Chat-20250403-045
+- DSNNW-T054: Flesh out “Oddly Shaped” spheres mechanics in game_logic.py. #Next, #11-Drops, 03/04/2025, #Chat-20250403-048
+- DSNNW-T055: Flesh out “Oddly Shaped” spheres tool purchase mechanics. #Next, #15-Trading_Shopping, 03/04/2025, #Chat-20250403-052
+- DSNNW-T056: Define dev and tester roles, feedback mechanics. #Next, #16-Project-Teamwork, 03/04/2025, #Chat-20250403-053
+
+[Unclassified]
+- DSNNW-T057: Confirm priority—UFO examples, .py files, or other. #Unclassified, #To_Clarify, 31/03/2025, #Chat-20250403-033
+- DSNNW-T058: Discuss human vs. Grok inference, gap-filling for parser.py. #Unclassified, #Essay_Fuel, 03/04/2025, #Chat-20250403-049
+- DSNNW-T059: Merge 00) + 01) into 01) Tasks as structural tweak. #Unclassified, #Structure, 31/03/2025, #Chat-20250403-037
+
+[Manuals and Guides]
+- DSNNW-T100: Draft Deep_Sea_NN_Wars_Manual.txt (development processes, task workflows). #Next, #Manual, #Low_Priority, 22/04/2025
+- DSNNW-T101: Draft Deep_Sea_NN_Wars_User_Guide.txt (gameplay, UI navigation). #Next, #User_Guide, #Low_Priority, 22/04/2025

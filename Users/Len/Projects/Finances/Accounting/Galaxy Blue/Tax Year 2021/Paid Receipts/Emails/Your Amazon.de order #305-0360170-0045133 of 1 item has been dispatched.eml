@@ -1,0 +1,1529 @@
+Return-path: <202102011622151e2f144cfac146cc87b45a5257a0p0eu@bounces.amazon.de>
+Original-recipient: rfc822;len.gillespie@me.com
+Received: from ms11p00im-qufv17080801.me.com by mr91p58ic-ztfb07101301 (mailgateway 2101B169)
+	with SMTP id 7f8e0895-3b17-4d30-a9df-c875eb95c7df 
+	for <len.gillespie@me.com>; Mon, 1 Feb 2021 16:22:20 GMT
+X-Apple-MoveToFolder: INBOX 
+X-Apple-Action: MOVE_TO_FOLDER/INBOX
+X-Apple-UUID: 7f8e0895-3b17-4d30-a9df-c875eb95c7df
+Received: from a1-163.smtp-out.eu-west-1.amazonses.com (a1-163.smtp-out.eu-west-1.amazonses.com [54.240.1.163])
+	by ms11p00im-qufv17080801.me.com (Postfix) with ESMTPS id B513E194CBFF
+	for <len.gillespie@me.com>; Mon,  1 Feb 2021 16:22:17 +0000 (UTC)
+X-ICL-SCORE: 3.3330332300
+X-ICL-INFO: GAtbVUseBVFGSVVESgMGUldZCh4MXUMRSFsIVVhDQ19XFwkZHRIWBxFEREVIAgdSR0lXRk4CBFNA
+ SANFHgECVhYfBxRJBAABFkFRFUwFV1dHTFEWSEAGBwA5BBgNXlUHBlcHGhlKWQxbHQNVWFZSX1cY
+ CxYCX1hMERxEVwtZRl9XTFJZSgQGTERXV0FLEhYKEBUJSlpRB09ET1VZC11CElgWEwNWVUNPAhwV
+ A1UBGAMYGBwYFkNTEVsaCRpaEEYWB0REFkkdB1RGVxUaDEAbDQANSBINHUEHBg1LRlZRWwMPFggE
+ HUMYARoURFccVAtAFBQHDRdeGAYQVQcaGUpZDAYcFVkbX1tAVRQPE0USClJESVRHSQcBVxBPUBMe
+ UVBPFxxeTkwIUFRYS1ETTh0CABRMSxUdAVdPTBxQT0kCUwQTQQJPVQAGUkVJVjcdRRsVEAoSWkke
+ Vw8UAwkZC1VFTBYWC0laEEQBSFsKEhYeUQsZFQMECFlTIhgcSBQXXRQ=
+Authentication-Results: dmarc.icloud.com; dmarc=pass header.from=amazon.de
+x-dmarc-info: pass=pass; dmarc-policy=quarantine; s=r1; d=r1
+x-dmarc-policy: v=DMARC1; p=quarantine; pct=100; rua=mailto:dmarc-reports@bounces.amazon.com; ruf=mailto:dmarc-reports@bounces.amazon.com
+Authentication-Results:dkim-verifier.icloud.com;
+	dkim=pass (1024-bit key) header.d=amazon.de header.i=@amazon.de header.b=DNIcMUkQ
+Authentication-Results:dkim-verifier.icloud.com;
+	dkim=pass (1024-bit key) header.d=amazonses.com header.i=@amazonses.com header.b=KzRtSQIK
+Authentication-Results: spf.icloud.com; spf=pass (spf.icloud.com: domain of 202102011622151e2f144cfac146cc87b45a5257a0p0eu@bounces.amazon.de designates 54.240.1.163 as permitted sender) smtp.mailfrom=202102011622151e2f144cfac146cc87b45a5257a0p0eu@bounces.amazon.de
+Received-SPF: pass (spf.icloud.com: domain of 202102011622151e2f144cfac146cc87b45a5257a0p0eu@bounces.amazon.de designates 54.240.1.163 as permitted sender) receiver=p00-spfmilter-65c4c4cd84-xvpdp; client-ip=54.240.1.163; helo=a1-163.smtp-out.eu-west-1.amazonses.com; envelope-from=202102011622151e2f144cfac146cc87b45a5257a0p0eu@bounces.amazon.de
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=ivrcnh6lde2bibpvjbrvhidms5kjngko; d=amazon.de; t=1612196536;
+	h=From:Reply-To:To:Message-ID:Subject:MIME-Version:Content-Type:Date;
+	bh=9XRVY30AdqUeeXUiZzxmImS2z5+yRPJkHIlRCWQgosA=;
+	b=DNIcMUkQzawD7bO0rww8XXuf/Q3gSb60TuIK7iHeepvqCxXvOdQJ2tqbXnoUPado
+	P7nKx64JxdmJIjIZ1PZ4EmR8W5+SYpaAlkITunrKVuQirQjDC8D26+znQLMdc8jyaY8
+	DTNHMYBbSQlgkvWpfEx5M8iCtRrQLPjomPvzHoOU=
+DKIM-Signature: v=1; a=rsa-sha256; q=dns/txt; c=relaxed/simple;
+	s=shh3fegwg5fppqsuzphvschd53n6ihuv; d=amazonses.com; t=1612196536;
+	h=From:Reply-To:To:Message-ID:Subject:MIME-Version:Content-Type:Date:Feedback-ID;
+	bh=9XRVY30AdqUeeXUiZzxmImS2z5+yRPJkHIlRCWQgosA=;
+	b=KzRtSQIKnRUOzS0EDW4tOQeQXf0U/U0oCY1BzikDEwLl0Ny5hyVZ2mEANDALJfHN
+	mLOnmaaGCkoWw9un1EP+BRMZWXK2G+H0C0KWsINZKI0QhSU8SLzVnEirVxS/7OoumG2
+	4vYmrcDfikHuN1twBxUPUCJqMyQ5CbG2k2ig34js=
+From: "Amazon.de" <versandbestaetigung@amazon.de>
+Reply-To: versandbestaetigung@amazon.de
+To: len.gillespie@me.com
+Message-ID: <010201775e66dfaf-be8948f6-27d6-4ba5-be1a-9e6812eff8d8-000000@eu-west-1.amazonses.com>
+Subject: Your Amazon.de order #305-0360170-0045133 of 1 item has been
+ dispatched
+MIME-Version: 1.0
+Content-Type: multipart/alternative; 
+	boundary="----=_Part_40548894_188324942.1612196536231"
+X-AMAZON-MAIL-RELAY-TYPE: notification
+Bounces-to: 202102011622151e2f144cfac146cc87b45a5257a0p0eu@bounces.amazon.de
+X-AMAZON-METADATA: CA=COYELDWPKUXFR-CU=A3KT3PNHYXSKWL
+X-Original-MessageID: <urn.rtn.msg.202102011622151e2f144cfac146cc87b45a5257a0p0eu@1612196536232.rtn-svc-eu-back-c42xl1c-0b74e9e0.eu-west-1.amazon.com>
+Date: Mon, 1 Feb 2021 16:22:16 +0000
+X-SES-Outgoing: 2021.02.01-54.240.1.163
+Feedback-ID: 1.eu-west-1.UIAUrMfbpGrxavqnRE0yoZrAUBI9C7GRNUx/kUDo6B4=:AmazonSES
+X-MANTSH: 1TEIXR1kbG1oaGkNHB1tfTFwbGhoTGhwaGxEKTEMXGxoEGxsYBBsbGgQeGRAbHho
+ fGhEKTFkXGB0bEQpZRBdhTUlocgUTW1p9YxEKWU0XZEVETxEKWUkXGnEaEBp3BhsfG3EdHx0SH
+ BAYGRgYdwYYGgYbGhoRClleF2xseREKQ04XYR9ZRxhNWxhJXl5vXWkHe1NoXn0cXlBfZmEfGnt
+ SY3oRClhcFxkEGgQeGQcdHBJLHR8fSQUbGgQTBBsEHR4QGx4aHxoRCl5ZF3J+SRN9EQpNXBcZH
+ RMRCkxaF2VNQU0RCkxGF01rEQpDWhcfHgQYHhoEGwQbHBkRCkJeFxsRCllFFx8RCkVJFxsRCkV
+ mFx4RCkJcFxsRCl5OFxsRCkJLF2FyaFpHY10YfhpZEQpCSRdhcmhaR2NdGH4aWREKQkUXY3h+e
+ VtBcm1ueGsRCkJOF2FyaFpHY10YfhpZEQpCTBdiGwFLU05THl19ehEKQmwXZVp8ElJ5Q1JuGGk
+ RCkJAF2QBWGlhX2BNbWF5EQpCWBdmXB1Dc0ZpfWx9RhEKQngXZHBwaxtjX2RfTmwRClpYFxsRC
+ nBoF2hMYW5EWE9bWXhLEBkaEQpwaBduHWUYTEASW3hmRhAZGhEKcGgXYmVBYBlbc01maxsQGhE
+ KcGgXbhNTR0tsYFxde3AQGhEKcGgXYBoffVJYW0daWFMQGRoRCnB9F2llYWxnbE5ZXkAfEB0SE
+ QpwfRdiQVpaWk1NYGFMUBAaEQpwfRdpWHpoTXhubkQYHRAdEhEKcH0XYEYcb0VfbnlrWV8QHRI
+ RCnB9F25SHAFyY30BRmVYEB4SEQpwfRdkSR1NEwUbXGBfSxAdEhEKcH0XblJNaAVFTmlYe08QG
+ RoRCnB9F3pgUlodc3psbFpFEB0SEQpwfRdkG1l/aEJkTE5aGBAdEhEKcH0XYAVkW0J5UHIbY0M
+ QHRIRCnB9F255YUNrf2xmW0BQEB0SEQpwfxdgTBJQbF9zYklkQRAHHB4RCnBfF2MBXxh9WhtHW
+ mhMEB4SEQpwXxdhH0tPcHlhWRN+RBAeEhEKcF8XaE4fRh5wfHxoYhMQHRIRCnBfF2tGfhJccAF
+ cEn1uEB0SEQpwXxdoeG5EG355fHl5WhAeEhEKcF8XbUV7Z3JMQ0teE3wQGRoRCnBfF2ZMUl9bT
+ lJHRFJZEB0SEQpwXxdmXGdoHl97S2leGRAdEhEKcF8Xa1NMW1l+QEN+XkMQHRIRCnBsF2gTTxN
+ ce057RH9CEBsaEQptfhcaEQpYTRdLEQ==
+X-CLX-Shades: None
+
+------=_Part_40548894_188324942.1612196536231
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Amazon.de Dispatch Confirmation
+Order: #305-0360170-0045133=20
+https://www.amazon.de/ref=3DTE_SCE_tex_g
+
+___________________________________________________________________________
+
+Hello,
+
+We thought you'd like to know that we dispatched the remainder of your item=
+(s) and that this completes your order. Your order is on the way, and can n=
+o longer be changed.
+
+
+Arriving:
+            Wednesday, 3 February
+
+Track your item(s):https://www.amazon.de/gp/css/shiptrack/view.html/ref=3DT=
+E_SCE_tex_typ?ie=3DUTF8&addressID=3Dmlplqrmutikq&latestArrivalDate=3D161237=
+8800&orderID=3D305-0360170-0045133&shipmentDate=3D1612195932&orderingShipme=
+ntId=3D25614516929302&packageId=3D1
+
+
+Your order was sent to:
+   Jana
+   Bratislava
+
+
+Your item(s) is (are) being sent by UPS. Your tracking number is: 1Z72AY690=
+460761641.
+
+Depending on the delivery method you chose, it's possible that the tracking=
+ information might not be visible immediately.
+   Visit our help pages for carrier contact information:
+    https://www.amazon.de//help/en/carriers/ref=3DTE_SCE_encar
+
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D
+
+Order summary
+
+   Item Subtotal: EUR 35,99
+   Item Subtotal: EUR 10,11
+
+    =20
+Total before VAT:     EUR 46,10
+Total including VAT:  EUR 46,10
+   Paid by Visa: EUR 46,10
+
+
+
+You've only been charged for the items dispatched in this delivery. As per =
+our policy, you only pay for items when we dispatch them to you.
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=3D=
+=3D
+
+It's easy to return an item. Visit our Online Returns Centre:
+https://www.amazon.de/gp/css/returns/homepage.html/ref=3DTE_SCE_tex_or
+
+Learn how to recycle your packaging at Amazon Second Chance(https://www.ama=
+zon.de/amsc?ref_=3Dascyorn).
+
+We hope to see you again soon.Amazon.de
+
+___________________________________________________________________________
+
+
+
+
+Right to cancellation:
+
+You have the right to cancel this contract without giving any reason within=
+ 14 days from the day on which you take possession of the goods purchased (=
+or the last good in the event that the contract relates to the delivery of =
+goods in multiple partial deliveries or multiple lots or pieces) or from th=
+e day of the conclusion of the contract in the case of digital contents not=
+ supplied in a tangible medium (e.g. CDs or DVDs).
+
+To exercise your right to cancellation, you must inform us of your decision=
+ to cancel your order. Please direct your request to:=E2=80=A2 Amazon EU Sa=
+rl, 38 avenue John F. Kennedy, L-1855 Luxembourg for products marked with "=
+Verkauf und Versand durch Amazon" ("Dispatched from and sold by Amazon"); o=
+r to
+
+=E2=80=A2 Amazon Services Europe Sarl, 38 avenue John F. Kennedy, L-1855 Lu=
+xembourg for products sold by a Marketplace seller and fulfilled by Amazon.
+
+You may submit your request according to the instructions and forms availab=
+le on our Online Returns Centre: https://www.amazon.de/gp/css/returns/homep=
+age.html/ref=3DTE_SCE_tex"> in electronic form, by contacting our Customer =
+Service (https://www.amazon.de/contact-us?ref=3DTE_SCE_tex") , or using thi=
+s Standard Form https://www.amazon.de/mp-cancellationform?ref=3DTE_SCE_wren=
+mp .
+=20
+In case you use our Online Returns Centre, we will communicate to you an ac=
+knowledgement of receipt of such cancellation without undue delay (e.g. by =
+e-mail).
+
+To meet the cancellation deadline, it is sufficient for you to send your co=
+mmunication on the exercise of the right to cancellation before the cancell=
+ation period has expired and return the goods via our Online Returns Centre=
+ within the deadline defined below.
+
+For additional information on the scope, content and instructions for the e=
+xercise, please contact our Customer Service.
+
+Effects of cancellation:
+
+If you cancel this contract, we will reimburse all payments received from y=
+ou for the goods purchased and will also reimburse delivery charges for the=
+ least expensive type of standard delivery offered by us. This reimbursemen=
+t will be made without undue delay and, except in the situations described =
+below, by no later than 14 days from the day on which we received your comm=
+unication on the cancellation of this contract. For such reimbursement we w=
+ill use the same means of payment as you used for the initial transaction, =
+unless you have expressly agreed otherwise. In any event, you will not incu=
+r any fees as a result of such reimbursement. We may withhold reimbursement=
+ until we have received the goods back or you have supplied evidence of hav=
+ing sent back the goods, whichever is the earliest.
+
+You must send back the goods without undue delay and in any case by no late=
+r than 14 days from the day on which you communicate to us your cancellatio=
+n of this contract via our Online Returns Centre:https://www.amazon.de/gp/c=
+ss/returns/homepage.html/ref=3DTE_SCE_r =20
+
+To meet the deadline, it is sufficient for you to send the goods before the=
+ period of 14 days has expired. You will have to bear the regular cost of r=
+eturning the goods if the goods delivered correspond to the goods ordered a=
+nd if the price of the goods to be sent back does not exceed an amount of 4=
+0 euros, or if, where the price of the goods is higher, you, at the date of=
+ the cancellation, have not yet paid the consideration or paid a contractua=
+lly agreed partial payment. Otherwise the return of the goods is free of ch=
+arge. You will only have to pay compensation for any deterioration of value=
+ of the goods if the value of the goods diminishes due to handling of the g=
+oods in a manner which goes beyond what it necessary to establish the natur=
+e, characteristics and functioning of the goods.
+
+Exceptions to the right of cancellation:
+
+The right to cancellation does not exist or lapses, as the case may be, in =
+the case of contracts regarding:
+-  the delivery of goods which are not suitable for return due to health pr=
+otection or hygienic reasons if unsealed by you after delivery, or which, d=
+ue to their nature, are, after delivery, inseparately mixed with other item=
+s;
+
+-  the delivery of sealed audio or video recordings or of sealed software i=
+f unsealed by you after delivery;
+
+-  the supply of goods made to customer specifications or clearly customize=
+d to personal needs;
+
+- the supply of goods which may deteriorate or expire rapidly;
+
+- a service if Amazon has fully performed it (e.g. the use of the Amazon MP=
+3 Music Service) and you acknowledged and expressly accepted before you pla=
+ced your order that we could start to deliver the service, and that your ri=
+ght to cancellation would lapse once the contract had been fully performed;
+
+- the delivery of newspapers, journals or magazines with the exception of s=
+ubscription contracts; and
+
+- the supply of alcoholic beverages whose price has been agreed upon conclu=
+sion of the sales contract, which however can only be delivered after 30 da=
+ys and whose actual value is dependent on fluctuations in the market which =
+we cannot control.
+
+
+END OF INSTRUCTION ON RIGHT TO CANCELLATION
+______________________
+______________________
+
+Our voluntary returns guarantee
+
+Without prejudice to the aforementioned right to cancellation, you can retu=
+rn all products purchased from us to Amazon.de within 30 days of receipt of=
+ the products if the products are complete and in an unused and undamaged c=
+ondition. For shrink-wrapped and/or sealed data media (for example CDs, aud=
+io cassettes, VHS videos, DVDs, PC and video games and software) this means=
+ that we only take back the products in the unopened shrink wrap film or wi=
+th an undamaged seal. After expiry of the return deadline, in the case of d=
+efects of your products please regard the information on warranties.
+
+For information on ordering on Amazon.de as well as on our voluntary return=
+s guarantee please see:
+
+https://www.amazon.de/help/ref=3DTE_SCE_tex_help_enhelp
+
+
+For our General Terms & Conditions please see:
+https://www.amazon.de/help/en/terms-of-use/ref=3DTE_SCE_help_enagb
+
+
+Amazon EU, Soci=C3=A9t=C3=A9 =C3=A0 responsabilit=C3=A9 limit=C3=A9e, 38 av=
+enue John F. Kennedy, L-1855 Luxembourg. Share capital: EUR 125.000; Regist=
+ered in Luxembourg; RCS Luxembourg No: B 101818; Business Licence Number: 1=
+34248; Luxembourg VAT Registration Number: LU 20260743.
+
+
+Please note: This email was sent from a notification-only address that can'=
+t accept incoming email. Please do not reply to this message.
+------=_Part_40548894_188324942.1612196536231
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html xmlns=3D"http://www.w3.org/1999/xhtml">
+ <head>=20
+  <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8" =
+/>=20
+  <style type=3D"text/css">
+
+.buttonComponent {
+    border-collapse: separate;
+    text-decoration: none !important;
+    border-radius: 3px;
+    border-style: solid;
+    border-color: #CBA957;
+    border-width: 1px;
+    background: #F0C354 linear-gradient(#F7DEA2, #F0C354) repeat scroll 0% =
+0% !important;
+    background-color: #ffa723;
+    white-space: nowrap;
+    min-width: 222px;
+    min-height: 47px;
+}
+
+.buttonComponent:not(:last-child) {
+    margin-bottom: 10px;
+}
+
+.secondaryButtonComponent {
+    border-collapse: separate;
+    text-decoration: none !important;
+    border-radius: 3px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #A9A9A9;
+    background: #C3C3C3 linear-gradient(#F7F7F7, #C3C3C3) repeat scroll 0% =
+0% !important;
+    background-color: #C3C3C3;
+    white-space: nowrap;
+    min-width: 222px;
+    min-height: 47px;
+}
+
+.buttonComponent td {
+    padding: 0px !important;
+}
+
+.secondaryButtonComponent td {
+    padding: 0px !important;
+}
+
+.buttonComponentLink {
+    color: rgb(27, 27, 27) !important;
+    font: 16px/ 18px Arial, sans-serif !important;
+    display: table-cell;
+    margin: auto 0;
+    vertical-align: middle;
+
+    min-width: 222px;
+    height: 47px;
+}
+
+
+body {
+=09margin:0;
+=09font:13px/18px Arial, sans-serif;
+}
+
+a {
+=09text-decoration:none;
+=09color:#006699;
+=09font:13px/18px Arial, sans-serif;
+}
+
+a img {
+=09border:0;
+}
+
+h2 {
+=09font-size:20px;
+=09line-height:24px;
+=09margin:0;
+=09padding:0;
+=09font-weight:normal;
+=09color:#000 !important;
+}
+
+h3 {
+=09font-size:18px;
+=09color:#cc6600;
+=09margin:15px 0 0 0;
+=09font-weight:normal;
+}
+
+h4 {
+=09font-size:14px;
+=09margin:0;
+=09font-weight:normal;
+}
+
+p {
+=09margin:4px 0 0 0;
+=09font:13px/18px Arial, sans-serif;
+}
+
+table {
+=09border-collapse:collapse;
+}
+
+td {
+=09vertical-align: top;
+=09font-size: 13px;
+=09line-height: 18px;
+=09font-family: Arial, sans-serif;
+}
+
+/* heading */
+
+.heading {
+=09font-size:18px;
+=09color:#cc6600;
+=09margin:15px 0 0 0;
+=09font-weight:normal;
+}
+
+#headingBottom{
+    margin:3px 0 0 0;
+    border-top:1px solid #ccc;
+=09width:100%;
+}
+
+/* container */
+#container {
+=09width:655px;
+=09color:#333;
+=09margin:0 auto;
+}
+
+#container .frame {
+=09padding:0 20px 20px 20px;
+}
+
+/* content tables */
+#main, #header, #summary, #orderDetails, #itemDetails, #costBreakdown, #cos=
+tBreakdownNoAsin,
+#selfService, #closing, #marketingContent, #legalCopy {
+=09width:100%;
+}
+
+/* header */
+#header{
+=09margin:0 0 15px 0;
+}
+
+#header .logo {
+=09width:115px;
+=09padding:18px 0 0 0;
+}
+
+#header .navigation {
+=09text-align:right;
+=09padding:5px 0;
+=09border-bottom:1px solid #ccc;
+=09white-space:nowrap;
+}
+
+#header .navigation a {
+=09border-right:0px solid #CCC;
+=09margin-right:0px;
+=09padding-right:0px;
+}
+
+#header .navigation span {
+=09text-decoration:none; color:#CCC; font:15px Arial, san-serif;
+}
+
+#header .navigation a.last {
+=09border:0;
+=09margin:0;
+=09padding:0;
+}
+
+/* Added for Dynamic Marketing Content */
+#header .navigation td{
+      padding:0px;
+     vertical-align: bottom; }
+
+#header .title {
+=09text-align:right;
+=09padding:7px 0 5px 0;
+}
+
+#header .title img {
+=09padding:0 4px 0 0;
+}
+
+/* summary */
+
+#summary a{
+=09text-decoration:none;
+=09color:#006699;
+}
+
+#summary td{
+=09padding: 0 0 8px 0;
+}
+
+/* critical info */
+#criticalInfo {
+=09border-top:3px solid #2d3741;
+=09width:640px;
+}
+
+#criticalInfo td {
+=09font-size:14px;
+=09padding:11px 18px 18px 18px;
+=09width:280px;
+}
+
+#criticalInfo .detailsContent {
+=09background-color:#efefef;
+}
+
+#criticalInfo .label {
+=09color:#666;
+}
+
+#criticalInfo p {
+        color:#000000;
+=09margin:2px 0 9px 0;
+}
+
+#criticalInfo  p span{
+=09font-size:11px;
+}
+
+#criticalInfo  p .uniqueSpan{
+=09font-size:14px;
+}
+
+#criticalInfo span {
+=09color:#666;
+}
+
+#criticalInfo a {
+=09font-size:13px;
+=09color:#006699;
+=09text-decoration:none;
+}
+
+/* buttons */
+.button {
+=09text-decoration:none !important;
+=09display:block;
+=09height:26px;
+=09display:inline-block;
+=09margin:0 0 2px 0;
+}
+
+.button.small {
+=09height:20px;
+}
+
+.button .expandable {
+=09float:left;
+=09overflow:hidden;
+}
+
+.button .text {
+=09color:#000f68;
+=09font-size:12px;
+=09position:relative;
+=09z-index:10;
+=09top:-22px;
+    left:-12px;
+=09text-align:center;
+}
+
+.button.secondary .text {
+    left:0;
+}
+
+.button.small .text {
+=09top:-20px;
+    left:0;
+=09font-size:11px;
+}
+
+/* supporting details */
+#supportingDetails {
+=09font-size:11px;
+=09color:#666;
+=09line-height:14px;
+=09margin:10px 20px;
+}
+
+#supportingDetails {
+=09margin:0 18px 0 18px;
+}
+
+/* order details */
+#orderDetails .heading {
+=09width:640px;
+=09border-bottom:0px solid #ccc;
+=09margin:0 0 3px 0;
+=09padding:0 0 3px 0;
+}
+
+#orderDetails .frame {
+=09padding:16px 20px 6px 20px;
+}
+
+#orderDetails .frame-no-asin {
+=09padding: 16px 0 6px 0;
+}
+
+#orderDetails .orderDate {
+=09color:#666666;
+=09font-size:12px;
+}
+
+/* tracking text */
+#trackingText td{
+=09font-size:10px;
+=09color:#666;
+=09padding:0 10px 20px 10px;
+=09line-height:16px;
+=09width:640px;
+}
+
+#trackingText p{
+=09margin:10px 0 0 0;
+=09font:11px/16px Arial, sans-serif;
+=09color:#333;
+}
+
+#trackingText a{
+=09text-decoration:none;
+=09font:11px/16px Arial, sans-serif;
+=09color:#006699;
+}
+
+
+
+/* item details */
+#itemDetails .photo {
+=09width:150px;
+=09text-align:center;
+=09padding:0 0 30px 0;
+    vertical-align:middle;
+}
+
+#itemDetails .photo .play img {
+=09margin:3px 0 0 0;
+}
+
+#itemDetails .name {
+vertical-align:top;
+=09color:#666;
+=09padding:10px 10px 30px 10px;
+}
+
+#itemDetails ul {
+=09margin:0;
+=09padding:0;
+}
+
+#itemDetails ul li {
+=09list-style-type:none;
+=09line-height:14px;
+=09padding:0 0 4px 0;
+}
+
+#itemDetails ul li a {
+=09font-size:14px;
+=09line-height:14px;
+}
+
+#itemDetails .name p {
+=09margin:0;
+=09font-size:12px;
+=09line-height:14px;
+}
+
+#itemDetails .name p a {
+=09font-size:11px;
+}
+
+#itemDetails .name span {
+=09color:rgb(51, 51, 51);
+}
+
+#itemDetails .name .share {
+=09margin:3px 0 15px 0;
+}
+
+#itemDetails .name .share a {
+=09margin:4px 5px 0 0;
+=09font-size:0;
+}
+
+#itemDetails .name .supportingDetails,
+#itemDetails .name .supportingDetails a {
+=09margin:8px 0 0 0;
+=09font-size:12px;
+}
+
+#itemDetails .price {
+=09/*width:80px;*/
+=09text-align:right;
+=09font-size:14px;
+=09padding:10px 0 30px 0;
+}
+
+#itemDetails .divider {
+=09border-top:1px solid #eaeaea;
+=09padding:0 0 16px 0;
+}
+
+#collection {
+=09width:100%;
+=09margin:10px 0 0;
+}
+
+#collection .test {
+=09padding:0 10px 0 10px;
+}
+
+#itemDetails #collection .name {
+=09padding:0 10px 30px 10px;
+}
+
+#itemDetails #collection .price {
+=09padding:0;
+}
+
+/*shipmentDetails*/
+#shipmentDetails .name {
+=09width:580px;
+=09color:#666;
+=09padding:10px 10px 0px 10px;
+}
+
+#shipmentDetails ul {
+=09margin:0;
+=09padding:0;
+}
+
+#shipmentDetails ul li {
+=09list-style-type:none;
+=09line-height:14px;
+=09padding:0 0 4px 0;
+}
+
+#shipmentDetails ul li a {
+=09font-size:14px;
+=09line-height:16px;
+}
+
+#shipmentDetails .name p {
+=09margin:0;
+=09font-size:12px;
+=09line-height:16px;
+}
+
+#shipmentDetails .name p a {
+=09font-size:11px;
+}
+
+#shipmentDetails .name span {
+=09color:rgb(51, 51, 51);
+}
+
+/* cost breakdown */
+#costBreakdown td {
+=09width:100%;
+=09text-align:right;
+=09line-height:18px;
+=09padding:0 0 10px 10px;
+}
+
+#costBreakdownNoAsin td {
+=09text-align: left;
+=09line-height: 18px;
+=09padding: 0 0 10px 0;
+}
+
+#costBreakdown .price {
+=09white-space: nowrap;
+=09/*width:100px;*/
+}
+
+#costBreakdownNoAsin .price {
+=09white-space: nowrap;
+=09width: 70%;
+}
+
+.total {
+=09font-size:14px;
+=09font-weight:bold;
+}
+
+/* additional shipments */
+#additionalShipments {
+=09font-size:11px;
+}
+
+#additionalShipments .heading {
+=09margin:10px 0 0 0;
+}
+
+#additionalShipments p {
+=09margin:10px 20px 0px 20px;
+}
+
+#additionalShipments .orderDate {
+=09color:#666666;
+=09font-size:12px;
+}
+
+#additionalShipments .details {
+=09padding:10px 20px 10px 20px;
+}
+
+#additionalShipments .details .label {
+=09color:#666666;
+=09font-weight:bold;
+}
+
+#additionalShipments .details .edd, #additionalShipments .details .quantity=
+ {
+=09font-weight:bold;
+}
+
+/* self service */
+#selfService p {
+=09border-top:1px solid #ccc;
+=09padding:20px 0 0 0;
+=09line-height:22px;
+}
+
+/* division*/
+
+#division{
+    margin:0 0 0 0;
+=09border-top:1px solid #eaeaea;
+=09width:100%;
+}
+
+/* closing */
+#closing p {
+=09padding:0 0 20px 0;
+=09border-bottom:1px solid #eaeaea;
+=09margin:0;
+}
+
+#closing a {
+=09text-decoration:none;
+=09color:#006699;
+}
+
+#closing .signature {
+=09font-size:16px;
+=09line-height:24px;
+=09font-weight:bold;
+}
+
+/* marketing content */
+#marketingContent {
+=09border-bottom:1px solid #eaeaea;
+=09border-collapse:collapse;
+=09padding:0;
+}
+
+#marketingContent td.recs {
+=09padding:10px 0;
+}
+
+#marketingContent td.right {
+=09padding:10px 0 10px 3px;
+}
+
+#marketingContent td.left {
+=09padding:10px 0 10px 0;
+}
+
+#middleCenterMC {
+=09text-align:center;
+}
+#middleCenterMC .banner {
+=09padding: 0px 20px 0px 20px;
+}
+#middleCenterMC img {
+=09width:85%;
+}
+
+/* legal copy */
+#legalCopy td {
+=09padding:20px 0 0 0;
+}
+
+#legalCopy p{
+=09font-size:11px;
+=09color:#666;
+=09line-height:16px;
+=09margin:0 0 10px 0;
+}
+
+#legalCopy span{
+=09font-size:11px;
+=09color:#666;
+=09line-height:16px;
+=09margin:0 0 10px 0;
+
+}
+#legalCopy a{
+=09text-decoration:none;
+=09color:#006699;
+=09font:11px/16px Arial, sans-serif;
+}
+.inline-block{
+    display: inline-block;
+}
+</style>
+  <style type=3D"text/css">
+/* Styling for Amabot top banner content */
+
+#topAmabotBannerWrapper {
+    padding: 0px 0px 0px 0px;
+}
+
+#topAmabotBannerWrapper td{
+    vertical-align: middle;
+}
+
+#topAmabotBannerWrapper table{
+    border-spacing: 0;
+}
+
+/* To fix the blue href links in gmail clients */
+.noColorAndTextDecoration a {
+    color: #000 !important;
+    text-decoration: none !important;
+}
+
+#topAmabotBannerBackgroundTable {
+    border-top: 3px solid rgb(256, 256, 256);
+    background-color: #efefef;
+    width: 100%;
+}
+
+#topAmabotBannerLeftImage {
+    width: 0%;
+    padding: 9px 8px 9px 15px;
+}
+
+#topAmabotBannerTextArea {
+    padding: 9px 0 9px 0;
+    width: 100%;
+}
+
+#topAmabotBannerHeader {
+    font: bold 14px Arial, sans-serif;
+    color: #333;
+}
+
+#topAmabotBannerHeaderClickable {
+    font: bold 14px Arial, sans-serif;
+    color: #069;
+}
+
+#topAmabotBannerBodyPrefixClickable {
+    font: bold 14px Arial, sans-serif;
+    color: #069;
+}
+
+#topAmabotBannerBodyPrefix {
+    font: 14px Arial, sans-serif;
+    color: #333;
+}
+
+#topAmabotBannerBody {
+    font: 14px Georgia, serif;
+    line-height: 1.2;
+    color: #333;
+}
+
+#topAmabotBannerBodyEmphasized {
+    font: 14px Georgia, serif;
+    line-height: 1.2;
+    font-style: italic;
+    color: #333;
+}
+
+</style>=20
+  <title></title>=20
+ </head>=20
+ <body><img width=3D"1" height=3D"1" src=3D"https://www.amazon.de/gp/r.html=
+?C=3D34PJAWSOK18YS&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:202102011622151e2f144c=
+fac146cc87b45a5257a0p0eu&R=3D1YN1D8LVAFBD&T=3DO&U=3Dhttps%3A%2F%2Fimages-eu=
+.ssl-images-amazon.com%2Fimages%2FG%2F01%2Fnav%2Ftransp.gif&H=3DAWW7PYENYLG=
+7HOGSB1OUK3X9VUIA&ref_=3Dpe_3044161_189395811_opens" />=20
+  <table id=3D"container" cellpadding=3D"0" dir=3D"ltr">=20
+   <tbody>
+    <tr>=20
+     <td class=3D"frame">=20
+      <table id=3D"main" cellpadding=3D"0">=20
+       <tbody>
+        <tr>=20
+         <td>=20
+          <table id=3D"header" cellpadding=3D"0">=20
+           <tbody>
+            <tr>=20
+             <td rowspan=3D"2" class=3D"logo"><a href=3D"https://www.amazon=
+.de/gp/r.html?C=3D34PJAWSOK18YS&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:202102011=
+622151e2f144cfac146cc87b45a5257a0p0eu&R=3DDS8VH986FRSY&T=3DC&U=3Dhttps%3A%2=
+F%2Fwww.amazon.de%2Fref%3Dpe_3044161_189395811_TE_SCE_&H=3DLMMPYW5ICFLWEAKD=
+AMVBV9AOJTIA&ref_=3Dpe_3044161_189395811_TE_SCE_" title=3D"Visit www.amazon=
+.de"><img alt=3D"Amazon.de" src=3D"http://g-ec2.images-amazon.com/images/G/=
+01/abis-ui/merchants/amazon.de" style=3D"border: 0; width: 115px;" /></a></=
+td>=20
+             <td class=3D"navigation">=20
+              <table align=3D"right">=20
+               <tbody>=20
+                <tr>=20
+                 <td> <a href=3D"https://www.amazon.de/gp/r.html?C=3D34PJAW=
+SOK18YS&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:202102011622151e2f144cfac146cc87b=
+45a5257a0p0eu&R=3D7UI0FEP20M0I&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2=
+Fcss%2Fyour-orders-access%2Fref%3Dpe_3044161_189395811_TE_SCE_oh_tn&H=3DFDH=
+DH2PSDIUAIBMJRG3IN7ANZ5KA&ref_=3Dpe_3044161_189395811_TE_SCE_oh_tn">Your Or=
+ders</a> </td>=20
+                 <td> <span>&nbsp;&nbsp;|&nbsp;&nbsp;</span> </td>=20
+                 <td> <a href=3D"https://www.amazon.de/gp/f.html?C=3D34PJAW=
+SOK18YS&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:202102011622151e2f144cfac146cc87b=
+45a5257a0p0eu&R=3D32GBHEU7DUNNM&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%=
+2Fcss%2Fyour-account-access%2Fref%3Dpe_3044161_189395811_TE_SCE_ya_tn&H=3DA=
+17AAEXH9LOV86YOPDGH3OHG6LCA&ref_=3Dpe_3044161_189395811_TE_SCE_ya_tn">Your =
+Account</a> </td>=20
+                 <td> <span>&nbsp;&nbsp;|&nbsp;&nbsp;</span> </td>=20
+                 <td> <a class=3D"last" href=3D"https://www.amazon.de/gp/r.=
+html?C=3D34PJAWSOK18YS&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:202102011622151e2f=
+144cfac146cc87b45a5257a0p0eu&R=3D1X7XTQZS0N2H1&T=3DC&U=3Dhttps%3A%2F%2Fwww.=
+amazon.de%2Fref%3Dpe_3044161_189395811_TE_SCE_g_tn&H=3DMGVGJKQ02WJFIEFCK3CM=
+7MBYUISA&ref_=3Dpe_3044161_189395811_TE_SCE_g_tn">Amazon.de</a> </td>=20
+                </tr>=20
+               </tbody>=20
+              </table> </td>=20
+            </tr>=20
+            <tr>=20
+             <td class=3D"title"> <h2>Dispatch Confirmation</h2> Order: #<a=
+ href=3D"https://www.amazon.de/gp/r.html?C=3D34PJAWSOK18YS&K=3D2R9M8HG025BE=
+0&M=3Durn:rtn:msg:202102011622151e2f144cfac146cc87b45a5257a0p0eu&R=3D3D9MR8=
+23YOTOL&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fcss%2Fsummary%2Fedit.h=
+tml%2Fref%3Dpe_3044161_189395811_TE_SCE_od_tn%3Fie%3DUTF8%26orderID%3D305-0=
+360170-0045133&H=3DAGPSZCCKKTGHHOVCORTEXNGZKHKA&ref_=3Dpe_3044161_189395811=
+_TE_SCE_od_tn" class=3D"inline-block">305-0360170-0045133</a> </td>=20
+            </tr>=20
+           </tbody>
+          </table> </td>=20
+        </tr>=20
+        <tr>=20
+         <td>=20
+          <table id=3D"summary" cellpadding=3D"0">=20
+           <tbody>
+            <tr>=20
+             <td> <span class=3D"heading">Hello,</span> <p> We thought you'=
+d like to know that we dispatched the remainder of your item(s) and that th=
+is completes your order. <br /><br />Your order is on the way, and can no l=
+onger be changed. If you need to return an item or manage other orders, ple=
+ase visit <a href=3D"https://www.amazon.de/gp/r.html?C=3D34PJAWSOK18YS&K=3D=
+2R9M8HG025BE0&M=3Durn:rtn:msg:202102011622151e2f144cfac146cc87b45a5257a0p0e=
+u&R=3D3V9T5OUHMV3YQ&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fcss%2Fyour=
+-orders-access%2Fref%3Dpe_3044161_189395811_TE_SCE_oh_bd&H=3DZUIFM85IJXYIQU=
+WQW4NUHFNQVCAA&ref_=3Dpe_3044161_189395811_TE_SCE_oh_bd">Your Orders</a> on=
+ Amazon.de </p> </td>=20
+            </tr>=20
+           </tbody>
+          </table> </td>=20
+        </tr>=20
+        <tr>=20
+         <td colspan=3D"2">=20
+          <table id=3D"criticalInfo" cellpadding=3D"0">=20
+           <tbody>
+            <tr class=3D"detailsContent">=20
+             <td> <p> <span class=3D"uniqueSpan"> Arriving: </span> <br /> =
+<b style=3D"color:#009900;"> Wednesday, 3 February </b> </p> <a href=3D"htt=
+ps://www.amazon.de/gp/r.html?C=3D34PJAWSOK18YS&K=3D2R9M8HG025BE0&M=3Durn:rt=
+n:msg:202102011622151e2f144cfac146cc87b45a5257a0p0eu&R=3D2YY7URZ715OZV&T=3D=
+C&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fcss%2Fshiptrack%2Fview.html%2Fref%=
+3Dpe_3044161_189395811_TE_SCE_%3Fie%3DUTF8%26addressID%3Dmlplqrmutikq%26lat=
+estArrivalDate%3D1612378800%26orderID%3D305-0360170-0045133%26shipmentDate%=
+3D1612195932%26orderingShipmentId%3D25614516929302%26packageId%3D1&H=3DH1DG=
+4UPAPBISOKKZ17BAQ0D3OW0A&ref_=3Dpe_3044161_189395811_TE_SCE_"> <img alt=3D"=
+Track your package" id=3D"trackButton" src=3D"https://images-na.ssl-images-=
+amazon.com/images/G/01/x-locale/cs/te/button-track.png" /> </a> </td>=20
+             <td> <span>Your order was sent to:</span><br /> <p> <strong> J=
+ana<br />=20
+                <nowrap>
+                 Bratislava=20
+                </nowrap> </strong> </p> </td>=20
+            </tr>=20
+           </tbody>
+          </table> </td>=20
+        </tr>=20
+        <tr>=20
+         <td colspan=3D"2">=20
+          <table id=3D"trackingText">=20
+           <tbody>
+            <tr>=20
+             <td> <p> Your item(s) is (are) being sent by UPS. Your trackin=
+g number is: 1Z72AY690460761641. Depending on the delivery method you chose=
+, it's possible that the tracking information might not be visible immediat=
+ely. <br /><br /> If you have a mobile device, you can use the free <a href=
+=3D"https://www.amazon.de/gp/f.html?C=3D34PJAWSOK18YS&K=3D2R9M8HG025BE0&M=
+=3Durn:rtn:msg:202102011622151e2f144cfac146cc87b45a5257a0p0eu&R=3D14L2PE0MJ=
+G2PA&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fapp%3Fref_%3Dpe_3044161_189395=
+811&H=3DN5KJDBAHDYALDNJFNAKU5QYN0UCA&ref_=3Dpe_3044161_189395811">Amazon Mo=
+bile App</a> to receive delivery notifications and track your parcel on the=
+ go. <br /><br /> Visit our help pages for <a href=3D"https://www.amazon.de=
+/gp/f.html?C=3D34PJAWSOK18YS&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:202102011622=
+151e2f144cfac146cc87b45a5257a0p0eu&R=3D4ACJD5JJA9GI&T=3DC&U=3Dhttps%3A%2F%2=
+Fwww.amazon.de%2F%2Fhelp%2Fen%2Fcarriers%2Fref%3Dpe_3044161_189395811_TE_SC=
+E_encar&H=3DRURMLI73K3VAM4ECWBZX6FW31JIA&ref_=3Dpe_3044161_189395811_TE_SCE=
+_encar">carrier contact information</a>. </p> </td>=20
+            </tr>=20
+           </tbody>
+          </table> </td>=20
+        </tr>=20
+        <tr>=20
+         <td>=20
+          <table id=3D"orderDetails" cellpadding=3D"0">=20
+           <tbody>
+            <tr>=20
+             <td> <span class=3D"heading">Order summary</span>=20
+              <table id=3D"headingBottom">=20
+               <tbody>
+                <tr>=20
+                 <td></td>=20
+                </tr>=20
+               </tbody>
+              </table> </td>=20
+            </tr>=20
+            <tr>=20
+             <td class=3D"frame-no-asin">=20
+              <table id=3D"costBreakdownNoAsin">=20
+               <tbody>
+                <tr>=20
+                 <td>Item Subtotal:</td>=20
+                 <td class=3D"price">EUR 35,99</td>=20
+                </tr>=20
+                <tr>=20
+                 <td>Item Subtotal:</td>=20
+                 <td class=3D"price">EUR 10,11</td>=20
+                </tr>=20
+                <tr>=20
+                 <td> Total before VAT: </td>=20
+                 <td class=3D"price">EUR 46,10</td>=20
+                </tr>=20
+                <tr>=20
+                 <td class=3D"total"><strong> Total including VAT: </strong=
+></td>=20
+                 <td class=3D"total"><strong>EUR 46,10</strong></td>=20
+                </tr>=20
+                <tr>=20
+                 <td> Paid by Visa: </td>=20
+                 <td class=3D"price">EUR 46,10</td>=20
+                </tr>=20
+               </tbody>
+              </table> </td>=20
+            </tr>=20
+           </tbody>
+          </table> </td>=20
+        </tr>=20
+        <tr>=20
+         <td>=20
+          <table id=3D"orderDetails" cellpadding=3D"0">=20
+           <tbody>
+            <tr>=20
+             <td> You've only been charged for the items dispatched in this=
+ delivery. As per our policy, you only pay for items when we dispatch them =
+to you.<br /><br /> </td>=20
+            </tr>=20
+            <tr>=20
+             <td style=3D"padding: 0px 0px 15px 0px;" class=3D"frame"></td>=
+=20
+            </tr>=20
+           </tbody>
+          </table> </td>=20
+        </tr>=20
+        <tr>=20
+         <td>=20
+          <table id=3D"division">=20
+           <tbody>
+            <tr>=20
+             <td></td>=20
+            </tr>=20
+           </tbody>
+          </table> </td>=20
+        </tr>=20
+        <tr>=20
+         <td>=20
+          <table id=3D"closing" cellpadding=3D"0">=20
+           <tbody>
+            <tr>=20
+             <td> <br />It's easy to return an item. Visit our <a href=3D"h=
+ttps://www.amazon.de/gp/f.html?C=3D34PJAWSOK18YS&K=3D2R9M8HG025BE0&M=3Durn:=
+rtn:msg:202102011622151e2f144cfac146cc87b45a5257a0p0eu&R=3D1MOPNZVKUHWJR&T=
+=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fcss%2Freturns%2Fhomepage.html%2=
+Fref%3Dpe_3044161_189395811_TE_SCE_r&H=3DKBGWHRWJAPPGQBEHYY6IFSFG6ISA&ref_=
+=3Dpe_3044161_189395811_TE_SCE_r">Online Returns Centre</a>.<br /> Learn ho=
+w to recycle your packaging at <a href=3D"https://www.amazon.de/gp/r.html?C=
+=3D34PJAWSOK18YS&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:202102011622151e2f144cfa=
+c146cc87b45a5257a0p0eu&R=3DTARJVNV3MX3G&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.=
+de%2Famsc%3Fref_%3Dpe_3044161_189395811_ascyorn&H=3DMHNUOVX86IVAAOML27PKAJ2=
+9LOSA&ref_=3Dpe_3044161_189395811_ascyorn">Amazon Second Chance</a>. <br />=
+ <p> <br /> We hope to see you again soon.<br /> <span style=3D"padding-top=
+:10px;" class=3D"signature"><strong>Amazon.de</strong></span> </p> </td>=20
+            </tr>=20
+           </tbody>
+          </table> </td>=20
+        </tr>=20
+        <tr>=20
+         <td>=20
+          <table id=3D"marketingContent">=20
+           <tbody>
+            <tr>=20
+             <td class=3D"recs">
+              <table width=3D"640" cellspacing=3D"0" cellpadding=3D"0" bord=
+er=3D"0" align=3D"left" class=3D"deviceWidth" style=3D"vertical-align:centr=
+al;background:white;">
+               <tbody>
+                <tr>
+                 <td>=20
+                  <table width=3D"640" class=3D"devicewidth" cellspacing=3D=
+"0" cellpadding=3D"0" align=3D"inherit" bgcolor=3D"#FFFFFF">=20
+                   <tbody>
+                    <tr>=20
+                     <td style=3D"font:18px Arial,sans-serif; text-decorati=
+on:none; color: #cc6600; text-align:left; padding:6px 0 5px 0;"> Recommenda=
+tions for all products: </td>=20
+                    </tr>=20
+                   </tbody>
+                  </table> </td>
+                </tr>
+                <tr>
+                 <td>=20
+                  <table width=3D"640" cellspacing=3D"0" cellpadding=3D"0" =
+border=3D"0" align=3D"left" class=3D"deviceWidth p13n-te-widget-recs" style=
+=3D"vertical-align:central;background:white;">=20
+                   <tbody>
+                    <tr>=20
+                     <td width=3D"30%" bgcolor=3D"#ffffff" align=3D"left" c=
+lass=3D"asin_3col" style=3D"font:13px Arial,sans-serif; text-decoration:non=
+e; vertical-align:top; padding:6px 16px 0 6px; line-height:18px;">=20
+                      <table width=3D"100%" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" bgcolor=3D"#ffffff">=20
+                       <tbody>
+                        <tr>=20
+                         <td valign=3D"bottom" align=3D"left" style=3D"vert=
+ical-align:left; padding:4px 6px 4px 6px;" class=3D"p13n-te-asin-image"> <a=
+ href=3D"https://www.amazon.de/gp/r.html?C=3D34PJAWSOK18YS&K=3D2R9M8HG025BE=
+0&M=3Durn:rtn:msg:202102011622151e2f144cfac146cc87b45a5257a0p0eu&R=3D2AG42H=
+H4W4BNO&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fproduct%2FB07WM65GTF%2=
+Fref%3Dpe_3044161_189395811_pd_te_s_qp_im%3F_encoding%3DUTF8%26pd_rd_i%3DB0=
+7WM65GTF%26pd_rd_r%3DBYMF7YCZRDXPC16J1DM0%26pd_rd_w%3Du95Bg%26pd_rd_wg%3Dhs=
+c9k&H=3DFHIKK2HAALG9X1SCQJPHY0XYD3CA&ref_=3Dpe_3044161_189395811_pd_te_s_qp=
+_im"> <img src=3D"https://images-eu.ssl-images-amazon.com/images/I/41TB6Nxt=
+xbL._AC_SR115,115_.jpg" width=3D"115" height=3D"115" class=3D"pr_image_115 =
+pr_image_desktop" alt=3D"R&Oslash;DE Microphones Lavalier GO Professional P=
+ortable Microphone" border=3D"0" /> </a> </td>=20
+                        </tr>=20
+                        <tr align=3D"left" style=3D"padding:0; display:bloc=
+k; line-height:16px">=20
+                         <td align=3D"left"> <span style=3D"font:13px Arial=
+,sans-serif; text-decoration:none; color: #868686;" class=3D"p13n-te-asin-t=
+itle"> <a href=3D"https://www.amazon.de/gp/r.html?C=3D34PJAWSOK18YS&K=3D2R9=
+M8HG025BE0&M=3Durn:rtn:msg:202102011622151e2f144cfac146cc87b45a5257a0p0eu&R=
+=3D16G6FE1RFHZWB&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fproduct%2FB07=
+WM65GTF%2Fref%3Dpe_3044161_189395811_pd_te_s_qp_ti%3F_encoding%3DUTF8%26pd_=
+rd_i%3DB07WM65GTF%26pd_rd_r%3DBYMF7YCZRDXPC16J1DM0%26pd_rd_w%3Du95Bg%26pd_r=
+d_wg%3Dhsc9k&H=3D3ACH1BAOAUGA5ARXIACBUT1BDVGA&ref_=3Dpe_3044161_189395811_p=
+d_te_s_qp_ti" style=3D"font:13px Arial,sans-serif; text-decoration:none; co=
+lor: #868686;">R&Oslash;DE Microphones Lavalier GO Professional...</a> </sp=
+an> </td>=20
+                        </tr>=20
+                        <tr align=3D"left" style=3D"padding:0; display:bloc=
+k; line-height:16px" class=3D"pr_title">=20
+                         <td valign=3D"middle" align=3D"left"> <span style=
+=3D"font:13px Arial,sans-serif; text-decoration:none; color: #868686; verti=
+cal-align:3px"> EUR 60,00 </span> <span style=3D"vertical-align:0px"></span=
+> </td>=20
+                        </tr>=20
+                       </tbody>
+                      </table> </td>=20
+                     <td width=3D"30%" bgcolor=3D"#ffffff" align=3D"left" c=
+lass=3D"asin_3col" style=3D"font:13px Arial,sans-serif; text-decoration:non=
+e; vertical-align:top; padding:6px 16px 0 6px; line-height:18px;">=20
+                      <table width=3D"100%" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" bgcolor=3D"#ffffff">=20
+                       <tbody>
+                        <tr>=20
+                         <td valign=3D"bottom" align=3D"left" style=3D"vert=
+ical-align:left; padding:4px 6px 4px 6px;" class=3D"p13n-te-asin-image"> <a=
+ href=3D"https://www.amazon.de/gp/r.html?C=3D34PJAWSOK18YS&K=3D2R9M8HG025BE=
+0&M=3Durn:rtn:msg:202102011622151e2f144cfac146cc87b45a5257a0p0eu&R=3D2EDDKX=
+M1XA7V4&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fproduct%2FB07WXNBFRF%2=
+Fref%3Dpe_3044161_189395811_pd_te_s_qp_im%3F_encoding%3DUTF8%26pd_rd_i%3DB0=
+7WXNBFRF%26pd_rd_r%3DBYMF7YCZRDXPC16J1DM0%26pd_rd_w%3Du95Bg%26pd_rd_wg%3Dhs=
+c9k&H=3DJSL9BLGLCC7ZMNNE1RJKAIYPKWIA&ref_=3Dpe_3044161_189395811_pd_te_s_qp=
+_im"> <img src=3D"https://images-eu.ssl-images-amazon.com/images/I/61-U%2Bl=
+AP78L._AC_SR115,115_.jpg" width=3D"115" height=3D"115" class=3D"pr_image_11=
+5 pr_image_desktop" alt=3D"NEWZEROL 1 Pack Replacement for VR Lens Protect =
+Cover Dust Cover for Oculus Quest 2 / Oculus Quest / Oculus Rift / Oculus G=
+o / Valve Index Washable Protective Case - Black" border=3D"0" /> </a> </td=
+>=20
+                        </tr>=20
+                        <tr align=3D"left" style=3D"padding:0; display:bloc=
+k; line-height:16px">=20
+                         <td align=3D"left"> <span style=3D"font:13px Arial=
+,sans-serif; text-decoration:none; color: #868686;" class=3D"p13n-te-asin-t=
+itle"> <a href=3D"https://www.amazon.de/gp/r.html?C=3D34PJAWSOK18YS&K=3D2R9=
+M8HG025BE0&M=3Durn:rtn:msg:202102011622151e2f144cfac146cc87b45a5257a0p0eu&R=
+=3DR8HULVS5SF2B&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fproduct%2FB07W=
+XNBFRF%2Fref%3Dpe_3044161_189395811_pd_te_s_qp_ti%3F_encoding%3DUTF8%26pd_r=
+d_i%3DB07WXNBFRF%26pd_rd_r%3DBYMF7YCZRDXPC16J1DM0%26pd_rd_w%3Du95Bg%26pd_rd=
+_wg%3Dhsc9k&H=3D5GNXPUJ3PAAZURFXXZVUOJATAL0A&ref_=3Dpe_3044161_189395811_pd=
+_te_s_qp_ti" style=3D"font:13px Arial,sans-serif; text-decoration:none; col=
+or: #868686;">NEWZEROL 1 Pack Replacement for VR Lens Protect...</a> </span=
+> </td>=20
+                        </tr>=20
+                        <tr align=3D"left" style=3D"padding:0; display:bloc=
+k; line-height:16px" class=3D"pr_title">=20
+                         <td valign=3D"middle" align=3D"left"> <span style=
+=3D"font:13px Arial,sans-serif; text-decoration:none; color: #868686; verti=
+cal-align:3px"> EUR 8,99 </span> <span style=3D"vertical-align:0px"></span>=
+ </td>=20
+                        </tr>=20
+                       </tbody>
+                      </table> </td>=20
+                     <td width=3D"30%" bgcolor=3D"#ffffff" align=3D"left" c=
+lass=3D"asin_3col" style=3D"font:13px Arial,sans-serif; text-decoration:non=
+e; vertical-align:top; padding:6px 16px 0 6px; line-height:18px;">=20
+                      <table width=3D"100%" cellspacing=3D"0" cellpadding=
+=3D"0" border=3D"0" bgcolor=3D"#ffffff">=20
+                       <tbody>
+                        <tr>=20
+                         <td valign=3D"bottom" align=3D"left" style=3D"vert=
+ical-align:left; padding:4px 6px 4px 6px;" class=3D"p13n-te-asin-image"> <a=
+ href=3D"https://www.amazon.de/gp/r.html?C=3D34PJAWSOK18YS&K=3D2R9M8HG025BE=
+0&M=3Durn:rtn:msg:202102011622151e2f144cfac146cc87b45a5257a0p0eu&R=3DFQXUF6=
+ZZ3N8N&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fproduct%2FB07YHMSPFW%2F=
+ref%3Dpe_3044161_189395811_pd_te_s_qp_im%3F_encoding%3DUTF8%26pd_rd_i%3DB07=
+YHMSPFW%26pd_rd_r%3DBYMF7YCZRDXPC16J1DM0%26pd_rd_w%3Du95Bg%26pd_rd_wg%3Dhsc=
+9k&H=3DV126Z91CVG0RUC0RYVFEGWO8LZEA&ref_=3Dpe_3044161_189395811_pd_te_s_qp_=
+im"> <img src=3D"https://images-eu.ssl-images-amazon.com/images/I/41WaEZRy8=
+9L._AC_SR115,115_.jpg" width=3D"115" height=3D"115" class=3D"pr_image_115 p=
+r_image_desktop" alt=3D"Khanka Hard Protective Case for R&Oslash;DE RODE Wi=
+reless Go Compact Microphone System Wireless Case (Bag Only)" border=3D"0" =
+/> </a> </td>=20
+                        </tr>=20
+                        <tr align=3D"left" style=3D"padding:0; display:bloc=
+k; line-height:16px">=20
+                         <td align=3D"left"> <span style=3D"font:13px Arial=
+,sans-serif; text-decoration:none; color: #868686;" class=3D"p13n-te-asin-t=
+itle"> <a href=3D"https://www.amazon.de/gp/r.html?C=3D34PJAWSOK18YS&K=3D2R9=
+M8HG025BE0&M=3Durn:rtn:msg:202102011622151e2f144cfac146cc87b45a5257a0p0eu&R=
+=3D1BGAG3S7N3OKN&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fproduct%2FB07=
+YHMSPFW%2Fref%3Dpe_3044161_189395811_pd_te_s_qp_ti%3F_encoding%3DUTF8%26pd_=
+rd_i%3DB07YHMSPFW%26pd_rd_r%3DBYMF7YCZRDXPC16J1DM0%26pd_rd_w%3Du95Bg%26pd_r=
+d_wg%3Dhsc9k&H=3D25DJMTKFIKXTALAKARBGXC6WAFOA&ref_=3Dpe_3044161_189395811_p=
+d_te_s_qp_ti" style=3D"font:13px Arial,sans-serif; text-decoration:none; co=
+lor: #868686;">Khanka Hard Protective Case for R&Oslash;DE RODE...</a> </sp=
+an> </td>=20
+                        </tr>=20
+                        <tr align=3D"left" style=3D"padding:0; display:bloc=
+k; line-height:16px" class=3D"pr_title">=20
+                         <td valign=3D"middle" align=3D"left"> <span style=
+=3D"font:13px Arial,sans-serif; text-decoration:none; color: #868686; verti=
+cal-align:3px"> EUR 20,99 </span> <span style=3D"vertical-align:0px"></span=
+> </td>=20
+                        </tr>=20
+                       </tbody>
+                      </table> </td>=20
+                    </tr>=20
+                   </tbody>
+                  </table> </td>
+                </tr>
+               </tbody>
+              </table></td>=20
+            </tr>=20
+           </tbody>
+          </table> </td>=20
+        </tr>=20
+        <tr>=20
+         <td>=20
+          <table id=3D"legalCopy">=20
+           <tbody>
+            <tr>=20
+             <td> <span> <br /> <strong>Instruction on right to cancellatio=
+n</strong><br /> <br /> <strong>Right to cancellation:</strong><br /> <br /=
+> You have the right to cancel this contract without giving any reason with=
+in 14 days from the day on which you take possession of the goods purchased=
+ (or the last good in the case that the contract relates to the delivery of=
+ goods in multiple partial deliveries or multiple lots or pieces) or from t=
+he day of the conclusion of the contract in the case of digital contents no=
+t supplied in a tangible medium (e.g. CDs or DVDs).<br /> <br /> To exercis=
+e your right to cancellation, you must inform us of your decision to cancel=
+ your order. Please direct your request to:=20
+               <ul>=20
+                <li>Amazon EU Sarl, 38 avenue John F. Kennedy, L-1855 Luxem=
+bourg for products marked with &quot;Verkauf und Versand durch Amazon&quot;=
+ (&quot;Dispatched from and sold by Amazon&quot;); or to </li>
+                <li>Amazon Services Europe Sarl, 38 avenue John F. Kennedy,=
+ L-1855 Luxembourg for products sold by a Marketplace seller and fulfilled =
+by Amazon. </li>
+               </ul> You may submit your request according to the instructi=
+ons and forms available on our <a href=3D"https://www.amazon.de/gp/f.html?C=
+=3D34PJAWSOK18YS&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:202102011622151e2f144cfa=
+c146cc87b45a5257a0p0eu&R=3D1ZO67K03O9NG1&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon=
+.de%2Fgp%2Fcss%2Freturns%2Fhomepage.html%2Fref%3Dpe_3044161_189395811_TE_SC=
+E_r&H=3DM3RTFVDLTGUV5IDDTNSHRGDOS1YA&ref_=3Dpe_3044161_189395811_TE_SCE_r">=
+Online Returns Centre</a> in electronic form, by contacting our <a href=3D"=
+https://www.amazon.de/gp/r.html?C=3D34PJAWSOK18YS&K=3D2R9M8HG025BE0&M=3Durn=
+:rtn:msg:202102011622151e2f144cfac146cc87b45a5257a0p0eu&R=3D375EWW7G4WS62&T=
+=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fcontact-us%3Fref%3DTE_SCE_kr%26ref_%=
+3Dpe_3044161_189395811&H=3DFULAAOVX44AW1PFXAV1ZJUATUDMA&ref_=3Dpe_3044161_1=
+89395811">Customer Service</a> or using this <a href=3D"https://www.amazon.=
+de/gp/f.html?C=3D34PJAWSOK18YS&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:2021020116=
+22151e2f144cfac146cc87b45a5257a0p0eu&R=3D1303GHBW9L1T2&T=3DC&U=3Dhttps%3A%2=
+F%2Fwww.amazon.de%2Fmp-cancellationform%3Fref%3DTE_SCE_wrenmp%26ref_%3Dpe_3=
+044161_189395811&H=3DBTU2G7Y6PAGBTGAWRABBAP4FYW0A&ref_=3Dpe_3044161_1893958=
+11">Standard Form</a>. In case you use our Online Returns Centre, we will c=
+ommunicate to you an acknowledgement of receipt of such cancellation withou=
+t undue delay (e.g. by e-mail). <br /> <br /> To meet the cancellation dead=
+line, it is sufficient for you to send your communication on the exercise o=
+f the right to cancellation before the cancellation period has expired and =
+return the goods via our Online Returns Centre within the deadline defined =
+below. <br /> For additional information on the scope, content and instruct=
+ions for the exercise, please contact our Customer Service. <br /> <br /> <=
+strong>Effects of cancellation:</strong><br /> <br /> If you cancel this co=
+ntract, we will reimburse all payments received from you for the goods purc=
+hased and will also reimburse delivery charges for the least expensive type=
+ of standard delivery offered by us. This reimbursement will be made withou=
+t undue delay and, except in the situations described below, by no later th=
+an 14 days from the day on which we received your communication on the canc=
+ellation of this contract. For such reimbursement we will use the same mean=
+s of payment as you used for the initial transaction, unless you have expre=
+ssly agreed otherwise. In any event, you will not incur any fees as a resul=
+t of such reimbursement. We may withhold reimbursement until we have receiv=
+ed the goods back or you have supplied evidence of having sent back the goo=
+ds, whichever is the earliest. <br /> <br />You must send back the goods wi=
+thout undue delay and in any case by no later than 14 days from the day on =
+which you communicate to us your cancellation of this contract via our <a h=
+ref=3D"https://www.amazon.de/gp/f.html?C=3D34PJAWSOK18YS&K=3D2R9M8HG025BE0&=
+M=3Durn:rtn:msg:202102011622151e2f144cfac146cc87b45a5257a0p0eu&R=3DW2TLPPG5=
+QLJZ&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fgp%2Fcss%2Freturns%2Fhomepage.=
+html%2Fref%3Dpe_3044161_189395811_TE_SCE_r&H=3DZHOTM5LX1S7U89TTO00USWUAE94A=
+&ref_=3Dpe_3044161_189395811_TE_SCE_r">Online Returns Centre</a> .<br /> <b=
+r />To meet the deadline, it is sufficient for you to send the goods before=
+ the period of 14 days has expired. You will have to bear the regular cost =
+of returning the goods if the goods delivered correspond to the goods order=
+ed and if the price of the goods to be sent back does not exceed an amount =
+of 40 euros, or if, where the price of the goods is higher, you, at the dat=
+e of the cancellation, have not yet paid the consideration or paid a contra=
+ctually agreed partial payment. Otherwise the return of the goods is free o=
+f charge. You will only have to pay compensation for any deterioration of v=
+alue of the goods if the value of the goods diminishes due to handling of t=
+he goods in a manner which goes beyond what it necessary to establish the n=
+ature, characteristics and functioning of the goods. <br /> <br /> <strong>=
+Exceptions to the right of cancellation:</strong><br /> <br /> The right to=
+ cancellation does not exist or lapses, as the case may be, in the case of =
+contracts regarding: <br /> <li> the delivery of goods which are not suitab=
+le for return due to health protection or hygienic reasons if unsealed by y=
+ou after delivery, or which, due to their nature, are, after delivery, inse=
+parately mixed with other items; </li><li> the delivery of sealed audio or =
+video recordings or of sealed software if unsealed by you after delivery; <=
+/li><li> the supply of goods made to customer specifications or clearly cus=
+tomized to personal needs; </li><li> the supply of goods which may deterior=
+ate or expire rapidly; </li><li> a service if Amazon has fully performed it=
+ (e.g. the use of the Amazon MP3 Music Service) and you acknowledged and ex=
+pressly accepted before you placed your order that we could start to delive=
+r the service, and that your right to cancellation would lapse once the con=
+tract had been fully performed; </li><li> the delivery of newspapers, journ=
+als or magazines with the exception of subscription contracts; and </li><li=
+> the supply of alcoholic beverages whose price has been agreed upon conclu=
+sion of the sales contract, which however can only be delivered after 30 da=
+ys and whose actual value is dependent on fluctuations in the market which =
+we cannot control.  <br /> <br /><strong>End of instruction on right to can=
+cellation</strong><br /> <br /> Please note the following: If you purchase =
+a subsidized device together with your new service contract or the upgrade =
+of your existing service contract, you can only cancel the purchase and the=
+ service contract together. If you cancel the service contract you simultan=
+eously declare the cancellation of the purchase contract and vice versa.<br=
+ /> ______________________________________________________________<br /> <b=
+r /> <strong>Our voluntary returns guarantee:</strong><br /> <br /> Without=
+ prejudice to the aforementioned right to cancellation, you can return all =
+products purchased from us to <a href=3D"https://www.amazon.de/gp/r.html?C=
+=3D34PJAWSOK18YS&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:202102011622151e2f144cfa=
+c146cc87b45a5257a0p0eu&R=3DQGKHYVFAKF5X&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.=
+de%3Fref_%3Dpe_3044161_189395811&H=3DKS56GHBLLVUEPGPTV6J3CGRNALKA&ref_=3Dpe=
+_3044161_189395811">Amazon.de</a> within 30 days of receipt of the products=
+ if the products are complete and in an unused and undamaged condition. For=
+ shrink-wrapped and/or sealed data media (for example CDs, audio cassettes,=
+ VHS videos, DVDs, PC and video games and software) this means that we only=
+ take back the products in the unopened shrink wrap film or with an undamag=
+ed seal. After expiry of the return deadline, in the case of defects of you=
+r products please regard the information on warranties. <br /> <br /> For i=
+nformation on ordering on www.amazon.de as well as on our voluntary returns=
+ guarantee please see:<br /> <a href=3D"https://www.amazon.de/gp/f.html?C=
+=3D34PJAWSOK18YS&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:202102011622151e2f144cfa=
+c146cc87b45a5257a0p0eu&R=3D1VJ2TAH5GEC3B&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon=
+.de%2Fhelp%2Fenglish%2Fref%3Dpe_3044161_189395811_TE_SCE_help_enhelp&H=3DDM=
+SXMUMCKVQI1KXCYJR5DMTQFO0A&ref_=3Dpe_3044161_189395811_TE_SCE_help_enhelp">=
+English Help Pages</a><br /> <br /> For our General Terms &amp; Conditions =
+please see:<br /> <a href=3D"https://www.amazon.de/gp/f.html?C=3D34PJAWSOK1=
+8YS&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:202102011622151e2f144cfac146cc87b45a5=
+257a0p0eu&R=3D10GDUUC6SC28M&T=3DC&U=3Dhttps%3A%2F%2Fwww.amazon.de%2Fhelp%2F=
+en%2Fterms-of-use%2Fref%3Dpe_3044161_189395811_TE_SCE_help_enagb&H=3D7RBODJ=
+I4COKP0UKOQNF8W9RHPFWA&ref_=3Dpe_3044161_189395811_TE_SCE_help_enagb">https=
+://www.amazon.de/help/terms-of-use</a> <br /> <br /> Amazon EU, Soci&eacute=
+;t&eacute; &agrave; responsabilit&eacute; limit&eacute;e, 38 avenue John F.=
+ Kennedy, L-1855 Luxembourg. Share capital: EUR 125.000; Registered in Luxe=
+mbourg; RCS Luxembourg No: B 101818; Business Licence Number: 134248; Luxem=
+bourg VAT Registration Number: LU 20260743. <br /> <br /> Please note: This=
+ email was sent from a notification-only address that can't accept incoming=
+ email. Please do not reply to this message.<br />  </li></span></td>=20
+            </tr>=20
+           </tbody>
+          </table> </td>=20
+        </tr>=20
+       </tbody>
+      </table> </td>=20
+    </tr>=20
+   </tbody>
+  </table> =20
+ <img width=3D"1" height=3D"1" src=3D"https://www.amazon.de/gp/r.html?C=3D3=
+4PJAWSOK18YS&K=3D2R9M8HG025BE0&M=3Durn:rtn:msg:202102011622151e2f144cfac146=
+cc87b45a5257a0p0eu&R=3DUVOJFHJ8CHJ4&T=3DE&U=3Dhttps%3A%2F%2Fimages-eu.ssl-i=
+mages-amazon.com%2Fimages%2FG%2F01%2Fnav%2Ftransp.gif&H=3DW6V7FQPHX56XRKHZL=
+WTSVGBGUIWA&ref_=3Dpe_3044161_189395811_open" /></body>
+</html>
+------=_Part_40548894_188324942.1612196536231--

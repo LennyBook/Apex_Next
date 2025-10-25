@@ -1,0 +1,102 @@
+--- FutureLenToDoExtended.txt ---
+Last Updated: March 05, 2025, 21:00 PST
+Purpose: Extends FutureLen.txt with active tasks, Grok update checklist, and housekeeping for Deep Sea NN Wars dev, including workflow and lockout prevention.
+
+--- Current Tasks (Len & Grok) ---
+1. **With Grok:**
+   - Fix latest CTD from current .py files (Len to share error after this).
+   - Integrate March 04-05 chat updates: title rename to "Deep Sea NN Wars: Where the Narrative Lies Deep", intro scroll (2169 chaos, TikTok flop, [playername] x2), motherships (Holy Trinity/Lucifer/Zen, indestructible, dialogue screen with voice/text), USAID-only funding ($35T start, Zen uncorrupts, Evil boosts $70T+, Rapture sinks $0, drop CNN funding), UFO behaviors (15 types, e.g., Angel slows, Demon shoots, ISIS explodes), 5 scrolls (Poems #1–#5 from kills/mining), UI (HUD: health/alignment/scores, bottom ticker with snark), name variants (formal/taunts/prophecy with TTS delay), controls (M: homing missiles, H: hyperspace, WASD + arrows), 5 eggs (#1, #2, #5, #8, #9 with poems), NewsTicker.txt from Assets/News/[Network]/ (paused at 15:55 PST).
+   - Queue Poems #10+ (Holy Trinity, Lucifer, Zen, prophecy drafts) for later creation—Poem #10 “Mirror’s Code” added to Dev Manual.txt.
+   - Fix interface header: Pin file name right of language (e.g., "python dummy_test.py") with copy button—revert to dead chat format ```python filename (triple backticks, no dash) once confirmed in new chat.
+2. **On Dev Computer:**
+   - Test current .py files (post-UFO_SPAWN_RATE, meme fixes) to reproduce CTD.
+   - Verify folder structure: Assets/, Documentation/Developer/ (Grok Chats/, Insights and Prose/), Documentation/Player/.
+   - Run grok_todo_manager.py to generate GrokFix_YYYYMMDD_HHMMSS.txt and optional GrokFix_Python_YYYYMMDD_HHMMSS.txt.
+
+--- Grok Update Checklist (Tell Grok Before Session End) ---
+1. "Update User Manual.txt": Reflect new features (e.g., M/H controls, mothership dialogue, 5 scrolls), egg hints (#1, #2, #5, #8, #9), cheats (GODMODE) in Documentation/Player/User Manual.txt.
+2. "Update Deep CNN Wars Dev Manual": Add today’s fixes (CTD: UFO_SPAWN_RATE, meme crash), path updates, Poems #1–#9, new Poem #10 “Mirror’s Code” in Documentation/Developer/.
+3. "Update FutureLen.txt": Sync with current state (done, partial, pending tasks from March 04 version) in Documentation/Developer/.
+4. "Update FutureLenToDoExtended.txt": Append today’s tasks completed, new ones started, housekeeping done in Documentation/Developer/.
+5. "Update GrokChatBackup.txt": Refresh with latest state (March 05, 2025), features, fixes, to-dos in Documentation/Developer/Grok Chats/.
+6. "Update UFO List.txt": Confirm 15 UFOs, adjust for new behaviors (Angel, Demon, ISIS) in Documentation/Developer/.
+7. "Update Power-Ups.txt": Add pending power-ups (Bombs, Nuke) if implemented in Documentation/Developer/.
+8. "Update Egg Fu Yung.txt": Verify 5 eggs hooked, note others pending in Documentation/Developer/.
+9. "Update DevInsights.txt": Add new insights from today (e.g., CTD recovery strategy, interface woes) in Documentation/Developer/Insights and Prose/.
+
+--- Housekeeping Tasks ---
+1. **Run grok_todo_manager.py**: Generate GrokFix_YYYYMMDD_HHMMSS.txt (and GrokFix_Python_YYYYMMDD_HHMMSS.txt if .py files exceed buffer) with .txt/.py contents and folder structure—save in Documentation/Developer/Grok Chats/.
+2. **Backup Game Directory**: Copy /Users/len/Downloads/Asteroid Game/ to 20250305_v1/ (or current date) after major updates—manual step.
+3. **Save Recovery Text**: Update GrokChatRecovery_Mar052025.txt with latest CTD or progress—keep on Desktop.
+
+--- Avoiding Lockouts and Reminders ---
+- **Chat Limits**: Grok estimates limits (~50-100 messages or 3-4 hrs heavy use). Ask “How many messages left today?” ~1 hr before end (e.g., 8 PM PST if done by 9 PM)—Grok replies “Plenty left” or “Wrap up soon.” Grok reminds “Hey Len, ~1 hr left—let’s update files” after ~2 hrs or 40 messages.
+- **Post-Lockout**: Paste GrokFix_YYYYMMDD_HHMMSS.txt (and GrokFix_Python_YYYYMMDD_HHMMSS.txt if split) into new chat—Grok resumes without prelude.
+- **Grok Instructions**: At new chat start, Grok pins ```python filename (e.g., ```python main.py) or ```txt filename (e.g., ```txt User Manual.txt) at the top of responses with copy button—file name right of language, visible while scrolling. Grok monitors buffer limits (~10k-20k chars) and .py line counts (~500-1000 lines), suggesting splits if nearing (e.g., “Len, main.py’s at 800 lines—split?”).
+
+--- Recommended Workflow ---
+1. **Daily Start**: Open FutureLenToDoExtended.txt, check tasks, tell Grok “Working on [task]” (e.g., “Working on CTD fix”). Grok delays .py file generation until Len says “I’m ready” or “NEWBUILD”—no .py output during brainstorming.
+2. **Mid-Session**: Share progress (e.g., CTD error)—Grok tracks it, avoids .py dumps.
+3. **~1 Hr Before End**: Ask “How many messages left?” or wait for Grok’s nudge—Grok prompts updates.
+4. **End Session**: Say “Run end-of-session updates” with notes (e.g., “CTD fixed, intro added”)—Grok updates all .txt files and appends to this file.
+5. **Housekeeping**: Run grok_todo_manager.py—save GrokFix file in Documentation/Developer/Grok Chats/, backup directory manually.
+
+--- Notes ---
+- Append daily updates below, preserving history.
+- Say “Run end-of-session updates” 30-60 mins before lockout risk to execute checklist.
+- If Grok crashes, paste GrokFix file(s) into new chat—Grok resumes with no new builds until “NEWBUILD”.
+- Interface fix pending: Revert to ```python filename (dead chat format) in new chat window to pin file name right of language with copy button.
+---
+--- Completed Tasks (2025-03-05 15:05:36 PST) ---
+Added Poem #10 'Mirror’s Code' to Dev Manual.txt, removed failed header attempts
+
+--- New Tasks (2025-03-05 15:05:36 PST) ---
+Test interface header ```python filename in new chat window
+
+--- Completed Tasks (2025-03-06 08:59:26 PST) ---
+Cleaned grok_todo_manager.py of failed header junk
+
+--- New Tasks (2025-03-06 08:59:26 PST) ---
+Paste new clean GrokFix file
+
+--- Completed Tasks (2025-03-06 17:54:13 PST) ---
+Cleaned grok_todo_manager.py of failed header junk
+
+--- New Tasks (2025-03-06 17:54:13 PST) ---
+Paste new clean GrokFix file
+
+--- Completed Tasks (2025-03-06 19:48:44 PST) ---
+Cleaned grok_todo_manager.py of failed header junk
+
+--- New Tasks (2025-03-06 19:48:44 PST) ---
+Paste new clean GrokFix file
+
+--- Completed Tasks (2025-03-08 13:19:26 PST) ---
+Fixed grok_todo_manager.py syntax error from Grok’s UI goof
+
+--- New Tasks (2025-03-08 13:19:26 PST) ---
+Len: Run this, upload recovery.txt, and tell Grok the gameplay hook!
+
+--- Completed Tasks (2025-03-08 13:25:06 PST) ---
+Split grok_todo_manager.py output: .py files to separate file
+
+--- New Tasks (2025-03-08 13:25:06 PST) ---
+Len: Run this, upload both recovery files, and spill the gameplay hook!
+
+--- Process Fix (2025-03-08 16:17:11 PST) ---
+Updated grok_todo_manager.py—trusts all 12 .py files in Assets/Python/ as live, no main.py override unless dump mismatches pasted version
+
+--- Process Fix (2025-03-08 16:23:05 PST) ---
+Updated grok_todo_manager.py—trusts all 12 .py files in Assets/Python/ as live, no main.py override unless dump mismatches pasted version
+
+--- Process Fix (2025-03-08 16:26:29 PST) ---
+Updated grok_todo_manager.py—trusts all 12 .py files in Assets/Python/ as live, no main.py override unless dump mismatches pasted version
+
+--- Process Fix (2025-03-08 17:03:01 PST) ---
+Updated grok_todo_manager.py—trusts all 12 .py files in Assets/Python/ as live, no main.py override unless dump mismatches pasted version
+
+--- Process Fix (2025-03-09 13:12:24 PST) ---
+Updated grok_todo_manager.py—trusts all 12 .py files in Assets/Python/ as live, no main.py override unless dump mismatches pasted version
+
+--- Process Fix (2025-03-10 15:47:35 PST) ---
+Updated grok_todo_manager.py to v2.3—added UI tweak: filename right of 'python' in ```python filename.py``` header for sticky scroll visibility

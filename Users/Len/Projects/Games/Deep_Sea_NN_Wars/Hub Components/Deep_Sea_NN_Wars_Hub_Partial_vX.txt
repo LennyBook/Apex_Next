@@ -1,0 +1,58 @@
+[Raw_Text_Start]
+
+Deep_Sea_NN_Wars_Hub_Partial_vX.X.txt
+File_Path: Apex/Hubs/Deep_Sea_NN_Wars/Deep_Sea_NN_Wars_Hub_Partial_vX.X.txt
+Purpose: Provides Partial Updates for Deep_Sea_NN_Wars Hub, Defining Project Structure and Rules
+Envisioned By Len: 05-May-2025
+Version: X.X
+Modified: 05-May-2025
+Dependencies: [Apex_System_Rules.txt (#MUST), Apex_System_Tags.txt (#MUST), Apex_Master_Hub.txt (#MUST), Grok_Chat_Config.txt (#MUST), New_File_Template.txt (#MUST), Apex_CrashGuard_dd-Month-YYYY.txt (#MIGHT)]
+Tags: [#Deep_Sea_NN_Wars, #DSNNW_Hub_Update, #Narrative_Arc, #Game_Engine]
+Status: Partial
+Owner: Len
+Hub: Apex_Master_Hub
+Critical: true
+Last_Known_Stable: vX.X, 05-May-2025, pending Len’s review (#File_Management)
+Description: **Partial**: Contains updates to be merged into the master version of Deep_Sea_NN_Wars_Hub.txt. Do not use as a standalone file. Includes DSNNW-specific rules and tags from Apex_System_Rules_v1.6.0.txt and Apex_System_Tags_v1.6.0.txt, supporting project tasks and narrative development. Synced via Multi_Tool.py with Apex_Master_Hub.txt using “update rules” command.
+
+[Self_Heal_Rules] (Count: 8)
+- Replace TBDs, Prompt: “Len, Confirm [Field]?” (#File_Management)
+- Validate Tags Against Apex_System_Tags.txt, Log Undefined to #Unclassified, Prompt: “Len, Add [Tag]?” (#Tag_Management)
+- Ensure Camel Case, British English, Word_Word2_Word3 file names, Prompt: “Len, Fix Formatting?” (#File_Management)
+- Validate Last_Known_Stable, Prompt: “Len, Confirm Last_Known_Stable: vX.X, 05-May-2025?” (#File_Management)
+- Log Changes To Apex_CrashGuard_dd-Month-YYYY.txt (#Crash_Recovery)
+- Validate Shared File Headers, Prompt: “Len, Update [File] header?” (#File_Management)
+- Ensure Shared File Tags Align, Prompt: “Len, Add [Tag] to [File]?” (#Tag_Management)
+- Propagate System-Wide Changes, Prompt: “Len, Run Multi_Tool.py for [File] update?” (#Apex_Process)
+
+[Table_of_Contents]
+Description: Lists updated sections for merging into master Deep_Sea_NN_Wars_Hub.txt.
+- [DSNNW_Rules]: Deep_Sea_NN_Wars_Hub_Partial_vX.X.txt#DSNNW_Rules (#Deep_Sea_NN_Wars) [Count: 5]
+- [Content]: Deep_Sea_NN_Wars_Hub_Partial_vX.X.txt#Content (#Content)
+Tags: [#TOC_Nesting, #Navigation, #Flask_UI]
+
+[Content]
+[Content_Paste]
+#start Deep_Sea_NN_Wars Hub Partial Updates
+Partial updates for Deep_Sea_NN_Wars Hub, to be merged into master version.
+
+[System_Overview]
+Description: Updates DSNNW hub structure for narrative, game engine, and community tasks, aligned with Apex_System_Tags_v1.6.0.txt (e.g., #Narrative_Arc) and Apex_System_Rules_v1.6.0.txt (e.g., DSNNW_Narrative_Rule). Supports project coordination via Multi_Tool.py.
+Tags: [#Deep_Sea_NN_Wars, #DSNNW_Hub_Update]
+
+[DSNNW_Rules] (Count: 5)
+Description: New or updated DSNNW-specific rules to merge into master Deep_Sea_NN_Wars_Hub.txt, governing narrative and game development tasks.
+Tags: [#Deep_Sea_NN_Wars, #Project_Rules]
+- Py_Description_Rule: Generates Python descriptions for DSNNW code (e.g., Main.py). Prompt: “Len, Add description for [File]?” Log to Apex_CrashGuard_dd-Month-YYYY.txt. (#Deep_Sea_NN_Wars)
+- DSNNW_Narrative_Rule: Develops DSNNW narrative content (#DSNNW_Narrative). Prompt: “Len, Add [Narrative] to [File]?” Log to Apex_CrashGuard_dd-Month-YYYY.txt. (#Deep_Sea_NN_Wars)
+- Narrative_Arc_Rule: Tracks granular DSNNW narrative tasks (#Narrative_Arc). Prompt: “Len, Update [Task] for Arc?” Log to Apex_CrashGuard_dd-Month-YYYY.txt. (#Deep_Sea_NN_Wars)
+- Game_Engine_Rule: Manages DSNNW game engine files (#Game_Engine). Prompt: “Len, Update [File] for DSNNW?” Log to Apex_CrashGuard_dd-Month-YYYY.txt. (#Deep_Sea_NN_Wars)
+- Game_Marketing_Rule: Manages DSNNW marketing (#Game_Marketing). Prompt: “Len, Add [Marketing] for DSNNW?” Log to Apex_CrashGuard_dd-Month-YYYY.txt. (#Deep_Sea_NN_Wars)
+
+[Notes]
+Description: Context for merging updates into master Deep_Sea_NN_Wars_Hub.txt.
+- Updates include DSNNW-specific rules from Apex_System_Rules_v1.6.0.txt [Project_Specific_Rules] and tags from Apex_System_Tags_v1.6.0.txt (e.g., #Narrative_Arc).
+- Assumes master Deep_Sea_NN_Wars_Hub.txt contains narrative and game tasks; merge updates into [Rules] or [Tasks].
+- Requires Len’s master version to validate tags/rules (APEX-T013).
+
+[Raw_Text_End]

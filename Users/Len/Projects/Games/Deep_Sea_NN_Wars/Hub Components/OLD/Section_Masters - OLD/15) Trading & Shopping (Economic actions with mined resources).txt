@@ -1,0 +1,18 @@
+15) Trading & Shopping (Economic actions with mined resources) → (TOC)
+
+Grok: Summary: Defines economic interactions in Deep Sea NN Wars using mined resources, including tools to unlock “Oddly Shaped” drops. An extended mechanic detailed here, summarized in 04).
+
+Description: Trading and Shopping lets players spend mined resources (14)) on items or boosts—extends core gameplay (see 04)). Includes purchasing a tool to unlock “Oddly Shaped” spheres from 11) Drops—e.g., buy power-ups (13)) or trade with Random Visitors (12)). Placeholder in game_logic.py—WIP for economy and tool details; Len to share .py files for mechanics. Pending gameplay riffs from 12/03/2025 - 03/04/2025 chats (#Gameplay #Future-WIP) to flesh out trading options and tool effects (#Chat-20250403-020).
+
+Key Files:
+
+→ Assets/Engine/game_logic.py (DP-Paper File)
+
+Dependencies: game_logic.py (trading and tool logic)
+
+See Also: 04) Gameplay (Primary player actions and mechanics), 05) Game Engine (Python files driving the game), 14) Mining (Resource gathering for funds), 13) Power-ups (Temporary boosts from drops), 12) Random Visitors (Unpredictable flavor entities), 11) Drops (Random rewards from UFO kills)
+
+Tasks:
+
+→ To Do: Share .py files (120kb+) including game_logic.py for Trading and Shopping mechanics and “Oddly Shaped” sphere tool - See 00) Chat Tasks
+→ To Do: Flesh out “Oddly Shaped” spheres tool purchase mechanics in game_logic.py - See 00) Chat Tasks

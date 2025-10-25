@@ -1,0 +1,11 @@
+--- Power-Ups ---
+Date: March 02, 2025
+- Hellfire Missiles: Evil, destroys Jesus Mothership, +200B USAID/+100B CNN/+20B InfoWars/-10B X-Pose, skips Rapture.
+- Divine Bolt: Good, normal play + Satan Mothership destroy, -200B USAID/-100B CNN/+10B X-Pose, risks evil shift.
+- Grace Strike: Good, normal play + Satan Mothership destroy, -200B USAID/-100B CNN/+10B X-Pose, risks evil shift.
+- Speed Boost: Neutral, increases player speed to 6 for 15s (done).
+- Fast Fire: Neutral, reduces firing rate to 3 (done).
+- Triple Shot: Neutral, fires three bullets (done).
+- EMF Pulse: Neutral, disables UFO guidance (5 sec scramble), causes asteroid crashes, drops lore scrolls (10%) or power-ups (20%) (done).
+- Timed Auto-Destruct Bombs: Neutral, destroys nearby objects (pending).
+- Super Bomb (Nuke): Evil, wipes screen, ends game, +500 pts evil (pending effects on good/neutral).

@@ -1,0 +1,73 @@
+--- Status Updates ---
+Last Updated: February 27, 2025, ~17:30 PST
+Purpose: Tracks ongoing work, pending tasks, and ideas for Deep CNN Wars.
+
+- In Progress: 
+  - Fixing FileNotFoundError by swapping to Sound/General/Startup/Stingers/.
+  - Enhancing news ticker with sequential headlines, web scraping (CNN/InfoWars), and TV-style visuals.
+  - Audio setup: .mp3 for game over/credits (Sound/Songs/), .wav/.aiff for effects (Sound/*/).
+  - Chat dumps for session recovery.
+  - Updating Scripts/PlayerNameGen/nameGen.sh path in main.py.
+  - Player name audio events (game over, rapture, Satan, funding 0).
+  - Setup guides for OSX (Sequoia 15.4) and Windows 11.
+  - New docs: Status Updates, About this Guide, Building the Manual.
+
+- Pending:
+  - Pause stops all sound playback.
+  - Pirate Radio UI: bigger text, placeholder art.
+  - Ship spawn fixes: revert initial position, instant respawn with flash.
+  - Game over screen ASCII logo matching opening screen.
+  - UFO destroy sound precedence with fade-out of others.
+  - Safe space sound: 2-sec delay, no repeat per visit.
+  - UI tips in "Press Q to quit" section.
+  - Quit popup with "Y (Loser) / N (Winner)" selection.
+
+- Ideas Queue:
+  1. Pause stops sound.
+  2. Pirate Radio text bigger with art.
+  3. Revert ship spawn position for animation.
+  4. Ship respawn random, no pause, instant flash/move.
+  5. Game over ASCII logo like opening screen.
+  6. UFO destroy sound precedence, fade others.
+  7. Safe space sound 2-sec delay, no repeat per visit.
+  8. News ticker bigger, bordered, TV-style scroll.
+  9. Custom headlines from News/ subfolders.
+  10. CNN funding shifts ticker bias, 0 funding cuts CNN.
+  11. Rename vi to nameGen.sh.
+  12. ASCII logo for “Deep CNN Wars” + tagline.
+  13. Thrust visual tweak (not fire, not mop).
+  14. 6-min random sound from Sound/Special/StopPlaying.
+  15. Continue from game over with stats, fewer lives.
+  16. UFO destroy sound every 3-5 hits, collision always.
+  17. Safe space one sound per hover, retrigger on re-entry.
+  18. Debt display tweak (National Debt, Debt per Citizen only).
+  19. New UFO: Planned Parenthood (details TBD).
+  20. UFO spawn rates (Jesus/ISIS rare, ISIS to player).
+  21. Jesus UFO hover, suck-in mechanics.
+  22. NORA UFO with chemtrails.
+  23. Satan UFO with power-ups/penalties.
+  24. Player name audio for key events (game over, rapture, Satan, funding 0).
+  25. Create Documentation/Grok Chats/ for chat dumps (post-build).
+  26. Rename Documentation/Mac/ to Documentation/OSX/ for macOS Sequoia 15.4 (post-build).
+  27. Update guides for Windows 11 and macOS Sequoia 15.4 (post-build).
+  28. Add Grok Easter eggs in game (e.g., ticker messages, secret sounds).
+  29. Incorporate Sound/Special/Insults/ into gameplay (e.g., taunts on death).
+
+- Documentation:
+  - Subfolders:
+    - Documentation/Grok Chats/: Chat dumps (e.g., grok_chat_20250227_1730.txt) - post-build.
+    - Documentation/OSX/: Guides for macOS Sequoia 15.4 (e.g., Build a Python Game with Grok - OSX.txt).
+    - Documentation/Windows/: Guides for Windows 11 (e.g., Build a Python Game with Grok - Windows.txt).
+    - Documentation/Player/: Player-facing docs (future User Manual home).
+    - Documentation/Developer/: Dev-focused docs (e.g., Status Updates.txt, About this Guide.txt, Building the Manual.txt).
+  - Files:
+    - Documentation/Status Updates.txt: This file—progress tracker.
+    - Documentation/About this Guide.txt: Explains doc setup and Grok Chats.
+    - Documentation/Developer/Building the Manual.txt: Manual creation log (below).
+  - For Future Len:
+    - Track key build moments (e.g., CTD fixes, art additions) for manual content.
+    - Capture crash dump screenshots (e.g., FileNotFoundError) for Developer guide.
+    - Log in-progress art from Artwork/ConceptArt/ for Player manual.
+    - Include 18+ satire (e.g., “For adults who still suck at Asteroids”).
+    - Add nostalgic manual vibes (e.g., “Smell the ink, relive the DVD days”).
+    - Feature RTFM Newb jokes on death (random ticker message).

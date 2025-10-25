@@ -1,0 +1,16 @@
+--- UFO List ---
+Date: March 02, 2025
+- NGO: Neutral/Grey, +25B USAID/+12.5B CNN, -25B on destroy, +5 corruption, 1 hit (weak).
+- Planned Parenthood: Grey, +50B USAID/+25B CNN, -25B on destroy, +5 open borders, 1 hit (weak).
+- Demon: Evil, +30B USAID/+20B CNN, -30B on destroy, +5 open/+3 corruption, 3 hits (strong).
+- Angel: Good, -20B USAID/-10B CNN, -20B on destroy, +50K vetted/-3 corruption, 1 hit (weak).
+- Jesus Mothership: Good, -100B USAID/-50B CNN/+5B X-Pose, +100K vetted/-5 corruption, large, freezes asteroids, explodes UFOs (+50 score good), 6 Angels forcefield, Rapture ending, special durability (not hit-based).
+- Satan Mothership: Evil, +100B USAID/+50B CNN/+10B InfoWars/-2.5B X-Pose, +10 open/+5 corruption, large, freezes asteroids, explodes UFOs (+50 score evil), 6 Demons forcefield, Hell ending, special durability (not hit-based).
+- ISIS: Evil, +50B USAID/+25B CNN, -50B on destroy, +5 open/+3 corruption, 3 hits (strong), rams player.
+- Zen Mothership: Neutral, +10B X-Pose/+5B InfoWars/-10 corruption, indestructible, dock for “Zen Master” ending.
+- DEI: Grey, +20B USAID/+10B CNN, -20B on destroy, +5 corruption, 1 hit (weak).
+- Climate Crisis: Grey, +10B USAID/+5B CNN, -10B on destroy, +5 open borders, 1 hit (weak).
+- Orange Man Bad: Grey, +5B USAID/+2.5B CNN, -5B on destroy, 1 hit (weak).
+- Pharma: Grey, +15B USAID/+7.5B CNN, -15B on destroy, 1 hit (weak).
+- NORA: TBD, Collision/Shot/Spawn (TBD), chemtrails planned, alignment TBD.
+- Grok UFO: Neutral, Collision/Shot/Spawn (TBD), taunt “Built by xAI, crashed by Len!”.

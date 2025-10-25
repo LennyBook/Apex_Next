@@ -1,0 +1,47 @@
+--- Build a Python Game with Grok - Windows ---
+Last Updated: February 27, 2025
+Purpose: Set up and run Deep CNN Wars on a fresh Windows 11 PC.
+
+--- Step 1: Install Basic Tools ---
+1. Open Command Prompt (Win + R, type "cmd", Enter).
+2. Install Chocolatey (package manager):
+   - Run: @"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"
+3. Restart Command Prompt.
+
+--- Step 2: Install Python ---
+1. Install Python 3.12.2 (latest as of Feb 2025):
+   - Run: choco install python --version=3.12.2
+2. Check: python --version
+
+--- Step 3: Install Dependencies ---
+1. Install Pygame 2.5.2 (latest as of Feb 2025):
+   - Run: pip install pygame==2.5.2
+2. Install pyttsx3 2.90 (latest as of Feb 2025):
+   - Run: pip install pyttsx3==2.90  # Replaces say for TTS
+3. Install requests 2.31.0 (latest as of Feb 2025):
+   - Run: pip install requests==2.31.0
+4. Install beautifulsoup4 4.12.3 (latest as of Feb 2025):
+   - Run: pip install beautifulsoup4==4.12.3
+5. Install ffmpeg 6.1.1 (latest as of Feb 2025):
+   - Run: choco install ffmpeg --version=6.1.1
+6. Install PyInstaller 6.4.0 (latest as of Feb 2025):
+   - Run: pip install pyinstaller==6.4.0
+*Note*: Each session, Grok will check for newer versions of these dependencies and update these commands.
+
+--- Step 4: Get Game Files ---
+1. Copy to C:\Users\<YourName>\Downloads\Asteroid Game\ (main.py, game_logic.py, game_state.py, ufo_logic.py, rendering.py, assets.py, constants.py, Sound/, News/, Scripts/, Artwork/)
+2. Navigate: cd C:\Users\<YourName>\Downloads\Asteroid Game
+
+--- Step 5: Prepare Scripts ---
+1. Note: nameGen.sh won’t run natively—use pre-generated .wav files or rewrite for Windows (future task).
+
+--- Step 6: Add Audio Files ---
+1. Create folder: mkdir Sound\General\Startup\Stingers
+2. Add .wav files (e.g., sting1.wav)
+
+--- Step 7: Run Game ---
+1. Start: python main.py
+
+--- Step 8: Package (Optional) ---
+1. Build: pyinstaller -F --add-data "Sound;Sound" --add-data "News;News" --add-data "Scripts;Scripts" --add-data "Artwork;Artwork" main.py
+2. Find exe in dist\

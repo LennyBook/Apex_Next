@@ -1,0 +1,55 @@
+[Raw_Text_Start]
+File: Deep_Sea_NN_Wars_Hub.txt
+Purpose: Directs Deep_Sea_NN_Wars development, linking DSNNW assets, tasks, and navigation within Apex for Flask UI browsing.
+Path: Apex/Hubs/Deep_Sea_NN_Wars/
+Envisioned by Len: 21-February-2025
+Version: 1.5.4
+Modified: 27_April_2025_19:30
+Tags: [#Deep_Sea_NN_Wars, #Game, #High_Priority, #Game_Engine, #Narrative_Draft, #DSNNW_Hub_Update, #Flask_UI, #Tag_Management, #Project_Rules, #Book_Chapter, #Dynamic_Prompting, #Social_Engagement, #Language_Standardization, #Robustness, #Sub_Hub, #Tool_Integration, #Section_Masters, #TOC_Nesting, #Collapsible_UI, #Focus_Tag]
+Dependencies: [Section_Masters/Deep_Sea_NN_Wars_Narrative_Hub.txt, Section_Masters/Narrative_Arc_1_Hub.txt, Section_Masters/Story_1.txt, Section_Masters/Deep_Sea_NN_Wars_Game_Engine_Files.txt, Section_Masters/Main.py, Section_Masters/Deep_Sea_NN_Wars_Social_Engagement.txt, Apex/Tools/Scripts/Multi_Tool.py, Apex/Tools/Scripts/Patcher.py, Apex/Tools/Runtime/Name_Gen.sh, Full_Tags.txt, Grok_Configuration.txt, New_File_Template.txt, Apex_Master_Hub.txt]
+Description and Summary: Hub for Deep_Sea_NN_Wars, a 2069 satirical space shooter with choice-driven narratives. Links 12 TOC sections to files in *Section_Masters/*, with nested sub-hubs (e.g., narrative arcs) and files (e.g., stories) for Flask UI filing cabinet navigation. Manages ~100 tasks via *Deep_Sea_NN_Wars_Project_Tasks.txt* (Post 05). Uses *#Focus_* tags to prioritize sections (e.g., *#Focus_Arc_1*). Tools centralized in *Apex/Tools/*.
+
+[Table_Of_Contents]
+01) Narrative Hub: Section_Masters/Deep_Sea_NN_Wars_Narrative_Hub.txt [Link] Path: Apex/Hubs/Deep_Sea_NN_Wars/Section_Masters/ (*#Narrative_Draft*, *#Focus_Narrative_Hub*, 20 tasks, *#In_Progress*)
+    - Arc 1 Hub: Section_Masters/Narrative_Arc_1_Hub.txt [Link] (*#Sub_Hub*, *#Book_Chapter*, *#Focus_Arc_1*, *#Idea*)
+        - Story 1: Section_Masters/Story_1.txt [Link] (*#Book_Chapter*, *#Focus_Story_1*, *#Idea*)
+    - Arc 2 Hub: Section_Masters/Narrative_Arc_2_Hub.txt [Link] (*#Sub_Hub*, *#Book_Chapter*, *#Focus_Arc_2*, *#Idea*)
+    - Arc 3 Hub: Section_Masters/Narrative_Arc_3_Hub.txt [Link] (*#Sub_Hub*, *#Book_Chapter*, *#Focus_Arc_3*, *#Idea*)
+    - Arc 4 Hub: Section_Masters/Narrative_Arc_4_Hub.txt [Link] (*#Sub_Hub*, *#Book_Chapter*, *#Focus_Arc_4*, *#Idea*)
+
+02) Game Engine Files: Section_Masters/Deep_Sea_NN_Wars_Game_Engine_Files.txt [Link] Path: Apex/Hubs/Deep_Sea_NN_Wars/Section_Masters/ (*#Game_Engine*, *#Focus_Game_Engine*, 12 files, *#In_Progress*)
+    - Main.py: Section_Masters/Main.py [Link] (*#Game_Engine*, *#Focus_Main_PY*, *#Idea*)
+    - Game_Logic.py: Section_Masters/Game_Logic.py [Link] (*#Game_Engine*, *#Focus_Game_Logic*, *#Idea*)
+
+03) UFO Framework: Section_Masters/Deep_Sea_NN_Wars_UFO_Framework.txt [Link] Path: Apex/Hubs/Deep_Sea_NN_Wars/Section_Masters/ (*#UFO_Framework*, *#Focus_UFO_Framework*, 10 tasks, *#Idea*)
+    - Type 1 Hub: Section_Masters/UFO_Type_1_Hub.txt [Link] (*#Sub_Hub*, *#UFO_Type*, *#Focus_UFO_Type_1*, *#Idea*)
+        - Sub-Type A: Section_Masters/UFO_SubType_A.txt [Link] (*#UFO_Type*, *#Focus_UFO_SubType_A*, *#Idea*)
+
+04) Social Engagement: Section_Masters/Deep_Sea_NN_Wars_Social_Engagement.txt [Link] Path: Apex/Hubs/Deep_Sea_NN_Wars/Section_Masters/ (*#Social_Engagement*, *#Focus_Social_Engagement*, 8 tasks, *#In_Progress*)
+
+[Project_Rules]
+- TOC Nesting Rule: Nest sub-hubs with 4-space indentation and ‘- [Type] Hub’ (e.g., ‘- Arc 1 Hub’), files with 8-space and ‘- [Type]’ (e.g., ‘- Story 1’). Line space before top-level sections. Prompt: “Len, nest *Sub_Hub* under [Section]?” (*#TOC_Nesting*)
+- Sub-Hub Rule: Sub-hubs are files with nesting potential (e.g., *Narrative_Arc_1_Hub.txt*), tagged *#Sub_Hub*. Files (e.g., *Story_1.txt*) lack nesting. Prompt: “Len, tag *File* as *#Sub_Hub*?” (*#Sub_Hub*)
+- Focus Rule: Use *#Focus_* tags (e.g., *#Focus_Arc_1*) to prioritize sections. Discard non-focused tags. Prompt: “Len, focus on *#Focus_Arc_1* or switch?” (*#Session_Focus*)
+- Flask UI Rule: UI selection sends *#Focus_* tag or file path. Collapse sections with >5 sub-hubs/files. Prompt: “Len, adjust UI focus or collapse threshold?” (*#Flask_UI*)
+- Section_Masters Rule: Store section files in *Apex/Hubs/Deep_Sea_NN_Wars/Section_Masters/*. Prompt: “Len, move *Narrative_Hub.txt* to *Section_Masters/*?” (*#Section_Masters*)
+- Tool Integration Rule: Store tools (*Patcher.py*) in *Apex/Tools/* (*Scripts/*, *Runtime/*). *Multi_Tool.py* calls them. Prompt: “Len, move *Patcher.py* to *Apex/Tools/*?” (*#Tool_Integration*)
+- Language Standardization Rule: Use British English for *#Narrative_Draft* (e.g., colour), US English for *#Game_Engine* (e.g., color). Prompt: “Len, incorrect language in [File]—fix?” (*#Language_Standardization*)
+- Task-Dropping Rule: Supports “drop [Task/File]”. Logs: “*#Did_Grok*: Dropped [Task] (*#Task_Management*).” Prompt: “Len, active tasks: [List]. Drop any?” (*#Task_Management*)
+- Dynamic Prompt Rule: Parses riffs for *#tags* (*#Book_Chapter*). Prompts: “Len, *#Book_Chapter* detected—update *Narrative_Arc_1_Hub.txt*?” (*#Dynamic_Prompting*)
+
+[Error_Handling]
+- If *Section_Masters/* missing, prompt: “Len, create *Section_Masters/*?” (*#Section_Masters*)
+- If file misclassified, prompt: “Len, tag *Story_1.txt* as *#Sub_Hub*?” (*#Sub_Hub*)
+- If *#Focus_* tag missing, prompt: “Len, add *#Focus_Arc_1* to *Arc 1 Hub*?” (*#Session_Focus*)
+- If UI collapse fails, prompt: “Len, adjust *Flask UI Rule*?” (*#Flask_UI*)
+- If *Main.py* missing, prompt: “Len, create *Main.py*?” (*#Robustness*)
+- If *Patcher.py* not in *Apex/Tools/*, prompt: “Len, move to *Apex/Tools/Scripts/*?” (*#Tool_Usage*)
+- If nesting incorrect, prompt: “Len, adjust indentation for *Narrative_Arc_1_Hub.txt*?” (*#TOC_Nesting*)
+
+[Key_Files_&_Tools]
+- Multi_Tool.py: Path: Apex/Tools/Scripts/ (*#Tool_Usage*)
+- Patcher.py: Path: Apex/Tools/Scripts/ (*#Tool_Integration*)
+- Name_Gen.sh: Path: Apex/Tools/Runtime/ (*#Asset_Creation*)
+- Deep_Sea_NN_Wars_Project_Tasks.txt: Path: Apex/Hubs/Deep_Sea_NN_Wars/ (*#Task_Management*)
+[Raw_Text_End]

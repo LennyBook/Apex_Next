@@ -1,0 +1,20 @@
+--- Plan of Action ---
+Date: March 02, 2025
+1. Backup current .py files (20250228_v0) [Done].
+2. Split game_logic.py into game_logic.py, ufo_logic.py, powerups.py, endings.py [Done].
+3. Update assets.py sound paths (fixed Sound/Songs/Satan crash) [Done].
+4. Integrate Mothership mechanics: 30s linger, asteroid freeze, UFO explosions, forcefield [Done].
+5. Add power-ups: Hellfire Missiles, Divine Bolt/Grace Strike, EMF Pulse [Done].
+6. Implement intent-based funding colors [Done].
+7. Add Zen Mothership docking [Done].
+8. Add counters: Vetted Migration, Open Borders, Corruption Index, Donation Pool [Done].
+9. Fix CTD (1): Added TITLE_WELCOME_DELAY [Done].
+10. Rebuild all 8 .py files with durability, EMF Pulse, lore drops [Done].
+11. Merge old User Manual.txt into User Manual.txt [Done].
+12. Merge Building the Manual.txt into Dev Manual.txt [Done].
+13. Create Egg Fu Yung.txt with 10 eggs [Done].
+14. Fix CTD (2): Added CYAN, moved spawn_star_particles(), synced player name display [Done].
+15. Test Dev Mode with rebuilt files: CTD fixes, new mechanics [Pending].
+16. Refine ticker to 3-5 min intervals [Pending].
+17. Decide Zen Mothership ending [Pending].
+18. Implement remaining features: Docking/mining, Timed Bombs, Super Bomb, WASD/missile keys/hyper jump, safe space rarity, intro, game over roast, tutorial [Pending].

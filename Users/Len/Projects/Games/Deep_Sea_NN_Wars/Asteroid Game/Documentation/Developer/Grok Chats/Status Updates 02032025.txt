@@ -1,0 +1,57 @@
+--- Status Updates ---
+Last Updated: March 02, 2025, ~11:00 AM CET
+Purpose: Tracks ongoing work, pending tasks, and ideas for Deep CNN Wars.
+
+- In Progress:
+  - CTD fixed: Added TITLE_WELCOME_DELAY = 300 to constants.py (done in main.py, game_state.py).
+  - Full rebuild: All 8 .py files updated with durability (E-Mats=1 hit, EMF’s=3 hits, EMW’s=5 hits/bounce), EMF Pulse (UFO guidance scramble, asteroid crash drops lore 10%/power-ups 20%), sound sequence (Stinger → title.wav + Welcome → Name → Launch), news ticker (3-sec updates, alignment rotation), Jesus/Satan Motherships (large, freeze asteroids, explode UFOs, forcefield, Rapture/Hell) (done).
+  - Game intro: Star Wars-style text with "Why-Obi-Wan," E-Mats/EMF’s/EMW’s progression, TikTok Tumble, Man Bun Militia Mutiny, secular downfall, reproductive crisis (refined, pending implementation).
+  - News funding: CNN (evil-only), InfoWars (people-funded via Donation Pool), X-Pose News (people’s voice), PPNN (parody) (done).
+  - New counters: Vetted Migration, Open Borders, Corruption Index (done).
+
+- Pending:
+  - Test rebuilt files: Verify CTD fix, durability mechanics, EMF Pulse crashes, lore/power-up drops.
+  - Adjust ticker to 3-5 min updates (10800-18000 frames in game_logic.py).
+  - Decide Zen Mothership ending style (docking vs. creative: Karma Points, Truth Pulse).
+  - Add PPNN/X-Pose sound assets (Sound/News/PP News Network/, Sound/News/X-Pose News/).
+  - Implement ship docking for upgrades/mining: Collect stars/gems, asteroid protection, UFO drops.
+  - Add power-ups: Timed Bombs (proximity), Super Bomb (evil bonus, good/neutral tweak).
+  - Map WASD, missile keys (homing), hyper jump to safe space.
+  - Reduce safe space spawn rate over time (adjust 300-600 frames in game_logic.py).
+  - Build Star Wars intro with "Why-Obi-Wan," E-Mats/EMF’s/EMW’s, secular downfall.
+  - Create game over X-marks roast with voice clips based on alignment.
+  - Design tutorial image/tooltips for controls/HUD.
+  - Add lore snippets: End-of-round text, rare scroll drops (10% from asteroids/UFOs), manual with repeating-letter lore.
+
+- Ideas Queue:
+  1. Pause stops sound (done).
+  2. Pirate Radio text bigger with art (pending).
+  3. Revert ship spawn position for animation (pending).
+  4. Ship respawn random, no pause, instant flash/move (pending).
+  5. Game over ASCII logo like opening screen (pending).
+  6. UFO destroy sound precedence, fade others (pending).
+  7. Safe space sound 2-sec delay, no repeat per visit (partially done—needs tweak).
+  8. News ticker bigger, bordered, TV-style scroll (bordered, needs size/scroll tweak).
+  9. Custom headlines from News/ subfolders (done—CNN, InfoWars, X-Pose, PPNN).
+  10. CNN funding shifts ticker bias, 0 funding cuts CNN (done).
+  11. Rename vi to nameGen.sh (pending).
+  12. ASCII logo for “Deep CNN Wars” + tagline (pending).
+  13. Thrust visual tweak (not fire, not mop) (pending).
+  14. 6-min random sound from Sound/Special/StopPlaying (done).
+  15. Continue from game over with stats, fewer lives (done—3, 2, 1).
+  16. UFO destroy sound every 3-5 hits, collision always (done—needs precedence tweak).
+  17. Safe space one sound per hover, retrigger on re-entry (pending).
+  18. Debt display tweak (National Debt, Debt per Citizen only) (done).
+  19. New UFO: Planned Parenthood (done—funding boost).
+  20. UFO spawn rates (testing fast, polish pending—Jesus/Satan/ISIS rare, tied to alignment/counters).
+  21. Jesus UFO hover, suck-in mechanics (Mothership entry done).
+  22. NORA UFO with chemtrails (pending).
+  23. Satan UFO with power-ups/penalties (Mothership done).
+  24. Player name audio for key events (game over done, rapture/Satan/funding 0 pending).
+  25. Create Documentation/Grok Chats/ (done), add News/Technology/ (done).
+  26. Rename Documentation/Mac/ to Documentation/OSX/ (post-build).
+  27. Update guides for Windows 11 and macOS Sequoia 15.4 (post-build).
+  28. Add Grok Easter eggs (GROKCRASH in).
+  29. Incorporate Sound/Special/Insults/ into gameplay (pending).
+  30. Add Grok UFO with taunt “Built by xAI, crashed by Len!” (pending).
+  31. Add insight Easter eggs (10 total—Egg Fu Yung set).

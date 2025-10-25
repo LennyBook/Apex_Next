@@ -1,0 +1,33 @@
+Game Vision for Deep Sea NN Wars - v2.5 (March 13, 2025)
+
+--- Overview ---
+- 2069 culture war shooter, player as E-Mat [last_name] fights UFOs, uncovers 4 story arcs via scrolls.
+- 4 endings: Good (God), Evil (Lucifer), Zen, Libertarian - motherships (God, Lucifer, Zen) or trader.
+
+--- Story Arcs ---
+- God (Pilgrims Journey): No names, prophet [child/son/daughter], fire/brimstone - Old English parody.
+- Lucifer (New): Corruption (Pirates+AI+utopias), [firstname]/[nickname] in chat, "Lord [lastname]" offers, no scroll names - sneaky evil.
+- Zen (Secular Pilgrims): "Padawan," fake spirituality (yoga, zen, paganism) - pseudo-nonsense.
+- Liberty (New): [firstname] [lastname], guns/grit, wholesome faith - down-to-earth parody.
+
+--- Scrolls ---
+- 60 total (15/arc): God (prophecy, 3-5 "L."), Lucifer (no names), Zen ("padawan"), Liberty ([lastname]/initial).
+- Drops: 5-7%, C-key to motherships - buffs: God (lives), Lucifer (damage), Zen (calm), Liberty (credits to trader).
+- Storage: *Text/Story/Scrolls/[Arc]/* - e.g., *God_1.txt*.
+
+--- Poems ---
+- 20-30 new, collectible, sellable (50c) - parody per arc/UFO (e.g., Pharma: "Jab ye, cash flows!").
+- Old 29 in *Developer/Poems/* - techy/NFO refs.
+
+--- Gameplay ---
+- UFOs: 16 total, 8 coded (CNN, ClimateCrisis, OrangeManBad, Pharma, DEI, ISIS, DOGE, TRUMP). 8 to code (Angel, Demon, NGO, NORA, PlannedParenthood, VoxPop, Hare Krishna, Grok) - full qualities TBD, DEI template applied.
+- Safe Spaces: Meme spawns, invulnerability, -5 pts/sec, DEI recharge/crash - audio jibes.
+- SMS: 40 (10 friend, 10 family, 10 work, 10 spam), 4-6/playthrough, 4th-wall-breaking.
+- Ticker: Real news scrape (CNN, VoxPop), parody in *Text/News/* - snarky, alignment-based.
+- Trigger Sensitive: 10-min satire, player-toggled - "1100% do-not-offend".
+- Helper Ships: Military squadrons, F-key, 500c + 5 scrolls - conceptual.
+- Battleships: DEI Dreadnought, Pharma Frigate, VoxPop Vanguard - conceptual, TBD.
+
+--- Technical ---
+- Text: Shift SMS, ticker, scrolls to *Assets/Text/* subdirs - *buildpatch.py* appends.
+- CTD Fix: Cap sound channels, debug imports post-rebuild.

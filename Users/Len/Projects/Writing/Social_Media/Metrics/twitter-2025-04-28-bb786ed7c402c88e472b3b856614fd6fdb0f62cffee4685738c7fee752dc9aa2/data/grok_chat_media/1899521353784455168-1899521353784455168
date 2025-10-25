@@ -1,0 +1,19 @@
+# grokcontext.txt
+# Deep Sea NN Wars - State & Checklist
+# Date: 2025-03-11
+Files: 12 in Assets/Engine
+Status: v2.3, gameplay_rendering.py patched
+Tone: Adult, snarky, Firefly-meets-Matrix
+Checklist:
+- [x] Fix syntax in get_ticker_text
+- [ ] Test launch to any-key screen
+- [ ] Resolve latest CTD
+- [ ] Implement first/middle/last name parsing (title_rendering.py, game_state.py)
+- [ ] Add SMS interruptions (game_logic.py)
+- [ ] Add Trigger Sensitive mode (main.py, ufo_logic.py)
+Key Features:
+- Intro: Loads from Assets/Text/Story/Intro/Intro.txt with Cadet [lastname]
+- Names: Fullname parsing, slow taunt with hitch
+- SMS: 3-5 min first, 1-2 min after
+- Mode: Trigger Sensitive Player Option (veteran unlock)
+Scope: GameState.txt (live state), GameVision.txt (full intent)

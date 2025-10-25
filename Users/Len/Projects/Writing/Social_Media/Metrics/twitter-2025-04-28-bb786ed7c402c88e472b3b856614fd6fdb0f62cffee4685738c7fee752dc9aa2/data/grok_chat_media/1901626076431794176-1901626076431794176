@@ -1,0 +1,115 @@
+# Deep Sea NN Wars - Analysis and Rebuild Notes
+# Date: 2025-03-13
+# Purpose: Analyze current state (*GameState.txt*, *asteroids.txt*), align with vision (*GameVision.txt*, *Story and Text*), and plan .py rebuild from chat (130k), poems (29), and uploads.
+
+---
+
+## Current State Analysis
+
+### Implemented (*GameState.txt* 2025-03-12, *asteroids.txt*)
+- **Files**: 12 in *Assets/Engine/* (main.py, constants.py, assets.py, game_state.py, game_logic.py, ufo_logic.py, powerups.py, rendering.py, title_rendering.py, gameplay_rendering.py, game_over_rendering.py, endings.py)
+- **Core**: 30-min playtime, WASD/Arrows, Space (shoot), M (missiles), H (hyperspace), C (save), U (manual reward), GODMODE
+- **UFOs**: 15 named (*GameState.txt*)—ngo, climatecrisis, orangemanbad, pharma, dei, isis, plannedparenthood, demon, angel, doge, trump, voxpop, cnn, NORA, grok—but *asteroids.txt* implements 8 (usaid, cnn, jesus, climatecrisis, orangemanbad, pharma, dei, isis)
+- **Motherships**: God partial (Choices/*.txt, Speeches/*.txt) - game_logic.py
+- **Audio**: 2-3 channels, player sounds (destroyed, hit, shoot, missile), NameGen.sh - assets.py
+- **Animations**: Thrust (orange), Spawn (star collapse) - half-done in gameplay_rendering.py
+- **Names**: First/last parsed, variants (formal, nickname, rude), Bob taunt - game_state.py
+- **SMS**: 4/25+ (friend, family, work, spam) - game_logic.py
+- **Easter Eggs**: 5/10 (#1, #2, #5, #8, #9) - game_logic.py
+- **Poems**: 6/29 (#1, #2, #5, #8, #9, #3?) - assets.py, game_logic.py
+- **Safe Spaces**: Random spawn (*asteroids.txt*), invulnerability, meme images (*Artwork/Memes/*) - game_logic.py partial
+- **Intro**: 2069 “sink-or-swim,” 45s - title_rendering.py
+- **Ticker**: CNN/DEI headlines, satire quotes (*asteroids.txt*) - gameplay_rendering.py partial
+
+### Half-Done
+- **Alignment**: Rapture, Evil, Zen, Libertarian (kills/spares, USAID ±200B) - game_state.py, ufo_logic.py
+- **Ranks**: E-Mat (1 hit), EMF (3 hits), EMW (5 hits, bounce) - game_state.py
+- **Mothership Choices**: Enter, Keep Fighting, Reject (God only) - game_logic.py
+- **Safe Spaces**: No penalties/taunts yet - game_logic.py
+
+### Pending
+- **Scrolls**: 15 each (Lore, Echoes, Fate), 5-7% drop, C-key sharing - assets.py
+- **Motherships**: Lucifer, Zen - ufo_logic.py
+- **Endings**: Libertarian (1T), God’s Warrior, Chaos Shepherd, Karma Weaver - endings.py
+- **Trigger Sensitive**: 10-min satire - main.py
+- **Helper Ships**: Freedom fighters - game_logic.py
+- **Battleships**: DEI Dreadnought, Pharma Frigate, VoxPop Vanguard - ufo_logic.py
+- **Ticker**: Full *Text/News/* integration - gameplay_rendering.py
+- **CTD**: Crashes pre-gameplay (*main.py* stinger loops?) - needs Len’s report
+
+### Gaps vs. Vision (*GameVision.txt*, *Story and Text*)
+- **UFOs**: 7 missing from *asteroids.txt* (ngo, plannedparenthood, demon, angel, doge, trump, grok)
+- **Safe Spaces**: Missing penalties (-5 pts/sec), DEI antics (50% refuge, 20% crash), taunts (*Sound/SafeSpace/Hover/*)
+- **Scrolls**: Partial (4/15 Lore, 10/15 Echoes, 2/15 Fate) - no sharing mechanic
+- **Ticker**: Lacks *Text/News/One Liners/*, SMS full scope (25+)
+- **Humor**: Woke jibes in, but fundamentalist/Springer chaos pending
+- **Ranks**: EMX Overlord, full feedback (HUD/ticker) missing
+
+---
+
+## Rebuild Plan
+
+### Goals
+1. **Stabilize Base Game (30 min)**: Core mechanics, 4 endings, motherships, scrolls, safe spaces, ticker—fix CTD.
+2. **Extend to Full Vision (60 min)**: Ranks, Trigger Sensitive, helper ships, battleships, “Stay Behind” variants.
+3. **Integrate Text**: Poems (12 in-game), ticker (*Text/News/*), SMS (*Text/SMS/*), scrolls (*Story/Scrolls/*).
+
+### Steps
+
+#### 1. Fix CTD
+- **Suspect**: Stinger loops (*main.py*, *gameplay_rendering.py*) or audio overload (*assets.py*).
+- **Action**: Compare *asteroids.txt* (stable) vs. modular files. Cap audio channels, debug *main.py* startup (stinger/welcome sequence).
+- **Output**: Patch file (*FixCTD.patch*) for *main.py*, *assets.py*.
+
+#### 2. Base Game (30 min)
+- **main.py**: 
+  - Stabilize startup (intro scroll, name input, launch transition).
+  - Add GODMODE toggle, pause (P key), quit (Q key).
+- **game_state.py**: 
+  - Full ranks: E-Mat Cadet (0-500 pts, 1 hit), EMF Radiator (500-1500 pts, 3 hits), EMW Magnetar (1500-3000 pts, 5 hits), EMX Overlord (3000+ pts, 7 hits).
+  - Alignment tracking: USAID (±200B), kills (+10 pts), spares (+5 pts).
+  - Game over state with stats (*asteroids.txt* style).
+- **game_logic.py**: 
+  - UFOs: Restore 15 (add ngo, plannedparenthood, demon, angel, doge, trump, grok), spawn logic from *asteroids.txt*.
+  - Safe Spaces: 1/5000 frames, invulnerability, -5 pts/sec, DEI antics (50% refuge, 20% crash), taunts (*Sound/SafeSpace/Hover/*).
+  - Motherships: God, Lucifer, Zen—Enter (endgame), Keep Fighting (buff), Reject (skip).
+  - Scrolls: 15 each (Lore, Echoes, Fate), 5-7% drop, C-key sharing (buffs if matched).
+- **ufo_logic.py**: 
+  - Full UFO list, alignment tints (Good: white, Evil: red, Zen: blue, Liberty: yellow).
+  - Mothership logic (God partial → full, add Lucifer/Zen).
+- **assets.py**: 
+  - Load *Text/News/Parody/Newsticker.txt*, *Text/News/One Liners/Newsticker.txt*, *Text/SMS/[type]/*.txt*.
+  - Poems: 12 in-game (#1, #2, #5, #7, #8, #9, #12, #13, #23, #25, #27, #28), 2% drop, 25c.
+- **gameplay_rendering.py**: 
+  - HUD: “EMF Radiator [lastname]” (formal), ticker: “Magnetar [nickname] pulls rank!” (jibe).
+  - Ticker: CNN (corrupt), Xpose, Parody, Ads—load from *Text/News/*.
+- **endings.py**: 
+  - 4 endings: Good ($0 USAID), Evil ($70T+), Zen (~$35T), Libertarian (1T fund).
+  - Outro scrolls (*Outro.txt* per ending).
+
+#### 3. Extensions (60 min)
+- **main.py**: Add Trigger Sensitive mode (post-ending, 10 min, “HowCanI.wav”).
+- **game_logic.py**: 
+  - Helper ships: F key (500c + 5 scrolls), 1/10 mins, freedom fighter squadrons.
+  - Battleships: DEI Dreadnought (dei, ngo), Pharma Frigate (pharma), VoxPop Vanguard (voxpop, doge).
+  - “Stay Behind”: God’s Warrior (Good → 1T), Chaos Shepherd (Evil → 1T), Karma Weaver (Zen → 1T).
+- **ufo_logic.py**: Battleship spawns, UFO evolution (woke lips, good cracks).
+- **endings.py**: Add “Stay Behind” outros, sidekick UFOs (e.g., Guardian Angel for God’s Warrior).
+
+#### 4. Text Integration
+- **Poems**: Split *Poems_Combined.txt* → *Assets/Text/Poems/Poem_#*.txt (12 in-game), rest to *Assets/Text/Insights/DevManual.txt*.
+- **Ticker**: Scrape jibes (Springer: “Jew-Kluxer brawl!”, Mormon: “Polygamy crashed!”) → *Text/News/One Liners/Newsticker.txt*.
+- **SMS**: 25+ (friend, family, work, spam) → *Text/SMS/[type]/*.txt.
+- **Scrolls**: 15 each (Lore: Pirate, Echoes: AI, Fate: Pilgrim) → *Assets/Text/Story/Scrolls/[type]/*.txt.
+- **Patch**: *StoryPatch.txt* via *buildpatch.py*—updates *assets.py*, *game_logic.py*.
+
+---
+
+## Notes
+- **CTD Priority**: Len to report latest crash details (e.g., startup vs. gameplay).
+- **Poems**: #3 as 6th assumed—Len to confirm.
+- **Humor**: Woke jibes in, fundamentalist/Springer pending—Len to prioritize targets.
+- **Files**: *Text/News/*, *Text/SMS/* align with *grokfix* logs—no manual split needed.
+- **Next**: Post-CTD fix, apply *BaseGame.patch* for 30-min core, then *Extensions.patch*.
+
+---

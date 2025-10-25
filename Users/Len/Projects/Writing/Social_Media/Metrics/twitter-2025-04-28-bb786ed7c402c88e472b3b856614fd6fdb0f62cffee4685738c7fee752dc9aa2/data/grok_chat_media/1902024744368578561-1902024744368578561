@@ -1,0 +1,8 @@
+--- Current Tasks (2025-03-17 11:00 PST) ---
+Stabilize modular files launching—integrate Safe Spaces from asteroids.txt.
+
+--- UI Fix (2025-03-17 18:00 PST) ---
+Get UI to show ```python filename.py``` in header with sticky 'Copy to clipboard' button inline—ongoing struggle.
+
+--- REBUILD Prep (2025-03-18 00:50 PST) ---
+Awaiting GrokFix_Python_[timestamp].txt and “REBUILD” to fix crash and add Safe Spaces.

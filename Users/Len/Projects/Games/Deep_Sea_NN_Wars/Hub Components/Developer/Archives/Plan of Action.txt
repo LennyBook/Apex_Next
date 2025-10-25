@@ -1,0 +1,48 @@
+Plan of Action for Deep Sea NN Wars: Where the Narrative Lies Deep
+Date: March 05, 2025, 18:15 PST
+Purpose: Outline immediate next steps and priorities for development.
+
+--- Immediate Priorities ---
+1. CTD Resolution
+   - Apply fix in game_state.py: Replace asteroid spawn with random.randint(-size, 0).
+   - Await Len’s latest CTD report from running current .py files (post-March 05 fixes).
+   - Test UFO_SPAWN_RATE (300) and meme image checks for stability.
+
+2. File Updates
+   - .txt Files:
+     - Update Deep CNN Wars User Manual.txt with new title, intro, motherships, funding, controls, etc.
+     - Update Power-Ups.txt with current power-up mechanics (e.g., homing missiles, hyperspace).
+     - Update UFO List.txt with 15 UFO types and behaviors (e.g., Angel, Demon, ISIS).
+     - Update GrokChatBackup.txt with this session’s progress (post-delivery).
+   - .py Files:
+     - constants.py: Update game title to “Deep Sea NN Wars: Where the Narrative Lies Deep”.
+     - title_rendering.py: Add Star Wars-style intro scroll (2169 chaos, TikTok flop, [playername] x2).
+     - ufo_logic.py: Implement motherships (Holy Trinity, Lucifer, Zen) and UFO behaviors.
+     - game_state.py: Adjust funding (USAID-only $35T, Zen uncorrupts, Evil $70T+, Rapture $0).
+     - gameplay_rendering.py: Add HUD (health, alignment bar, scores) and ticker with snark.
+
+3. Feature Integration
+   - Intro animation (title_rendering.py).
+   - Mothership dialogue screens (voice/text in endings.py, gameplay_rendering.py).
+   - Scrolls (5 for testing, Poems #1–#5) from UFO kills/mining (game_logic.py).
+   - Easter eggs (#1, #2, #5, #8, #9) fully hooked (game_logic.py, Egg Fu Yung.txt).
+   - Ticker content from Assets/News/ based on alignment (game_logic.py).
+
+--- Longer-Term Goals ---
+- Add docking/mining mechanics (game_logic.py).
+- Implement tutorial mode (title_rendering.py, game_state.py).
+- Design X-marks roast, UFO display, logo (rendering.py variants).
+- Expand egg set (Egg Fu Yung.txt).
+- Build for Windows/macOS (per FutureLen.txt).
+
+--- Clarifications Needed ---
+- Scroll count: 3 or 5 for final implementation?
+- Mothership reject effects: Visuals, gameplay impact?
+- Lucifer escape: Hand animation, voice cues?
+- Nuke impact: Specific effects on Zen/Rapture?
+
+--- Next Steps ---
+- Len: Share latest CTD or confirm stability of current build.
+- Grok: Deliver updated .txt files (this response), then .py files after CTD input.
+- Len: Test updated build and report back.
+- Say “NEWBUILD” to trigger full update cycle.

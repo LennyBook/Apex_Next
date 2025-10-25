@@ -1,0 +1,50 @@
+# PlayerManual.txt
+# Deep Sea NN Wars: Where the Narrative Lies Deep - Player Guide
+# Updated: 2025-03-20 by Len & Grok
+
+## Purpose
+Your snarky guide to surviving the narrative deep dive, restricted to 18+ for dark humor, fiscal despair, and a gorram debt-ridden mess.
+
+## Welcome
+Rip open your virtual DVD, inhale that retro vibe, and plunge into Deep Sea NN Wars: Where the Narrative Lies Deep. It’s 2025, spacer, but you’re jacked into 2069 through your screen—computer, TV, or phone, your soul’s portal. After the TikTok Tumble of 2059, the ‘verse drowned in soy-sopped screens. Man Bun Mutineers had swapped cynical tenacity for suicidal empathy, birth rates tanked, and USAID’s $35T dark pool fuels MSM-Net’s lies. VoxPop’s analogue howl fights back, spawning junk rigs atop a corrupt underbelly. You’re Cadet [last_name], a lowly E-Mat Warrior with a hacked CRT rig and a gleam in your eye, hell bent on blastin’ through this 30-min parody of today’s culture war raging into tomorrow. “Is it you they spoke of in whispers?”, the People plead. “The one to save us from this God awful mess?” Drown the lies, ride the chaos, chart your own course, or balance the Zen haze—Len and Grok (xAI) cooked this up, so strap into your seat and join the battle!
+
+## Controls
+Space shoots basic rounds. M fires homing missiles (tag UFO first). WASD or Arrows move your rig. H jumps to hyperspace. S spares UFOs. P pauses. Q quits (Y/N taunts you). U triggers manual mode (+1 life, 30s invuln). C loads saved state.
+
+## Start
+Type “First [Middle] Lastname, choose wisely”. Enter reuses last from Assets/GameState/last_player.txt. Intro scrolls: “It’s 2069, Cadet [last_name]…” Rig spawns, chaos drops—SMS pings (e.g., “Mom: Call me!”) interrupt your 2025 grind. New name? Y/N warns old game’s toast—scores stay in Assets/GameState/high_scores.json. First run’s generic audio, custom TTS (e.g., “Welcome, [nickname]!”) kicks in later via Grok’s magic.
+
+## Hull Ranks
+E-Mat takes 1 hit (0-500 pts). EMF takes 3 hits (500-1500 pts). EMW takes 5 hits with bounce (1500+ pts). 30 mins max—redeem or burn via UFO kills!
+
+## UFOs
+- NGO: +$25B USAID, -25B destroy, +5 corruption, 1 hit.
+- Planned Parenthood: +$50B USAID, -25B destroy, +5 open borders, 1 hit.
+- Demon: +$30B USAID, -30B destroy, +5 open, +3 corruption, 3 hits—shoots, drops Homing Missiles.
+- Angel: -$20B USAID, -20B destroy, +50K vetted, -3 corruption, 1 hit—slows foes, drops Shield Recharge.
+- ISIS: +$50B USAID, -50B destroy, +5 open, +3 corruption, 3 hits—rams, explodes, drops Funding Spike.
+- (13 total—more in UFO List.txt, chat today).
+
+## Motherships
+- Holy Trinity: -$100B USAID, +100K vetted, -5 corruption—Rapture win, dialogue (voice/text).
+- Lucifer: +$100B USAID, +10 open, +5 corruption—Evil win, dialogue (voice/text).
+- Zen: Resets USAID to $35T, -10 corruption—Zen win, dialogue (voice/text).
+
+## Power-Ups
+- Homing Missiles (M): Locks UFO/asteroid, double damage—Demon/ISIS drops.
+- Hyperspace (H): Teleport, 2s invuln—mining/Zen blessing.
+- (More alignment-specific TBD—chat).
+
+## E-Scrolls
+Drops from UFOs/asteroids (10%)—poems + backstory snippets, fed to motherships (37 total, split TBD).
+
+## Easter Eggs
+- INSIGHT: Up, Down, Up, Up post-death—“Poem #1”.
+- GROKCRASH: Left, Right, Left, Down post-UFO—“Built by xAI, crashed by Len!”.
+- (10 total—Egg Fu Yung.txt).
+
+## HUD & Ticker
+HUD: Health (bottom left), alignment bar (center), scores (top right). Ticker: CNN (Evil), VoxPop (Good/Libertarian), random (Zen)—SMS (4-6/playthrough) interrupts.
+
+# TO_VERIFY:
+- All controls, UFOs, power-ups, motherships, e-scrolls, eggs—live status unknown.

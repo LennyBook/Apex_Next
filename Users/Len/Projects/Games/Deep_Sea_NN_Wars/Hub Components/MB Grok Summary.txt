@@ -1,0 +1,88 @@
+GOD MASTER: File: MB_DeepSeaNNWars.txt
+Master Brain “Deep Sea NN Wars, Where the Narrative Lies Deep"
+Top of File
+
+Purpose: Living Core of Deep Sea NN Wars, a Modular Hub Capturing the Project’s Full Scope
+Path: Downloads/Projects/Deep_Sea_NN_Wars/Developer/Tools/Chats/
+Envisioned by Len: 06-April-2025
+Version: 3.1
+Deps: Apex_Master_Brain.txt, Project_Hub.txt, Full_Tags.txt
+Tags: [#DeepSeaNNWars, #MB-Goal, #Structure, #videogame]
+Status: Active
+Grokked by Len and Grok: 07-April-2025
+Part: 1 of 1
+Context Rule: “Part” Tracks Sibling Files (e.g., 1 of 3) When Relevant
+
+Apex Reference
+See → Apex_Master_Brain.txt (Core Commands, Templates, and Tools) or (Dropbox Mirror)
+Description: Apex_Master_Brain.txt in Downloads/Projects/Apex_Brain/Tools/ is the Project-Agnostic Hub, driving Deep_Sea_NN_Wars via Kickoff.txt and Grok_Chat_Guide.txt, local .txt files (e.g., Project_Hub.txt) are master copies, Dropbox mirrors are backups, Grok aligns with local masters if context drifts
+
+Summary and Description
+The Master Brain is the living core of Deep Sea NN Wars, a modular hub capturing gameplay mechanics, player choices, file structure, Python scripts, tasks, ideas, and narrative, evolving through Grok chats per Grok_Chat_Guide.txt’s Groundhog Day Ritual (TGDR), it syncs Len’s vision with code and story, beating back x-AI memory wipes with structured posts and live #tags
+
+Each project leverages its own Master Brain, assembled from .txt files stored locally in Downloads/Projects/Deep_Sea_NN_Wars/Developer/Tools/Chats/, this online, hyperlinked mirror aids navigation, Grok chats update local masters, merged here later via multi_tool.py, per Kickoff.txt’s live evolution rules
+
+A Hyperlinked Table of Contents (TOC) and Numbered Sections (Example: 00) - 10)) Drive Feature Refinement, Mechanic Docs, Bug Tracking, and Summaries, Completed Tasks Archive to Completed_Tasks.txt for Rollback, per Kickoff.txt’s Selective Output Rules, Only Changed Sections are Updated.
+
+This Master Brain follows Apex’s agnostic process, sharing sections with Grok at chat start (Post 2 after Kickoff.txt’s Post 1) resumes work fast, #Did, #In-Progress, #Next tags track live, Full_Tags.txt’s project-agnostic set overcomes resets, weaving chats into local masters, then this mirror
+
+Full Tag Set
+Description: Project-agnostic tags from Full_Tags.txt enable multi-project work, capturing cross-intent (e.g., #Features across games), new ideas riff offline via multi_tool.py, sorted into chunks for Grok to bake into the right MB section, see Kickoff.txt’s Tag Management for full set
+See → Full_Tags.txt (Master Tag List for ALL Projects, Synced via Kickoff.txt) or (Dropbox Mirror)
+
+Master Brain Key Files
+Description: Core files anchor Deep_Sea_NN_Wars’ Master Brain, linking Apex tools with project hubs and tags for cohesive dev flow, synced locally in Downloads/Projects/Deep_Sea_NN_Wars/Developer/Tools/Chats/, mirrored on Dropbox
+
+Key Files & Folders
+Apex Brain Core Tools
+Masters stored in: Downloads/Projects/Apex_Brain/Tools/
+Description: Project-agnostic tools from Apex, powering Deep_Sea_NN_Wars’ dev flow
+See → Apex_Master_Brain.txt (Core Commands, Templates, and Tools) or (Dropbox Mirror)
+See → Kickoff.txt (Agnostic Chat Starter, Rules, Tags, Workflow) or (Dropbox Mirror)
+See → Grok_Chat_Guide.txt (TGDR Process for Chat Sync) or (Dropbox Mirror)
+See → Multi_Tool.py (Sorts Chats, Chunks Files, Updates Masters) or (Dropbox Mirror)
+See → Full_Tags.txt (Master Tag List for ALL Projects) or (Dropbox Mirror)
+
+Project-Specific Files
+Masters stored in: Downloads/Projects/Deep_Sea_NN_Wars/Developer/Tools/Chats/
+Description: Deep_Sea_NN_Wars’ living files, synced with Apex via multi_tool.py
+See → Project_Hub.txt (Merged Overview, TOC, Tasks via Multi_Tool.py) or (Dropbox Mirror)
+See → Project_Overview.txt (Detailed Project Scope) or (Dropbox Mirror)
+See → Project_TOC.txt (Hyperlinked TOC for MB Navigation) or (Dropbox Mirror)
+See → Project_Tasks.txt (Live Task Ledger) or (Dropbox Mirror)
+See → Completed_Tasks.txt (Archived Done Tasks) or (Dropbox Mirror)
+See → Chat_Summary_Basic.txt (Quick Chat Recap) or (Dropbox Mirror)
+See → Chat_Summary_Full.txt (Full Chat Recovery Log) or (Dropbox Mirror)
+See → Module_01.txt, Module_02.txt, etc. (Section-Specific Modules) or (Dropbox Mirror)
+
+Project Hub (For Deep Sea NN Wars)
+Description: Central sync point merging Project_Overview.txt, Project_TOC.txt, and Project_Tasks.txt into Project_Hub.txt via Multi_Tool.py, aligns Grok with Deep_Sea_NN_Wars’ latest state—mechanics, narrative, code—each chat, per Kickoff.txt’s Post 2 rules
+See → Project_Hub.txt (Central Sync File) or (Dropbox Mirror)
+
+Project Overview
+Deep Sea NN Wars is a 2069 culture war space shooter, a chaotic, choice-driven brawl in a UFO-saturated abyss, born from TikTok’s ‘59 tumble where soy-soaked screens drowned the verse, you’re a junk-rigged e-mat warrior blasting lies, ambition gleaming
+See → Project_Overview.txt (Full Overview File) or (Dropbox Mirror)
+
+Project Table of Contents (TOC)
+Summary: Hyperlinked navigation for this MB, listing sections 00-16) in order, drives dev focus
+See → Project_TOC.txt (Full TOC File) or (Dropbox Mirror)
+
+Project Tasks
+Description: Live ledger of Deep_Sea_NN_Wars’ dev, synced via chats, stored in Downloads/Projects/Deep_Sea_NN_Wars/Developer/Tools/Chats/Project_Tasks.txt, multi_tool.py merges into Project_Hub.txt, #Did shifts to Completed_Tasks.txt at wrap-up
+
+Key Files
+→ Project_Tasks.txt (Live Task Ledger) or (Dropbox Mirror)
+→ Completed_Tasks.txt (Archived Done Tasks) or (Dropbox Mirror)
+→ Chat_Tasks_070425.txt (Chat-Specific Tasks for Next Kickoff) or (Dropbox Mirror)
+→ Chat_Summary_Basic_070425.txt (Quick Chat Recap) or (Dropbox Mirror)
+→ Chat_Summary_Full_070425.txt (Full Chat Recovery Log) or (Dropbox Mirror)
+→ Chat_Log_070425.txt (Full Posts/Replies, Chunked at ~300 Lines) or (Dropbox Mirror)
+
+Chat Process (Live Discussion):
+→ Discussed shifting scope to MB_DeepSeaNNWars.txt (#DeepSeaNNWars #Chat-Process) - 07/04/2025 CET (#Chat-20250407-018)
+→ Discussed header update to Envisioned/Grokked (#Structure #Chat-Process) - 07/04/2025 CET (#Chat-20250407-020)
+→ Discussed adding today’s Deep Sea tasks to MB (#DeepSeaNNWars #Task-Management) - 07/04/2025 CET (#Chat-20250407-020)
+
+Completed Tasks (This Chat):
+→ Healed MB_DeepSeaNNWars.txt header (#DeepSeaNNWars #Did) - 07/04/2025 CET (#Chat-20250407-015)
+→ Queued “The Groundhog’s Orbit” for 03) Text Elements (#03-Text-Elements #Did) - 07/04/2025 CET (#Chat-20250407-019)

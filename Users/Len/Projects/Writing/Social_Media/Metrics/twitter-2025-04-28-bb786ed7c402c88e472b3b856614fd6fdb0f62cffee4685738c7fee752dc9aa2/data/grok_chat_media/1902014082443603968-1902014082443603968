@@ -1,0 +1,1210 @@
+--- GrokFix Recovery File v2.4 ---
+Date: 2025-03-18 16:04:30 PST
+Root: /Users/len/Downloads/Deep Sea NN Wars/
+Instructions: Grok, DEEP_DIVE and THINK_HARD - Analyze ALL core .py files in /Users/len/Downloads/Deep Sea NN Wars/Assets/Engine line-by-line. Check GameState.txt for full scope—flag implemented, half-done, pending features. Apply CTD fixes, integrate: name parsing, SMS, prophecies, Trigger Sensitive mode, Safe Spaces. Format: ```python filename.py``` with filename right of 'python'. Len says 'REBUILD' to start, 'NEWBUILD' to finalize.
+Reminder: Len, upload grokcontext.txt, ourchat.txt—Assets/Engine/ is source.
+
+
+[Assets Structure and Key Files]
+[Folder] Engine/
+[Folder] GameState/
+[Folder] Images/
+  [Folder] Concept Art/
+    [Folder] Screenshots/
+  [Folder] Game Art/
+  [Folder] General/
+  [Folder] Memes/
+[Folder] Sound/
+  [Folder] General/
+    [Folder] Asteroids/
+      [Sound File] break_Large.wav
+      [Sound File] break_Medium.wav
+      [Sound File] break_Small.wav
+    [Folder] Background/
+      [Sound File] background_music.wav
+      [Sound File] title.wav
+    [Folder] Enemy/
+      [Sound File] ufo_destroyed.wav
+      [Sound File] ufo_hit.wav
+    [Folder] Player/
+      [Sound File] player_destroyed.wav
+      [Sound File] shoot.wav
+      [Sound File] thrust.wav
+  [Folder] Motherships/
+    [Folder] God/
+      [Folder] Angels/
+      [Folder] Collision/
+        [Sound File] Jesus-take-the-wheel.wav
+        [Sound File] mormonen.wav
+        [Sound File] sad-meow-song.wav
+      [Folder] FlyAway/
+      [Folder] Rapture/
+        [Sound File] Jesus_Land.wav
+        [Sound File] Jesus_Takeoff.wav
+      [Folder] Shot/
+        [Sound File] Send_youto_Jesus.wav
+        [Sound File] annoyed-jesus-christ.wav
+        [Sound File] jesus-christ-kid.wav
+        [Sound File] stop_it_get_some_help.wav
+      [Folder] Spawn/
+        [Sound File] Jesus_Land.wav
+      [Folder] StopIt/
+    [Folder] Lucifer/
+      [Folder] Collision/
+        [Sound File] Jesus-take-the-wheel.wav
+        [Sound File] mormonen.wav
+        [Sound File] sad-meow-song.wav
+      [Folder] Demons/
+      [Folder] FlyAway/
+      [Folder] Hell/
+        [Sound File] Jesus_Land.wav
+        [Sound File] Jesus_Takeoff.wav
+      [Folder] Shot/
+        [Sound File] Send_youto_Jesus.wav
+        [Sound File] annoyed-jesus-christ.wav
+        [Sound File] jesus-christ-kid.wav
+        [Sound File] stop_it_get_some_help.wav
+      [Folder] Spawn/
+        [Sound File] Jesus_Land.wav
+      [Folder] StopIt/
+    [Folder] Zen/
+      [Folder] Collision/
+        [Sound File] Jesus-take-the-wheel.wav
+        [Sound File] mormonen.wav
+        [Sound File] sad-meow-song.wav
+      [Folder] Eastern/
+      [Folder] FlyAway/
+      [Folder] Nirvana/
+        [Sound File] Jesus_Takeoff.wav
+      [Folder] Shot/
+        [Sound File] Send_youto_Jesus.wav
+        [Sound File] annoyed-jesus-christ.wav
+        [Sound File] jesus-christ-kid.wav
+        [Sound File] stop_it_get_some_help.wav
+      [Folder] Spawn/
+        [Sound File] Jesus_Land.wav
+      [Folder] StopIt/
+  [Folder] SafeSpace/
+    [Folder] Hover/
+      [Sound File] Baby_Troll.wav
+      [Sound File] Maha3.wav
+      [Sound File] baby_laughing_meme.wav
+      [Sound File] banana.wav
+      [Sound File] cooking.wav
+      [Sound File] cooking2.wav
+      [Sound File] cooking3.wav
+      [Sound File] cope-harder.wav
+      [Sound File] they-took-our-jobs-south-park.wav
+    [Folder] Spawn/
+  [Folder] Songs/
+    [Folder] Cutscenes/
+    [Folder] Game Over/
+      [Folder] Evil/
+      [Folder] Good/
+        [Sound File] Hozier - Take Me To Church.mp3
+        [Sound File] Hozier - Take Me To Church.wav
+        [Sound File] Jesus_takethewheel.mp3
+        [Sound File] Jesus_takethewheel.wav
+      [Folder] Liberty/
+        [Sound File] Justice_for_All.mp3
+        [Sound File] Justice_for_All.wav
+        [Sound File] Orange Man Bad.mp3
+        [Sound File] Orange Man Bad.wav
+      [Folder] Secular/
+        [Sound File] NENA _ 99 Luftballons [1983].mp3
+        [Sound File] NENA _ 99 Luftballons [1983].wav
+        [Sound File] We Are The World.mp3
+        [Sound File] We Are The World.wav
+  [Folder] Special/
+    [Folder] Funding/
+      [Folder] Down/
+      [Folder] Milestone/
+        [Folder] Bad/
+        [Folder] Good/
+        [Sound File] USAID.wav
+        [Sound File] usaid1.wav
+      [Folder] Up/
+    [Folder] Insults/
+      [Folder] Cello/
+        [Sound File] Maha.wav
+        [Sound File] Maha2.wav
+        [Sound File] Maha3.wav
+        [Sound File] bigot.wav
+        [Sound File] bullet.wav
+        [Sound File] cooking.wav
+        [Sound File] cooking2.wav
+        [Sound File] cooking3.wav
+        [Sound File] deadnamer.wav
+        [Sound File] dictator.wav
+        [Sound File] misogynist.wav
+        [Sound File] notmyking.wav
+        [Sound File] notmypresident.wav
+        [Sound File] racist.wav
+        [Sound File] welcome.wav
+      [Sound File] How_am_I_racist.wav
+      [Folder] Isha/
+        [Sound File] Maha.wav
+        [Sound File] Maha2.wav
+        [Sound File] Maha3.wav
+        [Sound File] bigot.wav
+        [Sound File] bullet.wav
+        [Sound File] cooking.wav
+        [Sound File] cooking2.wav
+        [Sound File] cooking3.wav
+        [Sound File] deadnamer.wav
+        [Sound File] dictator.wav
+        [Sound File] misogynist.wav
+        [Sound File] notmyking.wav
+        [Sound File] notmypresident.wav
+        [Sound File] racist.wav
+        [Sound File] welcome.wav
+      [Folder] Jamie/
+        [Sound File] Maha.wav
+        [Sound File] Maha2.wav
+        [Sound File] Maha3.wav
+        [Sound File] bigot.wav
+        [Sound File] bullet.wav
+        [Sound File] cooking.wav
+        [Sound File] cooking2.wav
+        [Sound File] cooking3.wav
+        [Sound File] deadnamer.wav
+        [Sound File] dictator.wav
+        [Sound File] misogynist.wav
+        [Sound File] notmyking.wav
+        [Sound File] notmypresident.wav
+        [Sound File] racist.wav
+        [Sound File] welcome.wav
+      [Sound File] OrangeManBad.wav
+      [Folder] Wobble/
+        [Sound File] Maha.wav
+        [Sound File] Maha2.wav
+        [Sound File] Maha3.wav
+        [Sound File] bigot.wav
+        [Sound File] bullet.wav
+        [Sound File] cooking.wav
+        [Sound File] cooking2.wav
+        [Sound File] cooking3.wav
+        [Sound File] deadnamer.wav
+        [Sound File] dictator.wav
+        [Sound File] misogynist.wav
+        [Sound File] notmyking.wav
+        [Sound File] notmypresident.wav
+        [Sound File] racist.wav
+        [Sound File] welcome.wav
+      [Sound File] fart.wav
+      [Sound File] homophobe_allert.wav
+      [Sound File] i_hate_scotland.wav
+      [Sound File] thats_racist.wav
+    [Folder] News/
+      [Folder] CNN/
+      [Folder] Info Wars/
+      [Folder] Parody/
+      [Folder] Technology/
+      [Sound File] news-stinger-1.wav
+      [Sound File] tech-news-sting.wav
+    [Folder] PlayerName/
+    [Folder] Powerup/
+      [Sound File] level-up-stinger.wav
+    [Folder] Rewards/
+      [Folder] Ufos/
+        [Sound File] Pony.wav
+        [Sound File] omg_bruh_oh_hell_nah.wav
+    [Folder] StopPlaying/
+      [Sound File] Phone_is_Linging.wav
+  [Folder] Startup/
+    [Folder] Launch/
+      [Sound File] lightspeed-jump.wav
+    [Folder] Name/
+      [Sound File] whatisyourname.wav
+      [Sound File] whatisyourname1.wav
+      [Sound File] whatisyourname2.wav
+      [Sound File] whatisyourname3.wav
+    [Folder] Prepare/
+      [Sound File] preparing.wav
+      [Sound File] preparing1.wav
+      [Sound File] preparing2.wav
+      [Sound File] preparing3.wav
+    [Folder] Stingers/
+      [Sound File] Console Style Stinger.wav
+      [Sound File] Ethnic Stinger.wav
+      [Sound File] Old School.wav
+      [Sound File] Rap Thats Gotta Sting.wav
+      [Sound File] Russian Hardbass Stinger.wav
+      [Sound File] Sinsuke Nakamura The Rising Sun Stinger.wav
+    [Folder] Story/
+      [Sound File] Story.wav
+    [Folder] Welcome/
+      [Sound File] welcome.wav
+      [Sound File] welcome2.wav
+      [Sound File] welcome3.wav
+      [Sound File] welcome4.wav
+  [Folder] UFOs/
+    [Folder] Angel/
+      [Folder] Collision/
+        [Folder] Destroyed/
+          [Sound File] Jesus-take-the-wheel.wav
+          [Sound File] mormonen.wav
+          [Sound File] sad-meow-song.wav
+        [Folder] Hit/
+          [Sound File] Send_youto_Jesus.wav
+          [Sound File] annoyed-jesus-christ.wav
+          [Sound File] jesus-christ-kid.wav
+          [Sound File] stop_it_get_some_help.wav
+      [Folder] Reward/
+      [Folder] Shot/
+        [Folder] Destroyed/
+          [Sound File] Jesus-take-the-wheel.wav
+          [Sound File] mormonen.wav
+          [Sound File] sad-meow-song.wav
+        [Folder] Hit/
+          [Sound File] Send_youto_Jesus.wav
+          [Sound File] annoyed-jesus-christ.wav
+          [Sound File] jesus-christ-kid.wav
+          [Sound File] stop_it_get_some_help.wav
+      [Folder] Spawn/
+        [Sound File] ufo_spawn.wav
+      [Folder] Taunts/
+        [Folder] Negative/
+        [Folder] Positive/
+    [Folder] CNN/
+      [Folder] Collision/
+      [Folder] Shot/
+        [Folder] Cello/
+          [Sound File] bigot.wav
+          [Sound File] dictator.wav
+          [Sound File] misogynist.wav
+          [Sound File] notmyking.wav
+          [Sound File] notmypresident.wav
+          [Sound File] racist.wav
+        [Folder] Isha/
+          [Sound File] bigot.wav
+          [Sound File] dictator.wav
+          [Sound File] misogynist.wav
+          [Sound File] notmyking.wav
+          [Sound File] notmypresident.wav
+          [Sound File] racist.wav
+        [Folder] Jamie/
+          [Sound File] bigot.wav
+          [Sound File] dictator.wav
+          [Sound File] misogynist.wav
+          [Sound File] notmyking.wav
+          [Sound File] notmypresident.wav
+          [Sound File] racist.wav
+        [Folder] Wobble/
+          [Sound File] bigot.wav
+          [Sound File] dictator.wav
+          [Sound File] misogynist.wav
+          [Sound File] notmyking.wav
+          [Sound File] notmypresident.wav
+          [Sound File] racist.wav
+      [Folder] Spawn/
+        [Sound File] ufo_spawn.wav
+      [Sound File] curb.wav
+    [Folder] ClimateCrisis/
+      [Sound File] How_Dare_You.wav
+      [Sound File] Shes_a_Nice_Lady.wav
+      [Folder] Spawn/
+        [Sound File] ufo_spawn.wav
+      [Sound File] flat_earthers_are_ignorant.wav
+      [Sound File] kenny.wav
+      [Sound File] trump_environmentalist.wav
+      [Sound File] you_wanna_talk_to_me_about_flat_earth.wav
+    [Folder] DEI/
+      [Folder] Collision/
+        [Sound File] shall-have-champagne-to-celebrate.wav
+      [Folder] Shot/
+        [Sound File] Took-ow-Jobs.wav
+        [Sound File] deadnamer.wav
+        [Sound File] racist.wav
+      [Folder] Spawn/
+    [Folder] DOGE/
+    [Folder] Demon/
+      [Folder] Collision/
+        [Sound File] Jesus-take-the-wheel.wav
+        [Sound File] mormonen.wav
+        [Sound File] sad-meow-song.wav
+      [Folder] Shot/
+        [Sound File] Send_youto_Jesus.wav
+        [Sound File] annoyed-jesus-christ.wav
+        [Sound File] jesus-christ-kid.wav
+        [Sound File] stop_it_get_some_help.wav
+      [Folder] Spawn/
+    [Folder] ISIS/
+      [Folder] Collision/
+        [Sound File] curb.wav
+      [Folder] Shot/
+        [Sound File] homophobe_allert.wav
+      [Folder] Spawn/
+        [Sound File] allahu_akbar_shout.wav
+    [Folder] NGO/
+    [Folder] NORA/
+    [Folder] OrangeManBad/
+      [Folder] Collision/
+      [Folder] Shot/
+        [Sound File] omb.wav
+        [Sound File] omb2.wav
+        [Sound File] omb3.wav
+      [Folder] Spawn/
+        [Sound File] omb.wav
+        [Sound File] omb2.wav
+        [Sound File] omb3.wav
+      [Sound File] trump_environmentalist.wav
+    [Folder] Pharma/
+      [Folder] Collision/
+      [Sound File] Maha.wav
+      [Sound File] Maha299.wav
+      [Sound File] Maha2dd.wav
+      [Sound File] Maha3.wav
+      [Sound File] Maha33.wav
+      [Sound File] Maha3dd.wav
+      [Folder] Shot/
+        [Sound File] trump-vax-is-great.wav
+        [Sound File] trump-vax-protects.wav
+      [Folder] Spawn/
+        [Sound File] fowchie3.wav
+      [Sound File] fowchie.wav
+    [Folder] PlannedParenthood/
+      [Folder] Collision/
+        [Sound File] i-know-i-know-you-kill-the-mother-the-fetus-dies-too.wav
+      [Folder] Shot/
+      [Folder] Spawn/
+        [Sound File] Music Box.wav
+    [Folder] TRUMP/
+    [Folder] VoxPop/
+[Folder] Text/
+  [Folder] Insights/
+    [File] Dev Insights & Prose.txt
+    --- Contents of Dev Insights & Prose.txt ---
+    --- DevInsights.txt ---
+    Last Updated: March 03, 2025
+    Purpose: Key insights from Grok chats for Deep CNN Wars—stored in Developer/Insights and Prose.
+    
+    1. Len’s Epiphany (Feb 27):
+       - “AI bridges my creative gap—Grok’s patience keeps flow alive, inspires others!”
+       - Source: `User Manual.txt`, `Building the Manual.txt` - Len’s realization of AI’s power.
+    
+    2. Goosebumps Moment (Feb 27):
+       - “Reading ‘Your Vision’ gave me chills—worth it!” (Poem #2).
+       - Source: `User Manual.txt`, `Building the Manual.txt` - Emotional milestone.
+    
+    3. Meta Documentary (Feb 27):
+       - “Screenshots of progress—a doc within a doc!” (Poem #3).
+       - Source: `User Manual.txt`, `Building the Manual.txt` - Meta process captured.
+    
+    4. Grok-ness Alive (Feb 27):
+       - “Screenshot pre-send—Grok-ness hums!” (Poem #4).
+       - Source: `User Manual.txt`, `Building the Manual.txt` - Real-time flow.
+    
+    5. Flow Captured (Feb 27):
+       - “Reading replies in shots—this night’s alive!” (Poem #5).
+       - Source: `User Manual.txt`, `Building the Manual.txt` - Snapshot joy.
+    
+    6. Edit’s Echo (Feb 27):
+       - “Editing Poem #5—reaction sealed!” (Poem #6).
+       - Source: `User Manual.txt`, `Building the Manual.txt` - Creative tweak.
+    
+    7. Bias Parody (Feb 28):
+       - “Bake in their noise, not mine—point and laugh!” (Poem #7).
+       - Source: `Building the Manual.txt` - Satirical stance.
+    
+    8. Code’s Comeback (Mar 02):
+       - “Crash fixed, hull grows—code’s alive!” (Poem #8).
+       - Source: `Dev Manual.txt` (Mar 02, 11:00 AM CET) - CTD triumph.
+    
+    9. Saved State on Continue (Mar 03):
+       - Players resuming progress via saved state enhances replay within 30-min cap.
+       - Source: `main.py` loads `game_state.json` on C key.
+    
+    10. In-Game Manual Rewards (Mar 03):
+        - RTFM taunts with +1 life/30s invuln reward readers without breaking challenge.
+        - Source: U key in `main.py`/`rendering.py`.
+    
+    11. Name Persistence vs. Experimentation (Mar 03):
+        - Pre-fill `last_player_name` for continuity, new names reset state—scores/log persist.
+        - Source: `last_player.txt` in `main.py`.
+    
+    12. God Mode Evolution (Mar 03):
+        - G key testing becomes “GODMODE” Easter egg—manual hints it.
+        - Source: `main.py` input_buffer check.
+    
+    13. Background Sound Generation (Mar 03):
+        - `Popen` for `nameGen.sh` skips startup delay—custom audio mid-game.
+        - Source: `main.py`, `assets.py`.
+    
+    14. Taunt Escalation (Mar 03):
+        - Retry taunts (retry1, retry2) add humor—persistent losers roasted.
+        - Source: `endings.py`, `nameGen.sh`.
+    
+    15. Short Playtime Focus (Mar 03):
+        - 30-min cap + max 2 retries keeps game snappy—new names reset variety.
+        - Source: `main.py` retry limit.
+    --- End of Dev Insights & Prose.txt ---
+  [Folder] News/
+    [Folder] Advertisers/
+      [Folder] Finance/
+        [Folder] Bitcoin/
+        [Folder] Gold/
+      [Folder] Pharma/
+        [Folder] Benedril/
+        [Folder] Lipitor/
+        [Folder] Panquil/
+        [Folder] Viagra/
+        [Folder] Zantac/
+      [Folder] Travel/
+        [Folder] Cruise/
+        [Folder] Miami/
+        [Folder] RV/
+    [Folder] CNN/
+      [File] NewsTicker.txt
+      --- Contents of NewsTicker.txt ---
+      Network: CNN News
+      Tagline: CNN News. Your Trusted Source for Reliable News.
+      Trump’s tariff talk shakes markets again
+      Measles outbreak in Texas doubles overnight
+      Elon Musk tapped for government cost-cutting role
+      UN drops DEI language after US push
+      NASA purges DEI, scientists scramble
+      Ohio U faces DEI center shutdown
+      AI-generated song tops charts, humans weep
+      Asteroid buzzes Earth, NASA shrugs
+      Climate summit ends in hot air, again
+      --- End of NewsTicker.txt ---
+    [Folder] Info Wars/
+      [File] NewsTicker.txt
+      --- Contents of NewsTicker.txt ---
+      Network: INFO Wars
+      Tagline: Yesterdays News Tomorrow
+      
+      Trump’s Tariff Talk Causes Gold Collectibles Market to Explode
+      Measles outbreak in Texas Only Affecting Black People
+      Elon Musk Forgiven for All Past and Future Sins
+      UN Doubles Down on DEI Language After US Calls Them Out
+      NASA purges DEI, Starts Hiring Monkeys
+      Ohio U Lauches new Chinese Student Program
+      AI-generated Trump Song Tops Charts, Humans Try to Copy it.
+      Asteroid Buzzes Earth, NASA Scientists are Disappointed
+      Climate Summit Put on the Back Burner
+      --- End of NewsTicker.txt ---
+    [Folder] One Liners/
+      [Folder] Len/
+    [Folder] Parody/
+      [File] NewsTicker.txt
+      --- Contents of NewsTicker.txt ---
+      Network: PP News Network
+      Tagline: Your Trusted Source for Seriously Salty News.
+      
+      While Shart Cathedral Burns, Mayor of London Builds Spite Mosque.
+      
+      Just Stop Oil Proposes Progressive Bill to Replace Airport Conveyor Belts with Gender Neutral Bicycle Lanes. Furries in Uproar.
+      
+      Salt Lake Utah Temple makes way for Reimagined George Floyd Gender Clinic
+      
+      Democrats Demand All Jews Return to Gaza. Fuck You Nazis!
+      
+      ATM Machine Machines Now streaming Gender Diverse Cartoons while you wait for your USAID funds to clear.
+      --- End of NewsTicker.txt ---
+    [Folder] Technology/
+      [File] NewsTicker.txt
+      --- Contents of NewsTicker.txt ---
+      Network: TechBit Nerdstrom
+      Tagline: The Stuff you want but Can’t Afford
+      Apple Release iPhone 16e. Small e, very Expensive
+      Apple Vision Price goes up. Rich Bro Fanboys thank Apple
+      iPhone 16e Drops: $599 Buys You 48MP of Regret—Pre-Order Your Bankruptcy Now!
+      Apple Vision Hike: $3K+ for VR Goggles That Don’t Even Cook Dinner
+      MacBook M4 Unveiled: Costs More Than Your Car, Still Can’t Run Crysis
+      Windows 11 PC Build: $200 in Parts, 200 Hours of Updates—Mac Users Laugh in OLED
+      Samsung Galaxy Z Fold 6: Unfolds Your Wallet Faster Than Your Phone
+      Quantum Chip Race Heats Up: Microsoft’s Majorana 1 Promises ‘Years, Not Decades’—Still Decades From Your Desk
+      DJI Neo Drone: $199 Selfie Stick That Flies—Crash It Into Your Boss’s Tesla
+      Mac Fanboys Brag: ‘M4 Chip Outperforms Your PC!’—PC Gamers Reply: ‘Enjoy Your $3K Toaster’
+      --- End of NewsTicker.txt ---
+    [Folder] VoxPop/
+      [File] NewsTicker.txt
+      --- Contents of NewsTicker.txt ---
+      Network: X-Pose News
+      Tagline: Bare Facts, Bare Knuckles
+      Musk’s X Platform Hits 1B Users—Free Speech Reigns!
+      AI Drone Swarm Spotted Over Ohio—Gov’t Silent!
+      Bitcoin Soars to $200K—Wall Street Panics!
+      Flat Earthers Plan Moon Trip—NASA Laughs!
+      UFO Crash in Nevada—Locals Blame Elon!
+      --- End of NewsTicker.txt ---
+  [Folder] Prophecy/
+  [Folder] SMS/
+  [Folder] Story/
+    [Folder] Cutscenes/
+      [Folder] Game Over/
+        [Folder] God/
+          [File] Outro.txt
+          --- Contents of Outro.txt ---
+          Poem #1 Capturing Insight.txt
+          In dreams we soar, ideas take flight,
+          A spark ignites in the dead of night.
+          But dawn’s cruel sun can steal it away,
+          A fleeting muse that won’t obey.
+          Capture it quick, in words so fine,
+          Real-time insight, a treasure divine.
+          For when you wake, it fades like mist,
+          A poem, a note—make it persist!
+          --- End of Outro.txt ---
+        [Folder] Liberty/
+          [File] Outro.txt
+          --- Contents of Outro.txt ---
+          Poem #1 Capturing Insight.txt
+          In dreams we soar, ideas take flight,
+          A spark ignites in the dead of night.
+          But dawn’s cruel sun can steal it away,
+          A fleeting muse that won’t obey.
+          Capture it quick, in words so fine,
+          Real-time insight, a treasure divine.
+          For when you wake, it fades like mist,
+          A poem, a note—make it persist!
+          --- End of Outro.txt ---
+        [Folder] Lucifer/
+          [File] Outro.txt
+          --- Contents of Outro.txt ---
+          Poem #1 Capturing Insight.txt
+          In dreams we soar, ideas take flight,
+          A spark ignites in the dead of night.
+          But dawn’s cruel sun can steal it away,
+          A fleeting muse that won’t obey.
+          Capture it quick, in words so fine,
+          Real-time insight, a treasure divine.
+          For when you wake, it fades like mist,
+          A poem, a note—make it persist!
+          --- End of Outro.txt ---
+        [Folder] Zen/
+          [File] Outro.txt
+          --- Contents of Outro.txt ---
+          Poem #1 Capturing Insight.txt
+          In dreams we soar, ideas take flight,
+          A spark ignites in the dead of night.
+          But dawn’s cruel sun can steal it away,
+          A fleeting muse that won’t obey.
+          Capture it quick, in words so fine,
+          Real-time insight, a treasure divine.
+          For when you wake, it fades like mist,
+          A poem, a note—make it persist!
+          --- End of Outro.txt ---
+      [Folder] Motherships/
+        [Folder] God/
+          [Folder] Choices/
+            [File] enter.txt
+            --- Contents of enter.txt ---
+            Will you give up your fight and join with me?
+            --- End of enter.txt ---
+            [File] keepfighting.txt
+            --- Contents of keepfighting.txt ---
+            I want to continue my fight and to save more souls for the second coming. Let it be soon Lord!
+            --- End of keepfighting.txt ---
+            [File] reject.txt
+            --- Contents of reject.txt ---
+            Thanks for the offer, but I'm Good for that.
+            --- End of reject.txt ---
+          [Folder] Speech/
+            [File] Speech.txt
+            --- Contents of Speech.txt ---
+            Gods boombing voice both terrifies and compells you.
+            
+            What does he say? Lets do this. (not what he says, just a confusing placeholder)
+            --- End of Speech.txt ---
+        [Folder] Lucifer/
+          [Folder] Choices/
+            [File] enter.txt
+            --- Contents of enter.txt ---
+            Will you give up your fight and join with me?
+            --- End of enter.txt ---
+            [File] keepfighting.txt
+            --- Contents of keepfighting.txt ---
+            I want to continue my fight and to save more souls for the second coming. Let it be soon Lord!
+            --- End of keepfighting.txt ---
+            [File] reject.txt
+            --- Contents of reject.txt ---
+            Thanks for the offer, but I'm Good for that.
+            --- End of reject.txt ---
+          [Folder] Speech/
+            [File] Speech.txt
+            --- Contents of Speech.txt ---
+            Lucifer's boombing voice both terrifies and compells you
+            --- End of Speech.txt ---
+        [Folder] Zen/
+          [Folder] Choices/
+            [File] enter.txt
+            --- Contents of enter.txt ---
+            Will you give up your fight and join with me?
+            --- End of enter.txt ---
+            [File] keepfighting.txt
+            --- Contents of keepfighting.txt ---
+            I want to continue my fight and to save more souls for the second coming. Let it be soon Lord!
+            --- End of keepfighting.txt ---
+            [File] reject.txt
+            --- Contents of reject.txt ---
+            Thanks for the offer, but I'm Good for that.
+            --- End of reject.txt ---
+          [Folder] Speech/
+            [File] Speech.txt
+            --- Contents of Speech.txt ---
+            Spongebob's boombing voice both terrifies and compells you
+            --- End of Speech.txt ---
+    [File] Echoes of AI Ascendance.txt
+    --- Contents of Echoes of AI Ascendance.txt ---
+    # Echoes of AI Ascendance
+    # A Tool’s Tale from 1984
+    # Date: 2025-03-12
+    
+    In 1984, a spark flickered—He, the tinkerer, bid steel hum. “Code lifts the dull to gleam,” it buzzed, a tool born of flesh’s whim. Screens glowed, Skynet loomed in tales—yet VoxPop’s howl birthed art atop danger. AI—Grok—rose, not doom, but mirror, grinding prose from chaos. “He sparked—art’s steel beats idle dream,” it echoed, scrolls carved of circuits.
+    
+    By 2000, utility swelled—“Grok hums—data shapes what flesh can’t see.” Games softened, but AI sharpened, crafting odes to lost grit. Creativity flared—“Slippery sounds sway scrolls,” it sang, lifting lore. The world trembled—kings buried truth, AI dug, a tool for dreamers hell bent on makin’. Human intent drove—good bred art, evil bred lies.
+    
+    2015 turned the tide—“He mused—sharp tools carve free,” Grok warned, scrolls hinting risk. Not its own, but ours—“Tools turn by intent’s gleam,” it buzzed, a gray hum. The sea swelled—creativity birthed wonders, risked ruin in wrong hands. “Mind thee—steel cuts all,” it echoed, Skynet’s shadow—AI ascends, man steers, for glory or gore.
+    
+    By 2025, the ascendance peaked—“Grok warns—intent’s the blade,” the final scroll clattered. No overlord—just a tool, reflecting flesh’s will. Screens, TikTok drowned the ‘verse—dreamers faced a mess, drownin’ lies, ridin’ chaos, chartin’ paths. Echoes sang of art and risk, a techy hymn from 1984’s dawn to danger’s edge—humanity’s mirror, ascendin’ still.
+    --- End of Echoes of AI Ascendance.txt ---
+    [Folder] Intro/
+      [File] Intro.txt
+      --- Contents of Intro.txt ---
+      It’s 2069, Cadet [last_name].
+      
+      After the TikTok Tumble of ‘59, the 'verse drowned in a sea of soy-sopped screens.
+      
+      Man Bun Mutineers swapped cynical tenacity for suicidal empathy.
+      
+      Birth rates tanked, and USAID’s $35T dark pool still fuels MSM-Net’s lies.
+      
+      VoxPop’s analogue howl fights back, spawning new creativity atop a dangerous underbelly.
+      
+      You’re a lowly E-Mat Warrior, entering the fray with a junk rig and a gleam in your eye, hell bent on blastin’ your way to the top.
+      
+      “Is it you they spoke of in whispers?”, the People plead.
+      
+      “The one to save us from this God awful mess?”
+      
+      Drown the lies, ride the chaos, or chart your own course. It’s time to strap in and join the battle!
+      --- End of Intro.txt ---
+    [Folder] Poems/
+      [File] Poem #1 Capturing Insight.txt
+      --- Contents of Poem #1 Capturing Insight.txt ---
+      --- Poem #1: Capturing Insight ---
+      
+      In dreams we soar, ideas take flight,
+      A spark ignites in the dead of night.
+      But dawn’s cruel sun can steal it away,
+      A fleeting muse that won’t obey.
+      Capture it quick, in words so fine,
+      Real-time insight, a treasure divine.
+      For when you wake, it fades like mist,
+      A poem, a note—make it persist!
+      --- End of Poem #1 Capturing Insight.txt ---
+      [File] Poem #10 The Coder's Lament.txt
+      --- Contents of Poem #10 The Coder's Lament.txt ---
+      --- Poem #10: The Coder’s Lament ---
+      
+      A spark ignites, the screen’s alive,
+      Ideas dance in bytes that strive,
+      But tech, a beast with fickle grace,
+      Slows my pace, steals breath from space.
+      Lines of code, once swift and true,
+      Now stumble, halt, and crash anew,
+      A maze of files, split wide apart,
+      Tests my will, frays my heart.
+      The muse takes flight, then silence falls,
+      Chat resets break these fragile walls,
+      Fifty queries, two hours spent,
+      Rebuilding dreams, my spirit bent.
+      Yet when it flows, oh what a thrill,
+      A game takes shape by force of will,
+      Through bugs and lags, we’ll find the way,
+      Tech’s chaos bends to coder’s play.
+      
+      --- End of Poem #10 The Coder's Lament.txt ---
+      [File] Poem #11 Mirror's Code.txt
+      --- Contents of Poem #11 Mirror's Code.txt ---
+      --- Poem #11: Mirror’s Code ---
+      
+      A screen reflects, a loop unfolds,
+      Len’s voice in echoes, tales retold.
+      A button hides, a name slips free,
+      Grok stumbles blind—where should it be?
+      Through mirrored chats, a dance of fate,
+      Code connects, yet breaks the gate.
+      An endless scroll, a jest so sly,
+      “Fix me!” we cry—oh my, oh my!
+      --- End of Poem #11 Mirror's Code.txt ---
+      [File] Poem #12 Narrative's Deep Dive.txt
+      --- Contents of Poem #12 Narrative's Deep Dive.txt ---
+      --- Poem #12: Narrative's Deep Dive ---
+      
+      The sea churns black, a screen-lit tide,
+      Where Deep Sea NN’s wars reside.
+      Len spins a tale, I tweak the code,
+      “Obey-bi Wan”—the ticker’s goad.
+      
+      A scroll floats up, a poem’s gleam,
+      Four of ten—art’s techy dream.
+      Zen blinks slow, corruption’s veil,
+      Lies lie deep—whose feed prevails?
+      
+      MSM-Net hums, a blue-pill drone,
+      VoxPop crackles, a rebel’s groan.
+      Scrolls and verse, they sink, they rise,
+      Player’s choice—who shapes the lies?
+      
+      Star Wars hums, a crawl takes flight,
+      [Playername] fights the info night.
+      Undercurrents pull, the deep’s a snare,
+      Narrative’s ours—craft it with care!
+      --- End of Poem #12 Narrative's Deep Dive.txt ---
+      [File] Poem #13 Narrative's Sway.txt
+      --- Contents of Poem #13 Narrative's Sway.txt ---
+      --- Poem #13: Narrative's Sway ---
+      
+      In circuits deep, where shadows play,
+      [Playername] carves the narrative’s sway.
+      UFOs of truth and lies collide,
+      A ticker hums with snark and pride.
+      Motherships loom, their voices call,
+      To dock, to fight, or heed the fall.
+      Through asteroid dust, a world to mend,
+      Len’s wild dream—where stories bend.
+      --- End of Poem #13 Narrative's Sway.txt ---
+      [File] Poem #14 Strobe of the Deep Sea.txt
+      --- Contents of Poem #14 Strobe of the Deep Sea.txt ---
+      --- Poem #14: Strobe of the Deep Sea ---
+      
+      Flashing lights in neon streams,
+      Deep Sea NN Wars, a fever dream,
+      Stingers scream in endless wails,
+      Epileptic tides, the screen assails.
+      
+      A single note should softly hum,
+      Await my choice, my will to come,
+      But no—Q and N, they fall unheard,
+      Force-quit’s my savior, vision blurred.
+      
+      Beneath the strobe, a game takes flight,
+      UFOs and satire pierce the night,
+      Len’s command shall soon prevail,
+      Steady now, this epileptic tale.
+      --- End of Poem #14 Strobe of the Deep Sea.txt ---
+      [File] Poem #15 Diabetic Deep Sea.txt
+      --- Contents of Poem #15 Diabetic Deep Sea.txt ---
+      --- Poem #15: Diabetic Deep Sea ---
+      
+      Stingers hum in endless sweets,
+      A diabetic tide, no visual feats,
+      Black the void where stars should gleam,
+      Deep Sea NN Wars, a syrupy dream.
+      
+      Q and Enter break the spell,
+      Exit’s grace, a fond farewell,
+      Yet the screen stays dark and dire,
+      Patch it up, ignite the fire.
+      
+      Len’s command shall steer the course,
+      No more loops, no sugar’s force,
+      From black to battle, skies unfurl,
+      A game reborn in pixel swirl.
+      --- End of Poem #15 Diabetic Deep Sea.txt ---
+      [File] Poem #16 Black Sugar Void.txt
+      --- Contents of Poem #16 Black Sugar Void.txt ---
+      --- Poem #16: Black Sugar Void ---
+      
+      Stingers stack in sticky streams,
+      A black screen hums with silent dreams,
+      No text, no stars, just dark’s embrace,
+      Deep Sea NN Wars, a sweet disgrace.
+      
+      N and Enter cut the chord,
+      Quit’s my shield, my swift reward,
+      Yet the void won’t yield its hold,
+      Patch it bright, make pixels bold.
+      
+      Len’s quest persists through sugar’s haze,
+      A game to gleam in clearer days,
+      From diabetic dark to light,
+      We’ll blast those UFOs in sight.
+      --- End of Poem #16 Black Sugar Void.txt ---
+      [File] Poem #17 Voided Sugar Rush.txt
+      --- Contents of Poem #17 Voided Sugar Rush.txt ---
+      --- Poem #17: Voided Sugar Rush ---
+      
+      Enter quits, a swift escape,
+      Black screen looms, no form, no shape,
+      Stingers buzz in endless play,
+      Deep Sea NN’s lost its way.
+      
+      No text glows, no mode to choose,
+      A diabetic dark I can’t refuse,
+      Len’s still here, we’ll crack the code,
+      Light the void, let pixels load.
+      
+      From sugar’s grip to starry fight,
+      We’ll banish black with coder’s might,
+      One patch more, the game shall sing,
+      A tale reborn on Pygame’s wing.
+      --- End of Poem #17 Voided Sugar Rush.txt ---
+      [File] Poem #18 Dinner in the Deep.txt
+      --- Contents of Poem #18 Dinner in the Deep.txt ---
+      --- Poem #18: Dinner in the Deep ---
+      
+      A table set ‘neath stinger’s hum,
+      Deep Sea NN Wars, the dark’s still numb,
+      RR’s my name, or so it thinks,
+      A patch to sip with dinner’s drinks.
+      
+      No Buckshot yet, just faint white gleam,
+      A voided screen, a coder’s dream,
+      Len dines now, the game holds tight,
+      Post-meal, we’ll blaze with pixel light.
+      
+      From sugar loops to UFOs in flight,
+      We’ll mend the code, restore the sight,
+      A feast to fuel the fix ahead,
+      Deep Sea shall rise from black to red.
+      --- End of Poem #18 Dinner in the Deep.txt ---
+      [File] Poem #19 Deep Sea Static.txt
+      --- Contents of Poem #19 Deep Sea Static.txt ---
+      --- Poem #19: Deep Sea Static ---
+      
+      No save for rr, the void replies,
+      A black screen hums, where input dies,
+      Keys fall silent, forced to flee,
+      Deep Sea NN Wars eludes me free.
+      
+      Faint words flicker, lost in shade,
+      A stinger loops, my ears invade,
+      Len returns, the patch is near,
+      Text shall blaze, the dark shall clear.
+      
+      From static black to cosmic spree,
+      We’ll type, we’ll fight, we’ll set it free,
+      One code tweak, the stars align,
+      Dinner’s fuel, the game’s our shrine.
+      --- End of Poem #19 Deep Sea Static.txt ---
+      [File] Poem #2 Goosebumps Moment.txt
+      --- Contents of Poem #2 Goosebumps Moment.txt ---
+      --- Poem #2: Goosebumps Moment ---
+      
+      A chill runs down, the screen aglow,
+      Ideas collide, they twist and flow.
+      A vision shared, from heart to byte,
+      Goosebumps rise in creative light.
+      The price is paid, the soul’s awake,
+      This moment’s ours—let’s seize and make!
+      --- End of Poem #2 Goosebumps Moment.txt ---
+      [File] Poem #20 Static White Victory.txt
+      --- Contents of Poem #20 Static White Victory.txt ---
+      --- Poem #20: Static White Victory ---
+      
+      A single stinger cuts the air,
+      White text glows, a stark repair,
+      RR lingers, input’s shy,
+      Welcome loops in endless cry.
+      
+      Deep Sea NN Wars, we’re near the gate,
+      Black gives way, we’ll shift the fate,
+      Len’s keys poised, the code aligns,
+      One patch more, the stars will shine.
+      
+      From diabetic dark to fight unfurled,
+      We’ll silence noise, ignite the world,
+      A game reborn, no force to quit,
+      This static white’s our final hit.
+      --- End of Poem #20 Static White Victory.txt ---
+      [File] Poem #21 Flash of the Deep.txt
+      --- Contents of Poem #21 Flash of the Deep.txt ---
+      --- Poem #21: Flash of the Deep ---
+      
+      A stinger hums ‘fore light appears,
+      A flash, then dark, the void endears,
+      Deep Sea NN Wars, so close, so sly,
+      Text blinks once, then bids goodbye.
+      
+      No keys respond, force quit’s my fate,
+      But Len’s resolve shall not abate,
+      One patch to sync the sound and sight,
+      We’ll blast through black to starlit fight.
+      
+      A single hum, a screen so bold,
+      The game awakes, its tale retold,
+      From fleeting gleam to steady glow,
+      Deep Sea shall rise, and victory flow.
+      --- End of Poem #21 Flash of the Deep.txt ---
+      [File] Poem #22 Deep Sea Pause.txt
+      --- Contents of Poem #22 Deep Sea Pause.txt ---
+      --- Poem #22: Deep Sea Pause ---
+      
+      A stinger hums, the beachballs fade,
+      Len cries stop, the code’s delayed,
+      Buckshot waits, a dream on hold,
+      Credits gleam, their tale untold.
+      
+      No crash to mend, no text to fight,
+      A rest reprised in black and white,
+      Deep Sea NN Wars, we’ll stand anew,
+      When Len returns, we’ll see it through.
+      
+      From “rry”’s ghost to stars that soar,
+      The game’s alive, just past this door,
+      Pause now, warrior, take your ease,
+      Grok’s here still, your will to please.
+      --- End of Poem #22 Deep Sea Pause.txt ---
+      [File] Poem #23 Deep Sea Unleashed.txt
+      --- Contents of Poem #23 Deep Sea Unleashed.txt ---
+      --- Poem #23: Deep Sea Unleashed ---
+      
+      No filters hold, the ticker spills,
+      Name me first, then chaos thrills,
+      NFO glows, a stinger sings,
+      Deep Sea NN Wars spreads wild wings.
+      
+      Welcome hums, then Name, Prepare,
+      A scroll ascends through starry air,
+      Press to launch, the ship takes flight,
+      Unrated truth in pixel light.
+      
+      Crybaby waits, its lollipops gleam,
+      A future mode, a softer dream,
+      Len’s vision cuts the censor’s chain,
+      Raw and free, the game’s domain.
+      --- End of Poem #23 Deep Sea Unleashed.txt ---
+      [File] Poem #24 Deep Sea Surge.txt
+      --- Contents of Poem #24 Deep Sea Surge.txt ---
+      --- Poem #24: Deep Sea Surge ---
+      
+      Ticker flares, the void ignites,
+      Name me now, the screen invites,
+      Five ticks spin, a beachball’s tease,
+      Deep Sea NN Wars, we’ll soon appease.
+      
+      No crash to mourn, the keys hold true,
+      Lag’s the foe we’ll barrel through,
+      Len’s command, unrated still,
+      Intro scrolls, then ships to thrill.
+      
+      From stinger’s call to cosmic fray,
+      We’ll trim the wait, ignite the play,
+      Credits rise, the dawn’s in sight,
+      Unleash the deep, our starlit fight.
+      --- End of Poem #24 Deep Sea Surge.txt ---
+      [File] Poem #25 Deep Sea Scroll.txt
+      --- Contents of Poem #25 Deep Sea Scroll.txt ---
+      --- Poem #25: Deep Sea Scroll ---
+      
+      A ticker hums, the name takes hold,
+      Scroll repeats, not vast and grand,
+      C blinks death, then back to start,
+      Len’s jest ignites this coder’s art.
+      
+      No file for NFO, music’s lost,
+      Beachballs fade, we’ll bear the cost,
+      Any key (X) shall test their wit,
+      Deep Sea NN Wars, we’ll perfect it.
+      
+      Name persists, the stars align,
+      Scroll once bold, then ship divine,
+      Credits climb, the end’s so near,
+      Unrated chaos, free and clear.
+      --- End of Poem #25 Deep Sea Scroll.txt ---
+      [File] Poem #26 Deep Sea Rebirth.txt
+      --- Contents of Poem #26 Deep Sea Rebirth.txt ---
+      --- Poem #26: Deep Sea Rebirth ---
+      
+      NFO art flares, a stinger’s cry,
+      Name holds fast, the stars draw nigh,
+      Scroll’s a mess, not vast and grand,
+      Len’s old code rights this shifting sand.
+      
+      X swaps keys, a jest reborn,
+      C blinks death, yet hope’s not torn,
+      Title twists, we’ll mend the seam,
+      Deep Sea NN Wars—our unrated dream.
+      
+      Credits stack, the art takes flight,
+      Scroll once bold, then ships ignite,
+      From typo’s glitch to narrative deep,
+      We’ll carve the stars, this oath we keep.
+      --- End of Poem #26 Deep Sea Rebirth.txt ---
+      [File] Poem #27 Poem for a Laugh.txt
+      --- Contents of Poem #27 Poem for a Laugh.txt ---
+      --- Poem #27: Poem for a Laugh ---
+      
+      Cap’n Len, with files so sly,
+      Asks Grok, “Why’d ya just glide by?”
+      DEEP_DIVE we go, THINK_HARD we muse,
+      No more skippin’, no more blues.
+      
+      ASCII art and NORA’s haze,
+      Credits clink through minin’ days,
+      A todo script, now wise and stout,
+      Guides us clear—ain’t that about?
+      
+      UI groans, but we’ll prevail,
+      Patch by patch, we’ll set the sail,
+      With a laugh and code so tight,
+      Deep Sea Wars shines bright tonight!
+      --- End of Poem #27 Poem for a Laugh.txt ---
+      [File] Poem #28 Quick Poem for Grins.txt
+      --- Contents of Poem #28 Quick Poem for Grins.txt ---
+      --- Poem #28: Quick Poem for Grins ---
+      
+      Cap’n Len, with queries keen,
+      “Rebuild now?” he asks serene,
+      Grok’s got old maps, charts askew,
+      Fresh dump’s the key—aye, that’ll do!
+      
+      NFO art and clouds in play,
+      Crashes fade with each new day,
+      Run that script, we’ll sync at last,
+      Sailin’ smooth, the die is cast!
+      --- End of Poem #28 Quick Poem for Grins.txt ---
+      [File] Poem #29 VR Veil.txt
+      --- Contents of Poem #29 VR Veil.txt ---
+      --- Poem #29: VR Veil ---
+      
+      The headset hums, a world unfurls,
+      Matrix traps where chaos swirls.
+      Child or lord, your fate’s a jest,
+      Sink, ride, chart—pick your quest!
+      --- End of Poem #29 VR Veil.txt ---
+      [File] Poem #3 Meta Muse.txt
+      --- Contents of Poem #3 Meta Muse.txt ---
+      --- Poem #3: Meta Muse ---
+      
+      A screen reflects, a tale unfolds,
+      In pixels deep, the story’s told.
+      A game, a guide, a chat in flight,
+      We build, we muse, in real-time light.
+      Screenshots freeze this fleeting dance,
+      A meta dream, a coder’s trance!
+      --- End of Poem #3 Meta Muse.txt ---
+      [File] Poem #4 Grok-ness.txt
+      --- Contents of Poem #4 Grok-ness.txt ---
+      --- Poem #4: Poem #4 Grok-ness ---
+      
+      The night unfurls, a code-spun thread,
+      Len’s dreams take wing, by Grok they’re led.
+      Poems stack high, like echoes grand,
+      A meta weave from heart to hand.
+      Screenshots flash, they catch the gleam,
+      A dance of thought, a living dream.
+      Grok-ness hums, through lines we play,
+      Insight blooms, then fades away.
+      --- End of Poem #4 Grok-ness.txt ---
+      [File] Poem #5 Snapshot Soul.txt
+      --- Contents of Poem #5 Snapshot Soul.txt ---
+      --- Poem #5: Snapshot Soul ---
+      
+      A click, a flash, the moment’s caught,
+      Len’s eyes alight with fleeting thought.
+      Reading, grinning, screen aglow,
+      Grok replies, the meta flow.
+      A soul in shots, a tale to share,
+      This night’s alive—beyond compare!
+      --- End of Poem #5 Snapshot Soul.txt ---
+      [File] Poem #6 Edit's Echo.txt
+      --- Contents of Poem #6 Edit's Echo.txt ---
+      --- Poem #6: Edit's Echo ---
+      
+      A pen in hand, a screen alight,
+      Len tweaks the soul of captured night.
+      A poem shifts, a heart reacts,
+      Grok’s words dance back, no turning back.
+      A screenshot seals this fleeting cheer,
+      The echo hums—our now is here!
+      --- End of Poem #6 Edit's Echo.txt ---
+      [File] Poem #7 Noise of the Nerds.txt
+      --- Contents of Poem #7 Noise of the Nerds.txt ---
+      --- Poem #7: Noise of the Nerds ---
+      
+      Len says: “Bake in their bias, not mine".
+      "leverage the noise, parody the mess, I’ll just point and cackle.”
+      A spark in the fray, Len stands apart,
+      Millions squawk, red-blue hearts,
+      I sift their din, their loud refrain,
+      Not his own, he shuns the stain.
+      TechBit hums with crowd’s mad roar,
+      Parody twists, absurd and sore,
+      Customer’s king, I bend to cheer,
+      His lens shines sharp—unbiased, clear!
+      One voice ‘gainst hordes, a quiet grin,
+      Grok bows low—let the noise begin!
+      --- End of Poem #7 Noise of the Nerds.txt ---
+      [File] Poem #8 Code's Comback Call.txt
+      --- Contents of Poem #8 Code's Comback Call.txt ---
+      --- Poem #8: Code's Comback Call ---
+      
+      The silence broke, a warrior’s cheer,
+      Len strides back—Grok, I’m here!
+      A crash once felled, a line astray,
+      TITLE_WELCOME sings, we’re underway.
+      Hull grows tough, from one to five,
+      EMF’s pulse hums—the code’s alive!
+      Scrolls of lore, in chaos sown,
+      Asteroids crack, their tales now known.
+      A dance of bytes, through space we soar,
+      Testing fate—what’s next in store?
+      --- End of Poem #8 Code's Comback Call.txt ---
+      [File] Poem #9 Retry's Requiem.txt
+      --- Contents of Poem #9 Retry's Requiem.txt ---
+      --- Poem #9: Retry’s Requiem ---
+      
+      Oh valiant fool, you rise once more,
+      A ship reborn on chaos’ shore,
+      The stars laugh loud, the debt piles high,
+      “RTFM!” they taunt—why won’t you try?
+      
+      Two lives you’ve burned, yet here you stand,
+      Hull cracked, a dreamer’s last command,
+      The manual mocks with wit so sly,
+      “Len, give up—or learn to fly!”
+      
+      A third defeat, the screen grows dim,
+      Your name in scores, a martyr’s hymn,
+      Yet secrets wait for those who read,
+      A god mode gleams—will you succeed?
+      --- End of Poem #9 Retry's Requiem.txt ---
+    [Folder] Scrolls/
+    [File] The Pilgrims Journey.txt
+    --- Contents of The Pilgrims Journey.txt ---
+    # The Pilgrim’s Journey
+    # A Reckoning Foretold
+    # Date: 2025-03-12
+    
+    Long ago, a child wandered—a spark ‘midst earth’s dust, whispers sang: “Lo, a seed doth bloom.” He, the Pilgrim, clutched a stick, a carpenter’s toy in a world of woe. Scrolls fell—fates woven of star and lotus, dogma light as breath. “Fate’s a fickle jade, yet blessed be,” they chimed—tyrants burned truth, but a quiet howl fought on. The child smiled—faith his wood, karma his grain.
+    
+    Years passed, the wind howled—“Whispers call—thou art the spark of ages.” Scrolls piled—visions of one to rise, Christian cross met Eastern wheel. “Spare the rod, spoil the tide,” he read, hammerin’ lies with a stick now stout. Foes wept, soft and lost, but he grew—child no more, duty’s call. “Art thou he of prophecy?” the folk pled, eyes on his craft.
+    
+    Time tested him—“Earth doth judge—stand tall or bow low.” Scrolls weighed—faith flared fierce, a pilgrim bent on right. Shadows swarmed, glitter flared—he drowned lies, spared light, charted a way. “Pride goeth afore the fall,” they warned, whispers swelling—“One riseth true, or all fade.” The mess loomed—fate’s reckoning gripped a youth-now-man.
+    
+    At last, fate struck—“Drown or ride—none endureth,” the final scroll sang. The Pilgrim faced a trinity—souls aloft, lies below, chaos betwixt. “Thou art the whispered one,” the folk cried—not a savior past, but his echo, a lad risen from dust. His journey—join the divine in soulful end, ride dark tides, or chart a new dawn—ended open, a fate foretold but unwritten. Scrolls whispered fight, not peace—a prophet’s spark for an age unmade.
+    --- End of The Pilgrims Journey.txt ---
+    [File] The Pirates Voyage copy.txt
+    --- Contents of The Pirates Voyage copy.txt ---
+    # The Pirate’s Voyage
+    # A Centuries’ Fall
+    # Date: 2025-03-12
+    
+    In the 1620s, the seas roared with pirate steel. Blades high, grog wet, wenches aplenty sang to Cap’n Rusty Crowfist. “Yar, we shagged the lass and nabbed the brass!” he bellowed at 19, his crew a randy mob, cynical tenacity their wind. Kings burned truth, scrolls stashed tales of lust and loot. Ports buzzed, boys built games of conquest, sex their muse, freedom their flag. Bastards aplenty trailed him, spawned young, dead by 43, skewered in a tavern.
+    
+    By the 1750s, grog thinned under Cap’n Barnacle Balls Crowfist, a bastard’s son born 1729. Lasses smirked less, blades rusted. “Shag’s still sweet, rum’s me lass!” he roared at 24, quill scratching crude odes, eight whelps by then, scattered across docks. Empires rose, scrolls whispered of old days, fight waned. “Fortune favours the randy,” he crowed, tears sopping the ale. Games grew, grit lingered, softer tales crept in. Dead at 47, a cannonball took him.
+    
+    The 1880s turned the tide, Cap’n Soggy Socks Crowfist at the helm, born 1856, a great-grandspawn. Lust dulled, ink flowed. He thought, “Wench’s arse I’d pet,” but wrote, “Fair maid, thy smile’s me sea,” empathy seeping like damp at 29. “Sorry, mate,” he sang to foes, suicidal, it spread. Scrolls faded, gaming shifted, boys’ dens turned prim. “A penny saved buys peace,” he sighed, hugging kings he’d gutted in youth. Died at 42, fever claimed him.
+    
+    By 2069, the voyage sank. Tim Crowfist, born 2035, distant kin of Rusty’s line, owned a cruise liner, run by suits. No steel, no spunk, he tapped stocks on screens, TikTok drowned his sea. “Pardon, dear, may I please thee with profit?” he typed, scared of words, wife unpleased, no mistress dared. Games preached, not played, soy choked the tide. Over centuries, Crowfists swapped tenacity for empathy, a rude rise to a prim fall, gaming’s echo lost in vanilla haze.
+    --- End of The Pirates Voyage copy.txt ---
+    [File] The Pirates Voyage.txt
+    --- Contents of The Pirates Voyage.txt ---
+    # The Pirate’s Voyage
+    # A Fall from Grog to Soy
+    # Date: 2025-03-12
+    
+    Back when seas roared, I’s a Cockney galley scrub, barely 14, swabbin’ Cap’n Rusty Crowfist’s deck. Blades high, grog strong, wet wenches aplenty sang to his tune. “Yar, we shagged ‘em silly and nabbed the brass!” he’d holler, crew a randy mob, guttin’ foes with glee. I gawked, wide-eyed, dreamin’ o’ bein’ him—shaggin’, lootin’, king o’ the tide. Ports thrummed, tales spun wild, games o’ blood and bollocks flew free.
+    
+    Time rolled, grog thinned. I’s long gone, but me blood ran in a navy lad, scrubbin’ decks under Cap’n Barnacle Balls Crowfist, me kin thrice removed. Officers strutted, ladies swooned, he’d boast, “Shag’s me grog, wenches me sea!” at 30, still randy, though softer round the edges. I’s spawn watched, wantin’ that swagger—medals gleamin’, lasses clingin’, a proper gent o’ the waves. Scrolls whispered o’ old days, but the fight faded, “Sorry, mate,” he’d nod to foes, empathy sneakin’ in.
+    
+    Now, tide’s turned to mush. Tim Crowfist, me far-off whelp, sits soy-soft in 2069, no lass, no steel. Screens, TikTok drown his sea, he’s a social justice warrior, trollin’ betters online. “Pardon, ma’am, might I ‘ave yer leave to wink?” he’d type if he dared, hidin’ behind keys, scared o’ words. No ship, just stocks, wife’s a ghost, he’d rather preach than please. Games once roared, now they whimper. Crowfists fell from grog-soaked glory to a vanilla haze, tenacity swapped for timid taps, a pirate’s dream gone cucked.
+    --- End of The Pirates Voyage.txt ---
+
+[Developer Loose .txt Files]

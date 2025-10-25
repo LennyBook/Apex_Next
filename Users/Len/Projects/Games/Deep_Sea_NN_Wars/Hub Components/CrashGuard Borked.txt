@@ -1,0 +1,35 @@
+Crashguard Block
+Purpose: Locks key assumptions to prevent missteps in DSNNW hub and task workflow, ensuring stability for Len’s vision.
+Assumptions:
+Deep_Sea_NN_Wars_Hub.txt [DSNNW_HUB] is Post 2 in ACG, ~150 lines, ~80 lines to TOC, embedding [Project_Foundation] (TOC 01) for DSNNW’s core (engine, assets).
+
+[Project_Foundation] includes Summary (“2069 space shooter...”), Overview (“Replayable game...”), Structure (engine, assets), no tasks—tasks live in Project_Tasks.txt.
+
+TOC lists 01-16 (“01) Project Foundation (...) (Framework_Anatomy.txt) ([Link])”), embedded for 01, files for 02-16 (Narrative_Hub.txt, etc.).
+
+Project_Tasks.txt is single file in /Apex/Tools/For_Processing/Deep_Sea_NN_Wars/, tagged #Deep_Sea_NN_Wars, #Framework, etc., tasks roll over, I prompt for missing sections.
+
+Narrative_Hub.txt (TOC 02) is 250-300 lines, with [Summary] (2-5 lines, #Narrative_Draft), gritty narrative (~200 lines), arcs, tasks.
+
+Naming: “Project Foundation” (TOC) vs. Framework_Anatomy.txt, “Safe Spaces” vs. Safe_Spaces.txt—check “usc.
+
+Shortnames: [DSNNW_HUB], [DSNNW_NH], [NG], [FT]—no .py shortnames.
+
+Python UI (PT task 53): TOC links open files (Narrative_Hub.txt) or jump to [Project_Foundation]; Dependencies open scripts (game_logic.py).
+
+KO v4.55 guides #tag filtering, narrative summaries (#Narrative_Draft).
+Guardrails:
+Don’t rewrite hub unless Len confirms—discuss changes first.
+
+Keep hub ~150 lines, Post 2 ~80 lines to TOC, avoid bloat (v3.4’s 600+ lines crashed UI).
+
+Tasks stay in Project_Tasks.txt, not hub or sections, unless Len specifies small [Tasks].
+
+Prompt for unshared sections (e.g., “Need Game_Engine.txt for #Mechanics task”).
+
+Check naming (e.g., “Power Ups” vs. Power_Ups.txt) before finalizing.
+
+Don’t assume new files (e.g., patcher.py) without Len’s input.
+
+File PT, AMP only when hub and tasks are locked.
+

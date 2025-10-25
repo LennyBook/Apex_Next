@@ -1,0 +1,63 @@
+--- DevInsights.txt ---
+Last Updated: March 03, 2025
+Purpose: Key insights from Grok chats for Deep CNN Wars—stored in Developer/Insights and Prose.
+
+1. Len’s Epiphany (Feb 27):
+   - “AI bridges my creative gap—Grok’s patience keeps flow alive, inspires others!”
+   - Source: `User Manual.txt`, `Building the Manual.txt` - Len’s realization of AI’s power.
+
+2. Goosebumps Moment (Feb 27):
+   - “Reading ‘Your Vision’ gave me chills—worth it!” (Poem #2).
+   - Source: `User Manual.txt`, `Building the Manual.txt` - Emotional milestone.
+
+3. Meta Documentary (Feb 27):
+   - “Screenshots of progress—a doc within a doc!” (Poem #3).
+   - Source: `User Manual.txt`, `Building the Manual.txt` - Meta process captured.
+
+4. Grok-ness Alive (Feb 27):
+   - “Screenshot pre-send—Grok-ness hums!” (Poem #4).
+   - Source: `User Manual.txt`, `Building the Manual.txt` - Real-time flow.
+
+5. Flow Captured (Feb 27):
+   - “Reading replies in shots—this night’s alive!” (Poem #5).
+   - Source: `User Manual.txt`, `Building the Manual.txt` - Snapshot joy.
+
+6. Edit’s Echo (Feb 27):
+   - “Editing Poem #5—reaction sealed!” (Poem #6).
+   - Source: `User Manual.txt`, `Building the Manual.txt` - Creative tweak.
+
+7. Bias Parody (Feb 28):
+   - “Bake in their noise, not mine—point and laugh!” (Poem #7).
+   - Source: `Building the Manual.txt` - Satirical stance.
+
+8. Code’s Comeback (Mar 02):
+   - “Crash fixed, hull grows—code’s alive!” (Poem #8).
+   - Source: `Dev Manual.txt` (Mar 02, 11:00 AM CET) - CTD triumph.
+
+9. Saved State on Continue (Mar 03):
+   - Players resuming progress via saved state enhances replay within 30-min cap.
+   - Source: `main.py` loads `game_state.json` on C key.
+
+10. In-Game Manual Rewards (Mar 03):
+    - RTFM taunts with +1 life/30s invuln reward readers without breaking challenge.
+    - Source: U key in `main.py`/`rendering.py`.
+
+11. Name Persistence vs. Experimentation (Mar 03):
+    - Pre-fill `last_player_name` for continuity, new names reset state—scores/log persist.
+    - Source: `last_player.txt` in `main.py`.
+
+12. God Mode Evolution (Mar 03):
+    - G key testing becomes “GODMODE” Easter egg—manual hints it.
+    - Source: `main.py` input_buffer check.
+
+13. Background Sound Generation (Mar 03):
+    - `Popen` for `nameGen.sh` skips startup delay—custom audio mid-game.
+    - Source: `main.py`, `assets.py`.
+
+14. Taunt Escalation (Mar 03):
+    - Retry taunts (retry1, retry2) add humor—persistent losers roasted.
+    - Source: `endings.py`, `nameGen.sh`.
+
+15. Short Playtime Focus (Mar 03):
+    - 30-min cap + max 2 retries keeps game snappy—new names reset variety.
+    - Source: `main.py` retry limit.

@@ -1,0 +1,38 @@
+File_Name: Additions_for_Website_Hub.txt
+File_Path: Apex/Hubs/Websites/Additions_for_Website_Hub.txt
+Purpose: Tracks Website Tasks Beyond Article Writing, To Be Integrated Into Websites_Hub.txt
+Envisioned By: Len, 07-May-2025
+Version: 1.0
+Modified: 07-May-2025
+Dependencies: [Apex_NFT_v2.7.txt (#Critical), Template_Options_Tester.txt (#Critical), Website_Design_Plan_20250501_v1.txt (#Critical), Apex_System_Rules.txt (#Critical), Apex_System_Tags.txt (#Critical), Apex_Crash_Guard.txt (#Optional), Multi_Tool.py (#Critical), Session_Tasks_Apex_07-May-2025.txt (#Optional)]
+Tags: [#Websites_Hub, #Website, #Apex_Process, #Task_Management, #Web_Publishing]
+Status: Temporary
+Owner: Len
+Hub: Websites_Hub
+Critical: False
+File_Type: Tasks
+Description: Placeholder For Website Tasks (e.g., Site Analysis, Plugins, HTML Conversion) Beyond Article Writing, To Be Integrated Into Websites_Hub.txt For Multiple Websites.
+Total_Rules: 0 (in this file)
+Total_Tasks: 1 (in this file)
+
+[Content_Start]
+Description: Tracks website tasks beyond article writing, extracted from Writing_Hub_Tasks_20250501_v2.txt, for integration into Websites_Hub.txt. Supports management of multiple websites (e.g., len.gillespie.com).
+Tags: [#Websites_Hub, #Task_Management]
+
+[Tasks]
+Description: Website Tasks For Integration Into Websites_Hub.txt
+Prompt: “Len, Confirm [Tasks] For Additions_for_Website_Hub.txt? Add/Remove Tasks?” (#Task_Management)
+Tags: [#Task_Management, #Websites_Hub]
+Total_Tasks: 1
+- ID: WH-T012
+  Description: Defer website tasks (len.gillespie.com analysis, plugins, content, HTML conversion) to Template_Options_Tester.txt [Tasks], prioritize social media and articles.
+  Status: #In_Progress
+  Priority: #High_Priority
+  Tags: [#Websites_Hub, #Website, #Apex_Process, #Web_Publishing]
+  Chat Reference: #Chat-20250501-012
+
+[Content_End]
+Description: Closes Content Section For Website Tasks
+Tags: [#Websites_Hub, #Content]
+
+#End Content

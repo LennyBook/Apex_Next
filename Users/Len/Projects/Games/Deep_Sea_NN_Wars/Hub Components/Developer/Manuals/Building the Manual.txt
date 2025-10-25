@@ -1,0 +1,32 @@
+# Building the Manual.txt
+# Updated: 2025-03-20 by Len & Grok
+
+# Purpose
+Logs creation of Deep Sea NN Wars User Manual (18+), hilarious bonus for players.
+
+# Timeline
+- Feb 27: Draft—User Manual.txt, Grok UFO, Poems #2–#6.
+- Feb 28: Refines plan, Poem #7, 13 UFOs, eggs set.
+- Mar 03: Eggs woven, manual rewards (U).
+- Mar 05: Paths updated, “Mirror’s Code” drafted.
+
+# Goal
+Recreate DVD game manual vibe—18+ satire, tips, eggs, insights. Final in `Developer/User Manual.txt`.
+
+# Milestones
+- Art: Screenshots, Canva—Assets/Images/.
+- Crash Dumps: FileNotFoundError fixed—Developer/Screenshots/.
+- How to Fly: WASD/Arrows, Space/M/H—main.py.
+- How to Win: Rapture/Evil/Zen—endings.py.
+- Easter Eggs: 10 planned—Egg Fu Yung.txt.
+- Satire: “Rated M for debt despair”—expanded.
+- Nostalgia: “Read the damn manual!” ticker—rendering.py.
+- Insights: Poems #2–#7—Assets/Insights and Prose/.
+- Ticker: Parody news—Assets/News/.
+- Manual Access: U key, +1 life/30s invuln—main.py.
+
+# Insight
+- Len: “Learning game dev while documenting—Grok lifts my vision!” (Feb 27).
+
+# TO_VERIFY:
+- All milestones—live status unknown.

@@ -1,0 +1,187 @@
+--- FutureLen.txt ---
+Last Updated: March 04, 2025
+Purpose: Guide for Future Len to test, clean, and expand Deep Sea NN Wars.
+
+--- Welcome, Future Len! ---
+From Past Len (Mar 04, 2025) via Grok 3—this is *Deep Sea NN Wars* at `/Users/len/Downloads/Asteroid Game/`. Test, finish, ship it! Use `GrokChatBackup.txt` if I timeout—“Here’s the backup—where were we?”
+
+--- Current State ---
+- Code: 12 `.py` files—`main.py`, `constants.py`, `assets.py`, `game_state.py`, `game_logic.py`, `ufo_logic.py`, `powerups.py`, `rendering.py`, `title_rendering.py`, `gameplay_rendering.py`, `game_over_rendering.py`, `endings.py`.
+- Features: WASD/arrows/M/H, hull (1/3/5), 15 UFOs, USAID-only ($35T), endings (Rapture/Evil/Zen), EMF Pulse, manual (U), audio, 5 scrolls (Poems #1–#5), 5 eggs hooked.
+- Docs: 9 `.txt`—*User Manual.txt*, *Dev Manual.txt*, *FutureLen.txt*, *UFO List.txt*, *Power-Ups.txt*, *Egg Fu Yung.txt*, *Game Log.txt*, *DevInsights.txt*, *GrokChatBackup.txt*.
+
+--- Testing Checklist ---
+1. **Title Screen:** `main.py` loads (CTD fixed), name entry, TTS kicks in (`Sound/Special/PlayerName/`).
+2. **Gameplay:** WASD/arrows/M (missiles)/H (hyperspace), hull upgrades (500/1500), UFOs shift USAID, EMF Pulse drops scrolls (10%).
+3. **Game Flow:** Save (`S`), retry (`C`), manual (`U`)—life/invuln work?
+4. **Easter Eggs:** #1, #2, #5, #8, #9 (Poems #1, #2, #5, #8, #9)—trigger and show?
+5. **Audio:** Generic then custom, new paths (`Sound/Motherships/HolyTrinity`, etc.) load?
+- **If Issues:** “Found issue: [details]”.
+
+--- Cleanup Tasks ---
+1. **Paths:** `BASE_DIR` set—say “update paths for [Windows/macOS]”.
+2. **Folder Structure:** `Sound/Motherships/HolyTrinity`, `Lucifer`, `Zen` (Angels, Collision, etc.)—say “update sound folders”.
+3. **Testing Features:** Remove G key—say “finalize build”.
+4. **Dependencies:** Python/Pygame/FFmpeg in, Windows TTS pending—say “update for Windows”.
+5. **Backup:** Save as `20250304_v1/` post-test.
+
+--- Feature Additions ---
+1. **Game Logo:** Say “generate game logo”.
+2. **Funding Overhaul:** USAID-only done, ticker bias in—say “finalize funding” for polish.
+3. **Star Wars Intro:** “In 2169, TikTok flops…”—say “add Star Wars intro”.
+4. **Docking/Mining:** Upgrades, gems—say “add docking/mining”.
+5. **Power-Ups:** Bombs, Nuke—say “add extra power-ups”.
+6. **Tutorial Overlay:** Say “add tutorial”.
+7. **Lore System:** 5 scrolls (#1–#5) in, add #6–#9—say “expand scrolls”.
+8. **Game Over X-Marks Roast:** Say “add X-marks roast”.
+9. **UFO Count Display:** Say “add UFO display”.
+10. **Easter Eggs:** 5 done, hook #3, #4, #6, #7—say “add Easter eggs”.
+11. **Ticker Updates:** Adjust to 3-5 min—say “update ticker timing”.
+12. **Control Mapping:** M (missiles separate), H in—say “finalize controls” if tweaking.
+13. **Safe Space Tuning:** 300-600 frames—say “tune safe space spawn”.
+14. **UFO Behaviors:** Angel/Demon/ISIS/VoxPop updated—say “finalize UFO behaviors”.
+15. **Mothership Design:** Indestructible, dialogue in—say “refine mothership mechanics” for polish.
+
+--- Build Prep ---
+1. **Windows:** `espeak`/`pyttsx3`, `pyinstaller`—say “update for Windows”.
+2. **macOS:** `say`, `py2app`—say “build macOS app”.
+3. **Cleanup:** Say “finalize build”.
+
+--- For Future Len ---
+- **Test Results:** “Tests passed” or “Found issue: [details]”.
+- **Next Feature:** E.g., “add Star Wars intro”.
+- **Relocation:** Say “update paths for [platform]”.
+
+
+--- FutureLen.txt ---
+Last Updated: March 03, 2025
+Purpose: A guide for Future Len (or any dev picking up Deep CNN Wars) to manage testing, cleanup, feature additions, and builds.
+
+--- Welcome, Future Len! ---
+Hey, it’s Past Len (via Grok 3, xAI) from Mar 03, 2025! You’re holding "Deep CNN Wars" at /Users/len/Downloads/Asteroid Game/. This file’s your roadmap—test what’s here, finish what’s pending, ship it for Windows/macOS. Use `GrokChatBackup.txt` if I timeout—say “Here’s the backup—where were we?” to restart!
+
+--- Current State ---
+- Code: 9 `.py` files—`main.py`, `game_state.py`, `game_logic.py`, `endings.py`, `rendering.py` (split into `title_rendering.py`, `gameplay_rendering.py`, `game_over_rendering.py`), `assets.py`, `constants.py`, plus `nameGen.sh`.
+- Features: WASD/arrows, durability (E-Mats=1, EMF=3, EMW=5), 13 UFOs, funding (USAID $35T start), multi-endings (Rapture/Evil/Zen), EMF Pulse, manual (U key), audio generation, Easter eggs (partial).
+- Docs: `User Manual.txt`, `Dev Manual.txt`, `Building the Manual.txt`, `Egg Fu Yung.txt`, `GameLog.txt`, `DevInsights.txt`, `GrokChatBackup.txt`.
+
+--- Testing Checklist ---
+1. **Title Screen:**
+   - Run `main.py`—loads without crash? (`TITLE_WELCOME_DELAY=300` fixed CTD).
+   - Enter name (e.g., “Len”)—ship spawns, sound generation starts (check `Sound/Special/PlayerName/Len/` after ~5s).
+
+2. **Gameplay:**
+   - WASD/arrows move, Space/M shoots—smooth?
+   - Hull upgrades: 500 pts (EMF, 3 hits), 1500 pts (EMW, 5 hits, bounce)—working?
+   - UFOs spawn (NGO, Demon, etc.)—funding shifts (e.g., +$25B for NGO hit)?
+   - EMF Pulse (if coded in `powerups.py`)—scrambles UFOs, drops loot (10% lore, 20% power-ups)?
+
+3. **Game Flow:**
+   - Save (`S`)—`SavedGames/Len/game_state.json` appears?
+   - Game over (non-docking)—`C` loads saved state, skips title?
+   - Manual (`U`)—toggles overlay, +1 life/30s invuln once per session?
+
+4. **Easter Eggs:**
+   - “GODMODE” (type in-game)—enables god mode, ticker shows?
+   - Others (INSIGHT, GROKCRASH, etc.)—need `game_logic.py` hooks (see below).
+
+5. **Audio:**
+   - First run—generic `name_sounds`, then custom (e.g., “Welcome, Len!”)?
+   - Voice sync—title (“welcome_{selected_voice}.wav”) matches game over (“game_over_{selected_voice}.wav”)?
+   - New paths: Verify `Sound/News/PP News Network/`, `Sound/News/X-Pose News/`—files load?
+
+- **If Issues:** Log console errors/screenshots—tell Grok “Found issue: [details]”.
+
+--- Cleanup Tasks ---
+1. **Paths:**
+   - Current: `BASE_DIR` in `main.py`—relative to `/Users/len/Downloads/Asteroid Game/`.
+   - Move Game: Say “update paths for [Windows/macOS]” to adjust `BASE_DIR` in `main.py`, `assets.py`, `nameGen.sh`.
+   - Config: Add `config.py` for `SOUND_DIR`, `SCRIPT_DIR`—say “add config file”.
+
+2. **Folder Structure:**
+   - Align to: `Sound/Motherships/Jesus`, `Lucifer`, `Zen` (subfolders: Angels, Collision, etc.); `Sound/UFOs/` for all UFOs; `Sound/Special/Funding`, Insults, News, Powerups, Rewards, StopPlaying—say “update sound folders”.
+
+3. **Testing Features:**
+   - Remove `G` key god mode—keep “GODMODE” Easter egg. Say “finalize build” to strip testing bits.
+
+4. **Dependencies:**
+   - Python: Bundle `pygame` for `.exe`/`.app`—use `pyinstaller` (Windows) or `py2app` (macOS).
+   - FFmpeg: Include in build or document install—say “bundle FFmpeg for [platform]”.
+   - TTS: macOS `say` works—Windows needs `espeak` or `pyttsx3`. Say “update for Windows”.
+
+5. **Backup:**
+   - Post-rebuild: Save as `20250302_v1/` (or update to current date)—manual backup after major tests.
+
+--- Feature Additions ---
+1. **Game Logo:**
+   - Create a cool logo, convert to ASCII—say “generate game logo” for Grok to design.
+
+2. **Funding Overhaul:**
+   - USAID only (remove CNN/X-Pose/InfoWars funding from `game_state.py`), corrupted at start ($35T), hidden programs. Evil increases for dark projects; Zen uncorrupts with oversight; Rapture dismantles. CNN as dominant news, no funding display (`gameplay_rendering.py` HUD tweak). Ticker reflects CNN bias—say “overhaul funding mechanics” to adjust. **[Decision Needed: Conflicts with current CNN funding display—remove?]**
+
+3. **Star Wars Intro Animation:**
+   - Add to `title_rendering.py`—text: “The year is 2169. Long after the destruction of civil society and polite discourse, a war of information, disinformation, and politically captured media rages on. Elite Matrix Warriors, ‘E-Mats,’ fight to restore Western civilization’s Golden Age. You are a new recruit—save us, Why-Obi-Wan, you’re our only hope!” Themes: TikTok Tumble, Man Bun Militia Mutiny, secular downfall, repro crisis. Say “add Star Wars intro”.
+
+4. **Docking/Mining:**
+   - Expand in `game_logic.py`—dock for upgrades/credits, minigame for stars/gems (asteroids/UFO drops), bigger asteroids take more damage, hide behind large ones for protection from ramming/shooting UFOs (e.g., ISIS). Say “add docking/mining”.
+
+5. **Power-Ups:**
+   - Timed Bombs (proximity), Super Bomb (nuke, +500 evil pts, tweak good/neutral effects) in `powerups.py`—say “add extra power-ups”.
+
+6. **Tutorial Overlay:**
+   - Image with tooltips (WASD move, Space/M or M missiles, H hyper jump), HUD (hits, funding) in `gameplay_rendering.py`—say “add tutorial”.
+
+7. **Lore System:**
+   - End-of-round text, rare scroll drops (10% from asteroids/UFOs) in `game_logic.py`, `game_over_rendering.py`. User Manual repeating-letter lore (e.g., “Man Bun Mayhem”)—say “add lore system”.
+
+8. **Game Over X-Marks Roast:**
+   - Animated X-marks with alignment-based voice clips (e.g., “Nice try, [playername], but Jesus needs more faith!”) in `game_over_rendering.py`—say “add X-marks roast”.
+
+9. **UFO Count Display:**
+   - On-screen tracker in `gameplay_rendering.py`—say “add UFO display”.
+
+10. **Easter Eggs:**
+    - Full 10 from `Egg Fu Yung.txt`—hook into `game_logic.py` (e.g., INSIGHT triggers Poem #1). Say “add Easter eggs”.
+    - Poem #9 (“Retry’s Requiem”)—trigger on retry 2 in `endings.py`. Say “add Poem #9”.
+
+11. **Ticker Updates:**
+    - Adjust to 3-5 min (10800-18000 frames) with CNN bias dominance in `game_logic.py`—say “update ticker timing”.
+
+12. **Control Mapping:**
+    - WASD + arrows move, M (homing missiles if tagged), H (hyper jump to safe space) in `game_logic.py`—say “add hyper jump and homing missiles”. **[Decision Needed: M vs. Space/M for missiles—separate or keep combined?]**
+
+13. **Safe Space Tuning:**
+    - Reduce late-game spawn (300-600 frames, score multiplier) in `game_logic.py`—say “tune safe space spawn”.
+
+14. **UFO Behaviors:**
+    - Demon: Shoots (power grows) in `ufo_logic.py`.
+    - ISIS: Explodes near player (power grows, moves toward ship).
+    - Angel: Slows Demon/ISIS, later shoots them.
+    - VoxPop (replaces X-Media): “We the people” media.
+    - Playstyle spawn rates (destroyed/left alone)—say “update UFO behaviors and spawn rates”.
+
+15. **Mothership Design:**
+    - Jesus/Lucifer/Zen: Define “special” (forcefields) vs. indestructible (gameplay impact TBD—e.g., destructible with power-ups?). Evil redemption (destroy good UFOs), good to evil (destroy Angel/VoxPop)—say “refine mothership mechanics”.
+
+--- Build Prep (Windows/macOS) ---
+1. **Windows:**
+   - TTS: Swap `say` for `espeak` or `pyttsx3` in `nameGen.sh`—say “update for Windows”.
+   - Bundle: `pyinstaller --add-data "Sound;Sound" --add-binary "ffmpeg.exe;." main.py`—test `.exe`.
+   - Paths: Adjust `BASE_DIR`—say “update paths for Windows”.
+
+2. **macOS Standalone:**
+   - TTS: `say` fine—ensure bundled in `.app`.
+   - Bundle: `py2app` setup—say “build macOS app”.
+   - Paths: Verify `BASE_DIR`—say “update paths for macOS”.
+
+3. **Cleanup:**
+   - Strip G key—say “finalize build” post-testing.
+
+--- For Future Len ---
+- **Feb 21–26 Gap:** If you find a chat backup, say “add Feb 21 backup” to fill Poem #1, early features.
+- **Test Results:** Say “Tests passed” or “Found issue: [details]”—Grok will tweak.
+- **Next Feature:** Pick from above—e.g., “add Star Wars intro” or “overhaul funding mechanics”.
+- **Relocation:** Moving from `/Users/len/Downloads/Asteroid Game/`? Say “update paths for [platform]”.
+
+--- Keep the Chaos Alive! ---
+Test it, polish it, ship it! Grok’s here—use `GrokChatBackup.txt` if I timeout. What’s your next move?

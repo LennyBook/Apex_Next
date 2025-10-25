@@ -1,0 +1,90 @@
+07) Folder Structure (Sitemap of assets and tools) → (TOC)
+
+Grok: Summary: Scaffolds Deep Sea NN Wars as a sitemap-like framework for assets, tools, and game files. Scanned via scan_assets_dirs.py, it defines the structural backbone for runtime pulls and dev organization.
+
+Description: Root dir Assets/ acts as the game’s scaffolding, mapped 19:53 CET, 28/03/2025 via scan_assets_dirs.py—output in Assets/Developer/Tools/assets_dirs.txt (loose now, suggest moving to Tools/Chat/ for log consistency). Subdirs like Engine/ (.py files), GameState/ (state data), Sound/ (audio), Text/ (narrative), and Developer/Tools/ (dev scripts) form a framework akin to a website sitemap—each with a runtime/dev role, detailed below. `assets_dirs.txt` logs the scan but may also be tracked live by a .py file (e.g., assets.py or game_logic.py) for dynamic .txt/.wav updates—WIP to confirm. Core gameplay lives in 04); this is structural layout only. Pending structural notes from 12/03/2025 chats (#Structure #To-Test) to refine asset mappings (#Chat-20250403-020).
+
+Key Files:
+
+→ Assets/Developer/Tools/scan_assets_dirs.py (DP-Paper File) - Tool to map folder structure
+→ Assets/Developer/Tools/assets_dirs.txt (DP-Paper File) - Output from scan_assets_dirs.py (19:53 CET, 28/03/2025), potentially live-tracked by game
+
+Dependencies: scan_assets_dirs.py (dir mapping), Assets/ subdirs (runtime pulls), possible .py file (e.g., assets.py or game_logic.py) for live tracking
+
+See Also: 01) Framework & Anatomy (Structural glue for engine and assets), 05) Game Engine (Python files driving the game), 06) Player Data (State tracking for alignment and progress), 04) Gameplay (Primary player actions and mechanics)
+
+Tasks:
+
+→ To Do: Understand all individual files in each Assets/ folder (WIP placeholders, not final) - See 00) Chat Tasks
+→ To Do: Relocate assets_dirs.txt from Tools/ to Tools/Chat/ for consistency with other logs - See 00) Chat Tasks
+→ To Do: Confirm if assets_dirs.txt is live-tracked/updated by a .py file (e.g., assets.py or game_logic.py) for dynamic .txt tickers and .wav playback, per prior chat hints - See 00) Chat Tasks
+→ To Do: Revisit nameGen.sh location/role (currently in Tools/PlayerNameGen/) with .py file details - See 00) Chat Tasks
+→ To Do: Share join_and_chunk.py output for logo and porting integration (#07-Folder-Structure #Next) - 31/03/2025 CET (#Chat-20250403-033)
+
+Directory Layout:
+
+→ Assets/Engine/ - Core Python files powering game execution:
+- Holds main.py (game loop), assets.py (runtime asset loading), constants.py (game constants), endings.py (endgame logic), game_logic.py (mechanics), game_over_rendering.py (game over visuals), game_state.py (state tracking), gameplay_rendering.py (gameplay and ticker visuals), powerups.py (power-up logic), rendering.py (general rendering), title_rendering.py (title screen), ufo_logic.py (UFO behavior).
+→ Assets/GameState/ - Player state and progress tracking:
+- Stores n.json (live state—usaid_funding, ufo_kills, etc.), last_player.txt (last player data, role TBD), high_scores.txt (high scores, role TBD) for game_state.py updates—see 06).
+→ Assets/Text/ - Narrative, flavor, and UFO data files:
+- Story/ - Core narratives and cutscenes:
+    - Intro/ - Game intro text:
+        - Intro.txt - Opening scroll (“It’s 2069, Cadet…”).
+    - Pirates_Voyage.txt - Pirate arc narrative.
+    - Pilgrims_Journey.txt - Pilgrim arc narrative.
+    - AI_Ascendance.txt - AI arc narrative.
+    - New_Settlers.txt - Settler arc narrative.
+    - Narrative_Summary.txt - Overview of narrative arcs.
+    - Game Over/ - Endgame narrative texts:
+        - God/Outro_God.txt - Rapture ending.
+        - Lucifer/Outro_Lucifer.txt - Lucifer ending.
+        - Zen/Outro_Zen.txt - Zen ending.
+    - Lore/ - Background lore scrolls:
+        - lore_pirates.txt - Pirate lore.
+        - lore_settlers.txt - Settler lore.
+    - Fate/ - Fate-themed scrolls:
+        - fate_pilgrims.txt - Pilgrim fate.
+    - Echoes/ - Echo-themed scrolls:
+        - echoes_ai.txt - AI echoes.
+    - Speeches/ - Cutscene narrative scripts:
+        - speech.txt - Key speeches.
+- Poems/ - Narrative-enhancing poems:
+    - Dev/dev_poems.txt - Developer-written poems (40+).
+    - Pilgrims/pilgrim_poems.txt - Pilgrim-themed snapshots.
+    - Pirates/pirate_poems.txt - Pirate decline snapshots.
+    - AI/ai_poems.txt - AI warning snapshots.
+    - Settlers/settler_poems.txt - Settler hope snapshots.
+- SMS/ - Random flavor messages:
+    - Mom/sms_mom.txt - Messages from Mom.
+    - Work/sms_work.txt - Messages from Work.
+    - Mates/ - Messages from friends:
+        - sms_mates_male.txt - Male mates’ messages.
+        - sms_mates_female.txt - Female mates’ messages.
+        - sms_strange.txt - Weird spam messages.
+- News/ - Parody ticker headlines:
+    - CNN/newsticker_cnn.txt - CNN parody.
+    - VoxPop/newsticker_voxpop.txt - VoxPop parody.
+    - InfoWars/newsticker_infowars.txt - InfoWars parody.
+    - Technology/newsticker_technology.txt - Tech parody.
+    - Xpose/newsticker_xpose.txt - Xpose parody.
+    - Parody/newsticker_parody.txt - General parody.
+    - Advertisers/newsticker_advertisers.txt - Ad parody.
+- UFOs/ - UFO data for dynamic loading:
+    - Standard_UFOs.txt - 16 Standard UFOs.
+    - MiniBoss_UFOs.txt - 6 Mini-Boss UFOs.
+    - Oddball_UFOs.txt - 21 Oddball UFOs.
+    - Mothership_UFOs.txt - 3 Mothership UFOs.
+→ Assets/Sound/ - Audio assets for gameplay and flavor:
+- UFOs/ - UFO-specific sounds:
+    - standard_ufo.wav - Standard UFO audio.
+    - miniboss_ufo.wav - Mini-Boss UFO audio.
+    - oddball_ufo.wav - Oddball UFO audio.
+    - mothership_ufo.wav - Mothership UFO audio.
+- Special/ - Unique audio effects:
+    - PlayerName/player_name_gen.wav - Generated player name audio from nameGen.sh.
+→ Assets/Developer/Tools/ - Development and maintenance scripts:
+- scan_assets_dirs.py - Maps folder structure to assets_dirs.txt.
+- PlayerNameGen/nameGen.sh - Generates player audio from input—role/location to revisit.
+- patcher.py - Updates code/text with patch files, updated with TGDR-compliant header 19:05 CET, 29/03/2025.
+- chunking.py - Splits files for processing, updated with TGDR-compliant header 19:05 CET, 29/03/2025.

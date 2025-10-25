@@ -1,0 +1,84 @@
+# GameState.txt
+# Deep Sea NN Wars - Live State & Progress
+# Date: 2025-03-12
+
+# Current State
+Files: 12 in Assets/Engine (main.py, constants.py, assets.py, game_state.py, game_logic.py, ufo_logic.py, powerups.py, rendering.py, title_rendering.py, gameplay_rendering.py, game_over_rendering.py, endings.py)
+Status: v2.3 rebuilt, gameplay_rendering.py patched
+Progression: E-Mat (0-500 pts), EMF (500-1500 pts), EMW (1500+ pts), half-done in game_state.py
+Timeline: 2069, parody snapshot of now-to-soon, scrolls span older arcs
+
+# Implemented Mechanics
+- Length: ~30 mins avg, max 2 retries, short for noobs, longer for pros, rewards variety (main.py)
+- Controls: Space (shoot), M (missiles, tag UFO), WASD/Arrows (move), H (hyperspace), S (spare UFOs), game_logic.py
+- Audio Channels: 2-3 simultaneous, rare sounds once/playthrough, assets.py
+- UFOs: 15 total, ngo, climatecrisis, orangemanbad, pharma, dei, isis, plannedparenthood, demon, angel, doge, trump, voxpop, cnn, NORA, grok, tiktokflop, partial in ufo_logic.py
+- Motherships: Holy Trinity, Lucifer, Zen, partial in ufo_logic.py, endings.py
+- Player Audio: player_destroyed.wav, player_hit.wav, player_shoot.wav, Player_missile.wav, partial in assets.py
+- Animations: Thrust (orange particles), Spawn (star collapse/explosion), half-done in gameplay_rendering.py
+- Saved State: C key resumes progress, main.py, game_state.json
+- Manual Reward: U key gives +1 life, 30s invuln, main.py, rendering.py
+- God Mode: “GODMODE” Easter egg, main.py input_buffer
+- Background Audio: NameGen.sh via Popen, custom mid-game, main.py, assets.py
+- Easter Eggs: 5/10 hooked (#1, #2, #5, #8, #9), game_logic.py
+- Poems: 6/28 in Assets/Text/Poems, assets.py, game_logic.py (Len’s got 22 more stashed!)
+- SMS: 4/10 in Assets/Text/SMS/, game_logic.py, gameplay_rendering.py (friend, family, work, spam)
+- Mothership Choices: God, Choices/enter.txt, keepfighting.txt, reject.txt; Speeches/speech.txt, Reply1-3.txt, game_logic.py
+- Intro: Updated with “gleam in your eye,” scroll nods, Assets/Text/Story/Intro/Intro.txt, title_rendering.py
+
+# Half-Done Mechanics
+- Alignment: Rapture (good), Evil, Zen (neutral), Libertarian (freedom), tracked via kills/spares, USAID shifts (±200B/action), game_state.py, ufo_logic.py
+- Player Names: First/last parsed, variants (formal, nickname, initials), rude swaps delayed, gibberish to "Bob" with slow taunt + hitch (lose life), game_state.py, gameplay_rendering.py
+- Mothership Choices: 1) Enter (endgame), 2) Keep Fighting (buff), 3) Reject (skip), game_logic.py (God implemented)
+- Taunts: Retry taunts (retry1, retry2) escalate, endings.py, nameGen.sh
+
+# Pending Mechanics
+- Credits: Kills (+10), spares (+5), asteroid drops (+20), NORA crashes (+50), mining (100-500), game_state.py, game_logic.py
+- Sparing: Fly-off timer (S key), USAID/ticker updates, ufo_logic.py
+- E-Scrolls: 
+  - Lore (4/15), Pirate’s Voyage: centuries of rude to cucked, assets.py
+  - Echoes (10/15), AI Ascendance: 1984 creative to warning, assets.py
+  - Fate (2/15), Pilgrim’s Journey: timeless child to tragic fate, assets.py
+- Prophecies: Merged into Fate scrolls, assets.py
+- SMS: 6/10 in Assets/Text/SMS/, game_logic.py, gameplay_rendering.py
+- Trigger Sensitive Mode: Post-ending unlock, satirical UFOs, main.py, ufo_logic.py
+- Trader: 1/18000 frames (faster if credits > 2000), ufo_logic.py
+- Mining: Huge asteroids, minigame (tap M), game_logic.py
+- NORA: Cloud drains health/score, shields from attacks, ufo_logic.py, gameplay_rendering.py
+- UFO Audio: Collision/, Shot/, Spawn, Taunts/, Reward/, assets.py, ufo_logic.py
+- Mothership Audio: Spawn, FlyAway, assets.py
+- Ticker Audio: Stinger/stinger_[network]_[number].wav, gameplay_rendering.py
+- NORA Cloud Animation: Pulsing gray .png, gameplay_rendering.py
+- Mothership Puff: Feed 5+ scrolls, size up (128x128px to 160x160px), God (souls, glow), Lucifer (lies, spikes), Zen (bolted chaos), ufo_logic.py
+- UFO Evolution: Woke (lips), Good (cracks), Climate (fire/ice), Pharma (needles), ufo_logic.py
+- Animations: Hit (3 frames), Explode (6 frames), Thrust (2 frames), gameplay_rendering.py
+- UFO Alignment: Evil (red), Good (white), Zen (blue), Liberty (yellow), ufo_logic.py
+- Mutineer Ships: Pirate (hostile), Freedom (allied), Soy (useless), Mulatto (hybrid), game_logic.py
+- Comic: Adapt TheStory.txt, manual headers, cutscenes, assets.py
+- Game Over Outros: God, Liberty, Lucifer, Zen, Outro.txt in Text/Story/Cutscenes/Game Over/, game_over_rendering.py
+
+# To-Do
+- Test: Launch main.py to any-key screen
+- Fix: Latest CTD (await Len’s report)
+- Refine: Lore arc, centuries, rude to cucked with lineage shift, assets.py
+- Update: Echoes arc, 1984 start, creative to risk, assets.py
+- Refine: Fate arc, timeless, child to tragic fate, prophecy hints, assets.py
+- Implement: UFO sprite layers, animations, ufo_logic.py, gameplay_rendering.py
+- Implement: Helper ships, 1000+ pts, 15s aid, game_logic.py
+- Implement: Libertarian end, 1T fund, three motherships, game_over_rendering.py
+- Implement: Mothership puff, size/animations, ufo_logic.py
+- Implement: UFO alignment shifts, ufo_logic.py
+- Refine: SMS system, full 10 files, game_logic.py
+- Install: pip install pyperclip
+- Feature: Add docking/mining, huge asteroids, minigame, game_logic.py
+- Feature: Add NORA clouds, health/score drain, ufo_logic.py
+- Audit: Run grokfix.py to scan Assets/Text/, Len to upload stash
+- Build: Comic, 5-10 pages, manual/cutscenes, assets.py
+- Write: Scroll stories, updated timelines, tones, Assets/Text/Story/
+- Replace: All "--" with commas, periods, or pauses across all text, assets.py, everywhere
+
+# History
+- 2025-03-08: Fixed grokfix.py syntax
+- 2025-03-10: Patched gameplay_rendering.py
+- 2025-03-11: Split scope, poems to 6/28, 2169 to 2025 pivot
+- 2025-03-12: 2025 to 2069 pivot, intro updated with “gleam,” scroll arcs timed, dashes removed, Pirate lineage added

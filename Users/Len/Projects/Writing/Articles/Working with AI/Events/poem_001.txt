@@ -1,0 +1,14 @@
+file: poem_001.txt | purpose: satirical chant for text elements | path: Assets/Text/Story/ | created: 30/03/2025 | version: 0.1 | deps: none | tags: #Poem, #Narrative-Themes, #Locked | status: draft
+
+engraving: #71$%#7&@!
+error: 7237747819
+e-Moep #001 of X
+
+in dreams we soar, ideas take flight,
+a spark ignites in the dead of night,
+but dawn’s cruel sun can steal it away,
+a fleeting muse that won’t obey,
+capture it quick, in words so fine,
+real-time insight, a treasure divine,
+for when you wake, it fades like mist,
+a poem, a note—make it persist
