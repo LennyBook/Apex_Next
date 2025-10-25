@@ -13,46 +13,84 @@ purpose: "Summary view of all Apex project tasks - links to granular detail"
 
 ## 📊 Task Summary by Project
 
-### 🏢 Consulting (5 Active Tasks)
+### 🏢 Consulting (Invoice Workflow Complete - Ready to Expand)
 
-**Client: Bronwyn Fitzpatrick**
-- [ ] Test send_invoice.py with Bronwyn - does Mail.app open correctly?
-- [ ] Design PDF attachment strategy
-- [ ] End-to-end test: Generate → Send → Track → Check checkboxes
+**Current Focus:**
+- [ ] Test invoice generation workflow with Bronwyn session
+- [ ] Verify email sending via Mail.app integration
+- [ ] Confirm invoice status tracking (Created/Sent/Paid)
+- [ ] Test dashboard as master template for other clients
 
-**Clients: Tim, Elizabeth, Others**
+**Future Work:**
 - [ ] Create dashboards for Tim, Elizabeth, other clients (use Bronwyn as template)
-- [ ] Generalize invoice workflow for all clients
+- [ ] Phase 2: Email automation (Obsidian buttons)
+- [ ] Phase 3: Calendar integration
 
-[View detailed consulting tasks →](../../Users/Len/Projects/Consulting/consulting_tasks.md)
+**Status:** Phase 1 complete (invoice system), ready to expand to other clients
 
----
-
-### 🎮 Games (DSNNW - 2 Pending)
-
-- [ ] Design documentation and structure
-- [ ] Plan deep-sea navigation mechanics
-
-[View detailed game tasks →](../../Projects/Games/gaming_tasks.md)
+[View detailed consulting tasks →](../../Users/Len/Projects/Consulting/TASKS.md)
 
 ---
 
-### ✍️ Writing (1 Blocked)
+### 🎮 Games (2 Active Projects)
 
-- [ ] Index existing files and consolidate
+**Deep Sea Neural Network Wars (DSNNW):**
+- [ ] Complete combat system with neural network decision-making
+- [ ] Design game architecture
+- [ ] Implement basic game loop
 
-[View detailed writing tasks →](../../Projects/Writing/writing_tasks.md)
+**Futures Present Past (Time Travel Adventure):**
+- [ ] Recover last known working version
+- [ ] Complete story/script writing
+- [ ] Design core puzzles
+
+**Status:** Combat system in progress, FPP in vision/planning phase
+
+[View detailed game tasks →](../../Users/Len/Projects/Games/TASKS.md)
 
 ---
 
-### ⚙️ System (Ongoing)
+### ✍️ Writing (3 Categories Active)
 
-- [ ] Mine historical chat data (18 Windsurf + Grok chats)
-- [ ] Setup Obsidian Bases for invoice tracking
-- [ ] Develop Apex_Dashboard.md and Consulting_Dashboard.md fully
-- [ ] Create Full Index of all 34 Apex documentation files
+**Books:**
+- [ ] Finish Yoga Book Chapter 1
+- [ ] Draft Chapter 2
+- [ ] Gather initial feedback
 
-[View detailed system tasks →](APEX_PRIORITIES_2025-10-24.md)
+**Articles:**
+- [ ] Write 4 articles this month
+- [ ] Brainstorm topics and outline structure
+
+**Social Media:**
+- [ ] Post 20 social media updates
+- [ ] Create content calendar
+
+**Status:** All categories active in content creation phase
+
+[View detailed writing tasks →](../../Users/Len/Projects/Writing/TASKS.md)
+
+---
+
+### ⚙️ System (Foundation & Infrastructure)
+
+**Immediate (This Week):**
+- [ ] Session management documentation
+- [ ] Task & documentation organization (consolidate scattered files)
+- [ ] Pre-commit hooks update and validation
+
+**High Priority (Week 2):**
+- [ ] Obsidian Bases setup
+- [ ] System documentation audit (34 files in System/Documentation/)
+- [ ] Voice profile integration
+
+**Medium Priority (Week 3+):**
+- [ ] Session history mining and archival
+- [ ] Intelligence system implementation
+- [ ] Multi-user support (foundation for Users/Jana/)
+
+**Status:** Framework consolidated, ready for implementation
+
+[View detailed system tasks →](../../System/TASKS.md)
 
 ---
 
