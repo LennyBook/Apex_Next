@@ -50,6 +50,48 @@
             }
           },
           {
+            "id": "ca7bcf8803be360c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Session_Summary_Latest.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Session_Summary_Latest"
+            }
+          },
+          {
+            "id": "f8dff63edae03faa",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "QUICK_INDEX.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "QUICK_INDEX"
+            }
+          },
+          {
+            "id": "dbd55d17320326ca",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Quick_Context.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Quick_Context"
+            }
+          },
+          {
             "id": "6fdc4e97e91b1a66",
             "type": "leaf",
             "state": {
@@ -176,7 +218,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -370,8 +412,11 @@
       "obsidian-shellcommands:Shell commands: Custom variables": false
     }
   },
-  "active": "3cf9451fc3f3b711",
+  "active": "dbd55d17320326ca",
   "lastOpenFiles": [
+    "QUICK_INDEX.md",
+    "Session_Summary_Latest.md",
+    "Users/Len/Projects/Consulting/Clients/Bronwyn_Fitzpatrick/Bronwyn_Fitzpatrick.md",
     "Users/Len/Projects/Consulting/Scripts/INVOICE_WORKFLOW.md",
     "Users/Len/Projects/Consulting/Scripts/send_invoice.py",
     "Users/Len/Projects/Consulting/Templates/invoice_email_template.html",
@@ -379,7 +424,6 @@
     "Users/Len/Projects/Consulting/Invoices/Outstanding/To Send/BF_13102025.html",
     "Users/Len/Projects/Consulting/Invoices/Outstanding/To Send/BF_08102025.html",
     "System/Documentation/CLAUDE_MODEL_STRATEGY.md",
-    "QUICK_INDEX.md",
     "System/Tasks/Active/APEX_PRIORITIES_2025-10-24.md",
     "extracted_chats/template",
     "Users/Len/Projects/Consulting/Invoices/Paid/Previous Years/BAD DEBTS/Written Off/Frank Curran/03 Holm Wicking 310813.pdf",
@@ -412,8 +456,6 @@
     "Users/Len/Projects/Consulting/Invoices/Paid Invoices/Previous Years/2001/2nd Quarter - Oct - Dec 2001/invoice for Diedre Manning.jpg",
     "Users/Len/Projects/Consulting/Reference/INVOICE_MIGRATION_PLAN.md",
     "Users/Len/Projects/Consulting/Reference/FINAL_INVOICE_STRUCTURE.md",
-    "Users/Len/Projects/Consulting/Reference/INVOICE_FILE_ORGANIZATION.md",
-    "Users/Len/Projects/Consulting/Reference/INVOICE_WORKFLOW_DESIGN.md",
     "Users/Len/Projects/Consulting_Mobile/Clients/Bronwyn_Fitzpatrick/bronwyn_contact.jpg",
     "Untitled 1.canvas",
     "Untitled.canvas",
