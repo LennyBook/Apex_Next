@@ -122,9 +122,13 @@
 
 ---
 #### 📆 Monday 20 Oct 2025
-**Together:** [06:00] to [12:00]  
-**Standalone:** [13:00] to [14:00]  
-**Invoice:** Not Created
+**Together:** [06:00] to [12:00]
+**Standalone:** [13:00] to [14:00]
+
+**Invoice Status:**
+- [x] Created
+- [x] Sent
+- [ ] Paid
 
 **Invoice Line Items:**
 - 20/10/2025: End-user Support. Systems configuration. Training. (6.0 hours)
@@ -147,9 +151,13 @@
 
 ---
 #### 📆 Monday 13 Oct 2025
-**Together:** [07:00] to [12:45]  
-**Standalone:** [13:45] to [14:45]  
-**Invoice:** Not Created
+**Together:** [07:00] to [12:45]
+**Standalone:** [13:45] to [14:45]
+
+**Invoice Status:**
+- [x] Created
+- [x] Sent
+- [ ] Paid
 
 **Invoice Line Items:**
 - 13/10/2025: End-user Support. Training. Systems configuration. Data/File Setup. (5.75 hours)
