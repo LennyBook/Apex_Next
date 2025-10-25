@@ -179,7 +179,65 @@ logs/
 *.logs
 
 # ============================================================================
+# MEDIA FILES (Use Time Machine backup, not git)
+# ============================================================================
+# Images - kept in Time Machine, not version controlled
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.svg
+*.ico
+*.webp
+*.heic
+*.heif
+
+# Audio/Video
+*.mp3
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.flac
+*.m4a
+*.webm
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Game Assets (Deep_Sea_NN_Wars, Futures_Present_Past)
+Users/Len/Projects/Games/**/Artwork/
+Users/Len/Projects/Games/**/Assets/
+Users/Len/Projects/Games/**/*.jpg
+Users/Len/Projects/Games/**/*.png
+Users/Len/Projects/Games/**/*.gif
+
+# Personal/Financial sensitive files (Time Machine backup only)
+Personal/Financial/**/*.heic
+Personal/Financial/**/*.pdf
+Personal/Communications/SMS_Archive/
+
+# SMS HTML exports (temporary, not tracked)
+**/Communications/sms/*.html
+**/Communications/sms_recent*.md
+
+# Temporary working folders
+Users/Len/Projects/Games/**/000\ TEMP/
+Users/Len/Projects/**/*_TEMP/
+Users/Len/Projects/**/.temp/
+
+# ============================================================================
 # USER DATA
 # ============================================================================
 # For Len: Everything tracked in one repo (simple!)
 # For Jana: She'll have her own Apex_Next with own Git repo
+#
+# NOTE: Large binary files, media, and personal files are NOT tracked in git.
+# They are preserved in Time Machine backups and accessed via file system.
+# Git tracks only source files we actively edit and need version control for.
