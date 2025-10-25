@@ -1,22 +1,51 @@
 ---
-doc_type: session
-topics: [handoff, next-steps, priorities, ide-migration]
-audience: ai
+doc_type: session-handoff
 status: active
+protocol: |
+  SELF-UPDATING HANDOFF FILE
+
+  Protocol for every session:
+  1. READ THIS FILE FIRST - it contains active tasks and status
+  2. Check for [✅] completed tasks - these mean "already done"
+  3. Work on [ ] incomplete tasks - these are what needs doing
+  4. AS YOU COMPLETE WORK: Mark tasks [✅] and commit to git
+  5. AS YOU DISCOVER NEW WORK: Add new [ ] tasks to the list
+  6. DO NOT archive - leave all completed [✅] tasks in the file
+  7. AT NEXT SESSION START: Archive old completed tasks to history file
+
+  This file is your memory - update it continuously, not at the end.
 ---
 
-# Next Action - Entry Point
+# Session 5 - ACTIVE (Started 25/10/2025)
 
-**Last Updated:** 25/10/2025 07:30 (Haiku model - Claude Code plugin)
-**Current Focus:** Invoice workflow system - update dashboards, then test end-to-end
-**Key Files:**
-- `QUICK_INDEX.md` - 10 priorities (quick entry point)
-- `APEX_PRIORITIES_2025-10-24.md` - Detailed task breakdown
-- `Auto_Chat_Summary_24102025.txt` - Full context from yesterday's session
+**Last Updated:** 25/10/2025 07:35
+**Current Session:** Haiku model - Claude Code plugin
+**Focus:** Understanding session continuity + invoice workflow
+
+## Session 5 Tasks (Do These)
+
+### ✅ Completed This Session
+- [✅] Read Auto_Chat_Summary_24102025.txt
+- [✅] Investigated VS Code storage and chat persistence
+- [✅] Understood the context window timing paradox
+- [✅] Designed self-updating NEXT_ACTION.md protocol
+
+### [ ] Active Tasks (Continue These)
+- [ ] Test send_invoice.py with Bronwyn - does Mail.app open correctly?
+- [ ] Design PDF attachment strategy:
+  - [ ] Option A: Try attaching PDF via AppleScript
+  - [ ] Option B: Document monitor 2 workflow (open folder while composing on monitor 1)
+- [ ] Create dashboards for Tim, Elizabeth, other clients (use Bronwyn as template)
+- [ ] End-to-end test: Generate → Send → Track → Check checkboxes
+
+### [ ] Pending (Not Started)
+- [ ] Mine historical chat data (18 Windsurf + Grok chats)
+- [ ] Setup Obsidian Bases for invoice tracking
+- [ ] Create Full Index of all 34 Apex documentation files
 
 ---
 
-## What We Just Did
+# Session 4 Archive (Completed 24/10/2025)
 
 ### Session 4 (24 Oct 2025 - Haiku + Claude Code) - INVOICE WORKFLOW & CONTEXT SYSTEM:
 
